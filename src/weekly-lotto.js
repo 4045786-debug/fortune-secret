@@ -3,7 +3,7 @@ import { TWELVE_HOURS } from './compatibility.js';
 
 const ELEMENTS=['목','화','토','금','수'];
 const ELEMENT_COLOR={목:'초록색',화:'따뜻한 주황색',토:'차분한 황토색',금:'밝은 회색',수:'짙은 남색'};
-const ELEMENT_DIRECTION={목:'동쪽',화:'남쪽',토:'가운데 방향',금:'서쪽',수:'북쪽'};
+const ELEMENT_DIRECTION={목:'동쪽',화:'남쪽',토:'중앙 (남서쪽)',금:'서쪽',수:'북쪽'};
 const KEYWORDS={목:['새로운 시도','천천히 성장','가벼운 계획'],화:['활기 있는 대화','작은 즐거움','기분 전환'],토:['차분한 선택','기반 다지기','생활의 균형'],금:['정돈된 기준','꼼꼼한 확인','간결한 선택'],수:['유연한 흐름','오후의 여유','가벼운 마음']};
 const NOTES={목:'목 기운의 성장 이미지를 살려, 익숙한 방식에 작은 변화를 더해 보는 한 주예요.',화:'화 기운의 활기를 참고해, 즐거운 대화와 작은 기회를 가볍게 살펴보세요.',토:'토 기운의 안정감을 중심에 두고, 무리한 기대보다 계획한 범위 안에서 즐겨 보세요.',금:'금 기운의 정돈된 성향처럼 숫자와 지출 기준을 미리 정하면 마음이 한결 편합니다.',수:'수 기운의 유연한 흐름을 떠올리며, 결과에 매달리기보다 여유 있게 한 주를 보내 보세요.'};
 
@@ -19,7 +19,7 @@ export function buildWeeklyLotto(profile, now=new Date(), drawIndex=0){
   const {start,end,key,label}=weekRange(now);
   let elements={목:1,화:1,토:1,금:1,수:1}, dayMaster=null, hasChart=false;
   if(profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)){
-    try { const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');const chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender});elements=chart.elements;dayMaster=chart.dayMaster;hasChart=true; } catch { /* incomplete saved profiles use a balanced fallback */ }
+    try { const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');const chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender,birthPlace:profile.birthPlace||'seoul'});elements=chart.elements;dayMaster=chart.dayMaster;hasChart=true; } catch { /* incomplete saved profiles use a balanced fallback */ }
   }
   const sums=ELEMENTS.map(element=>[element,elements[element]||0]);
   const [element,count]=[...sums].sort((a,b)=>b[1]-a[1])[0];

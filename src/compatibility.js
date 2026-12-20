@@ -58,5 +58,6 @@ export function analyzeCompatibility(firstInput,secondInput){
   const affection=`첫 번째 사람의 일주 ${chart.first.pillars.day}에서는 ${DAY_BRANCH[firstBranch]} 상대방의 일주 ${chart.second.pillars.day}에서는 ${DAY_BRANCH[secondBranch]}`;
   const cooperation=`두 사람의 오행 중 ${overlap}개가 공통으로 나타나 함께 익숙하게 다룰 수 있는 영역이 있습니다. 일을 나눌 때는 각자의 강한 오행을 기준으로 역할을 정하고, 약한 부분은 체크리스트나 일정 공유로 보완해 보세요.`;
   const advice=relation.includes('Controls')?'의견이 부딪히면 바로 결론을 내기보다 각자 원하는 결과와 양보 가능한 조건을 먼저 말해 보세요. 결정권을 한쪽에만 두지 않고 번갈아 맡으면 부담이 줄어듭니다.':'마음이 다를 때 상대의 의도를 추측하기보다 구체적으로 확인해 보세요. 정기적으로 일정과 기대를 맞추는 짧은 대화가 작은 오해를 줄여 줍니다.';
-  return {...chart,relationKey:relation,score,summary,complement,cards:[{title:'성격·소통',text:communication},{title:'연애·애정',text:affection},{title:'현실·협업',text:cooperation}],advice};
+  const complementPairs=[...firstFills.map(element=>({giver:'second',receiver:'first',element})),...secondFills.map(element=>({giver:'first',receiver:'second',element}))];
+  return {...chart,relationKey:relation,score,summary,complement,complementPairs,sharedElements:ELEMENTS.filter(element=>chart.first.elements[element]>0&&chart.second.elements[element]>0),firstDayPillar:chart.first.pillars.day,secondDayPillar:chart.second.pillars.day,people:{first:firstInput.name||'첫 번째 사람',second:secondInput.name||'상대방'},cards:[{key:'communication',title:'성격·소통',text:communication},{key:'affection',title:'연애·애정',text:affection},{key:'cooperation',title:'현실·협업',text:cooperation}],advice};
 }

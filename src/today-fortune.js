@@ -9,10 +9,7 @@ const LUCKY_OBJECTS={목:'작은 화분',화:'손수건',토:'메모장',금:'�
 const TIME_WINDOWS=['오전 7~9시','오전 9~11시','오전 11시~오후 1시','오후 1~3시','오후 3~5시','오후 5~7시','오후 7~9시'];
 const WEEK_ACTIVITY=['밀린 연락을 정리하고 다음 일정을 가볍게 계획해 보세요.','중요한 문서나 지출 내역을 차분히 점검해 보세요.','짧은 산책이나 스트레칭으로 생각을 환기해 보세요.','배우고 싶었던 내용을 20분만 집중해서 살펴보세요.','고마웠던 사람에게 안부를 전하고 대화를 나눠 보세요.'];
 
-function getKstDate(date){
-  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date).map(x=>[x.type,x.value]));
-  return {year:Number(parts.year),month:Number(parts.month),day:Number(parts.day),iso:`${parts.year}-${parts.month}-${parts.day}`};
-}
+function getLocalDate(date){const year=date.getFullYear(),month=date.getMonth()+1,day=date.getDate();return {year,month,day,iso:`${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}`}}
 function sumSeed(value){return [...String(value)].reduce((sum,char)=>sum+char.codePointAt(0),0)}
 function clamp(value){return Math.max(55,Math.min(97,value))}
 function elementRelation(from,to){
@@ -26,7 +23,7 @@ function relationText(relation){return ({same:'오늘의 기운이 나의 일간
 function badge(score){return `${'★'.repeat(Math.round(score/20))}${'☆'.repeat(5-Math.round(score/20))}`}
 
 export function buildTodayFortune(userChart, now=new Date()){
-  const date=getKstDate(now);
+  const date=getLocalDate(now);
   const dayChart=calculateSaju({birthISO:date.iso,calendar:'양력',time:'12:00',timeKnown:true});
   const dayPillar=dayChart.pillars.day;
   const dayStemElement=STEM_ELEMENT[dayPillar[0]];

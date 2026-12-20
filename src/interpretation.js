@@ -33,35 +33,6 @@ const ELEMENT_TIPS = {
   금:'주변을 정돈하고 해야 할 일과 미룰 일을 구분해 보세요. 흰색·회색 계열의 단정한 소품처럼 단순한 환경이 집중에 도움 될 수 있습니다.',
   수:'일정 사이에 여유를 두고 물을 충분히 마시며 잠깐 쉬어 가세요. 검은색·짙은 남색 계열은 원할 때 차분한 분위기의 소품으로 활용할 수 있습니다.',
 };
-const HEALTH_TIPS = {
-  목:'오래 앉아 있는 날에는 중간중간 일어나 몸을 펴고, 활동량은 무리하지 않는 범위에서 조금씩 늘려 보세요.',
-  화:'바쁜 날에는 집중할 시간과 회복할 시간을 나눠 배치하고, 잠들기 전에는 자극을 줄여 수면 리듬을 지켜 보세요.',
-  토:'끼니를 거르지 않도록 식사 시간을 정하고, 일정 사이에 짧은 휴식 구간을 넣어 체력을 고르게 써 보세요.',
-  금:'일하는 중에는 화면에서 눈을 떼어 먼 곳을 바라보고, 실내를 환기하며 몸의 긴장을 풀어 주세요.',
-  수:'물은 하루 동안 나누어 챙기고 수면 시간을 일정하게 유지해, 피로가 쌓이기 전에 회복 시간을 확보하세요.',
-};
-const CAREER = {
-  목:'기획·교육·성장 지원처럼 아이디어를 키우고 장기 과제를 발전시키는 역할과 잘 맞을 수 있습니다.',
-  화:'소통·콘텐츠·기획·대외 활동처럼 표현과 추진력을 함께 쓰는 환경을 살펴볼 만합니다.',
-  토:'운영·관리·조정처럼 기반을 다지고 사람과 자원을 꾸준히 연결하는 일에서 강점을 발휘할 수 있습니다.',
-  금:'분석·품질·재무·기술처럼 기준을 세우고 세부를 다루는 업무가 적성 탐색에 도움이 됩니다.',
-  수:'연구·상담·전략·정보 분야처럼 관찰하고 흐름을 읽어 여러 가능성을 연결하는 일을 살펴보세요.',
-};
-const BRANCH_RELATION = {
-  子:'마음을 열기까지 관찰 시간이 필요할 수 있으니, 재촉하지 않고 생각을 나누는 대화가 좋습니다.',
-  丑:'신뢰와 꾸준한 행동을 중요하게 여기는 편이라, 약속을 지키는 태도가 관계의 안정감을 줍니다.',
-  寅:'함께 새로운 경험을 하거나 각자의 목표를 응원할 때 관계에 활기가 생깁니다.',
-  卯:'말투와 분위기에 민감할 수 있어, 솔직함에 부드러운 표현을 더하면 오해를 줄일 수 있습니다.',
-  辰:'관계의 변화를 유연하게 받아들이되 서로의 경계를 확인하는 대화가 도움이 됩니다.',
-  巳:'호감과 관심을 표현하는 것이 중요하므로, 추측보다 직접 묻고 답하는 방식이 잘 맞습니다.',
-  午:'활동과 표현을 함께 즐기되 각자 쉬는 시간도 존중하면 오래 편안하게 이어집니다.',
-  未:'배려를 주고받는 방식이 중요합니다. 한쪽만 챙기지 않도록 필요를 구체적으로 말해 보세요.',
-  申:'대화와 지적 자극이 관계를 풍성하게 합니다. 논쟁에서는 이기기보다 이해를 목표로 삼아 보세요.',
-  酉:'분명한 기준과 세심한 배려를 함께 원할 수 있어, 기대하는 바를 구체적으로 나누면 좋습니다.',
-  戌:'의리와 책임을 중요하게 여기는 경향이 있어, 갈등 뒤에도 대화를 이어가려는 노력이 신뢰를 쌓습니다.',
-  亥:'정서적 교감과 각자의 자유를 함께 존중하면 관계의 편안함이 커집니다.',
-};
-
 const ELEMENT_FOR_STEM = {甲:'목',乙:'목',丙:'화',丁:'화',戊:'토',己:'토',庚:'금',辛:'금',壬:'수',癸:'수'};
 const BRANCH_HANJA = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
 const BRANCH_ELEMENTS = ['수','토','목','목','토','화','화','토','금','금','토','수'];
@@ -88,12 +59,13 @@ export function interpretSaju(chart, now = new Date()) {
   const distributionSummary=`${dominantText} 기운이 ${max}개로 가장 두드러지고, ${missing.length?`${lowText} 기운은 명식에 보이지 않습니다`:`${lowText} 기운은 상대적으로 적습니다`}. ${ELEMENT_TIPS[low[0]]}`;
   const branchText=BRANCHES[dayBranch]||'';
   const yearPillar=pillars.year, monthPillar=pillars.month, hourPillar=pillars.hour;
-  const social=`연주 ${yearPillar}의 지지는 바깥 관계에서 참고할 만한 배경으로 풀이합니다. ${BRANCH_RELATION[yearPillar[1]]||'새로운 관계와 역할을 살피는 흐름이 있습니다.'} 월주 ${monthPillar}의 지지는 일과 가까운 관계에서 나타날 수 있는 성향을 보여 줍니다. ${BRANCHES[monthPillar[1]]||'자신의 방식을 조율하며 주변과 협력하는 경향이 있습니다.'} 일주 ${pillars.day}에서 읽는 대인관계 조언은 이렇습니다. ${BRANCH_RELATION[dayBranch]||'상대의 입장을 먼저 확인하는 대화가 관계에 도움이 됩니다.'}`;
-  const career=`월주 ${monthPillar}에 나타난 기운과 ${dominantText}의 분포를 함께 보면, ${CAREER[dominant[0]]} 일을 맡을 때는 잘하는 역할과 보완이 필요한 역할을 초기에 나누면 부담을 줄일 수 있습니다. 수입과 지출은 감에만 맡기기보다 주기적으로 기록하고, 큰 결정은 충분히 비교한 뒤 진행해 보세요.`;
-  const romance=`일주 ${pillars.day}의 지지는 가까운 관계에서의 소통 방식을 살펴볼 때 참고할 수 있습니다. ${BRANCH_RELATION[dayBranch]||'신뢰를 천천히 쌓는 태도가 잘 맞습니다.'} 일간 ${dayStem}은 ${stem.nature} 상대에게 바라는 점을 구체적으로 말하고 상대의 방식도 물어보면 서로의 차이를 이해하는 데 도움이 됩니다. 궁합은 두 사람의 명식 전체와 실제 관계 맥락을 함께 살펴야 합니다.`;
-  const healthAdvice=low.slice(0,2).map(element=>HEALTH_TIPS[element]).join(' ');
-  const health=`컨디션 관리 팁: ${healthAdvice} ${hourPillar?`시주 ${hourPillar}도 명식의 한 부분으로 참고하되 건강 상태를 단정하지는 않습니다.`:'시간을 모르는 상태라 시주는 빼고 여섯 글자 기준으로 풀이했습니다.'} 이 내용은 의학적 진단이 아니며 불편이 계속되면 의료 전문가와 상담하세요.`;
-  const kstParts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).map(part=>[part.type,part.value]));
+  const cards=[
+    {key:'personality',element:dominant[0],stem:dayStem,branch:dayBranch,month:monthPillar,tenGod:chart.tenGods?.month?.stem||'일간'},
+    {key:'career',element:dominant[0],stem:dayStem,month:monthPillar,tenGod:chart.tenGods?.month?.stem||'일간'},
+    {key:'romance',element:ELEMENT_FOR_STEM[dayStem],stem:dayStem,branch:dayBranch,day:pillars.day},
+    {key:'health',element:low[0],low:low.slice(0,2),hasHour:Boolean(hourPillar)},
+  ];
+  const kstParts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).map(part=>[part.type,part.value]));
   const currentYear=Number(kstParts.year);
   const currentYearPillar=deriveYearPillar(currentYear,Number(kstParts.month),Number(kstParts.day));
   const yearElement=ELEMENT_FOR_STEM[currentYearPillar[0]];
@@ -103,7 +75,7 @@ export function interpretSaju(chart, now = new Date()) {
   return {
     total, bars, dominant, low, distributionSummary,
     corePersonality:`${dayStem} 일간은 ${stem.nature} ${stem.strength} ${stem.care} 일주 ${pillars.day}의 ${branchText}`,
-    cards:[{title:'성격 및 대인관계',text:social},{title:'직업 및 재물운',text:career},{title:'연애 및 궁합 성향',text:romance},{title:'건강 및 컨디션 관리',text:health}],
+    cards,
     currentYear,currentYearPillar,currentAdvice,
   };
 }

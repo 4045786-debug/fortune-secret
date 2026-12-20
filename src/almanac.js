@@ -11,13 +11,13 @@ const KEYWORD_PAIRS=[['안정흐름','문서점검'],['가벼운약속','차분�
 const DAY_MS=86400000;
 function hash(text){let h=2166136261;for(const ch of text){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function validIso(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const d=new Date(`${value}T00:00:00Z`);return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value}
-function isoToday(now){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const get=t=>parts.find(p=>p.type===t)?.value;return `${get('year')}-${get('month')}-${get('day')}`}
+function isoToday(now){return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`}
 function periodAt(seed,offset=0){return TWELVE_HOURS[(seed+offset)%TWELVE_HOURS.length]}
 
 export function buildAlmanac(dateISO=isoToday(new Date())){
   if(!validIso(dateISO))dateISO=isoToday(new Date());
   const [year,month,day]=dateISO.split('-').map(Number);
-  const date=new Date(`${dateISO}T12:00:00+09:00`);
+  const date=new Date(`${dateISO}T12:00:00`);
   const chart=calculateSaju({birthISO:dateISO,calendar:'양력',timeKnown:false});
   const dayPillar=chart.pillars.day;
   const dayHangul=`${STEM_KO[STEMS.indexOf(dayPillar[0])]}${BRANCH_KO[BRANCHES.indexOf(dayPillar[1])]}`;
@@ -41,6 +41,6 @@ export function buildAlmanac(dateISO=isoToday(new Date())){
   });
   const lucky=periodAt(seed%TWELVE_HOURS.length),avoid=periodAt((seed%TWELVE_HOURS.length+5)%TWELVE_HOURS.length);
   const tips=['중요한 약속은 이동 시간까지 넉넉히 잡아 보세요.','결정 전에는 조건과 일정을 한 번 더 확인해 보세요.','할 일을 작은 순서로 정리하면 마음이 한결 가벼워집니다.','변수가 생겨도 여유 있게 조정할 수 있도록 빈 시간을 남겨 두세요.'];
-  const dateText=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(date);
+  const dateText=new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(date);
   return {dateISO,dateText,solarText:`양력 ${year}년 ${month}월 ${day}일`,lunarText,dayPillar,dayHangul,noHands,score,summary,keywords,fields,luckyTime:`${lucky.name} (${lucky.range})`,avoidTime:`${avoid.name} (${avoid.range})`,direction:DIRECTIONS[seed%DIRECTIONS.length],tip:tips[(seed>>>20)%tips.length]};
 }

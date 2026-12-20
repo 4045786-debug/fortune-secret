@@ -26,7 +26,7 @@ const BIRTH_YEAR_ADVICE=[
 ];
 function validBirthDate(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const date=new Date(`${value}T00:00:00Z`);return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value}
 function hash(text){let h=2166136261;for(const ch of text){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
-function todayKst(now){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const get=t=>parts.find(p=>p.type===t)?.value;return `${get('year')}-${get('month')}-${get('day')}`}
+function todayLocal(now){return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`}
 function scoreFor(text){return 62+hash(text)%34}
 function makeAdvice(sign,score,day){
   const money=score>=82?`실속을 챙길 기회가 있어요. ${sign.strength}을 살려 제안의 조건을 꼼꼼히 확인해 보세요.`:`지출 계획을 먼저 확인하면 마음이 편합니다. 작은 기회도 서두르지 말고 살펴보세요.`;
@@ -38,12 +38,12 @@ function makeAdvice(sign,score,day){
 
 export function getUserZodiac(profile){
   if(!validBirthDate(profile?.birthISO))return null;
-  try{const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');const chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender});return ZODIACS.find(sign=>sign.hanja===chart.pillars.year[1])||null}catch{return null}
+  try{const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');const chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender,birthPlace:profile.birthPlace||'seoul'});return ZODIACS.find(sign=>sign.hanja===chart.pillars.year[1])||null}catch{return null}
 }
 
 export function buildZodiacFortune(zodiacId='rat',profile=null,now=new Date()){
   const sign=ZODIACS.find(item=>item.id===zodiacId)||ZODIACS[0];
-  const date=todayKst(now),hasBirth=validBirthDate(profile?.birthISO);
+  const date=todayLocal(now),hasBirth=validBirthDate(profile?.birthISO);
   const birthYear=hasBirth?Number(profile.birthISO.slice(0,4)):null;
   const day=Math.floor(Date.UTC(...date.split('-').map(Number).map((v,i)=>i===1?v-1:v))/DAY_MS);
   const score=scoreFor(`${date}|${sign.id}|${birthYear||'guest'}`);
@@ -57,5 +57,5 @@ export function buildZodiacFortune(zodiacId='rat',profile=null,now=new Date()){
   const hour=TWELVE_HOURS[hash(`${date}|${sign.id}|hour`)%TWELVE_HOURS.length];
   const fields=makeAdvice(sign,score,day);
   const ownSign=getUserZodiac(profile);
-  return {date,dateText:new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(now),sign,score,summary,keywords:sign.keywords,fields,birthYears,hour:`${hour.name} (${hour.range})`,color:sign.color,direction:sign.direction,activity:sign.activity,ownZodiac:ownSign?.id||null,birthYear,hasBirth};
+  return {date,dateText:new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(now),sign,score,summary,keywords:sign.keywords,fields,birthYears,hour:`${hour.name} (${hour.range})`,color:sign.color,direction:sign.direction,activity:sign.activity,ownZodiac:ownSign?.id||null,birthYear,hasBirth};
 }

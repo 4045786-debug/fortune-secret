@@ -18,7 +18,7 @@ export function interpretDream(word,profile=null){
   const normalized=String(word||'').trim().slice(0,40)||'기억나는 장면';
   const dream=findDream(normalized);
   let chart=null;
-  if(profile?.birthISO&&/^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO))try{const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender})}catch{/* no chart available; use general guidance */}
+  if(profile?.birthISO&&/^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO))try{const timeKnown=Boolean(profile.time&&profile.time!=='시간 모름');chart=calculateSaju({birthISO:profile.birthISO,time:timeKnown?profile.time:'00:00',timeKnown,calendar:profile.calendar||'양력',gender:profile.gender,birthPlace:profile.birthPlace||'seoul'})}catch{/* no chart available; use general guidance */}
   const element=chart?ELEMENTS.reduce((best,item)=>chart.elements[item]>chart.elements[best]?item:best,'목'):null;
   const hash=stableHash(`${normalized}|${chart?.dayMaster.hanja||'guest'}|${element||'기본'}`);
   const caution=/탁|흙탕|무섭|불|다치|잃|헤매|시든/.test(normalized);

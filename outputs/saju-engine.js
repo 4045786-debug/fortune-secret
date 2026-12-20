@@ -1662,13 +1662,13 @@ var ManseryeokApp = (() => {
     "node_modules/manseryeok/dist/features/ten-gods.js"(exports) {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
-      exports.getTenGod = getTenGod;
-      exports.getBranchTenGod = getBranchTenGod;
+      exports.getTenGod = getTenGod2;
+      exports.getBranchTenGod = getBranchTenGod2;
       exports.getTenGodChart = getTenGodChart;
       var constants_1 = require_constants();
       var elements_1 = require_elements();
       var validation_1 = require_validation();
-      function getTenGod(dayMaster, target) {
+      function getTenGod2(dayMaster, target) {
         const dayEl = (0, elements_1.getHeavenlyStemElement)(dayMaster);
         const targetEl = (0, elements_1.getHeavenlyStemElement)(target);
         const sameYinYang = (0, elements_1.getHeavenlyStemYinYang)(dayMaster) === (0, elements_1.getHeavenlyStemYinYang)(target);
@@ -1686,28 +1686,28 @@ var ManseryeokApp = (() => {
         }
         return sameYinYang ? "\uD3B8\uC778" : "\uC815\uC778";
       }
-      function getBranchTenGod(dayMaster, branch) {
+      function getBranchTenGod2(dayMaster, branch) {
         (0, validation_1.assertEarthlyBranch)(branch);
-        return getTenGod(dayMaster, constants_1.BRANCH_MAIN_STEM[branch]);
+        return getTenGod2(dayMaster, constants_1.BRANCH_MAIN_STEM[branch]);
       }
       function getTenGodChart(pillars) {
         const dayMaster = pillars.day.heavenlyStem;
         return {
           year: {
-            stem: getTenGod(dayMaster, pillars.year.heavenlyStem),
-            branch: getBranchTenGod(dayMaster, pillars.year.earthlyBranch)
+            stem: getTenGod2(dayMaster, pillars.year.heavenlyStem),
+            branch: getBranchTenGod2(dayMaster, pillars.year.earthlyBranch)
           },
           month: {
-            stem: getTenGod(dayMaster, pillars.month.heavenlyStem),
-            branch: getBranchTenGod(dayMaster, pillars.month.earthlyBranch)
+            stem: getTenGod2(dayMaster, pillars.month.heavenlyStem),
+            branch: getBranchTenGod2(dayMaster, pillars.month.earthlyBranch)
           },
           day: {
             stem: "\uC77C\uAC04",
-            branch: getBranchTenGod(dayMaster, pillars.day.earthlyBranch)
+            branch: getBranchTenGod2(dayMaster, pillars.day.earthlyBranch)
           },
           hour: {
-            stem: getTenGod(dayMaster, pillars.hour.heavenlyStem),
-            branch: getBranchTenGod(dayMaster, pillars.hour.earthlyBranch)
+            stem: getTenGod2(dayMaster, pillars.hour.heavenlyStem),
+            branch: getBranchTenGod2(dayMaster, pillars.hour.earthlyBranch)
           }
         };
       }
@@ -2086,6 +2086,7 @@ var ManseryeokApp = (() => {
   // src/app.js
   var app_exports = {};
   __export(app_exports, {
+    BIRTH_PLACES: () => BIRTH_PLACES,
     TWELVE_HOURS: () => TWELVE_HOURS,
     ZODIACS: () => ZODIACS,
     analyzeCompatibility: () => analyzeCompatibility,
@@ -2099,6 +2100,7 @@ var ManseryeokApp = (() => {
     calculateSaju: () => calculateSaju,
     compareSaju: () => compareSaju,
     formatSajuTime: () => formatSajuTime,
+    getBirthPlace: () => getBirthPlace,
     getDailyReading: () => getDailyReading,
     getTerm: () => getTerm,
     getTraditionalHour: () => getTraditionalHour,
@@ -2111,6 +2113,61 @@ var ManseryeokApp = (() => {
     traditionalTimeLabel: () => traditionalTimeLabel
   });
 
+  // src/birth-places.js
+  var BIRTH_PLACES = [
+    { id: "utc-minus-12", offset: "-12:00", en: "(UTC-12:00) International Date Line West", ko: "(UTC-12:00) \uB0A0\uC9DC \uBCC0\uACBD\uC120 \uC11C\uCABD", timezone: "Etc/GMT+12", longitude: -170 },
+    { id: "utc-minus-11", offset: "-11:00", en: "(UTC-11:00) Samoa", ko: "(UTC-11:00) \uC0AC\uBAA8\uC544", timezone: "Pacific/Pago_Pago", longitude: -170.7 },
+    { id: "utc-minus-10", offset: "-10:00", en: "(UTC-10:00) Hawaii", ko: "(UTC-10:00) \uD558\uC640\uC774", timezone: "Pacific/Honolulu", longitude: -157.8583 },
+    { id: "utc-minus-9-30", offset: "-09:30", en: "(UTC-09:30) Marquesas Islands", ko: "(UTC-09:30) \uB9C8\uB974\uD0A4\uC988 \uC81C\uB3C4", timezone: "Pacific/Marquesas", longitude: -139 },
+    { id: "utc-minus-9", offset: "-09:00", en: "(UTC-09:00) Alaska", ko: "(UTC-09:00) \uC54C\uB798\uC2A4\uCE74", timezone: "America/Anchorage", longitude: -149.9 },
+    { id: "los-angeles", offset: "-08:00", en: "(UTC-08:00) Pacific Time (US & Canada)", ko: "(UTC-08:00) \uD0DC\uD3C9\uC591 \uD45C\uC900\uC2DC (\uBBF8\uAD6D \uBC0F \uCE90\uB098\uB2E4)", timezone: "America/Los_Angeles", longitude: -118.2437 },
+    { id: "vancouver", offset: "-08:00", en: "(UTC-08:00) Vancouver, Canada", ko: "(UTC-08:00) \uBC34\uCFE0\uBC84, \uCE90\uB098\uB2E4", timezone: "America/Vancouver", longitude: -123.1207 },
+    { id: "utc-minus-7", offset: "-07:00", en: "(UTC-07:00) Mountain Time (US & Canada)", ko: "(UTC-07:00) \uC0B0\uC545 \uD45C\uC900\uC2DC (\uBBF8\uAD6D \uBC0F \uCE90\uB098\uB2E4)", timezone: "America/Denver", longitude: -104.9903 },
+    { id: "arizona", offset: "-07:00", en: "(UTC-07:00) Arizona", ko: "(UTC-07:00) \uC560\uB9AC\uC870\uB098", timezone: "America/Phoenix", longitude: -112.074 },
+    { id: "chicago", offset: "-06:00", en: "(UTC-06:00) Central Time (US & Canada)", ko: "(UTC-06:00) \uC911\uBD80 \uD45C\uC900\uC2DC (\uBBF8\uAD6D \uBC0F \uCE90\uB098\uB2E4)", timezone: "America/Chicago", longitude: -87.6298 },
+    { id: "new-york", offset: "-05:00", en: "(UTC-05:00) Eastern Time (US & Canada)", ko: "(UTC-05:00) \uB3D9\uBD80 \uD45C\uC900\uC2DC (\uBBF8\uAD6D \uBC0F \uCE90\uB098\uB2E4)", timezone: "America/New_York", longitude: -74.006 },
+    { id: "toronto", offset: "-05:00", en: "(UTC-05:00) Toronto, Canada", ko: "(UTC-05:00) \uD1A0\uB860\uD1A0, \uCE90\uB098\uB2E4", timezone: "America/Toronto", longitude: -79.3832 },
+    { id: "utc-minus-4", offset: "-04:00", en: "(UTC-04:00) Atlantic Time (Canada)", ko: "(UTC-04:00) \uB300\uC11C\uC591 \uD45C\uC900\uC2DC (\uCE90\uB098\uB2E4)", timezone: "America/Halifax", longitude: -63.5752 },
+    { id: "utc-minus-3-30", offset: "-03:30", en: "(UTC-03:30) Newfoundland", ko: "(UTC-03:30) \uB274\uD380\uB4E4\uB79C\uB4DC", timezone: "America/St_Johns", longitude: -52.7126 },
+    { id: "utc-minus-3", offset: "-03:00", en: "(UTC-03:00) Brasilia", ko: "(UTC-03:00) \uBE0C\uB77C\uC9C8\uB9AC\uC544", timezone: "America/Sao_Paulo", longitude: -46.6333 },
+    { id: "utc-minus-2", offset: "-02:00", en: "(UTC-02:00) Mid-Atlantic", ko: "(UTC-02:00) \uC911\uBD80 \uB300\uC11C\uC591", timezone: "America/Noronha", longitude: -32.4297 },
+    { id: "utc-minus-1", offset: "-01:00", en: "(UTC-01:00) Azores", ko: "(UTC-01:00) \uC544\uC870\uB808\uC2A4", timezone: "Atlantic/Azores", longitude: -25.6756 },
+    { id: "london", offset: "+00:00", en: "(UTC+00:00) London, Dublin, Lisbon (GMT/BST)", ko: "(UTC+00:00) \uB7F0\uB358\xB7\uB354\uBE14\uB9B0\xB7\uB9AC\uC2A4\uBCF8 (GMT/BST)", timezone: "Europe/London", longitude: -0.1276 },
+    { id: "berlin", offset: "+01:00", en: "(UTC+01:00) Berlin, Paris, Rome (CET)", ko: "(UTC+01:00) \uBCA0\uB97C\uB9B0\xB7\uD30C\uB9AC\xB7\uB85C\uB9C8 (CET)", timezone: "Europe/Berlin", longitude: 13.405 },
+    { id: "paris", offset: "+01:00", en: "(UTC+01:00) Paris, France (CET)", ko: "(UTC+01:00) \uD30C\uB9AC, \uD504\uB791\uC2A4 (CET)", timezone: "Europe/Paris", longitude: 2.3522 },
+    { id: "utc-plus-2", offset: "+02:00", en: "(UTC+02:00) Athens, Bucharest", ko: "(UTC+02:00) \uC544\uD14C\uB124\xB7\uBD80\uCFE0\uB808\uC288\uD2F0", timezone: "Europe/Athens", longitude: 23.7275 },
+    { id: "utc-plus-3", offset: "+03:00", en: "(UTC+03:00) Moscow, Istanbul", ko: "(UTC+03:00) \uBAA8\uC2A4\uD06C\uBC14\xB7\uC774\uC2A4\uD0C4\uBD88", timezone: "Europe/Moscow", longitude: 37.6173 },
+    { id: "utc-plus-3-30", offset: "+03:30", en: "(UTC+03:30) Tehran", ko: "(UTC+03:30) \uD14C\uD5E4\uB780", timezone: "Asia/Tehran", longitude: 51.389 },
+    { id: "utc-plus-4", offset: "+04:00", en: "(UTC+04:00) Abu Dhabi, Muscat", ko: "(UTC+04:00) \uC544\uBD80\uB2E4\uBE44\xB7\uBB34\uC2A4\uCE74\uD2B8", timezone: "Asia/Dubai", longitude: 54.3773 },
+    { id: "utc-plus-4-30", offset: "+04:30", en: "(UTC+04:30) Kabul", ko: "(UTC+04:30) \uCE74\uBD88", timezone: "Asia/Kabul", longitude: 69.2075 },
+    { id: "utc-plus-5", offset: "+05:00", en: "(UTC+05:00) Islamabad, Karachi", ko: "(UTC+05:00) \uC774\uC2AC\uB77C\uB9C8\uBC14\uB4DC\xB7\uCE74\uB77C\uCE58", timezone: "Asia/Karachi", longitude: 67.0011 },
+    { id: "utc-plus-5-30", offset: "+05:30", en: "(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi", ko: "(UTC+05:30) \uCCB8\uB098\uC774\xB7\uCF5C\uCE74\uD0C0\xB7\uBB44\uBC14\uC774\xB7\uB274\uB378\uB9AC", timezone: "Asia/Kolkata", longitude: 88.3639 },
+    { id: "utc-plus-5-45", offset: "+05:45", en: "(UTC+05:45) Kathmandu", ko: "(UTC+05:45) \uCE74\uD2B8\uB9CC\uB450", timezone: "Asia/Kathmandu", longitude: 85.324 },
+    { id: "utc-plus-6", offset: "+06:00", en: "(UTC+06:00) Dhaka", ko: "(UTC+06:00) \uB2E4\uCE74", timezone: "Asia/Dhaka", longitude: 90.4125 },
+    { id: "utc-plus-6-30", offset: "+06:30", en: "(UTC+06:30) Yangon", ko: "(UTC+06:30) \uC591\uACE4", timezone: "Asia/Yangon", longitude: 96.1951 },
+    { id: "utc-plus-7", offset: "+07:00", en: "(UTC+07:00) Bangkok, Hanoi, Jakarta", ko: "(UTC+07:00) \uBC29\uCF55\xB7\uD558\uB178\uC774\xB7\uC790\uCE74\uB974\uD0C0", timezone: "Asia/Bangkok", longitude: 100.5018 },
+    { id: "utc-plus-8", offset: "+08:00", en: "(UTC+08:00) Beijing, Hong Kong, Singapore", ko: "(UTC+08:00) \uBCA0\uC774\uC9D5\xB7\uD64D\uCF69\xB7\uC2F1\uAC00\uD3EC\uB974", timezone: "Asia/Singapore", longitude: 103.8198 },
+    { id: "hong-kong", offset: "+08:00", en: "(UTC+08:00) Hong Kong", ko: "(UTC+08:00) \uD64D\uCF69", timezone: "Asia/Hong_Kong", longitude: 114.1694 },
+    { id: "singapore", offset: "+08:00", en: "(UTC+08:00) Singapore", ko: "(UTC+08:00) \uC2F1\uAC00\uD3EC\uB974", timezone: "Asia/Singapore", longitude: 103.8198 },
+    { id: "taipei", offset: "+08:00", en: "(UTC+08:00) Taipei, Taiwan", ko: "(UTC+08:00) \uD0C0\uC774\uBCA0\uC774, \uB300\uB9CC", timezone: "Asia/Taipei", longitude: 121.5654 },
+    { id: "utc-plus-8-45", offset: "+08:45", en: "(UTC+08:45) Eucla", ko: "(UTC+08:45) \uC720\uD074\uB77C", timezone: "Australia/Eucla", longitude: 128.8833 },
+    { id: "seoul", offset: "+09:00", en: "(UTC+09:00) Seoul (KST)", ko: "(UTC+09:00) \uC11C\uC6B8 (KST)", timezone: "Asia/Seoul", longitude: 126.978 },
+    { id: "busan", offset: "+09:00", en: "(UTC+09:00) Busan, South Korea", ko: "(UTC+09:00) \uBD80\uC0B0, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 129.0756 },
+    { id: "tokyo", offset: "+09:00", en: "(UTC+09:00) Tokyo (JST)", ko: "(UTC+09:00) \uB3C4\uCFC4 (JST)", timezone: "Asia/Tokyo", longitude: 139.6917 },
+    { id: "utc-plus-9-30", offset: "+09:30", en: "(UTC+09:30) Adelaide", ko: "(UTC+09:30) \uC560\uB4E4\uB808\uC774\uB4DC", timezone: "Australia/Adelaide", longitude: 138.6007 },
+    { id: "sydney", offset: "+10:00", en: "(UTC+10:00) Sydney, Melbourne (AEST)", ko: "(UTC+10:00) \uC2DC\uB4DC\uB2C8\xB7\uBA5C\uBC84\uB978 (AEST)", timezone: "Australia/Sydney", longitude: 151.2093 },
+    { id: "melbourne", offset: "+10:00", en: "(UTC+10:00) Melbourne, Australia", ko: "(UTC+10:00) \uBA5C\uBC84\uB978, \uD638\uC8FC", timezone: "Australia/Melbourne", longitude: 144.9631 },
+    { id: "utc-plus-10-30", offset: "+10:30", en: "(UTC+10:30) Lord Howe Island", ko: "(UTC+10:30) \uB85C\uB4DC\uD558\uC6B0\uC12C", timezone: "Australia/Lord_Howe", longitude: 159.0833 },
+    { id: "utc-plus-11", offset: "+11:00", en: "(UTC+11:00) Solomon Islands, New Caledonia", ko: "(UTC+11:00) \uC194\uB85C\uBAAC \uC81C\uB3C4\xB7\uB274\uCE7C\uB808\uB3C4\uB2C8\uC544", timezone: "Pacific/Noumea", longitude: 166.458 },
+    { id: "auckland", offset: "+12:00", en: "(UTC+12:00) Auckland, Wellington", ko: "(UTC+12:00) \uC624\uD074\uB79C\uB4DC\xB7\uC6F0\uB9C1\uD134", timezone: "Pacific/Auckland", longitude: 174.7633 },
+    { id: "utc-plus-12-45", offset: "+12:45", en: "(UTC+12:45) Chatham Islands", ko: "(UTC+12:45) \uCC44\uD140 \uC81C\uB3C4", timezone: "Pacific/Chatham", longitude: -176.55 },
+    { id: "utc-plus-13", offset: "+13:00", en: "(UTC+13:00) Samoa, Tonga", ko: "(UTC+13:00) \uC0AC\uBAA8\uC544\xB7\uD1B5\uAC00", timezone: "Pacific/Apia", longitude: -171.7514 },
+    { id: "utc-plus-14", offset: "+14:00", en: "(UTC+14:00) Kiritimati Island", ko: "(UTC+14:00) \uD0A4\uB9AC\uD2F0\uB9C8\uD2F0\uC12C", timezone: "Pacific/Kiritimati", longitude: -157.4 }
+  ];
+  function getBirthPlace(id = "seoul") {
+    return BIRTH_PLACES.find((place) => place.id === id) || BIRTH_PLACES.find((place) => place.id === "seoul");
+  }
+
   // src/saju.js
   var import_manseryeok = __toESM(require_dist(), 1);
   var ELEMENT_LABELS = { \uBAA9: "\uBAA9", \uD654: "\uD654", \uD1A0: "\uD1A0", \uAE08: "\uAE08", \uC218: "\uC218" };
@@ -2118,20 +2175,52 @@ var ManseryeokApp = (() => {
   var hanjaBranches = ["\u5B50", "\u4E11", "\u5BC5", "\u536F", "\u8FB0", "\u5DF3", "\u5348", "\u672A", "\u7533", "\u9149", "\u620C", "\u4EA5"];
   var stemHangul = ["\uAC11", "\uC744", "\uBCD1", "\uC815", "\uBB34", "\uAE30", "\uACBD", "\uC2E0", "\uC784", "\uACC4"];
   var branchHangul = ["\uC790", "\uCD95", "\uC778", "\uBB18", "\uC9C4", "\uC0AC", "\uC624", "\uBBF8", "\uC2E0", "\uC720", "\uC220", "\uD574"];
+  var samjaeGroups = [{ birth: ["\u5BC5", "\u5348", "\u620C"], years: ["\u7533", "\u9149", "\u620C"] }, { birth: ["\u5DF3", "\u9149", "\u4E11"], years: ["\u4EA5", "\u5B50", "\u4E11"] }, { birth: ["\u7533", "\u5B50", "\u8FB0"], years: ["\u5BC5", "\u536F", "\u8FB0"] }, { birth: ["\u4EA5", "\u536F", "\u672A"], years: ["\u5DF3", "\u5348", "\u672A"] }];
+  function calculateSamjae(birthBranch, year) {
+    const group = samjaeGroups.find((item) => item.birth.includes(birthBranch));
+    if (!group) return { years: [], status: "none" };
+    const branchIndex = (y) => ((y - 4) % 12 + 12) % 12;
+    const currentIndex = group.years.indexOf(hanjaBranches[branchIndex(year)]);
+    let startYear = currentIndex >= 0 ? year - currentIndex : year;
+    if (currentIndex < 0) {
+      for (let offset = 1; offset <= 12; offset++) if (hanjaBranches[branchIndex(year + offset)] === group.years[0]) {
+        startYear = year + offset;
+        break;
+      }
+    }
+    const years = [startYear, startYear + 1, startYear + 2], index = year - startYear;
+    return { years, status: index >= 0 && index < 3 ? ["entering", "pressing", "exiting"][index] : "none" };
+  }
+  function localWallToKstFields(year, month, day, hour, minute, timezone) {
+    const wall = Date.UTC(year, month - 1, day, hour, minute);
+    const offsetAt = (instant2) => {
+      const parts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: timezone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date(instant2)).filter((p) => p.type !== "literal").map((p) => [p.type, Number(p.value)]));
+      return Math.round((Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute) - instant2) / 6e4);
+    };
+    let instant = wall - offsetAt(wall) * 6e4;
+    for (let i = 0; i < 2; i++) instant = wall - offsetAt(instant) * 6e4;
+    const kstWall = new Date(instant + 540 * 6e4);
+    return [kstWall.getUTCFullYear(), kstWall.getUTCMonth() + 1, kstWall.getUTCDate(), kstWall.getUTCHours(), kstWall.getUTCMinutes()];
+  }
   function calculateSaju(input) {
-    const [year, month, day] = input.birthISO.split("-").map(Number);
-    const [hour, minute] = input.timeKnown ? input.time.split(":").map(Number) : [0, 0];
+    let [year, month, day] = input.birthISO.split("-").map(Number);
+    const [hour, minute] = input.timeKnown ? input.time.split(":").map(Number) : [12, 0];
     const lunar = input.calendar !== "\uC591\uB825";
+    const lunarSolar = lunar ? (0, import_manseryeok.lunarToSolar)(year, month, day, input.calendar === "\uC74C\uB825 \uC724\uB2EC") : null;
+    if (lunarSolar) [year, month, day] = [lunarSolar.year, lunarSolar.month, lunarSolar.day];
+    const place = getBirthPlace(input.birthPlace);
+    const [calcYear, calcMonth, calcDay, calcHour, calcMinute] = localWallToKstFields(year, month, day, hour, minute, place.timezone);
     const result = (0, import_manseryeok.calculateFourPillars)({
-      year,
-      month,
-      day,
-      hour,
-      minute,
-      isLunar: lunar,
-      isLeapMonth: input.calendar === "\uC74C\uB825 \uC724\uB2EC",
+      year: calcYear,
+      month: calcMonth,
+      day: calcDay,
+      hour: calcHour,
+      minute: calcMinute,
+      isLunar: false,
+      trueSolarTime: { longitude: place.longitude, applyEquationOfTime: true, applyHistoricalDst: false },
+      isLeapMonth: false,
       gender: input.gender === "\uB0A8\uC790" ? "male" : input.gender === "\uC5EC\uC790" ? "female" : void 0,
-      dayBoundary: "midnight"
+      dayBoundary: "splitJasi"
     });
     const obj = result.toHanjaObject();
     const pillars = {
@@ -2150,7 +2239,30 @@ var ManseryeokApp = (() => {
     }
     const dayMasterHanja = pillars.day[0];
     const dayMaster = stemHangul[hanjaStems.indexOf(dayMasterHanja)];
-    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar: lunar ? (0, import_manseryeok.lunarToSolar)(year, month, day, input.calendar === "\uC74C\uB825 \uC724\uB2EC") : null };
+    const tenGods = Object.fromEntries(["year", "month", "day", "hour"].map((name) => [name, input.timeKnown ? result.tenGods?.[name] || null : name === "hour" ? null : result.tenGods?.[name] || null]));
+    const birthYear = Number(input.birthISO.slice(0, 4)), now = /* @__PURE__ */ new Date(), localYear = now.getFullYear(), age = Math.max(0, localYear - birthYear - (now.getMonth() + 1 < month || now.getMonth() + 1 === month && now.getDate() < day ? 1 : 0));
+    const pillarHanja = (korean) => {
+      const stem = stemHangul.indexOf(korean[0]), branch = branchHangul.indexOf(korean[1]);
+      return `${hanjaStems[stem]}${hanjaBranches[branch]}`;
+    };
+    const luckPillars = result.luckPillars ? { ...result.luckPillars, pillars: result.luckPillars.pillars.map((item) => ({ ...item, hanja: pillarHanja(item.korean), tenGod: (0, import_manseryeok.getTenGod)(dayMaster, item.pillar.heavenlyStem) })), current: result.luckPillars.pillars.find((item, index, all) => age >= item.age && (index === all.length - 1 || age < all[index + 1].age)) || null } : null;
+    const yearStemIndex = (y) => ((y - 4) % 10 + 10) % 10, yearBranchIndex = (y) => ((y - 4) % 12 + 12) % 12;
+    const yearly = Array.from({ length: 5 }, (_, i) => {
+      const year2 = localYear + i, stem = hanjaStems[yearStemIndex(year2)], branch = hanjaBranches[yearBranchIndex(year2)], element = (0, import_manseryeok.getHeavenlyStemElement)(stemHangul[yearStemIndex(year2)]), relation2 = (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[yearStemIndex(year2)]);
+      return { year: year2, pillar: `${stem}${branch}`, tenGod: relation2, element };
+    });
+    const samjae = calculateSamjae(pillars.year[1], localYear);
+    const starsMap = { nobleman: { \u7532: ["\u4E11", "\u672A"], \u620A: ["\u4E11", "\u672A"], \u5E9A: ["\u4E11", "\u672A"], \u4E59: ["\u5B50", "\u7533"], \u5DF1: ["\u5B50", "\u7533"], \u4E19: ["\u4EA5", "\u9149"], \u4E01: ["\u4EA5", "\u9149"], \u8F9B: ["\u5BC5", "\u5348"], \u58EC: ["\u536F", "\u5DF3"], \u7678: ["\u536F", "\u5DF3"] }, peach: { \u7533: "\u9149", \u5B50: "\u9149", \u8FB0: "\u9149", \u5BC5: "\u536F", \u5348: "\u536F", \u620C: "\u536F", \u5DF3: "\u5348", \u9149: "\u5348", \u4E11: "\u5348", \u4EA5: "\u5B50", \u536F: "\u5B50", \u672A: "\u5B50" }, travel: { \u7533: "\u5BC5", \u5B50: "\u5BC5", \u8FB0: "\u5BC5", \u5BC5: "\u7533", \u5348: "\u7533", \u620C: "\u7533", \u5DF3: "\u4EA5", \u9149: "\u4EA5", \u4E11: "\u4EA5", \u4EA5: "\u5DF3", \u536F: "\u5DF3", \u672A: "\u5DF3" }, canopy: { \u7533: "\u8FB0", \u5B50: "\u8FB0", \u8FB0: "\u8FB0", \u5BC5: "\u620C", \u5348: "\u620C", \u620C: "\u620C", \u5DF3: "\u4E11", \u9149: "\u4E11", \u4E11: "\u4E11", \u4EA5: "\u672A", \u536F: "\u672A", \u672A: "\u672A" } };
+    const chartBranches = Object.entries(pillars).filter(([key, value]) => value && (key !== "hour" || input.timeKnown)).map(([key, value]) => ({ pillar: key, branch: value[1] }));
+    const starTargets = { nobleman: starsMap.nobleman[dayMasterHanja], peach: [.../* @__PURE__ */ new Set([starsMap.peach[pillars.year[1]], starsMap.peach[pillars.day[1]]])], travel: [.../* @__PURE__ */ new Set([starsMap.travel[pillars.year[1]], starsMap.travel[pillars.day[1]]])], canopy: [.../* @__PURE__ */ new Set([starsMap.canopy[pillars.year[1]], starsMap.canopy[pillars.day[1]]])] };
+    const stars = Object.entries(starTargets).map(([key, targets]) => {
+      const list = Array.isArray(targets) ? targets : [targets];
+      const matches = chartBranches.filter((item) => list.includes(item.branch));
+      return { key, targets: list, has: matches.length > 0, matches };
+    });
+    const favorableElement = Object.keys(elements).reduce((best, key) => elements[key] < elements[best] ? key : best, Object.keys(elements)[0]);
+    const favorableInfo = { \uBAA9: { color: "\uCD08\uB85D\uC0C9", direction: "\uB3D9\uCABD", number: "3\xB78", tip: "\uC0C8\uB85C\uC6B4 \uBC30\uC6C0\uC744 \uC9E7\uAC8C \uC2DC\uC791\uD558\uACE0 \uACC4\uD68D\uC744 \uD55C \uB2E8\uACC4\uC529 \uD0A4\uC6CC \uBCF4\uC138\uC694." }, \uD654: { color: "\uBE68\uAC15\xB7\uC8FC\uD669", direction: "\uB0A8\uCABD", number: "2\xB77", tip: "\uD587\uBE5B\uACFC \uAC00\uBCBC\uC6B4 \uC6C0\uC9C1\uC784\uC744 \uB354\uD558\uACE0 \uB530\uB73B\uD55C \uB300\uD654\uB97C \uB098\uB220 \uBCF4\uC138\uC694." }, \uD1A0: { color: "\uB178\uB791\xB7\uBCA0\uC774\uC9C0", direction: "\uC911\uC559\xB7\uB0A8\uC11C\uCABD", number: "5\xB710", tip: "\uC0DD\uD65C \uACF5\uAC04\uACFC \uC77C\uC815\uC744 \uC815\uB3C8\uD558\uACE0 \uAFB8\uC900\uD55C \uB8E8\uD2F4\uC744 \uB9CC\uB4E4\uC5B4 \uBCF4\uC138\uC694." }, \uAE08: { color: "\uD770\uC0C9\xB7\uD68C\uC0C9", direction: "\uC11C\uCABD", number: "4\xB79", tip: "\uBB3C\uAC74\uACFC \uD560 \uC77C\uC744 \uC815\uB9AC\uD574 \uC6B0\uC120\uC21C\uC704\uB97C \uAC04\uACB0\uD558\uAC8C \uC138\uC6CC \uBCF4\uC138\uC694." }, \uC218: { color: "\uAC80\uC815\xB7\uB0A8\uC0C9", direction: "\uBD81\uCABD", number: "1\xB76", tip: "\uC7A0\uAE50 \uBA48\uCDB0 \uC0DD\uAC01\uC744 \uAE30\uB85D\uD558\uACE0 \uD734\uC2DD\uACFC \uC218\uBD84\uC744 \uCC59\uACA8 \uBCF4\uC138\uC694." } }[favorableElement];
+    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, currentYear: localYear, age };
   }
   function compareSaju(firstInput, secondInput) {
     const first = calculateSaju(firstInput);
@@ -2209,34 +2321,6 @@ var ManseryeokApp = (() => {
     \uAE08: "\uC8FC\uBCC0\uC744 \uC815\uB3C8\uD558\uACE0 \uD574\uC57C \uD560 \uC77C\uACFC \uBBF8\uB8F0 \uC77C\uC744 \uAD6C\uBD84\uD574 \uBCF4\uC138\uC694. \uD770\uC0C9\xB7\uD68C\uC0C9 \uACC4\uC5F4\uC758 \uB2E8\uC815\uD55C \uC18C\uD488\uCC98\uB7FC \uB2E8\uC21C\uD55C \uD658\uACBD\uC774 \uC9D1\uC911\uC5D0 \uB3C4\uC6C0 \uB420 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
     \uC218: "\uC77C\uC815 \uC0AC\uC774\uC5D0 \uC5EC\uC720\uB97C \uB450\uACE0 \uBB3C\uC744 \uCDA9\uBD84\uD788 \uB9C8\uC2DC\uBA70 \uC7A0\uAE50 \uC26C\uC5B4 \uAC00\uC138\uC694. \uAC80\uC740\uC0C9\xB7\uC9D9\uC740 \uB0A8\uC0C9 \uACC4\uC5F4\uC740 \uC6D0\uD560 \uB54C \uCC28\uBD84\uD55C \uBD84\uC704\uAE30\uC758 \uC18C\uD488\uC73C\uB85C \uD65C\uC6A9\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
   };
-  var HEALTH_TIPS = {
-    \uBAA9: "\uC624\uB798 \uC549\uC544 \uC788\uB294 \uB0A0\uC5D0\uB294 \uC911\uAC04\uC911\uAC04 \uC77C\uC5B4\uB098 \uBAB8\uC744 \uD3B4\uACE0, \uD65C\uB3D9\uB7C9\uC740 \uBB34\uB9AC\uD558\uC9C0 \uC54A\uB294 \uBC94\uC704\uC5D0\uC11C \uC870\uAE08\uC529 \uB298\uB824 \uBCF4\uC138\uC694.",
-    \uD654: "\uBC14\uC05C \uB0A0\uC5D0\uB294 \uC9D1\uC911\uD560 \uC2DC\uAC04\uACFC \uD68C\uBCF5\uD560 \uC2DC\uAC04\uC744 \uB098\uB220 \uBC30\uCE58\uD558\uACE0, \uC7A0\uB4E4\uAE30 \uC804\uC5D0\uB294 \uC790\uADF9\uC744 \uC904\uC5EC \uC218\uBA74 \uB9AC\uB4EC\uC744 \uC9C0\uCF1C \uBCF4\uC138\uC694.",
-    \uD1A0: "\uB07C\uB2C8\uB97C \uAC70\uB974\uC9C0 \uC54A\uB3C4\uB85D \uC2DD\uC0AC \uC2DC\uAC04\uC744 \uC815\uD558\uACE0, \uC77C\uC815 \uC0AC\uC774\uC5D0 \uC9E7\uC740 \uD734\uC2DD \uAD6C\uAC04\uC744 \uB123\uC5B4 \uCCB4\uB825\uC744 \uACE0\uB974\uAC8C \uC368 \uBCF4\uC138\uC694.",
-    \uAE08: "\uC77C\uD558\uB294 \uC911\uC5D0\uB294 \uD654\uBA74\uC5D0\uC11C \uB208\uC744 \uB5BC\uC5B4 \uBA3C \uACF3\uC744 \uBC14\uB77C\uBCF4\uACE0, \uC2E4\uB0B4\uB97C \uD658\uAE30\uD558\uBA70 \uBAB8\uC758 \uAE34\uC7A5\uC744 \uD480\uC5B4 \uC8FC\uC138\uC694.",
-    \uC218: "\uBB3C\uC740 \uD558\uB8E8 \uB3D9\uC548 \uB098\uB204\uC5B4 \uCC59\uAE30\uACE0 \uC218\uBA74 \uC2DC\uAC04\uC744 \uC77C\uC815\uD558\uAC8C \uC720\uC9C0\uD574, \uD53C\uB85C\uAC00 \uC313\uC774\uAE30 \uC804\uC5D0 \uD68C\uBCF5 \uC2DC\uAC04\uC744 \uD655\uBCF4\uD558\uC138\uC694."
-  };
-  var CAREER = {
-    \uBAA9: "\uAE30\uD68D\xB7\uAD50\uC721\xB7\uC131\uC7A5 \uC9C0\uC6D0\uCC98\uB7FC \uC544\uC774\uB514\uC5B4\uB97C \uD0A4\uC6B0\uACE0 \uC7A5\uAE30 \uACFC\uC81C\uB97C \uBC1C\uC804\uC2DC\uD0A4\uB294 \uC5ED\uD560\uACFC \uC798 \uB9DE\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
-    \uD654: "\uC18C\uD1B5\xB7\uCF58\uD150\uCE20\xB7\uAE30\uD68D\xB7\uB300\uC678 \uD65C\uB3D9\uCC98\uB7FC \uD45C\uD604\uACFC \uCD94\uC9C4\uB825\uC744 \uD568\uAED8 \uC4F0\uB294 \uD658\uACBD\uC744 \uC0B4\uD3B4\uBCFC \uB9CC\uD569\uB2C8\uB2E4.",
-    \uD1A0: "\uC6B4\uC601\xB7\uAD00\uB9AC\xB7\uC870\uC815\uCC98\uB7FC \uAE30\uBC18\uC744 \uB2E4\uC9C0\uACE0 \uC0AC\uB78C\uACFC \uC790\uC6D0\uC744 \uAFB8\uC900\uD788 \uC5F0\uACB0\uD558\uB294 \uC77C\uC5D0\uC11C \uAC15\uC810\uC744 \uBC1C\uD718\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
-    \uAE08: "\uBD84\uC11D\xB7\uD488\uC9C8\xB7\uC7AC\uBB34\xB7\uAE30\uC220\uCC98\uB7FC \uAE30\uC900\uC744 \uC138\uC6B0\uACE0 \uC138\uBD80\uB97C \uB2E4\uB8E8\uB294 \uC5C5\uBB34\uAC00 \uC801\uC131 \uD0D0\uC0C9\uC5D0 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4.",
-    \uC218: "\uC5F0\uAD6C\xB7\uC0C1\uB2F4\xB7\uC804\uB7B5\xB7\uC815\uBCF4 \uBD84\uC57C\uCC98\uB7FC \uAD00\uCC30\uD558\uACE0 \uD750\uB984\uC744 \uC77D\uC5B4 \uC5EC\uB7EC \uAC00\uB2A5\uC131\uC744 \uC5F0\uACB0\uD558\uB294 \uC77C\uC744 \uC0B4\uD3B4\uBCF4\uC138\uC694."
-  };
-  var BRANCH_RELATION = {
-    \u5B50: "\uB9C8\uC74C\uC744 \uC5F4\uAE30\uAE4C\uC9C0 \uAD00\uCC30 \uC2DC\uAC04\uC774 \uD544\uC694\uD560 \uC218 \uC788\uC73C\uB2C8, \uC7AC\uCD09\uD558\uC9C0 \uC54A\uACE0 \uC0DD\uAC01\uC744 \uB098\uB204\uB294 \uB300\uD654\uAC00 \uC88B\uC2B5\uB2C8\uB2E4.",
-    \u4E11: "\uC2E0\uB8B0\uC640 \uAFB8\uC900\uD55C \uD589\uB3D9\uC744 \uC911\uC694\uD558\uAC8C \uC5EC\uAE30\uB294 \uD3B8\uC774\uB77C, \uC57D\uC18D\uC744 \uC9C0\uD0A4\uB294 \uD0DC\uB3C4\uAC00 \uAD00\uACC4\uC758 \uC548\uC815\uAC10\uC744 \uC90D\uB2C8\uB2E4.",
-    \u5BC5: "\uD568\uAED8 \uC0C8\uB85C\uC6B4 \uACBD\uD5D8\uC744 \uD558\uAC70\uB098 \uAC01\uC790\uC758 \uBAA9\uD45C\uB97C \uC751\uC6D0\uD560 \uB54C \uAD00\uACC4\uC5D0 \uD65C\uAE30\uAC00 \uC0DD\uAE41\uB2C8\uB2E4.",
-    \u536F: "\uB9D0\uD22C\uC640 \uBD84\uC704\uAE30\uC5D0 \uBBFC\uAC10\uD560 \uC218 \uC788\uC5B4, \uC194\uC9C1\uD568\uC5D0 \uBD80\uB4DC\uB7EC\uC6B4 \uD45C\uD604\uC744 \uB354\uD558\uBA74 \uC624\uD574\uB97C \uC904\uC77C \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
-    \u8FB0: "\uAD00\uACC4\uC758 \uBCC0\uD654\uB97C \uC720\uC5F0\uD558\uAC8C \uBC1B\uC544\uB4E4\uC774\uB418 \uC11C\uB85C\uC758 \uACBD\uACC4\uB97C \uD655\uC778\uD558\uB294 \uB300\uD654\uAC00 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4.",
-    \u5DF3: "\uD638\uAC10\uACFC \uAD00\uC2EC\uC744 \uD45C\uD604\uD558\uB294 \uAC83\uC774 \uC911\uC694\uD558\uBBC0\uB85C, \uCD94\uCE21\uBCF4\uB2E4 \uC9C1\uC811 \uBB3B\uACE0 \uB2F5\uD558\uB294 \uBC29\uC2DD\uC774 \uC798 \uB9DE\uC2B5\uB2C8\uB2E4.",
-    \u5348: "\uD65C\uB3D9\uACFC \uD45C\uD604\uC744 \uD568\uAED8 \uC990\uAE30\uB418 \uAC01\uC790 \uC26C\uB294 \uC2DC\uAC04\uB3C4 \uC874\uC911\uD558\uBA74 \uC624\uB798 \uD3B8\uC548\uD558\uAC8C \uC774\uC5B4\uC9D1\uB2C8\uB2E4.",
-    \u672A: "\uBC30\uB824\uB97C \uC8FC\uACE0\uBC1B\uB294 \uBC29\uC2DD\uC774 \uC911\uC694\uD569\uB2C8\uB2E4. \uD55C\uCABD\uB9CC \uCC59\uAE30\uC9C0 \uC54A\uB3C4\uB85D \uD544\uC694\uB97C \uAD6C\uCCB4\uC801\uC73C\uB85C \uB9D0\uD574 \uBCF4\uC138\uC694.",
-    \u7533: "\uB300\uD654\uC640 \uC9C0\uC801 \uC790\uADF9\uC774 \uAD00\uACC4\uB97C \uD48D\uC131\uD558\uAC8C \uD569\uB2C8\uB2E4. \uB17C\uC7C1\uC5D0\uC11C\uB294 \uC774\uAE30\uAE30\uBCF4\uB2E4 \uC774\uD574\uB97C \uBAA9\uD45C\uB85C \uC0BC\uC544 \uBCF4\uC138\uC694.",
-    \u9149: "\uBD84\uBA85\uD55C \uAE30\uC900\uACFC \uC138\uC2EC\uD55C \uBC30\uB824\uB97C \uD568\uAED8 \uC6D0\uD560 \uC218 \uC788\uC5B4, \uAE30\uB300\uD558\uB294 \uBC14\uB97C \uAD6C\uCCB4\uC801\uC73C\uB85C \uB098\uB204\uBA74 \uC88B\uC2B5\uB2C8\uB2E4.",
-    \u620C: "\uC758\uB9AC\uC640 \uCC45\uC784\uC744 \uC911\uC694\uD558\uAC8C \uC5EC\uAE30\uB294 \uACBD\uD5A5\uC774 \uC788\uC5B4, \uAC08\uB4F1 \uB4A4\uC5D0\uB3C4 \uB300\uD654\uB97C \uC774\uC5B4\uAC00\uB824\uB294 \uB178\uB825\uC774 \uC2E0\uB8B0\uB97C \uC313\uC2B5\uB2C8\uB2E4.",
-    \u4EA5: "\uC815\uC11C\uC801 \uAD50\uAC10\uACFC \uAC01\uC790\uC758 \uC790\uC720\uB97C \uD568\uAED8 \uC874\uC911\uD558\uBA74 \uAD00\uACC4\uC758 \uD3B8\uC548\uD568\uC774 \uCEE4\uC9D1\uB2C8\uB2E4."
-  };
   var ELEMENT_FOR_STEM = { \u7532: "\uBAA9", \u4E59: "\uBAA9", \u4E19: "\uD654", \u4E01: "\uD654", \u620A: "\uD1A0", \u5DF1: "\uD1A0", \u5E9A: "\uAE08", \u8F9B: "\uAE08", \u58EC: "\uC218", \u7678: "\uC218" };
   var BRANCH_HANJA = ["\u5B50", "\u4E11", "\u5BC5", "\u536F", "\u8FB0", "\u5DF3", "\u5348", "\u672A", "\u7533", "\u9149", "\u620C", "\u4EA5"];
   var BRANCH_ELEMENTS = ["\uC218", "\uD1A0", "\uBAA9", "\uBAA9", "\uD1A0", "\uD654", "\uD654", "\uD1A0", "\uAE08", "\uAE08", "\uD1A0", "\uC218"];
@@ -2269,12 +2353,13 @@ var ManseryeokApp = (() => {
     const distributionSummary = `${dominantText} \uAE30\uC6B4\uC774 ${max}\uAC1C\uB85C \uAC00\uC7A5 \uB450\uB4DC\uB7EC\uC9C0\uACE0, ${missing.length ? `${lowText} \uAE30\uC6B4\uC740 \uBA85\uC2DD\uC5D0 \uBCF4\uC774\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4` : `${lowText} \uAE30\uC6B4\uC740 \uC0C1\uB300\uC801\uC73C\uB85C \uC801\uC2B5\uB2C8\uB2E4`}. ${ELEMENT_TIPS[low[0]]}`;
     const branchText = BRANCHES[dayBranch] || "";
     const yearPillar = pillars.year, monthPillar = pillars.month, hourPillar = pillars.hour;
-    const social = `\uC5F0\uC8FC ${yearPillar}\uC758 \uC9C0\uC9C0\uB294 \uBC14\uAE65 \uAD00\uACC4\uC5D0\uC11C \uCC38\uACE0\uD560 \uB9CC\uD55C \uBC30\uACBD\uC73C\uB85C \uD480\uC774\uD569\uB2C8\uB2E4. ${BRANCH_RELATION[yearPillar[1]] || "\uC0C8\uB85C\uC6B4 \uAD00\uACC4\uC640 \uC5ED\uD560\uC744 \uC0B4\uD53C\uB294 \uD750\uB984\uC774 \uC788\uC2B5\uB2C8\uB2E4."} \uC6D4\uC8FC ${monthPillar}\uC758 \uC9C0\uC9C0\uB294 \uC77C\uACFC \uAC00\uAE4C\uC6B4 \uAD00\uACC4\uC5D0\uC11C \uB098\uD0C0\uB0A0 \uC218 \uC788\uB294 \uC131\uD5A5\uC744 \uBCF4\uC5EC \uC90D\uB2C8\uB2E4. ${BRANCHES[monthPillar[1]] || "\uC790\uC2E0\uC758 \uBC29\uC2DD\uC744 \uC870\uC728\uD558\uBA70 \uC8FC\uBCC0\uACFC \uD611\uB825\uD558\uB294 \uACBD\uD5A5\uC774 \uC788\uC2B5\uB2C8\uB2E4."} \uC77C\uC8FC ${pillars.day}\uC5D0\uC11C \uC77D\uB294 \uB300\uC778\uAD00\uACC4 \uC870\uC5B8\uC740 \uC774\uB807\uC2B5\uB2C8\uB2E4. ${BRANCH_RELATION[dayBranch] || "\uC0C1\uB300\uC758 \uC785\uC7A5\uC744 \uBA3C\uC800 \uD655\uC778\uD558\uB294 \uB300\uD654\uAC00 \uAD00\uACC4\uC5D0 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4."}`;
-    const career = `\uC6D4\uC8FC ${monthPillar}\uC5D0 \uB098\uD0C0\uB09C \uAE30\uC6B4\uACFC ${dominantText}\uC758 \uBD84\uD3EC\uB97C \uD568\uAED8 \uBCF4\uBA74, ${CAREER[dominant[0]]} \uC77C\uC744 \uB9E1\uC744 \uB54C\uB294 \uC798\uD558\uB294 \uC5ED\uD560\uACFC \uBCF4\uC644\uC774 \uD544\uC694\uD55C \uC5ED\uD560\uC744 \uCD08\uAE30\uC5D0 \uB098\uB204\uBA74 \uBD80\uB2F4\uC744 \uC904\uC77C \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uC218\uC785\uACFC \uC9C0\uCD9C\uC740 \uAC10\uC5D0\uB9CC \uB9E1\uAE30\uAE30\uBCF4\uB2E4 \uC8FC\uAE30\uC801\uC73C\uB85C \uAE30\uB85D\uD558\uACE0, \uD070 \uACB0\uC815\uC740 \uCDA9\uBD84\uD788 \uBE44\uAD50\uD55C \uB4A4 \uC9C4\uD589\uD574 \uBCF4\uC138\uC694.`;
-    const romance = `\uC77C\uC8FC ${pillars.day}\uC758 \uC9C0\uC9C0\uB294 \uAC00\uAE4C\uC6B4 \uAD00\uACC4\uC5D0\uC11C\uC758 \uC18C\uD1B5 \uBC29\uC2DD\uC744 \uC0B4\uD3B4\uBCFC \uB54C \uCC38\uACE0\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4. ${BRANCH_RELATION[dayBranch] || "\uC2E0\uB8B0\uB97C \uCC9C\uCC9C\uD788 \uC313\uB294 \uD0DC\uB3C4\uAC00 \uC798 \uB9DE\uC2B5\uB2C8\uB2E4."} \uC77C\uAC04 ${dayStem}\uC740 ${stem.nature} \uC0C1\uB300\uC5D0\uAC8C \uBC14\uB77C\uB294 \uC810\uC744 \uAD6C\uCCB4\uC801\uC73C\uB85C \uB9D0\uD558\uACE0 \uC0C1\uB300\uC758 \uBC29\uC2DD\uB3C4 \uBB3C\uC5B4\uBCF4\uBA74 \uC11C\uB85C\uC758 \uCC28\uC774\uB97C \uC774\uD574\uD558\uB294 \uB370 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4. \uAD81\uD569\uC740 \uB450 \uC0AC\uB78C\uC758 \uBA85\uC2DD \uC804\uCCB4\uC640 \uC2E4\uC81C \uAD00\uACC4 \uB9E5\uB77D\uC744 \uD568\uAED8 \uC0B4\uD3B4\uC57C \uD569\uB2C8\uB2E4.`;
-    const healthAdvice = low.slice(0, 2).map((element) => HEALTH_TIPS[element]).join(" ");
-    const health = `\uCEE8\uB514\uC158 \uAD00\uB9AC \uD301: ${healthAdvice} ${hourPillar ? `\uC2DC\uC8FC ${hourPillar}\uB3C4 \uBA85\uC2DD\uC758 \uD55C \uBD80\uBD84\uC73C\uB85C \uCC38\uACE0\uD558\uB418 \uAC74\uAC15 \uC0C1\uD0DC\uB97C \uB2E8\uC815\uD558\uC9C0\uB294 \uC54A\uC2B5\uB2C8\uB2E4.` : "\uC2DC\uAC04\uC744 \uBAA8\uB974\uB294 \uC0C1\uD0DC\uB77C \uC2DC\uC8FC\uB294 \uBE7C\uACE0 \uC5EC\uC12F \uAE00\uC790 \uAE30\uC900\uC73C\uB85C \uD480\uC774\uD588\uC2B5\uB2C8\uB2E4."} \uC774 \uB0B4\uC6A9\uC740 \uC758\uD559\uC801 \uC9C4\uB2E8\uC774 \uC544\uB2C8\uBA70 \uBD88\uD3B8\uC774 \uACC4\uC18D\uB418\uBA74 \uC758\uB8CC \uC804\uBB38\uAC00\uC640 \uC0C1\uB2F4\uD558\uC138\uC694.`;
-    const kstParts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now).map((part) => [part.type, part.value]));
+    const cards = [
+      { key: "personality", element: dominant[0], stem: dayStem, branch: dayBranch, month: monthPillar, tenGod: chart.tenGods?.month?.stem || "\uC77C\uAC04" },
+      { key: "career", element: dominant[0], stem: dayStem, month: monthPillar, tenGod: chart.tenGods?.month?.stem || "\uC77C\uAC04" },
+      { key: "romance", element: ELEMENT_FOR_STEM[dayStem], stem: dayStem, branch: dayBranch, day: pillars.day },
+      { key: "health", element: low[0], low: low.slice(0, 2), hasHour: Boolean(hourPillar) }
+    ];
+    const kstParts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now).map((part) => [part.type, part.value]));
     const currentYear = Number(kstParts.year);
     const currentYearPillar = deriveYearPillar(currentYear, Number(kstParts.month), Number(kstParts.day));
     const yearElement = ELEMENT_FOR_STEM[currentYearPillar[0]];
@@ -2288,7 +2373,7 @@ var ManseryeokApp = (() => {
       low,
       distributionSummary,
       corePersonality: `${dayStem} \uC77C\uAC04\uC740 ${stem.nature} ${stem.strength} ${stem.care} \uC77C\uC8FC ${pillars.day}\uC758 ${branchText}`,
-      cards: [{ title: "\uC131\uACA9 \uBC0F \uB300\uC778\uAD00\uACC4", text: social }, { title: "\uC9C1\uC5C5 \uBC0F \uC7AC\uBB3C\uC6B4", text: career }, { title: "\uC5F0\uC560 \uBC0F \uAD81\uD569 \uC131\uD5A5", text: romance }, { title: "\uAC74\uAC15 \uBC0F \uCEE8\uB514\uC158 \uAD00\uB9AC", text: health }],
+      cards,
       currentYear,
       currentYearPillar,
       currentAdvice
@@ -2304,9 +2389,9 @@ var ManseryeokApp = (() => {
   var LUCKY_OBJECTS = { \uBAA9: "\uC791\uC740 \uD654\uBD84", \uD654: "\uC190\uC218\uAC74", \uD1A0: "\uBA54\uBAA8\uC7A5", \uAE08: "\uAE08\uC18D \uD39C", \uC218: "\uD140\uBE14\uB7EC" };
   var TIME_WINDOWS = ["\uC624\uC804 7~9\uC2DC", "\uC624\uC804 9~11\uC2DC", "\uC624\uC804 11\uC2DC~\uC624\uD6C4 1\uC2DC", "\uC624\uD6C4 1~3\uC2DC", "\uC624\uD6C4 3~5\uC2DC", "\uC624\uD6C4 5~7\uC2DC", "\uC624\uD6C4 7~9\uC2DC"];
   var WEEK_ACTIVITY = ["\uBC00\uB9B0 \uC5F0\uB77D\uC744 \uC815\uB9AC\uD558\uACE0 \uB2E4\uC74C \uC77C\uC815\uC744 \uAC00\uBCCD\uAC8C \uACC4\uD68D\uD574 \uBCF4\uC138\uC694.", "\uC911\uC694\uD55C \uBB38\uC11C\uB098 \uC9C0\uCD9C \uB0B4\uC5ED\uC744 \uCC28\uBD84\uD788 \uC810\uAC80\uD574 \uBCF4\uC138\uC694.", "\uC9E7\uC740 \uC0B0\uCC45\uC774\uB098 \uC2A4\uD2B8\uB808\uCE6D\uC73C\uB85C \uC0DD\uAC01\uC744 \uD658\uAE30\uD574 \uBCF4\uC138\uC694.", "\uBC30\uC6B0\uACE0 \uC2F6\uC5C8\uB358 \uB0B4\uC6A9\uC744 20\uBD84\uB9CC \uC9D1\uC911\uD574\uC11C \uC0B4\uD3B4\uBCF4\uC138\uC694.", "\uACE0\uB9C8\uC6E0\uB358 \uC0AC\uB78C\uC5D0\uAC8C \uC548\uBD80\uB97C \uC804\uD558\uACE0 \uB300\uD654\uB97C \uB098\uB220 \uBCF4\uC138\uC694."];
-  function getKstDate(date) {
-    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(date).map((x) => [x.type, x.value]));
-    return { year: Number(parts.year), month: Number(parts.month), day: Number(parts.day), iso: `${parts.year}-${parts.month}-${parts.day}` };
+  function getLocalDate(date) {
+    const year = date.getFullYear(), month = date.getMonth() + 1, day = date.getDate();
+    return { year, month, day, iso: `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}` };
   }
   function sumSeed(value) {
     return [...String(value)].reduce((sum, char) => sum + char.codePointAt(0), 0);
@@ -2328,7 +2413,7 @@ var ManseryeokApp = (() => {
     return `${"\u2605".repeat(Math.round(score / 20))}${"\u2606".repeat(5 - Math.round(score / 20))}`;
   }
   function buildTodayFortune(userChart, now = /* @__PURE__ */ new Date()) {
-    const date = getKstDate(now);
+    const date = getLocalDate(now);
     const dayChart = calculateSaju({ birthISO: date.iso, calendar: "\uC591\uB825", time: "12:00", timeKnown: true });
     const dayPillar = dayChart.pillars.day;
     const dayStemElement = STEM_ELEMENT[dayPillar[0]];
@@ -2433,13 +2518,14 @@ var ManseryeokApp = (() => {
     const affection = `\uCCAB \uBC88\uC9F8 \uC0AC\uB78C\uC758 \uC77C\uC8FC ${chart.first.pillars.day}\uC5D0\uC11C\uB294 ${DAY_BRANCH[firstBranch]} \uC0C1\uB300\uBC29\uC758 \uC77C\uC8FC ${chart.second.pillars.day}\uC5D0\uC11C\uB294 ${DAY_BRANCH[secondBranch]}`;
     const cooperation = `\uB450 \uC0AC\uB78C\uC758 \uC624\uD589 \uC911 ${overlap}\uAC1C\uAC00 \uACF5\uD1B5\uC73C\uB85C \uB098\uD0C0\uB098 \uD568\uAED8 \uC775\uC219\uD558\uAC8C \uB2E4\uB8F0 \uC218 \uC788\uB294 \uC601\uC5ED\uC774 \uC788\uC2B5\uB2C8\uB2E4. \uC77C\uC744 \uB098\uB20C \uB54C\uB294 \uAC01\uC790\uC758 \uAC15\uD55C \uC624\uD589\uC744 \uAE30\uC900\uC73C\uB85C \uC5ED\uD560\uC744 \uC815\uD558\uACE0, \uC57D\uD55C \uBD80\uBD84\uC740 \uCCB4\uD06C\uB9AC\uC2A4\uD2B8\uB098 \uC77C\uC815 \uACF5\uC720\uB85C \uBCF4\uC644\uD574 \uBCF4\uC138\uC694.`;
     const advice2 = relation2.includes("Controls") ? "\uC758\uACAC\uC774 \uBD80\uB52A\uD788\uBA74 \uBC14\uB85C \uACB0\uB860\uC744 \uB0B4\uAE30\uBCF4\uB2E4 \uAC01\uC790 \uC6D0\uD558\uB294 \uACB0\uACFC\uC640 \uC591\uBCF4 \uAC00\uB2A5\uD55C \uC870\uAC74\uC744 \uBA3C\uC800 \uB9D0\uD574 \uBCF4\uC138\uC694. \uACB0\uC815\uAD8C\uC744 \uD55C\uCABD\uC5D0\uB9CC \uB450\uC9C0 \uC54A\uACE0 \uBC88\uAC08\uC544 \uB9E1\uC73C\uBA74 \uBD80\uB2F4\uC774 \uC904\uC5B4\uB4ED\uB2C8\uB2E4." : "\uB9C8\uC74C\uC774 \uB2E4\uB97C \uB54C \uC0C1\uB300\uC758 \uC758\uB3C4\uB97C \uCD94\uCE21\uD558\uAE30\uBCF4\uB2E4 \uAD6C\uCCB4\uC801\uC73C\uB85C \uD655\uC778\uD574 \uBCF4\uC138\uC694. \uC815\uAE30\uC801\uC73C\uB85C \uC77C\uC815\uACFC \uAE30\uB300\uB97C \uB9DE\uCD94\uB294 \uC9E7\uC740 \uB300\uD654\uAC00 \uC791\uC740 \uC624\uD574\uB97C \uC904\uC5EC \uC90D\uB2C8\uB2E4.";
-    return { ...chart, relationKey: relation2, score, summary, complement, cards: [{ title: "\uC131\uACA9\xB7\uC18C\uD1B5", text: communication }, { title: "\uC5F0\uC560\xB7\uC560\uC815", text: affection }, { title: "\uD604\uC2E4\xB7\uD611\uC5C5", text: cooperation }], advice: advice2 };
+    const complementPairs = [...firstFills.map((element) => ({ giver: "second", receiver: "first", element })), ...secondFills.map((element) => ({ giver: "first", receiver: "second", element }))];
+    return { ...chart, relationKey: relation2, score, summary, complement, complementPairs, sharedElements: ELEMENTS.filter((element) => chart.first.elements[element] > 0 && chart.second.elements[element] > 0), firstDayPillar: chart.first.pillars.day, secondDayPillar: chart.second.pillars.day, people: { first: firstInput.name || "\uCCAB \uBC88\uC9F8 \uC0AC\uB78C", second: secondInput.name || "\uC0C1\uB300\uBC29" }, cards: [{ key: "communication", title: "\uC131\uACA9\xB7\uC18C\uD1B5", text: communication }, { key: "affection", title: "\uC5F0\uC560\xB7\uC560\uC815", text: affection }, { key: "cooperation", title: "\uD604\uC2E4\xB7\uD611\uC5C5", text: cooperation }], advice: advice2 };
   }
 
   // src/weekly-lotto.js
   var ELEMENTS2 = ["\uBAA9", "\uD654", "\uD1A0", "\uAE08", "\uC218"];
   var ELEMENT_COLOR = { \uBAA9: "\uCD08\uB85D\uC0C9", \uD654: "\uB530\uB73B\uD55C \uC8FC\uD669\uC0C9", \uD1A0: "\uCC28\uBD84\uD55C \uD669\uD1A0\uC0C9", \uAE08: "\uBC1D\uC740 \uD68C\uC0C9", \uC218: "\uC9D9\uC740 \uB0A8\uC0C9" };
-  var ELEMENT_DIRECTION = { \uBAA9: "\uB3D9\uCABD", \uD654: "\uB0A8\uCABD", \uD1A0: "\uAC00\uC6B4\uB370 \uBC29\uD5A5", \uAE08: "\uC11C\uCABD", \uC218: "\uBD81\uCABD" };
+  var ELEMENT_DIRECTION = { \uBAA9: "\uB3D9\uCABD", \uD654: "\uB0A8\uCABD", \uD1A0: "\uC911\uC559 (\uB0A8\uC11C\uCABD)", \uAE08: "\uC11C\uCABD", \uC218: "\uBD81\uCABD" };
   var KEYWORDS = { \uBAA9: ["\uC0C8\uB85C\uC6B4 \uC2DC\uB3C4", "\uCC9C\uCC9C\uD788 \uC131\uC7A5", "\uAC00\uBCBC\uC6B4 \uACC4\uD68D"], \uD654: ["\uD65C\uAE30 \uC788\uB294 \uB300\uD654", "\uC791\uC740 \uC990\uAC70\uC6C0", "\uAE30\uBD84 \uC804\uD658"], \uD1A0: ["\uCC28\uBD84\uD55C \uC120\uD0DD", "\uAE30\uBC18 \uB2E4\uC9C0\uAE30", "\uC0DD\uD65C\uC758 \uADE0\uD615"], \uAE08: ["\uC815\uB3C8\uB41C \uAE30\uC900", "\uAF3C\uAF3C\uD55C \uD655\uC778", "\uAC04\uACB0\uD55C \uC120\uD0DD"], \uC218: ["\uC720\uC5F0\uD55C \uD750\uB984", "\uC624\uD6C4\uC758 \uC5EC\uC720", "\uAC00\uBCBC\uC6B4 \uB9C8\uC74C"] };
   var NOTES = { \uBAA9: "\uBAA9 \uAE30\uC6B4\uC758 \uC131\uC7A5 \uC774\uBBF8\uC9C0\uB97C \uC0B4\uB824, \uC775\uC219\uD55C \uBC29\uC2DD\uC5D0 \uC791\uC740 \uBCC0\uD654\uB97C \uB354\uD574 \uBCF4\uB294 \uD55C \uC8FC\uC608\uC694.", \uD654: "\uD654 \uAE30\uC6B4\uC758 \uD65C\uAE30\uB97C \uCC38\uACE0\uD574, \uC990\uAC70\uC6B4 \uB300\uD654\uC640 \uC791\uC740 \uAE30\uD68C\uB97C \uAC00\uBCCD\uAC8C \uC0B4\uD3B4\uBCF4\uC138\uC694.", \uD1A0: "\uD1A0 \uAE30\uC6B4\uC758 \uC548\uC815\uAC10\uC744 \uC911\uC2EC\uC5D0 \uB450\uACE0, \uBB34\uB9AC\uD55C \uAE30\uB300\uBCF4\uB2E4 \uACC4\uD68D\uD55C \uBC94\uC704 \uC548\uC5D0\uC11C \uC990\uACA8 \uBCF4\uC138\uC694.", \uAE08: "\uAE08 \uAE30\uC6B4\uC758 \uC815\uB3C8\uB41C \uC131\uD5A5\uCC98\uB7FC \uC22B\uC790\uC640 \uC9C0\uCD9C \uAE30\uC900\uC744 \uBBF8\uB9AC \uC815\uD558\uBA74 \uB9C8\uC74C\uC774 \uD55C\uACB0 \uD3B8\uD569\uB2C8\uB2E4.", \uC218: "\uC218 \uAE30\uC6B4\uC758 \uC720\uC5F0\uD55C \uD750\uB984\uC744 \uB5A0\uC62C\uB9AC\uBA70, \uACB0\uACFC\uC5D0 \uB9E4\uB2EC\uB9AC\uAE30\uBCF4\uB2E4 \uC5EC\uC720 \uC788\uAC8C \uD55C \uC8FC\uB97C \uBCF4\uB0B4 \uBCF4\uC138\uC694." };
   var pad = (n) => String(n).padStart(2, "0");
@@ -2486,7 +2572,7 @@ var ManseryeokApp = (() => {
     if (profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)) {
       try {
         const timeKnown = Boolean(profile.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984");
-        const chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender });
+        const chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
         elements = chart.elements;
         dayMaster = chart.dayMaster;
         hasChart = true;
@@ -2545,7 +2631,7 @@ var ManseryeokApp = (() => {
     let chart = null;
     if (profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)) try {
       const timeKnown = Boolean(profile.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984");
-      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender });
+      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
     } catch {
     }
     const element = chart ? ELEMENTS3.reduce((best, item) => chart.elements[item] > chart.elements[best] ? item : best, "\uBAA9") : null;
@@ -2578,21 +2664,22 @@ var ManseryeokApp = (() => {
   function clamp2(value, min = 0, max = 100) {
     return Math.max(min, Math.min(max, value));
   }
-  function buildTojeong(profile = null, year = 2026) {
+  function buildTojeong(profile = null, year = 2027) {
     let chart = null;
     if (profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)) try {
       const timeKnown = Boolean(profile.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984");
-      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender });
+      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
     } catch {
     }
     const element = chart ? ELEMENTS4.reduce((best, item) => chart.elements[item] > chart.elements[best] ? item : best, "\uBAA9") : "\uD1A0";
     const identity = chart ? `${profile.birthISO}|${chart.pillars.year}|${chart.pillars.month}|${chart.pillars.day}|${chart.pillars.hour || ""}|${chart.dayMaster.hanja}` : `guest|${year}`;
-    const seed = hash2(`${identity}|${year}|\u4E19\u5348`);
+    const yearPillar = year === 2027 ? "\u4E01\u672A" : "\uC5F0\uC6B4";
+    const seed = hash2(`${identity}|${year}|${yearPillar}`);
     const score = 60 + seed % 31;
     const gua = seed % 144 + 1;
     const keywords = KEYWORDS2[element];
     const overall = score >= 82 ? "\uCC28\uBD84\uD55C \uC900\uBE44\uAC00 \uAE30\uD68C\uB97C \uC548\uC815\uC801\uC73C\uB85C \uD0A4\uC6B0\uB294 \uD55C \uD574\uC608\uC694." : score >= 70 ? "\uC775\uC219\uD55C \uAE30\uBC18\uC744 \uB2E4\uC9C0\uBA70 \uC791\uC740 \uBCC0\uD654\uB97C \uC2DC\uB3C4\uD558\uAE30 \uC88B\uC740 \uD750\uB984\uC774\uC5D0\uC694." : "\uD070 \uACB0\uC815\uBCF4\uB2E4 \uC0DD\uD65C\uC758 \uADE0\uD615\uACFC \uAFB8\uC900\uD55C \uC810\uAC80\uC774 \uB3C4\uC6C0\uC774 \uB418\uB294 \uD55C \uD574\uC608\uC694.";
-    const summary = chart ? `${year}\uB144 ${year === 2026 ? "\u4E19\u5348" : "\uB144\uC6B4"}\uC758 \uD65C\uAE30\uC640 ${element} \uAE30\uC6B4\uC758 \uD2B9\uC131\uC744 \uD568\uAED8 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC77C\uAC04 ${chart.dayMaster.hanja}(${chart.dayMaster.hangul})\uC744 \uC911\uC2EC\uC73C\uB85C \uBCF4\uBA74, \uC62C\uD574\uB294 \uC775\uC219\uD55C \uAE30\uBC18\uC744 \uB2E4\uC9C0\uBA74\uC11C\uB3C4 \uD544\uC694\uD55C \uAE30\uD68C\uB97C \uC0B4\uD53C\uB294 \uD750\uB984\uC774\uC5D0\uC694. \uC55E\uC120 \uC77C\uC740 \uCC28\uBD84\uD788 \uB9C8\uBB34\uB9AC\uD558\uACE0 \uC0C8\uB85C\uC6B4 \uC120\uD0DD\uC740 \uC870\uAC74\uC744 \uD655\uC778\uD55C \uB4A4 \uC9C4\uD589\uD574 \uBCF4\uC138\uC694. \uC6B4\uC758 \uD750\uB984\uC740 \uC0DD\uD65C \uC18D \uD310\uB2E8\uC744 \uB3D5\uB294 \uCC38\uACE0\uB85C \uD65C\uC6A9\uD558\uB294 \uD3B8\uC774 \uC88B\uC2B5\uB2C8\uB2E4.` : `${year}\uB144 ${year === 2026 ? "\u4E19\u5348" : "\uB144\uC6B4"}\uC758 \uC0C1\uC9D5\uC744 \uBC14\uD0D5\uC73C\uB85C \uC62C\uD574\uC758 \uD070 \uD750\uB984\uC744 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC548\uC815\uC801\uC778 \uC77C\uC0C1\uC744 \uC9C0\uD0A4\uBA74\uC11C \uC791\uC740 \uAE30\uD68C\uB97C \uB193\uCE58\uC9C0 \uC54A\uB294 \uD0DC\uB3C4\uAC00 \uB3C4\uC6C0\uC774 \uB3FC\uC694. \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uC8FC\uBCC0 \uC0C1\uD669\uACFC \uC870\uAC74\uC744 \uD568\uAED8 \uD655\uC778\uD558\uACE0, \uC9C0\uB098\uCE5C \uBD80\uB2F4\uC740 \uB098\uB204\uC5B4 \uBCF4\uC138\uC694. \uAC1C\uC778\uC758 \uC0DD\uB144 \uC815\uBCF4\uAC00 \uC5C6\uC5B4 \uC77C\uBC18\uC801\uC778 \uC5F0\uC6B4 \uD480\uC774\uB85C \uC548\uB0B4\uD569\uB2C8\uB2E4.`;
+    const summary = chart ? `${year}\uB144 \u4E01\u672A\uC758 \uC628\uD654\uD55C \uAE30\uC6B4\uACFC ${element} \uAE30\uC6B4\uC758 \uD2B9\uC131\uC744 \uD568\uAED8 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC77C\uAC04 ${chart.dayMaster.hanja}(${chart.dayMaster.hangul})\uC744 \uC911\uC2EC\uC73C\uB85C \uBCF4\uBA74, \uC62C\uD574\uB294 \uC548\uC815\uB41C \uAE30\uBC18\uC744 \uB2E4\uC9C0\uACE0 \uC8FC\uBCC0\uACFC \uC870\uD654\uB97C \uC774\uB8E8\uBA70 \uAFB8\uC900\uD788 \uACB0\uC2E4\uC744 \uC313\uB294 \uD750\uB984\uC774\uC5D0\uC694. \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uCDA9\uBD84\uD788 \uC0B4\uD53C\uACE0, \uC5EC\uC720 \uC788\uB294 \uC18D\uB3C4\uB85C \uC2E4\uC18D\uC744 \uB2E4\uC838 \uBCF4\uC138\uC694. \uC6B4\uC758 \uD750\uB984\uC740 \uC0DD\uD65C \uC18D \uD310\uB2E8\uC744 \uB3D5\uB294 \uCC38\uACE0\uB85C \uD65C\uC6A9\uD558\uB294 \uD3B8\uC774 \uC88B\uC2B5\uB2C8\uB2E4.` : `${year}\uB144 \u4E01\u672A\uC758 \uC628\uD654\uD558\uACE0 \uC870\uD654\uB85C\uC6B4 \uC0C1\uC9D5\uC744 \uBC14\uD0D5\uC73C\uB85C \uC62C\uD574\uC758 \uD070 \uD750\uB984\uC744 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC548\uC815\uC801\uC778 \uC77C\uC0C1\uC744 \uC9C0\uD0A4\uBA70 \uC8FC\uBCC0\uACFC \uD611\uB825\uD558\uACE0, \uC791\uC740 \uACB0\uC2E4\uC744 \uAFB8\uC900\uD788 \uC313\uB294 \uD0DC\uB3C4\uAC00 \uB3C4\uC6C0\uC774 \uB3FC\uC694. \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uC870\uAC74\uC744 \uCDA9\uBD84\uD788 \uD655\uC778\uD558\uACE0 \uC5EC\uC720 \uC788\uAC8C \uC9C4\uD589\uD574 \uBCF4\uC138\uC694. \uAC1C\uC778\uC758 \uC0DD\uB144 \uC815\uBCF4\uAC00 \uC5C6\uC5B4 \uC77C\uBC18\uC801\uC778 \uC5F0\uC6B4 \uD480\uC774\uB85C \uC548\uB0B4\uD569\uB2C8\uB2E4.`;
     const categories = [
       { title: "\uC7AC\uBB3C\xB7\uAE08\uC804", score: clamp2(score + (element === "\uD1A0" ? 3 : element === "\uAE08" ? 2 : -2)), text: "\uC218\uC785\uACFC \uC9C0\uCD9C\uC758 \uD750\uB984\uC744 \uAFB8\uC900\uD788 \uAE30\uB85D\uD558\uBA74 \uC2E4\uC18D\uC744 \uC9C0\uD0A4\uAE30 \uC88B\uC2B5\uB2C8\uB2E4. \uC0C8\uB85C\uC6B4 \uC81C\uC548\uC740 \uC870\uAC74\uACFC \uC704\uD5D8\uC744 \uCDA9\uBD84\uD788 \uD655\uC778\uD55C \uB4A4 \uACB0\uC815\uD574 \uBCF4\uC138\uC694." },
       { title: "\uC9C1\uC5C5\xB7\uC0AC\uC5C5", score: clamp2(score + (element === "\uBAA9" ? 3 : element === "\uD654" ? 2 : 0)), text: "\uAE30\uC874\uC5D0 \uC313\uC740 \uACBD\uD5D8\uC744 \uBC14\uD0D5\uC73C\uB85C \uB9E1\uC740 \uC77C\uC744 \uD655\uC7A5\uD560 \uC5EC\uC9C0\uAC00 \uC788\uC2B5\uB2C8\uB2E4. \uACC4\uD68D\uC744 \uC791\uC740 \uB2E8\uACC4\uB85C \uB098\uB204\uACE0 \uD611\uC5C5 \uBC94\uC704\uB97C \uBD84\uBA85\uD788 \uD558\uBA74 \uC548\uC815\uAC10\uC774 \uCEE4\uC9D1\uB2C8\uB2E4." },
@@ -2606,7 +2693,7 @@ var ManseryeokApp = (() => {
     });
     const guides = [`\uC77C\uAC04 ${chart?.dayMaster.hanja || "\uC77C\uAC04"}\uACFC ${element} \uAE30\uC6B4\uC744 \uCC38\uACE0\uD574, \uD070 \uBAA9\uD45C\uB97C \uC6D4\uBCC4 \uC2E4\uD589 \uACC4\uD68D\uC73C\uB85C \uB098\uB204\uC5B4 \uBCF4\uC138\uC694.`, `\uAE30\uD68C\uAC00 \uC654\uC744 \uB54C\uB294 \uC8FC\uBCC0\uACFC \uC0C1\uC758\uD558\uACE0 \uD655\uC778 \uAC00\uB2A5\uD55C \uC870\uAC74\uBD80\uD130 \uC815\uB9AC\uD558\uBA74 \uC548\uC815\uC801\uC73C\uB85C \uC120\uD0DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.`];
     const cautions = ["\uAE09\uD55C \uACB0\uC815\uC774\uB098 \uAC10\uC815\uC801\uC778 \uC9C0\uCD9C\uC740 \uD558\uB8E8 \uC815\uB3C4 \uC2DC\uAC04\uC744 \uB450\uACE0 \uB2E4\uC2DC \uC0B4\uD3B4\uBCF4\uC138\uC694.", "\uBC14\uC05C \uC2DC\uAE30\uC5D0\uB294 \uBD80\uD0C1\uC744 \uD63C\uC790 \uB5A0\uC548\uC9C0 \uB9D0\uACE0 \uC77C\uC815\uACFC \uC5ED\uD560\uC744 \uBBF8\uB9AC \uC870\uC815\uD574 \uBCF4\uC138\uC694."];
-    return { year, yearPillar: year === 2026 ? "\u4E19\u5348" : "", score, overall, gua, keywords, summary, categories, monthly, guides, cautions, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, hasChart: Boolean(chart) };
+    return { year, yearPillar, score, overall, gua, keywords, summary, categories, monthly, guides, cautions, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, hasChart: Boolean(chart) };
   }
 
   // src/new-year.js
@@ -2614,7 +2701,7 @@ var ManseryeokApp = (() => {
   var ELEMENT_THEME = {
     \uBAA9: { keywords: ["\uC0C8\uB85C\uC6B4\uADE0\uD615", "\uAE30\uD68C\uD3EC\uCC29", "\uAFB8\uC900\uD55C\uC131\uC7A5"], color: "\uCD08\uB85D\uC0C9 \uACC4\uC5F4", direction: "\uB3D9\uCABD", season: "\uBD04", habit: "\uB9E4\uC8FC \uD560 \uC77C\uC744 \uC138 \uAC00\uC9C0\uB85C \uC815\uB9AC\uD558\uAE30", asset: "\uACC4\uD68D\uD55C \uC608\uC0B0\uACFC \uC800\uCD95 \uBAA9\uD45C\uB97C \uC815\uD574 \uAFB8\uC900\uD788 \uD655\uC778\uD574 \uBCF4\uC138\uC694.", career: "\uBC30\uC6C0\uACFC \uC791\uC740 \uC2DC\uB3C4\uAC00 \uB2E4\uC74C \uAE30\uD68C\uB85C \uC774\uC5B4\uC9C8 \uC218 \uC788\uC5B4\uC694. \uC77C\uC744 \uB2E8\uACC4\uBCC4\uB85C \uB098\uB220 \uC9C4\uD589\uD558\uBA74 \uD750\uB984\uC744 \uC0B4\uB9AC\uAE30 \uC88B\uC2B5\uB2C8\uB2E4.", relationship: "\uC0C8\uB85C\uC6B4 \uB9CC\uB0A8\uACFC \uD611\uC5C5\uC758 \uD3ED\uC774 \uB113\uC5B4\uC9C8 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uBA3C\uC800 \uAD00\uC2EC\uC744 \uD45C\uD604\uD558\uB418 \uC0C1\uB300\uC758 \uC18D\uB3C4\uB3C4 \uC0B4\uD3B4\uBCF4\uC138\uC694.", health: "\uD65C\uB3D9\uB7C9\uC744 \uC870\uAE08\uC529 \uB298\uB9AC\uACE0 \uCDA9\uBD84\uD55C \uC218\uBA74\uC744 \uD568\uAED8 \uCC59\uACA8 \uBCF4\uC138\uC694." },
     \uD654: { keywords: ["\uAD00\uACC4\uC758\uC628\uB3C4", "\uD65C\uB825\uD68C\uBCF5", "\uC18D\uB3C4\uC870\uC808"], color: "\uB530\uB73B\uD55C \uC8FC\uD669\uC0C9 \uACC4\uC5F4", direction: "\uB0A8\uCABD", season: "\uC5EC\uB984", habit: "\uD558\uB8E8 \uC911 \uC7A0\uAE50 \uD734\uB300\uC804\uD654\uB97C \uB0B4\uB824\uB450\uACE0 \uC26C\uAE30", asset: "\uAE30\uBD84\uC5D0 \uB530\uB978 \uC9C0\uCD9C\uC740 \uD55C \uBC88 \uB354 \uC0B4\uD3B4\uBCF4\uC138\uC694. \uC791\uC740 \uBAA9\uD45C\uB97C \uC815\uD558\uBA74 \uD65C\uAE30\uB97C \uC2E4\uC18D\uC73C\uB85C \uC5F0\uACB0\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.", career: "\uD45C\uD604\uB825\uACFC \uCD94\uC9C4\uB825\uC744 \uBC1C\uD718\uD558\uAE30 \uC88B\uC9C0\uB9CC, \uC9C4\uD589 \uC18D\uB3C4\uC640 \uB9C8\uAC10 \uC77C\uC815\uC744 \uD568\uAED8 \uAD00\uB9AC\uD558\uBA74 \uC548\uC815\uAC10\uC774 \uC0DD\uAE41\uB2C8\uB2E4.", relationship: "\uB530\uB73B\uD55C \uB300\uD654\uAC00 \uAD00\uACC4\uC5D0 \uD65C\uAE30\uB97C \uB354\uD560 \uC218 \uC788\uC5B4\uC694. \uAC10\uC815\uC774 \uC55E\uC124 \uB54C\uB294 \uC7A0\uC2DC \uC0DD\uAC01\uC744 \uC815\uB9AC\uD55C \uB4A4 \uB9D0\uD574 \uBCF4\uC138\uC694.", health: "\uC77C\uC815\uC774 \uBAB0\uB9AC\uC9C0 \uC54A\uB3C4\uB85D \uD734\uC2DD \uC2DC\uAC04\uC744 \uBBF8\uB9AC \uC815\uD574 \uB450\uB294 \uD3B8\uC774 \uC88B\uC2B5\uB2C8\uB2E4." },
-    \uD1A0: { keywords: ["\uC2E4\uC18D\uC810\uAC80", "\uAE30\uBC18\uB2E4\uC9C0\uAE30", "\uC0C8\uB85C\uC6B4\uADE0\uD615"], color: "\uBCA0\uC774\uC9C0\xB7\uD669\uD1A0\uC0C9 \uACC4\uC5F4", direction: "\uAC00\uC6B4\uB370 \uBC29\uD5A5", season: "\uD658\uC808\uAE30", habit: "\uC8FC\uAC04 \uC9C0\uCD9C\uACFC \uC77C\uC815\uC744 \uD55C \uBC88\uC529 \uC810\uAC80\uD558\uAE30", asset: "\uAE30\uBC18\uC744 \uB2E4\uC9C0\uACE0 \uC7A5\uAE30 \uACC4\uD68D\uC744 \uC810\uAC80\uD558\uAE30\uC5D0 \uC54C\uB9DE\uC740 \uD750\uB984\uC785\uB2C8\uB2E4. \uD070 \uACB0\uC815\uBCF4\uB2E4 \uAC10\uB2F9\uD560 \uC218 \uC788\uB294 \uBC94\uC704\uBD80\uD130 \uD655\uC778\uD558\uC138\uC694.", career: "\uC313\uC544 \uC628 \uACBD\uD5D8\uACFC \uCC45\uC784\uAC10\uC774 \uAC15\uC810\uC774 \uB429\uB2C8\uB2E4. \uBCC0\uD654\uAC00 \uD544\uC694\uD560 \uB54C\uB294 \uC791\uC740 \uC2E4\uD5D8\uBD80\uD130 \uC2DC\uC791\uD574 \uBCF4\uC138\uC694.", relationship: "\uC2E0\uB8B0\uC640 \uC57D\uC18D\uC744 \uC9C0\uD0A4\uB294 \uD0DC\uB3C4\uAC00 \uAD00\uACC4\uB97C \uB2E8\uB2E8\uD558\uAC8C \uD569\uB2C8\uB2E4. \uBD80\uB2F4\uC774 \uC313\uC774\uC9C0 \uC54A\uB3C4\uB85D \uC11C\uB85C\uC758 \uC5ED\uD560\uC744 \uB098\uB220 \uBCF4\uC138\uC694.", health: "\uC2DD\uC0AC\uC640 \uC218\uBA74 \uC2DC\uAC04\uC744 \uC77C\uC815\uD558\uAC8C \uC720\uC9C0\uD558\uBA74 \uCEE8\uB514\uC158 \uAD00\uB9AC\uC5D0 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4." },
+    \uD1A0: { keywords: ["\uC2E4\uC18D\uC810\uAC80", "\uAE30\uBC18\uB2E4\uC9C0\uAE30", "\uC0C8\uB85C\uC6B4\uADE0\uD615"], color: "\uBCA0\uC774\uC9C0\xB7\uD669\uD1A0\uC0C9 \uACC4\uC5F4", direction: "\uC911\uC559 (\uB0A8\uC11C\uCABD)", season: "\uD658\uC808\uAE30", habit: "\uC8FC\uAC04 \uC9C0\uCD9C\uACFC \uC77C\uC815\uC744 \uD55C \uBC88\uC529 \uC810\uAC80\uD558\uAE30", asset: "\uAE30\uBC18\uC744 \uB2E4\uC9C0\uACE0 \uC7A5\uAE30 \uACC4\uD68D\uC744 \uC810\uAC80\uD558\uAE30\uC5D0 \uC54C\uB9DE\uC740 \uD750\uB984\uC785\uB2C8\uB2E4. \uD070 \uACB0\uC815\uBCF4\uB2E4 \uAC10\uB2F9\uD560 \uC218 \uC788\uB294 \uBC94\uC704\uBD80\uD130 \uD655\uC778\uD558\uC138\uC694.", career: "\uC313\uC544 \uC628 \uACBD\uD5D8\uACFC \uCC45\uC784\uAC10\uC774 \uAC15\uC810\uC774 \uB429\uB2C8\uB2E4. \uBCC0\uD654\uAC00 \uD544\uC694\uD560 \uB54C\uB294 \uC791\uC740 \uC2E4\uD5D8\uBD80\uD130 \uC2DC\uC791\uD574 \uBCF4\uC138\uC694.", relationship: "\uC2E0\uB8B0\uC640 \uC57D\uC18D\uC744 \uC9C0\uD0A4\uB294 \uD0DC\uB3C4\uAC00 \uAD00\uACC4\uB97C \uB2E8\uB2E8\uD558\uAC8C \uD569\uB2C8\uB2E4. \uBD80\uB2F4\uC774 \uC313\uC774\uC9C0 \uC54A\uB3C4\uB85D \uC11C\uB85C\uC758 \uC5ED\uD560\uC744 \uB098\uB220 \uBCF4\uC138\uC694.", health: "\uC2DD\uC0AC\uC640 \uC218\uBA74 \uC2DC\uAC04\uC744 \uC77C\uC815\uD558\uAC8C \uC720\uC9C0\uD558\uBA74 \uCEE8\uB514\uC158 \uAD00\uB9AC\uC5D0 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4." },
     \uAE08: { keywords: ["\uAE30\uC900\uC815\uB9AC", "\uC2E4\uC18D\uC810\uAC80", "\uAE30\uD68C\uD3EC\uCC29"], color: "\uD770\uC0C9\xB7\uD68C\uC0C9 \uACC4\uC5F4", direction: "\uC11C\uCABD", season: "\uAC00\uC744", habit: "\uD558\uB8E8 \uC5C5\uBB34\uB97C \uB9C8\uCE58\uBA70 \uB2E4\uC74C \uB0A0 \uC6B0\uC120\uC21C\uC704 \uC801\uAE30", asset: "\uAF3C\uAF3C\uD55C \uC810\uAC80\uC774 \uC7AC\uC815\uC758 \uC548\uC815\uAC10\uC744 \uB192\uC785\uB2C8\uB2E4. \uACC4\uC57D\uC774\uB098 \uD070 \uC9C0\uCD9C\uC740 \uC870\uAC74\uC744 \uCDA9\uBD84\uD788 \uBE44\uAD50\uD574 \uBCF4\uC138\uC694.", career: "\uAE30\uC900\uC744 \uC138\uC6B0\uACE0 \uC77C\uC744 \uC815\uB3C8\uD558\uB294 \uB2A5\uB825\uC774 \uB3CB\uBCF4\uC77C \uC218 \uC788\uC5B4\uC694. \uC644\uC131\uB3C4\uB97C \uB192\uC774\uB418 \uC801\uC808\uD55C \uB9C8\uAC10 \uC2DC\uC810\uC744 \uC815\uD574 \uBCF4\uC138\uC694.", relationship: "\uC194\uC9C1\uD558\uACE0 \uAD6C\uCCB4\uC801\uC778 \uB300\uD654\uAC00 \uC624\uD574\uB97C \uC904\uC785\uB2C8\uB2E4. \uAE30\uC900\uC744 \uB9D0\uD560 \uB54C \uC0C1\uB300\uC758 \uC785\uC7A5\uB3C4 \uD568\uAED8 \uD655\uC778\uD574 \uBCF4\uC138\uC694.", health: "\uAE34\uC7A5\uACFC \uD53C\uB85C\uAC00 \uC313\uC774\uC9C0 \uC54A\uB3C4\uB85D \uAC00\uBCBC\uC6B4 \uC2A4\uD2B8\uB808\uCE6D\uACFC \uD734\uC2DD\uC744 \uB354\uD574 \uBCF4\uC138\uC694." },
     \uC218: { keywords: ["\uC720\uC5F0\uD55C\uD750\uB984", "\uAD00\uACC4\uC758\uC628\uB3C4", "\uB9C8\uC74C\uC758\uC5EC\uC720"], color: "\uC9D9\uC740 \uB0A8\uC0C9 \uACC4\uC5F4", direction: "\uBD81\uCABD", season: "\uACA8\uC6B8", habit: "\uC77C\uC815 \uC0AC\uC774\uC5D0 \uC9E7\uC740 \uD734\uC2DD\uACFC \uBB3C \uB9C8\uC2DC\uB294 \uC2DC\uAC04 \uB450\uAE30", asset: "\uC815\uBCF4\uB97C \uBAA8\uC73C\uACE0 \uC120\uD0DD\uC9C0\uB97C \uBE44\uAD50\uD558\uB294 \uD798\uC774 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4. \uACE0\uBBFC\uC774 \uAE38\uC5B4\uC9C0\uBA74 \uACB0\uC815 \uAE30\uC900\uACFC \uB9C8\uAC10 \uC2DC\uC810\uC744 \uC815\uD574 \uBCF4\uC138\uC694.", career: "\uC720\uC5F0\uD55C \uD310\uB2E8\uACFC \uAD00\uCC30\uB825\uC774 \uC0C8\uB85C\uC6B4 \uD574\uBC95\uC744 \uCC3E\uB294 \uB370 \uD798\uC744 \uBCF4\uD0ED\uB2C8\uB2E4. \uC0DD\uAC01\uC744 \uAD6C\uCCB4\uC801\uC778 \uC77C\uC815\uACFC \uC2E4\uD589\uC73C\uB85C \uC5F0\uACB0\uD574 \uBCF4\uC138\uC694.", relationship: "\uC0C1\uB300\uC758 \uAC10\uC815\uC744 \uC138\uC2EC\uD558\uAC8C \uC0B4\uD53C\uB294 \uC810\uC774 \uC7A5\uC810\uC785\uB2C8\uB2E4. \uD544\uC694\uD55C \uB9C8\uC74C\uC744 \uC9C1\uC811 \uD45C\uD604\uD558\uBA74 \uAD00\uACC4\uAC00 \uB354 \uD3B8\uC548\uD574\uC9C8 \uC218 \uC788\uC5B4\uC694.", health: "\uC218\uBA74\uACFC \uD734\uC2DD\uC758 \uB9AC\uB4EC\uC744 \uC9C0\uD0A4\uACE0 \uBB34\uB9AC\uD55C \uC77C\uC815\uC740 \uC5EC\uC720 \uC788\uAC8C \uC870\uC815\uD574 \uBCF4\uC138\uC694." }
   };
@@ -2635,7 +2722,7 @@ var ManseryeokApp = (() => {
     let chart = null;
     if (profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)) try {
       const timeKnown = Boolean(profile.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984");
-      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender });
+      chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
     } catch {
     }
     const element = chart ? ELEMENTS5.reduce((best, item) => chart.elements[item] > chart.elements[best] ? item : best, "\uBAA9") : "\uD1A0";
@@ -2664,10 +2751,8 @@ var ManseryeokApp = (() => {
   // src/biorhythm.js
   var CYCLES = [{ key: "physical", label: "\uC2E0\uCCB4 \uB9AC\uB4EC", english: "Physical", period: 23, color: "#365b48" }, { key: "emotional", label: "\uAC10\uC131 \uB9AC\uB4EC", english: "Emotional", period: 28, color: "#ca7049" }, { key: "intellectual", label: "\uC9C0\uC131 \uB9AC\uB4EC", english: "Intellectual", period: 33, color: "#657b8b" }];
   var DAY_MS = 864e5;
-  function kstDate(now) {
-    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
-    const get = (type) => parts.find((part) => part.type === type)?.value;
-    return `${get("year")}-${get("month")}-${get("day")}`;
+  function localDate(now) {
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   }
   function dayNumber(iso) {
     const [year, month, day] = iso.split("-").map(Number);
@@ -2691,7 +2776,7 @@ var ManseryeokApp = (() => {
     return messages[key][state];
   }
   function buildBiorhythm(profile = null, now = /* @__PURE__ */ new Date()) {
-    const today = kstDate(now), hasBirth = Boolean(profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO));
+    const today = localDate(now), hasBirth = Boolean(profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO));
     const days = hasBirth ? dayNumber(today) - dayNumber(profile.birthISO) : 0;
     const values = Object.fromEntries(CYCLES.map((cycle) => [cycle.key, Math.round(cycleValue(days, cycle.period))]));
     const rhythms = CYCLES.map((cycle) => ({ key: cycle.key, label: cycle.label, period: cycle.period, color: cycle.color, value: values[cycle.key], status: phase(values[cycle.key]), advice: advice(cycle.key, values[cycle.key]) }));
@@ -2704,7 +2789,7 @@ var ManseryeokApp = (() => {
     const periodIndex = Math.abs(days + lowest.period) % TWELVE_HOURS.length;
     const restPeriod = TWELVE_HOURS[periodIndex];
     const best = [...rhythms].sort((a, b) => b.value - a.value)[0];
-    const dateText = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now);
+    const dateText = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now);
     const birthTime = traditionalTimeLabel(profile?.time, profile?.timePeriod);
     return { date: today, dateText, birthISO: hasBirth ? profile.birthISO : null, birthTime, hasBirth, days, score, summary, keywords, rhythms, series, restPeriod: `${restPeriod.name} (${restPeriod.range})`, bestActivity: best.key === "physical" ? "\uAC00\uBCBC\uC6B4 \uC0B0\uCC45\uC774\uB098 \uC2A4\uD2B8\uB808\uCE6D" : best.key === "emotional" ? "\uD3B8\uC548\uD55C \uB300\uD654\uB098 \uCDE8\uBBF8 \uC2DC\uAC04" : "\uC77D\uAE30\xB7\uC815\uB9AC\uCC98\uB7FC \uC9D1\uC911\uC774 \uD544\uC694\uD55C \uC77C", avoid: lowest.value <= -40 ? "\uACFC\uD55C \uC77C\uC815\uACFC \uB2A6\uC740 \uC2DC\uAC04\uAE4C\uC9C0 \uC774\uC5B4\uC9C0\uB294 \uD65C\uB3D9" : "\uD55C \uBC88\uC5D0 \uC5EC\uB7EC \uC77C\uC744 \uBAB0\uC544\uC11C \uCC98\uB9AC\uD558\uAE30", tip: "\uBAB8\uC758 \uC2E0\uD638\uB97C \uC0B4\uD53C\uBA70 \uD560 \uC77C\uACFC \uC274 \uC2DC\uAC04\uC744 \uD568\uAED8 \uACC4\uD68D\uD574 \uBCF4\uC138\uC694." };
   }
@@ -2746,10 +2831,8 @@ var ManseryeokApp = (() => {
     }
     return h >>> 0;
   }
-  function todayKst(now) {
-    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
-    const get = (t) => parts.find((p) => p.type === t)?.value;
-    return `${get("year")}-${get("month")}-${get("day")}`;
+  function todayLocal(now) {
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   }
   function scoreFor(text) {
     return 62 + hash4(text) % 34;
@@ -2765,7 +2848,7 @@ var ManseryeokApp = (() => {
     if (!validBirthDate(profile?.birthISO)) return null;
     try {
       const timeKnown = Boolean(profile.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984");
-      const chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender });
+      const chart = calculateSaju({ birthISO: profile.birthISO, time: timeKnown ? profile.time : "00:00", timeKnown, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
       return ZODIACS.find((sign) => sign.hanja === chart.pillars.year[1]) || null;
     } catch {
       return null;
@@ -2773,7 +2856,7 @@ var ManseryeokApp = (() => {
   }
   function buildZodiacFortune(zodiacId = "rat", profile = null, now = /* @__PURE__ */ new Date()) {
     const sign = ZODIACS.find((item) => item.id === zodiacId) || ZODIACS[0];
-    const date = todayKst(now), hasBirth = validBirthDate(profile?.birthISO);
+    const date = todayLocal(now), hasBirth = validBirthDate(profile?.birthISO);
     const birthYear = hasBirth ? Number(profile.birthISO.slice(0, 4)) : null;
     const day = Math.floor(Date.UTC(...date.split("-").map(Number).map((v, i) => i === 1 ? v - 1 : v)) / DAY_MS2);
     const score = scoreFor(`${date}|${sign.id}|${birthYear || "guest"}`);
@@ -2787,7 +2870,7 @@ var ManseryeokApp = (() => {
     const hour = TWELVE_HOURS[hash4(`${date}|${sign.id}|hour`) % TWELVE_HOURS.length];
     const fields = makeAdvice(sign, score, day);
     const ownSign = getUserZodiac(profile);
-    return { date, dateText: new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now), sign, score, summary, keywords: sign.keywords, fields, birthYears, hour: `${hour.name} (${hour.range})`, color: sign.color, direction: sign.direction, activity: sign.activity, ownZodiac: ownSign?.id || null, birthYear, hasBirth };
+    return { date, dateText: new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now), sign, score, summary, keywords: sign.keywords, fields, birthYears, hour: `${hour.name} (${hour.range})`, color: sign.color, direction: sign.direction, activity: sign.activity, ownZodiac: ownSign?.id || null, birthYear, hasBirth };
   }
 
   // src/daily-reading.js
@@ -2807,8 +2890,8 @@ var ManseryeokApp = (() => {
     return h >>> 0;
   }
   function getDailyReading(index = 0, now = /* @__PURE__ */ new Date()) {
-    const dayText = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now);
-    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
+    const dayText = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now);
+    const parts = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
     const dateKey = `${parts.find((p) => p.type === "year").value}-${parts.find((p) => p.type === "month").value}-${parts.find((p) => p.type === "day").value}`;
     const current = READINGS[(Number(index) % READINGS.length + READINGS.length) % READINGS.length];
     const hour = TWELVE_HOURS[hash5(`${dateKey}|${index}|rest`) % TWELVE_HOURS.length];
@@ -2837,9 +2920,7 @@ var ManseryeokApp = (() => {
     return Number.isFinite(d.getTime()) && d.toISOString().slice(0, 10) === value;
   }
   function isoToday(now) {
-    const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
-    const get = (t) => parts.find((p) => p.type === t)?.value;
-    return `${get("year")}-${get("month")}-${get("day")}`;
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   }
   function periodAt(seed, offset = 0) {
     return TWELVE_HOURS[(seed + offset) % TWELVE_HOURS.length];
@@ -2847,7 +2928,7 @@ var ManseryeokApp = (() => {
   function buildAlmanac(dateISO = isoToday(/* @__PURE__ */ new Date())) {
     if (!validIso(dateISO)) dateISO = isoToday(/* @__PURE__ */ new Date());
     const [year, month, day] = dateISO.split("-").map(Number);
-    const date = /* @__PURE__ */ new Date(`${dateISO}T12:00:00+09:00`);
+    const date = /* @__PURE__ */ new Date(`${dateISO}T12:00:00`);
     const chart = calculateSaju({ birthISO: dateISO, calendar: "\uC591\uB825", timeKnown: false });
     const dayPillar = chart.pillars.day;
     const dayHangul = `${STEM_KO[STEMS2.indexOf(dayPillar[0])]}${BRANCH_KO[BRANCHES2.indexOf(dayPillar[1])]}`;
@@ -2869,7 +2950,7 @@ var ManseryeokApp = (() => {
     });
     const lucky = periodAt(seed % TWELVE_HOURS.length), avoid = periodAt((seed % TWELVE_HOURS.length + 5) % TWELVE_HOURS.length);
     const tips = ["\uC911\uC694\uD55C \uC57D\uC18D\uC740 \uC774\uB3D9 \uC2DC\uAC04\uAE4C\uC9C0 \uB109\uB109\uD788 \uC7A1\uC544 \uBCF4\uC138\uC694.", "\uACB0\uC815 \uC804\uC5D0\uB294 \uC870\uAC74\uACFC \uC77C\uC815\uC744 \uD55C \uBC88 \uB354 \uD655\uC778\uD574 \uBCF4\uC138\uC694.", "\uD560 \uC77C\uC744 \uC791\uC740 \uC21C\uC11C\uB85C \uC815\uB9AC\uD558\uBA74 \uB9C8\uC74C\uC774 \uD55C\uACB0 \uAC00\uBCBC\uC6CC\uC9D1\uB2C8\uB2E4.", "\uBCC0\uC218\uAC00 \uC0DD\uACA8\uB3C4 \uC5EC\uC720 \uC788\uAC8C \uC870\uC815\uD560 \uC218 \uC788\uB3C4\uB85D \uBE48 \uC2DC\uAC04\uC744 \uB0A8\uACA8 \uB450\uC138\uC694."];
-    const dateText = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(date);
+    const dateText = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(date);
     return { dateISO, dateText, solarText: `\uC591\uB825 ${year}\uB144 ${month}\uC6D4 ${day}\uC77C`, lunarText, dayPillar, dayHangul, noHands, score, summary, keywords, fields, luckyTime: `${lucky.name} (${lucky.range})`, avoidTime: `${avoid.name} (${avoid.range})`, direction: DIRECTIONS[seed % DIRECTIONS.length], tip: tips[(seed >>> 20) % tips.length] };
   }
   return __toCommonJS(app_exports);

@@ -2,7 +2,7 @@ import { TWELVE_HOURS, traditionalTimeLabel } from './compatibility.js';
 
 const CYCLES=[{key:'physical',label:'신체 리듬',english:'Physical',period:23,color:'#365b48'},{key:'emotional',label:'감성 리듬',english:'Emotional',period:28,color:'#ca7049'},{key:'intellectual',label:'지성 리듬',english:'Intellectual',period:33,color:'#657b8b'}];
 const DAY_MS=86400000;
-function kstDate(now){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);const get=type=>parts.find(part=>part.type===type)?.value;return `${get('year')}-${get('month')}-${get('day')}`}
+function localDate(now){return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`}
 function dayNumber(iso){const [year,month,day]=iso.split('-').map(Number);return Math.floor(Date.UTC(year,month-1,day)/DAY_MS)}
 function cycleValue(days,period){return Math.sin(2*Math.PI*days/period)*100}
 function phase(value){if(Math.abs(value)<12)return '전환기';if(value>=78)return '고점';return value>0?'상승기':'휴식기'}
@@ -17,7 +17,7 @@ function advice(key,value){
 }
 
 export function buildBiorhythm(profile=null,now=new Date()){
-  const today=kstDate(now),hasBirth=Boolean(profile?.birthISO&&/^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO));
+  const today=localDate(now),hasBirth=Boolean(profile?.birthISO&&/^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO));
   const days=hasBirth?dayNumber(today)-dayNumber(profile.birthISO):0;
   const values=Object.fromEntries(CYCLES.map(cycle=>[cycle.key,Math.round(cycleValue(days,cycle.period))]));
   const rhythms=CYCLES.map(cycle=>({key:cycle.key,label:cycle.label,period:cycle.period,color:cycle.color,value:values[cycle.key],status:phase(values[cycle.key]),advice:advice(cycle.key,values[cycle.key])}));
@@ -30,7 +30,7 @@ export function buildBiorhythm(profile=null,now=new Date()){
   const periodIndex=Math.abs(days+lowest.period)%TWELVE_HOURS.length;
   const restPeriod=TWELVE_HOURS[periodIndex];
   const best=[...rhythms].sort((a,b)=>b.value-a.value)[0];
-  const dateText=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(now);
+  const dateText=new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(now);
   const birthTime=traditionalTimeLabel(profile?.time,profile?.timePeriod);
   return {date:today,dateText,birthISO:hasBirth?profile.birthISO:null,birthTime,hasBirth,days,score,summary,keywords,rhythms,series,restPeriod:`${restPeriod.name} (${restPeriod.range})`,bestActivity:best.key==='physical'?'가벼운 산책이나 스트레칭':best.key==='emotional'?'편안한 대화나 취미 시간':'읽기·정리처럼 집중이 필요한 일',avoid:lowest.value<=-40?'과한 일정과 늦은 시간까지 이어지는 활동':'한 번에 여러 일을 몰아서 처리하기',tip:'몸의 신호를 살피며 할 일과 쉴 시간을 함께 계획해 보세요.'};
 }

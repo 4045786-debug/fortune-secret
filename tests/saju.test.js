@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateSaju, compareSaju, getTerm } from '../src/saju.js';
+import { calculateSaju, calculateSamjae, compareSaju, getTerm } from '../src/saju.js';
+import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
 import { buildTodayFortune } from '../src/today-fortune.js';
 import { tarotCards } from '../src/tarot.js';
@@ -11,8 +12,88 @@ import { buildTojeong } from '../src/tojeong.js';
 import { buildNewYear } from '../src/new-year.js';
 import { buildBiorhythm } from '../src/biorhythm.js';
 import { ZODIACS, getUserZodiac, buildZodiacFortune } from '../src/zodiac-fortune.js';
+import ko from '../src/i18n/ko.js';
+import en from '../src/i18n/en.js';
+import { setLanguage, t } from '../src/i18n/index.js';
 
 // User-provided golden cases stay in this test file, never in production logic.
+
+
+
+test('saju enrichment returns pillar Ten Gods and hides unknown hour gods', () => {
+  const known=calculateSaju({birthISO:'1971-09-18',calendar:'양력',time:'18:00',timeKnown:true,gender:'남자'});
+  const unknown=calculateSaju({birthISO:'1971-09-18',calendar:'양력',timeKnown:false,gender:'남자'});
+  assert.deepEqual(Object.keys(known.tenGods),['year','month','day','hour']);
+  assert.ok(known.tenGods.year.stem);
+  assert.ok(known.tenGods.month.branch);
+  assert.equal(known.tenGods.day.stem,'일간');
+  assert.ok(known.tenGods.hour.stem);
+  assert.equal(unknown.tenGods.hour,null);
+});
+
+test('daeun direction, start age, 10-year pillars, and current cycle use the engine result', () => {
+  const male=calculateSaju({birthISO:'1971-09-18',calendar:'양력',time:'12:00',timeKnown:true,gender:'남자'});
+  const female=calculateSaju({birthISO:'1971-09-18',calendar:'양력',time:'12:00',timeKnown:true,gender:'여자'});
+  assert.equal(male.luckPillars.forward,false);
+  assert.equal(female.luckPillars.forward,true);
+  assert.ok(male.luckPillars.startAge>=1);
+  assert.ok(male.luckPillars.pillars.length>=8);
+  assert.ok(male.luckPillars.pillars.every(item=>item.hanja.length===2&&item.tenGod));
+  assert.ok(male.luckPillars.current===null||male.luckPillars.pillars.some(item=>item.age===male.luckPillars.current.age));
+  assert.equal(calculateSaju({birthISO:'1971-09-18',calendar:'양력',timeKnown:false}).luckPillars,null);
+});
+
+test('yearly luck spans the current local year and following four years', () => {
+  const chart=calculateSaju({birthISO:'1971-09-18',calendar:'양력',timeKnown:false});
+  const year=new Date().getFullYear();
+  assert.deepEqual(chart.yearly.map(item=>item.year),Array.from({length:5},(_,i)=>year+i));
+  assert.ok(chart.yearly.every(item=>item.pillar.length===2&&item.tenGod&&item.element));
+});
+
+test('samjae entering, pressing, exiting, and none statuses match the standard branch groups', () => {
+  const entering=calculateSamjae('寅',2028);
+  assert.deepEqual(entering,{years:[2028,2029,2030],status:'entering'});
+  assert.equal(calculateSamjae('寅',2029).status,'pressing');
+  assert.equal(calculateSamjae('寅',2030).status,'exiting');
+  assert.equal(calculateSamjae('寅',2031).status,'none');
+  assert.deepEqual(calculateSamjae('酉',2028),{years:[2031,2032,2033],status:'none'});
+});
+
+test('four key stars, chart branch matches, and favorable element guidance are returned', () => {
+  const chart=calculateSaju({birthISO:'1990-05-15',calendar:'양력',time:'14:30',timeKnown:true,gender:'여자'});
+  assert.deepEqual(chart.stars.map(item=>item.key),['nobleman','peach','travel','canopy']);
+  assert.ok(chart.stars.every(item=>typeof item.has==='boolean'&&Array.isArray(item.matches)));
+  assert.ok(chart.favorableElement in chart.elements);
+  assert.ok(chart.favorableInfo.color&&chart.favorableInfo.direction&&chart.favorableInfo.number&&chart.favorableInfo.tip);
+});
+
+test('global time-zone menu spans UTC-12 through UTC+14 with valid IANA zones', () => {
+  const offsets = BIRTH_PLACES.map(place=>Number(place.offset.slice(0,3))+Number(place.offset.slice(4,6))/60*Math.sign(Number(place.offset.slice(0,3))));
+  assert.ok(Math.min(...offsets)<=-12);
+  assert.ok(Math.max(...offsets)>=14);
+  for (const place of BIRTH_PLACES) assert.doesNotThrow(()=>new Intl.DateTimeFormat('en',{timeZone:place.timezone}),place.id);
+});
+
+test('Ja Pyeong Hak lecture examples use Seoul true solar time, historical DST, and split Zi boundary', () => {
+  const cases = [
+    { birthISO:'2012-02-04', time:'19:23', calendar:'양력', expected:{year:'壬辰',month:'壬寅',day:'乙未',hour:'乙酉'} },
+    { birthISO:'1987-05-10', time:'14:33', calendar:'음력', expected:{year:'丁卯',month:'乙巳',day:'丙戌',hour:'乙未'} },
+    { birthISO:'1958-08-08', time:'09:52', calendar:'양력', expected:{year:'戊戌',month:'己未',day:'丁巳',hour:'甲辰'} },
+    { birthISO:'1976-12-20', time:'00:38', calendar:'음력', expected:{year:'丁巳',month:'壬寅',day:'甲午',hour:'丙子'} },
+    { birthISO:'1994-01-17', time:'15:41', calendar:'양력', expected:{year:'癸酉',month:'乙丑',day:'癸卯',hour:'己未'} },
+  ];
+  for (const item of cases) {
+    const { expected, ...input } = item;
+    assert.deepEqual(calculateSaju({ ...input, timeKnown:true }).pillars, expected, item.birthISO);
+  }
+});
+
+test('selected North American birth places apply their own time zones and longitudes', () => {
+  const base = { birthISO:'2012-02-04', time:'19:23', timeKnown:true, calendar:'양력' };
+  assert.deepEqual(calculateSaju({ ...base, birthPlace:'new-york' }).pillars, { year:'壬辰', month:'壬寅', day:'乙未', hour:'丙戌' });
+  assert.deepEqual(calculateSaju({ ...base, birthPlace:'vancouver' }).pillars, { year:'壬辰', month:'壬寅', day:'乙未', hour:'乙酉' });
+});
+
 test('1971-09-18, unknown birth time: year/month/day pillars and blank hour', () => {
   const r = calculateSaju({ birthISO:'1971-09-18', calendar:'양력', timeKnown:false, gender:'남자' });
   assert.deepEqual(r.pillars, { year:'辛亥', month:'丁酉', day:'丙午', hour:null });
@@ -82,30 +163,40 @@ test('interpretation uses six or eight calculated characters and varies by day p
   assert.ok(sixReading.distributionSummary.includes('보이지 않습니다'));
   assert.notEqual(sixReading.corePersonality, alternateReading.corePersonality);
   assert.equal(sixReading.cards.length, 4);
-  assert.ok(sixReading.cards.every(card=>card.text.length>100));
+  assert.deepEqual(sixReading.cards.map(card=>card.key),['personality','career','romance','health']);
+  assert.ok(sixReading.cards.every(card=>card.element&&card.key));
+  assert.ok(sixReading.cards.find(card=>card.key==='career').month);
   assert.equal(sixReading.currentYear, 2026);
   assert.ok(sixReading.currentAdvice.includes('시간 미상으로 여섯 글자'));
   assert.ok(eightReading.currentAdvice.includes('시주까지 포함한 여덟 글자'));
 });
-test('interpretation copy has joined sentences and non-repeated health guidance', () => {
+test('detailed readings provide concrete career, relationship, romance, and health points', () => {
   const chart = calculateSaju({ birthISO:'1971-09-18', calendar:'양력', timeKnown:false });
   const reading = interpretSaju(chart, new Date(2026,11,18));
-  const social = reading.cards.find(card=>card.title==='성격 및 대인관계').text;
-  const romance = reading.cards.find(card=>card.title==='연애 및 궁합 성향').text;
-  const health = reading.cards.find(card=>card.title==='건강 및 컨디션 관리').text;
-  assert.doesNotMatch(social, /\.(?:이|을|를|은|는)\s/);
-  assert.doesNotMatch(romance, /\.(?:이|을|를|은|는)\s/);
-  assert.ok(health.includes('끼니를 거르지 않도록'));
-  assert.ok(health.includes('일어나 몸을 펴고'));
-  assert.ok(!health.includes('검은색·짙은 남색'));
-  assert.ok(!health.includes('일정 사이에 여유를 두고 물을 충분히 마시며 잠깐 쉬어'));
+  const social = reading.cards.find(card=>card.key==='personality');
+  const career = reading.cards.find(card=>card.key==='career');
+  const romance = reading.cards.find(card=>card.key==='romance');
+  const health = reading.cards.find(card=>card.key==='health');
+  assert.equal(social.stem,chart.dayMaster.hanja);
+  assert.equal(social.month,chart.pillars.month);
+  assert.ok(social.tenGod);
+  assert.ok(career.element in chart.elements);
+  assert.equal(romance.day,chart.pillars.day);
+  assert.ok(health.low.length>=1);
+  assert.equal(health.hasHour,false);
 });
-test('today fortune uses the KST day pillar and changes with date and birth chart', () => {
+test('detailed reading copy is complete in Korean and English for every element', () => {
+  const fields={personality:['headline','firstImpression','strength','friction'],career:['headline','fields','money','caution'],romance:['headline','partner','pace','turningPoint'],health:['headline','pattern','recovery']};
+  const sourceElements={wood:'목',fire:'화',earth:'토',metal:'금',water:'수'};
+  for(const language of ['ko','en']){setLanguage(language);for(const [card,keys] of Object.entries(fields))for(const field of keys)for(const [element,sourceElement] of Object.entries(sourceElements)){const resolved=t(`modal.saju.details.${card}.${field}.${element}`,{month:'Ding-you (Fire Rooster)',tenGod:'Rob Wealth'});assert.ok(resolved,`${card}.${field}.${element}`);assert.ok(!resolved.startsWith('modal.saju.details.'),`${language} exposed ${sourceElement}`)}}
+  setLanguage('ko');
+});
+test('today fortune uses the device-local day pillar and changes with date and birth chart', () => {
   const firstChart = calculateSaju({ birthISO:'1971-09-18', calendar:'양력', timeKnown:false });
   const secondChart = calculateSaju({ birthISO:'1971-09-19', calendar:'양력', time:'08:30', timeKnown:true });
-  const dec18 = buildTodayFortune(firstChart, new Date('2026-12-18T03:00:00Z'));
-  const dec19 = buildTodayFortune(firstChart, new Date('2026-12-19T03:00:00Z'));
-  const otherUser = buildTodayFortune(secondChart, new Date('2026-12-18T03:00:00Z'));
+  const dec18 = buildTodayFortune(firstChart, new Date(2026,11,18,12,0,0));
+  const dec19 = buildTodayFortune(firstChart, new Date(2026,11,19,12,0,0));
+  const otherUser = buildTodayFortune(secondChart, new Date(2026,11,18,12,0,0));
   assert.equal(dec18.dayPillar, '丙寅');
   assert.equal(dec18.date.iso, '2026-12-18');
   assert.equal(dec18.categories.length, 4);
@@ -148,6 +239,31 @@ test('compatibility 24-hour dropdown conversion and dynamic analysis', () => {
   assert.deepEqual(result.cards.map(card=>card.title), ['성격·소통','연애·애정','현실·협업']);
   assert.ok(result.cards.every(card=>card.text.split('.').filter(sentence=>sentence.trim()).length>=2));
   assert.ok(result.advice.length>30);
+});
+test('compatibility copy resolves for every relationship type and all three detailed cards in KR and EN', () => {
+  const relationKeys=['same','firstSupports','secondSupports','firstControls','secondControls'];
+  for(const language of ['ko','en']){
+    setLanguage(language);
+    const lines=[t('compatibilityCopy.balance.headline'),t('compatibilityCopy.balance.noPairHeadline'),t('compatibilityCopy.balance.pair',{giver:'A',receiver:'B',element:'Wood',effect:t('compatibilityCopy.balance.effects.wood')}),t('compatibilityCopy.balance.noPair',{shared:'Wood, Earth'}),t('compatibilityCopy.labels.works'),t('compatibilityCopy.labels.friction')];
+    for(const relation of relationKeys){
+      for(const key of ['communication','affection','cooperation'])for(const field of ['headline','good','friction'])lines.push(t(`compatibilityCopy.cards.${key}.${field}.${relation}`,{first:'A',second:'B',firstDay:'Eul-chuk',secondDay:'Byeong-o'}));
+      lines.push(t(`compatibilityCopy.advice.${relation}`,{first:'A',second:'B'}));
+    }
+    for(const element of ['wood','fire','earth','metal','water']){lines.push(t(`compatibilityCopy.balance.effects.${element}`));lines.push(t(`compatibilityCopy.elementNames.${element}`))}
+    assert.ok(lines.every(line=>line&&!line.startsWith('compatibilityCopy.')),`${language} has an unresolved compatibility key`);
+  }
+  setLanguage('ko');
+});
+
+test('Explore Readings launcher has localized labels for all twelve menu destinations', () => {
+  const keys=['today','saju','compat','tarot','dream','weekly','tojeong','year','bio','zodiac','reading','calendar'];
+  for(const language of ['ko','en']){
+    setLanguage(language);
+    assert.equal(t('exploreLauncher.title'),language==='ko'?'운세 둘러보기':'Explore Readings');
+    assert.equal(t('exploreLauncher.subtitle'),language==='ko'?'원하는 운세를 선택해 바로 확인해 보세요.':'Choose a reading to get started.');
+    for(const key of keys){const label=t(`exploreLauncher.items.${key}`);assert.ok(label&&!label.startsWith('exploreLauncher.'),`${language} missing launcher label: ${key}`)}
+  }
+  setLanguage('ko');
 });
 
 test('traditional double-hour selections map to representative calculation times and labels', () => {
@@ -197,10 +313,10 @@ test('dream interpretation provides detailed known and fallback readings with op
   assert.equal(unknown.related.length,5);
 });
 
-test('2026 tojeong provides a safe general reading and reflects a saved saju chart', () => {
+test('2027 Tojeong reading uses Jeong-mi and reflects a saved saju chart', () => {
   const general=buildTojeong(null);
-  assert.equal(general.year,2026);
-  assert.equal(general.yearPillar,'丙午');
+  assert.equal(general.year,2027);
+  assert.equal(general.yearPillar,'丁未');
   assert.equal(general.hasChart,false);
   assert.ok(general.score>=0&&general.score<=100);
   assert.equal(general.keywords.length,3);
@@ -211,6 +327,20 @@ test('2026 tojeong provides a safe general reading and reflects a saved saju cha
   const personalized=buildTojeong({birthISO:'1971-09-18',calendar:'양력',time:'10:00',timePeriod:'sashi'});
   assert.equal(personalized.hasChart,true);
   assert.deepEqual(personalized.pillars,{year:'辛亥',month:'丁酉',day:'丙午',hour:'癸巳'});
+});
+test('Tojeong KR/EN render copy resolves overall, all area cards, and score-banded monthly readings', () => {
+  const result=buildTojeong({birthISO:'1971-09-18',calendar:'양력',timeKnown:false,gender:'남자'},2027);
+  const band=score=>score>=82?'high':score<=64?'low':'mid';
+  for(const language of ['ko','en']){
+    setLanguage(language);
+    const lines=[t('tojeongCopy.overallHeadline'),t('tojeongCopy.overallPersonal',{year:2027,dayMaster:'丙',element:'Fire'})];
+    for(let i=0;i<4;i++)for(const field of ['headline','a','b'])lines.push(t(`tojeongCopy.categories.${i}.${field}`));
+    for(const item of result.monthly)lines.push(t(`tojeongCopy.monthCopy.${band(item.score)}.${item.month-1}`));
+    for(let i=0;i<2;i++)for(const field of ['title','text']){lines.push(t(`tojeongCopy.guides.${i}.${field}`));lines.push(t(`tojeongCopy.cautions.${i}.${field}`))}
+    assert.ok(lines.every(line=>line&&!line.startsWith('tojeongCopy.')),`${language} has an unresolved Tojeong key`);
+    assert.ok([3,4,10].every(month=>lines.some(line=>line===t(`tojeongCopy.monthCopy.${band(result.monthly[month-1].score)}.${month-1}`))));
+  }
+  setLanguage('ko');
 });
 
 test('2027 new-year reading supports a general fallback and personalized twelve-hour chart', () => {
@@ -229,9 +359,22 @@ test('2027 new-year reading supports a general fallback and personalized twelve-
   assert.equal(personal.pillars.day,'丙午');
   assert.equal(personal.timeLabel,'사시 (09~11시)');
 });
+test('New Year KR/EN copy resolves for personalized summary, all areas, scored quarters, points, and resolution', () => {
+  const result=buildNewYear({birthISO:'1971-09-18',calendar:'양력',gender:'남자',timeKnown:false},2027),band=score=>score>=84?'high':score<=72?'low':'mid',elementKey=({목:'wood',화:'fire',토:'earth',금:'metal',수:'water'})[result.element];
+  for(const language of ['ko','en']){
+    setLanguage(language);
+    const lines=[t(`newYearCopy.top.${band(result.score)}`),t('newYearCopy.totalHeadline'),t(`newYearCopy.personal.${elementKey}`,{stem:'Byeong'}),t('newYearCopy.areas'),t('newYearCopy.quarters'),t('newYearCopy.points'),t('newYearCopy.resolutionTitle'),t('newYearCopy.scoreLabel')];
+    for(let i=0;i<4;i++)for(const field of ['headline','opportunity','caution'])lines.push(t(`newYearCopy.categories.${i}.${field}`));
+    for(let i=0;i<4;i++)lines.push(t(`newYearCopy.quarterCopy.${band(result.quarters[i].score)}.${i}`));
+    for(const field of ['habit','resolution'])lines.push(t(`newYearCopy.${field}.${elementKey}`));
+    for(let i=0;i<3;i++)lines.push(t(`newYearCopy.keywords.${elementKey}.${i}`));
+    assert.ok(lines.every(line=>line&&!line.startsWith('newYearCopy.')),`${language} has an unresolved new-year key`);
+  }
+  setLanguage('ko');
+});
 
 test('biorhythm uses requested standard periods and provides a no-birth fallback', () => {
-  const now=new Date('2026-12-18T12:00:00+09:00');
+  const now=new Date(2026,11,18,12,0,0);
   const personal=buildBiorhythm({birthISO:'2000-01-01',time:'20:00',timePeriod:'sulshi'},now);
   const d=Math.round((Date.UTC(2026,11,18)-Date.UTC(2000,0,1))/86400000);
   assert.equal(personal.days,d);
@@ -254,13 +397,13 @@ test('zodiac fortune selects the saved birth branch and falls back safely', () =
   const profile={birthISO:'1971-09-18',calendar:'양력',time:'10:00',timePeriod:'sashi'};
   assert.equal(getUserZodiac(profile).id,'pig');
   assert.equal(getUserZodiac(null),null);
-  const monkey=buildZodiacFortune('monkey',profile,new Date('2026-12-18T12:00:00+09:00'));
+  const monkey=buildZodiacFortune('monkey',profile,new Date(2026,11,18,12,0,0));
   assert.equal(monkey.sign.hanja,'申');
   assert.equal(monkey.ownZodiac,'pig');
   assert.deepEqual(monkey.birthYears.map(item=>item.year),[2004,1992,1980,1968,1956]);
   assert.equal(monkey.fields.length,4);
   assert.ok(monkey.hour.includes('시'));
-  const fallback=buildZodiacFortune(undefined,null,new Date('2026-12-18T12:00:00+09:00'));
+  const fallback=buildZodiacFortune(undefined,null,new Date(2026,11,18,12,0,0));
   assert.equal(fallback.sign.id,'rat');
   assert.equal(fallback.hasBirth,false);
   assert.equal(ZODIACS.length,12);

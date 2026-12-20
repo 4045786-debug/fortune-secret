@@ -1,3 +1,4 @@
+export { BIRTH_PLACES, getBirthPlace } from './birth-places.js';
 export { calculateSaju, compareSaju, getTerm, solarTermKst } from './saju.js';
 export { interpretSaju } from './interpretation.js';
 export { buildTodayFortune } from './today-fortune.js';

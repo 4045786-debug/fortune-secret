@@ -1,28 +1,54 @@
-import { calculateFourPillars, getHeavenlyStemElement, getEarthlyBranchElement, getSolarTerm, lunarToSolar } from 'manseryeok';
+import { calculateFourPillars, getHeavenlyStemElement, getEarthlyBranchElement, getSolarTerm, lunarToSolar, getTenGod, getBranchTenGod } from 'manseryeok';
+import { getBirthPlace } from './birth-places.js';
 
 const ELEMENT_LABELS = { 목: '목', 화: '화', 토: '토', 금: '금', 수: '수' };
 const hanjaStems = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
 const hanjaBranches = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
 const stemHangul = ['갑','을','병','정','무','기','경','신','임','계'];
 const branchHangul = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
+const samjaeGroups=[{birth:['寅','午','戌'],years:['申','酉','戌']},{birth:['巳','酉','丑'],years:['亥','子','丑']},{birth:['申','子','辰'],years:['寅','卯','辰']},{birth:['亥','卯','未'],years:['巳','午','未']}];
+
+export function calculateSamjae(birthBranch, year) {
+  const group=samjaeGroups.find(item=>item.birth.includes(birthBranch));
+  if(!group)return {years:[],status:'none'};
+  const branchIndex=y=>((y-4)%12+12)%12;
+  const currentIndex=group.years.indexOf(hanjaBranches[branchIndex(year)]);
+  let startYear=currentIndex>=0?year-currentIndex:year;
+  if(currentIndex<0)for(let offset=1;offset<=12;offset++)if(hanjaBranches[branchIndex(year+offset)]===group.years[0]){startYear=year+offset;break;}
+  const years=[startYear,startYear+1,startYear+2],index=year-startYear;
+  return {years,status:index>=0&&index<3?['entering','pressing','exiting'][index]:'none'};
+}
 
 /**
- * Input calendar date is interpreted in Korea Standard Time (KST, UTC+9).
- * Month/year pillars change at the exact 절기 instant, not at midnight on
- * the printed civil date; the package uses KASI minute-level solar-term data.
- * At 23:00–23:59, midnight day-boundary is chosen explicitly (일주 remains
- * the civil KST date). Applications preferring 야자시 can select jasi/splitJasi.
+ * Birth date and time are interpreted in the selected city's IANA time zone.
+ * The local wall time is converted to an equivalent KST wall time so the
+ * package can use the correct absolute instant; longitude and equation of time
+ * then supply local apparent solar time. Intl time-zone data supplies historical
+ * offsets and DST. splitJasi keeps the civil date's day pillar at 23:00 while
+ * using the next day stem for the Zi-hour pillar.
  */
+function localWallToKstFields(year,month,day,hour,minute,timezone){
+  const wall=Date.UTC(year,month-1,day,hour,minute);
+  const offsetAt=instant=>{const parts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:timezone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(instant)).filter(p=>p.type!=='literal').map(p=>[p.type,Number(p.value)]));return Math.round((Date.UTC(parts.year,parts.month-1,parts.day,parts.hour,parts.minute)-instant)/60000)};
+  let instant=wall-offsetAt(wall)*60000;for(let i=0;i<2;i++)instant=wall-offsetAt(instant)*60000;
+  const kstWall=new Date(instant+540*60000);return [kstWall.getUTCFullYear(),kstWall.getUTCMonth()+1,kstWall.getUTCDate(),kstWall.getUTCHours(),kstWall.getUTCMinutes()];
+}
+
 export function calculateSaju(input) {
-  const [year, month, day] = input.birthISO.split('-').map(Number);
-  const [hour, minute] = input.timeKnown ? input.time.split(':').map(Number) : [0, 0];
+  let [year, month, day] = input.birthISO.split('-').map(Number);
+  const [hour, minute] = input.timeKnown ? input.time.split(':').map(Number) : [12, 0];
   const lunar = input.calendar !== '양력';
+  const lunarSolar = lunar ? lunarToSolar(year,month,day,input.calendar==='음력 윤달') : null;
+  if(lunarSolar)[year,month,day]=[lunarSolar.year,lunarSolar.month,lunarSolar.day];
+  const place=getBirthPlace(input.birthPlace);
+  const [calcYear,calcMonth,calcDay,calcHour,calcMinute]=localWallToKstFields(year,month,day,hour,minute,place.timezone);
   const result = calculateFourPillars({
-    year, month, day, hour, minute,
-    isLunar: lunar,
-    isLeapMonth: input.calendar === '음력 윤달',
+    year:calcYear, month:calcMonth, day:calcDay, hour:calcHour, minute:calcMinute,
+    isLunar: false,
+    trueSolarTime:{longitude:place.longitude,applyEquationOfTime:true,applyHistoricalDst:false},
+    isLeapMonth: false,
     gender: input.gender === '남자' ? 'male' : input.gender === '여자' ? 'female' : undefined,
-    dayBoundary: 'midnight',
+    dayBoundary: 'splitJasi',
   });
   const obj = result.toHanjaObject();
   const pillars = {
@@ -41,7 +67,20 @@ export function calculateSaju(input) {
   }
   const dayMasterHanja = pillars.day[0];
   const dayMaster = stemHangul[hanjaStems.indexOf(dayMasterHanja)];
-  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar: lunar ? lunarToSolar(year, month, day, input.calendar === '음력 윤달') : null };
+  const tenGods=Object.fromEntries(['year','month','day','hour'].map(name=>[name,input.timeKnown?result.tenGods?.[name]||null:name==='hour'?null:result.tenGods?.[name]||null]));
+  const birthYear=Number(input.birthISO.slice(0,4)),now=new Date(),localYear=now.getFullYear(),age=Math.max(0,localYear-birthYear-(now.getMonth()+1<month||now.getMonth()+1===month&&now.getDate()<day?1:0));
+  const pillarHanja=korean=>{const stem=stemHangul.indexOf(korean[0]),branch=branchHangul.indexOf(korean[1]);return `${hanjaStems[stem]}${hanjaBranches[branch]}`};
+  const luckPillars=result.luckPillars?{...result.luckPillars,pillars:result.luckPillars.pillars.map(item=>({...item,hanja:pillarHanja(item.korean),tenGod:getTenGod(dayMaster,item.pillar.heavenlyStem)})),current:result.luckPillars.pillars.find((item,index,all)=>age>=item.age&&(index===all.length-1||age<all[index+1].age))||null}:null;
+  const yearStemIndex=y=>((y-4)%10+10)%10,yearBranchIndex=y=>((y-4)%12+12)%12;
+  const yearly=Array.from({length:5},(_,i)=>{const year=localYear+i,stem=hanjaStems[yearStemIndex(year)],branch=hanjaBranches[yearBranchIndex(year)],element=getHeavenlyStemElement(stemHangul[yearStemIndex(year)]),relation=getTenGod(dayMaster,stemHangul[yearStemIndex(year)]);return {year,pillar:`${stem}${branch}`,tenGod:relation,element}});
+  const samjae=calculateSamjae(pillars.year[1],localYear);
+  const starsMap={nobleman:{甲:['丑','未'],戊:['丑','未'],庚:['丑','未'],乙:['子','申'],己:['子','申'],丙:['亥','酉'],丁:['亥','酉'],辛:['寅','午'],壬:['卯','巳'],癸:['卯','巳']},peach:{申:'酉',子:'酉',辰:'酉',寅:'卯',午:'卯',戌:'卯',巳:'午',酉:'午',丑:'午',亥:'子',卯:'子',未:'子'},travel:{申:'寅',子:'寅',辰:'寅',寅:'申',午:'申',戌:'申',巳:'亥',酉:'亥',丑:'亥',亥:'巳',卯:'巳',未:'巳'},canopy:{申:'辰',子:'辰',辰:'辰',寅:'戌',午:'戌',戌:'戌',巳:'丑',酉:'丑',丑:'丑',亥:'未',卯:'未',未:'未'}};
+  const chartBranches=Object.entries(pillars).filter(([key,value])=>value&& (key!=='hour'||input.timeKnown)).map(([key,value])=>({pillar:key,branch:value[1]}));
+  const starTargets={nobleman:starsMap.nobleman[dayMasterHanja],peach:[...new Set([starsMap.peach[pillars.year[1]],starsMap.peach[pillars.day[1]]])],travel:[...new Set([starsMap.travel[pillars.year[1]],starsMap.travel[pillars.day[1]]])],canopy:[...new Set([starsMap.canopy[pillars.year[1]],starsMap.canopy[pillars.day[1]]])]};
+  const stars=Object.entries(starTargets).map(([key,targets])=>{const list=Array.isArray(targets)?targets:[targets];const matches=chartBranches.filter(item=>list.includes(item.branch));return {key,targets:list,has:matches.length>0,matches}});
+  const favorableElement=Object.keys(elements).reduce((best,key)=>elements[key]<elements[best]?key:best,Object.keys(elements)[0]);
+  const favorableInfo={목:{color:'초록색',direction:'동쪽',number:'3·8',tip:'새로운 배움을 짧게 시작하고 계획을 한 단계씩 키워 보세요.'},화:{color:'빨강·주황',direction:'남쪽',number:'2·7',tip:'햇빛과 가벼운 움직임을 더하고 따뜻한 대화를 나눠 보세요.'},토:{color:'노랑·베이지',direction:'중앙·남서쪽',number:'5·10',tip:'생활 공간과 일정을 정돈하고 꾸준한 루틴을 만들어 보세요.'},금:{color:'흰색·회색',direction:'서쪽',number:'4·9',tip:'물건과 할 일을 정리해 우선순위를 간결하게 세워 보세요.'},수:{color:'검정·남색',direction:'북쪽',number:'1·6',tip:'잠깐 멈춰 생각을 기록하고 휴식과 수분을 챙겨 보세요.'}}[favorableElement];
+  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, currentYear:localYear, age };
 }
 
 /** Calculate both charts and compare their day-master elements transparently. */
