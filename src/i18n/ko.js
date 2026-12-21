@@ -169,5 +169,11 @@ export default {
     title: '운세 둘러보기', subtitle: '원하는 운세를 선택해 바로 확인해 보세요.',
     items: { today:'오늘의 운세', saju:'전통 사주', compat:'전통 궁합', tarot:'오늘의 타로', dream:'꿈풀이', weekly:'주간 로또운', tojeong:'2027년 토정비결', year:'2027년 신년운세', bio:'오늘의 바이오리듬', zodiac:'오늘의 띠별운세', reading:'오늘은', calendar:'오늘의 길일' },
   },
+  install: {
+    button:'앱 설치하기', title:'운세비결 앱 설치', subtitle:'홈 화면에 추가해 앱처럼 이용해 보세요.',
+    ios:'Safari 하단의 공유 버튼(□↑)을 누른 뒤 \'홈 화면에 추가\'를 선택하면 앱처럼 사용할 수 있습니다.',
+    other:'브라우저 메뉴(⋮)에서 \'앱 설치\' 또는 \'홈 화면에 추가\'를 선택해 주세요.',
+    done:'확인',
+  },
 };
 

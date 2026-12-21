@@ -165,4 +165,10 @@ export default {
     title: 'Explore Readings', subtitle: 'Choose a reading to get started.',
     items: { today:"Today's Fortune", saju:'Traditional Saju', compat:'Traditional Compatibility', tarot:"Today's Tarot", dream:'Dream Meaning', weekly:'Weekly Lucky Numbers', tojeong:'2027 Tojeong Reading', year:'2027 New Year Reading', bio:'Biorhythm', zodiac:'Daily Zodiac', reading:"Today's Reflection", calendar:'Auspicious Days' },
   },
+  install: {
+    button:'Install App', title:'Install Fortune Secret', subtitle:'Add it to your home screen and use it like an app.',
+    ios:'Tap the Share button at the bottom of Safari, then select \'Add to Home Screen\' to install this app.',
+    other:'Open your browser menu and select \'Install app\' or \'Add to Home screen\'.',
+    done:'Done',
+  },
 };
