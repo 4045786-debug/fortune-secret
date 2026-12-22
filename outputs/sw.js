@@ -1,4 +1,4 @@
-const CACHE_NAME='fortune-secret-static-v8';
+const CACHE_NAME='fortune-secret-static-v11';
 const PRECACHE=[
   './','./index.html','./manifest.json','./saju-engine.js','./i18n.js',
   './icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',
