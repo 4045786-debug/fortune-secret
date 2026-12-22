@@ -145,7 +145,6 @@ var UnseI18n = (() => {
         leapMonth: "윤달",
         savedHint: "입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.",
         saveAndRead: "저장하고 운세 보기",
-        calculated: "계산 완료",
         done: "확인",
         close: "닫기",
         periods: { jasi: "자시 (23~01시)", chuksi: "축시 (01~03시)", inshi: "인시 (03~05시)", myosi: "묘시 (05~07시)", jinshi: "진시 (07~09시)", sashi: "사시 (09~11시)", oshi: "오시 (11~13시)", mishi: "미시 (13~15시)", shinshi: "신시 (15~17시)", yushi: "유시 (17~19시)", sulshi: "술시 (19~21시)", haeshi: "해시 (21~23시)" }
@@ -565,7 +564,6 @@ var UnseI18n = (() => {
         leapMonth: "Leap month",
         savedHint: "Your information is saved on this device and used for your readings.",
         saveAndRead: "Save and read my fortune",
-        calculated: "Calculated",
         done: "Done",
         close: "Close",
         periods: { jasi: "Rat hour (23:00–01:00)", chuksi: "Ox hour (01:00–03:00)", inshi: "Tiger hour (03:00–05:00)", myosi: "Rabbit hour (05:00–07:00)", jinshi: "Dragon hour (07:00–09:00)", sashi: "Snake hour (09:00–11:00)", oshi: "Horse hour (11:00–13:00)", mishi: "Goat hour (13:00–15:00)", shinshi: "Monkey hour (15:00–17:00)", yushi: "Rooster hour (17:00–19:00)", sulshi: "Dog hour (19:00–21:00)", haeshi: "Pig hour (21:00–23:00)" }
