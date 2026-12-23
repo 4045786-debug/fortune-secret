@@ -34,7 +34,7 @@ export default {
     common: {
       name: 'Name', birthPlace:'Birth Time Zone', gender: 'Gender', noSelection: 'Prefer not to say', male: 'Male', female: 'Female', birthDate: 'Date of birth',
       birthTime: 'Birth time', timeUnknown: 'Unknown', calendar: 'Calendar', solar: 'Solar', lunar: 'Lunar', leapMonth: 'Leap month',
-      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', done: 'Done', close: 'Close',
+      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share', copied: 'Link copied.', copyFailed: 'Could not copy the link.', done: 'Done', close: 'Close',
       periods: { jasi:'Rat hour (23:00–01:00)', chuksi:'Ox hour (01:00–03:00)', inshi:'Tiger hour (03:00–05:00)', myosi:'Rabbit hour (05:00–07:00)', jinshi:'Dragon hour (07:00–09:00)', sashi:'Snake hour (09:00–11:00)', oshi:'Horse hour (11:00–13:00)', mishi:'Goat hour (13:00–15:00)', shinshi:'Monkey hour (15:00–17:00)', yushi:'Rooster hour (17:00–19:00)', sulshi:'Dog hour (19:00–21:00)', haeshi:'Pig hour (21:00–23:00)' },
     },
     tarot:{
