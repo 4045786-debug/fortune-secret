@@ -143,7 +143,7 @@ export default {
     quickStrengths: '강점·직업 리포트', quickStrengthsDesc: '사주 × 강점·직업으로 찾는 내 무기',
     quickMindset: '성격·스트레스 분석', quickMindsetDesc: '사주 × 성격·방어기제로 보는 내 마음',
     quickTarot: '오늘의 타로', quickTarotDesc: '마음이 끌리는 카드 한 장',
-    quickCompatibility: '사주 궁합', quickCompatibilityDesc: '친구 · 연인 · 결혼 · 부부',
+    quickCompatibility: '사주 궁합', quickCompatibilityDesc: '친구 · 연인 · 부부',
     quickSaju: '전통 사주', quickSajuDesc: '나의 타고난 기운과 성향',
     dailyTitle: '오늘의 운세 한눈에', dailyPillar: '일진 {pillar} · 오늘의 기운',
     summary: {

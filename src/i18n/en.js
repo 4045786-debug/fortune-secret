@@ -139,7 +139,7 @@ export default {
     quickStrengths: 'Strengths & Career', quickStrengthsDesc: 'Saju × strengths & best-fit work',
     quickMindset: 'Mindset & Triggers', quickMindsetDesc: 'Saju × personality & stress habits',
     quickTarot: 'Daily Tarot', quickTarotDesc: 'Choose the card that draws you in',
-    quickCompatibility: 'Compatibility', quickCompatibilityDesc: 'Friends · Dating · Marriage · Couples',
+    quickCompatibility: 'Compatibility', quickCompatibilityDesc: 'Friends · Dating · Couples',
     quickSaju: 'Traditional Saju', quickSajuDesc: 'Your natural energy and traits',
     dailyTitle: 'Your Day at a Glance', dailyPillar: 'Day pillar {pillar} · Today’s energy',
     summary: {
