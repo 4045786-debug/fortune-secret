@@ -65,6 +65,19 @@ test('gyeokguk skips exposed Peer and Rob Wealth stems unless the month main ste
   setLanguage('ko');
 });
 
+test('English core-trait card expands Day Master with its stem, element, and trait',()=>{
+  const chart=calculateSaju({birthISO:'1950-05-15',time:'16:30',timeKnown:true,calendar:'양력',birthPlace:'seoul'});
+  setLanguage('en');
+  const stem=t(`ganji.stems.${chart.dayMaster.hanja}`);
+  const element=t('elements.금');
+  const label=t('modal.saju.report.secondWeapon');
+  const value=t('modal.saju.report.dayMasterValue',{stem,hanja:chart.dayMaster.hanja,polarity:'Yang',element,trait:t('modal.saju.report.dayMasterTraits.metal')});
+  assert.equal(label,'Core Trait');
+  assert.equal(value,'Day Master · Gyeong (庚) · Yang Metal — clarity and resolve');
+  assert.notEqual(value,'Day Master');
+  setLanguage('ko');
+});
+
 test('gyeokguk display basis never fabricates an invalid sexagenary pillar',()=>{
   for(let index=0;index<60;index++)assert.ok(isValidSexagenaryPillar(`${['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'][index%10]}${['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'][index%12]}`));
   assert.equal(isValidSexagenaryPillar('庚巳'),false);
