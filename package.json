@@ -6,7 +6,7 @@
   "scripts": {
     "test": "npm run test:saju",
     "build:saju": "esbuild src/app.js --bundle --format=iife --global-name=ManseryeokApp --outfile=outputs/saju-engine.js",
-    "build:i18n": "esbuild src/i18n/browser.js --bundle --format=iife --global-name=UnseI18n --charset=utf8 --outfile=outputs/i18n.js",
+    "build:i18n": "esbuild src/i18n/browser.js --bundle --format=iife --global-name=UnseI18n --charset=utf8 --outfile=outputs/i18n.js && node scripts/prerender-en-html.mjs",
     "test:saju": "node --test tests/saju.test.js"
   },
   "keywords": [],
