@@ -121,7 +121,7 @@ var UnseI18n = (() => {
       keyword3: "따뜻한 대화",
       action: "오늘의 운세 자세히 보기　→"
     },
-    navigation: { home: "오늘", notification: "알림", mobileToday: "오늘운세", mobileSaju: "사주", mobileCompatibility: "궁합", mobileProfile: "MY" },
+    navigation: { home: "오늘", notification: "알림", noNotifications: "새로운 알림이 없습니다", mobileToday: "오늘운세", mobileSaju: "사주", mobileCompatibility: "궁합", mobileProfile: "MY" },
     elements: { 목: "목", 화: "화", 토: "토", 금: "금", 수: "수" },
     ganji: {
       stems: { 甲: "갑", 乙: "을", 丙: "병", 丁: "정", 戊: "무", 己: "기", 庚: "경", 辛: "신", 壬: "임", 癸: "계" },
@@ -574,7 +574,7 @@ var UnseI18n = (() => {
       keyword3: "Warm conversations",
       action: "Explore today's fortune　→"
     },
-    navigation: { home: "Today", notification: "Notifications", mobileToday: "Fortune", mobileSaju: "Saju", mobileCompatibility: "Match", mobileProfile: "MY" },
+    navigation: { home: "Today", notification: "Notifications", noNotifications: "No new notifications", mobileToday: "Fortune", mobileSaju: "Saju", mobileCompatibility: "Match", mobileProfile: "MY" },
     elements: { 목: "Wood", 화: "Fire", 토: "Earth", 금: "Metal", 수: "Water" },
     ganji: {
       stems: { 甲: "Gap", 乙: "Eul", 丙: "Byeong", 丁: "Jeong", 戊: "Mu", 己: "Gi", 庚: "Gyeong", 辛: "Sin", 壬: "Im", 癸: "Gye" },

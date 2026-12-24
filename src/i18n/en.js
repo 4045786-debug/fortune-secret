@@ -23,7 +23,7 @@ export default {
     keyword1: 'Calm focus', keyword2: 'Pause and consider', keyword3: 'Warm conversations',
     action: "Explore today's fortune　→",
   },
-  navigation: { home: 'Today', notification: 'Notifications', mobileToday: 'Fortune', mobileSaju: 'Saju', mobileCompatibility: 'Match', mobileProfile: 'MY' },
+  navigation: { home: 'Today', notification: 'Notifications', noNotifications: 'No new notifications', mobileToday: 'Fortune', mobileSaju: 'Saju', mobileCompatibility: 'Match', mobileProfile: 'MY' },
   elements: { 목: 'Wood', 화: 'Fire', 토: 'Earth', 금: 'Metal', 수: 'Water' },
   ganji: {
     stems:{甲:'Gap',乙:'Eul',丙:'Byeong',丁:'Jeong',戊:'Mu',己:'Gi',庚:'Gyeong',辛:'Sin',壬:'Im',癸:'Gye'},

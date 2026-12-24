@@ -23,7 +23,7 @@ export default {
     keyword1: '차분한 집중', keyword2: '지금은 한 번 더 생각', keyword3: '따뜻한 대화',
     action: '오늘의 운세 자세히 보기　→',
   },
-  navigation: { home: '오늘', notification: '알림', mobileToday: '오늘운세', mobileSaju: '사주', mobileCompatibility: '궁합', mobileProfile: 'MY' },
+  navigation: { home: '오늘', notification: '알림', noNotifications: '새로운 알림이 없습니다', mobileToday: '오늘운세', mobileSaju: '사주', mobileCompatibility: '궁합', mobileProfile: 'MY' },
   elements: { 목: '목', 화: '화', 토: '토', 금: '금', 수: '수' },
   ganji: {
     stems:{甲:'갑',乙:'을',丙:'병',丁:'정',戊:'무',己:'기',庚:'경',辛:'신',壬:'임',癸:'계'},
