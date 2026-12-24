@@ -31,6 +31,28 @@ test('saju enrichment returns pillar Ten Gods and hides unknown hour gods', () =
   assert.equal(unknown.tenGods.hour,null);
 });
 
+test('gyeokguk uses exposed month-branch hidden stems in root-to-residual order',()=>{
+  const options={time:'12:00',timeKnown:true,calendar:'양력',birthPlace:'seoul'};
+  const exposed=calculateSaju({...options,birthISO:'1971-09-18'});
+  assert.equal(exposed.tenGods.month.stem,'겁재'); // Previous month-stem result
+  assert.deepEqual(exposed.gyeokguk,{tenGod:'정재',stem:'辛',branch:'酉',basis:'exposedHiddenStem',special:null});
+  const noExposure=calculateSaju({...options,birthISO:'1990-01-01'});
+  assert.equal(noExposure.gyeokguk.tenGod,'정관');
+  assert.equal(noExposure.gyeokguk.basis,'monthBranchMain');
+  const residual=calculateSaju({...options,birthISO:'1980-02-05'});
+  assert.equal(residual.gyeokguk.stem,'戊');
+  assert.equal(residual.gyeokguk.tenGod,'비견');
+  const middle=calculateSaju({...options,birthISO:'1970-02-06'});
+  assert.equal(middle.gyeokguk.stem,'丙');
+  assert.equal(middle.gyeokguk.tenGod,'겁재');
+  const special=calculateSaju({...options,birthISO:'1990-01-14'});
+  assert.equal(special.tenGods.month.stem,'편인'); // Previous month-stem result
+  assert.equal(special.gyeokguk.special,'geonrok');
+  assert.equal(special.gyeokguk.tenGod,'비견');
+  const yangin=calculateSaju({...options,birthISO:'1988-07-12'});
+  assert.equal(yangin.gyeokguk.special,'yangin');
+});
+
 test('daeun direction, start age, 10-year pillars, and current cycle use the engine result', () => {
   const male=calculateSaju({birthISO:'1971-09-18',calendar:'양력',time:'12:00',timeKnown:true,gender:'남자'});
   const female=calculateSaju({birthISO:'1971-09-18',calendar:'양력',time:'12:00',timeKnown:true,gender:'여자'});

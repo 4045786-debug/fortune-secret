@@ -6,6 +6,7 @@ const hanjaStems = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸']
 const hanjaBranches = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
 const stemHangul = ['갑','을','병','정','무','기','경','신','임','계'];
 const branchHangul = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
+const monthBranchHiddenStems={子:['癸'],丑:['己','癸','辛'],寅:['甲','丙','戊'],卯:['乙'],辰:['戊','乙','癸'],巳:['丙','戊','庚'],午:['丁','己'],未:['己','丁','乙'],申:['庚','壬','戊'],酉:['辛'],戌:['戊','辛','丁'],亥:['壬','甲']};
 const samjaeGroups=[{birth:['寅','午','戌'],years:['申','酉','戌']},{birth:['巳','酉','丑'],years:['亥','子','丑']},{birth:['申','子','辰'],years:['寅','卯','辰']},{birth:['亥','卯','未'],years:['巳','午','未']}];
 
 export function calculateSamjae(birthBranch, year) {
@@ -68,6 +69,7 @@ export function calculateSaju(input) {
   const dayMasterHanja = pillars.day[0];
   const dayMaster = stemHangul[hanjaStems.indexOf(dayMasterHanja)];
   const tenGods=Object.fromEntries(['year','month','day','hour'].map(name=>[name,input.timeKnown?result.tenGods?.[name]||null:name==='hour'?null:result.tenGods?.[name]||null]));
+  const monthBranch=pillars.month[1],hiddenStems=monthBranchHiddenStems[monthBranch]||[],visibleStems=[pillars.year[0],pillars.month[0],...(input.timeKnown&&pillars.hour?[pillars.hour[0]]:[])],exposedHiddenStem=hiddenStems.find(stem=>visibleStems.includes(stem)),gyeokgukStem=exposedHiddenStem||hiddenStems[0],gyeokgukTenGod=gyeokgukStem?getTenGod(dayMaster,stemHangul[hanjaStems.indexOf(gyeokgukStem)]):null,monthMainTenGod=hiddenStems[0]?getTenGod(dayMaster,stemHangul[hanjaStems.indexOf(hiddenStems[0])]):null,gyeokguk={tenGod:gyeokgukTenGod,stem:gyeokgukStem,branch:monthBranch,basis:exposedHiddenStem?'exposedHiddenStem':'monthBranchMain',special:monthMainTenGod==='비견'?'geonrok':monthMainTenGod==='겁재'?'yangin':null};
   const birthYear=Number(input.birthISO.slice(0,4)),now=new Date(),localYear=now.getFullYear(),age=Math.max(0,localYear-birthYear-(now.getMonth()+1<month||now.getMonth()+1===month&&now.getDate()<day?1:0));
   const pillarHanja=korean=>{const stem=stemHangul.indexOf(korean[0]),branch=branchHangul.indexOf(korean[1]);return `${hanjaStems[stem]}${hanjaBranches[branch]}`};
   const luckPillars=result.luckPillars?{...result.luckPillars,pillars:result.luckPillars.pillars.map(item=>({...item,hanja:pillarHanja(item.korean),tenGod:getTenGod(dayMaster,item.pillar.heavenlyStem)})),current:result.luckPillars.pillars.find((item,index,all)=>age>=item.age&&(index===all.length-1||age<all[index+1].age))||null}:null;
@@ -80,7 +82,7 @@ export function calculateSaju(input) {
   const stars=Object.entries(starTargets).map(([key,targets])=>{const list=Array.isArray(targets)?targets:[targets];const matches=chartBranches.filter(item=>list.includes(item.branch));return {key,targets:list,has:matches.length>0,matches}});
   const favorableElement=Object.keys(elements).reduce((best,key)=>elements[key]<elements[best]?key:best,Object.keys(elements)[0]);
   const favorableInfo={목:{color:'초록색',direction:'동쪽',number:'3·8',tip:'새로운 배움을 짧게 시작하고 계획을 한 단계씩 키워 보세요.'},화:{color:'빨강·주황',direction:'남쪽',number:'2·7',tip:'햇빛과 가벼운 움직임을 더하고 따뜻한 대화를 나눠 보세요.'},토:{color:'노랑·베이지',direction:'중앙·남서쪽',number:'5·10',tip:'생활 공간과 일정을 정돈하고 꾸준한 루틴을 만들어 보세요.'},금:{color:'흰색·회색',direction:'서쪽',number:'4·9',tip:'물건과 할 일을 정리해 우선순위를 간결하게 세워 보세요.'},수:{color:'검정·남색',direction:'북쪽',number:'1·6',tip:'잠깐 멈춰 생각을 기록하고 휴식과 수분을 챙겨 보세요.'}}[favorableElement];
-  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, currentYear:localYear, age };
+  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, currentYear:localYear, age };
 }
 
 /** Calculate both charts and compare their day-master elements transparently. */
