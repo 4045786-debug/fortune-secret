@@ -9,6 +9,17 @@ const branchHangul = ['자','축','인','묘','진','사','오','미','신','유
 const monthBranchHiddenStems={子:['癸'],丑:['己','癸','辛'],寅:['甲','丙','戊'],卯:['乙'],辰:['戊','乙','癸'],巳:['丙','戊','庚'],午:['丁','己'],未:['己','丁','乙'],申:['庚','壬','戊'],酉:['辛'],戌:['戊','辛','丁'],亥:['壬','甲']};
 const samjaeGroups=[{birth:['寅','午','戌'],years:['申','酉','戌']},{birth:['巳','酉','丑'],years:['亥','子','丑']},{birth:['申','子','辰'],years:['寅','卯','辰']},{birth:['亥','卯','未'],years:['巳','午','未']}];
 
+export function isValidSexagenaryPillar(pillar){
+  if(typeof pillar!=='string'||pillar.length!==2)return false;
+  const stemIndex=hanjaStems.indexOf(pillar[0]),branchIndex=hanjaBranches.indexOf(pillar[1]);
+  return stemIndex>=0&&branchIndex>=0&&stemIndex%2===branchIndex%2;
+}
+
+export function getGyeokgukDisplayBasis(gyeokguk,monthPillar){
+  if(gyeokguk&&hanjaStems.includes(gyeokguk.stem))return gyeokguk.stem;
+  return isValidSexagenaryPillar(monthPillar)?monthPillar:'—';
+}
+
 export function calculateSamjae(birthBranch, year) {
   const group=samjaeGroups.find(item=>item.birth.includes(birthBranch));
   if(!group)return {years:[],status:'none'};
@@ -58,6 +69,7 @@ export function calculateSaju(input) {
     day: obj.day.hanja,
     hour: input.timeKnown ? obj.hour.hanja : null,
   };
+  if(Object.values(pillars).some(pillar=>pillar!==null&&!isValidSexagenaryPillar(pillar)))throw new Error('Calculated pillar is not a valid sexagenary pair');
   const elements = { 목: 0, 화: 0, 토: 0, 금: 0, 수: 0 };
   for (const name of ['year', 'month', 'day', ...(input.timeKnown ? ['hour'] : [])]) {
     const pillar = result[name];

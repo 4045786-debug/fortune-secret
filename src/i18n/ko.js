@@ -12,7 +12,7 @@ export default {
   sidebar: {
     brand: '운세비결', menu: 'MENU', myPage: 'MY PAGE', home: '홈', today: '오늘의 운세',
     saju: '전통 사주', compatibility: '전통 궁합', tarot: '오늘의 타로',
-    dream: '꿈풀이', profile: '내 정보 관리', saved: '저장한 운세',
+    dream: '꿈풀이', profile: '내 정보 관리', profileNameDefault: '나의 운세', profileDateDefault: '정보를 등록해 주세요', saved: '저장한 운세',
     footer1: '오늘의 작은 힌트가', footer2: '좋은 하루의 시작이 되기를.',
   },
   hero: {
@@ -35,7 +35,7 @@ export default {
     common: {
       name: '이름', birthPlace:'출생지 시간대', gender: '성별', noSelection: '선택 안 함', male: '남자', female: '여자', birthDate: '생년월일',
       birthTime: '태어난 시간', timeUnknown: '시간 모름', calendar: '달력 기준', solar: '양력', lunar: '음력', leapMonth: '윤달',
-      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '전통 사주, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', done: '확인', close: '닫기',
+      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '전통 사주, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
       periods: { jasi:'자시 (23~01시)', chuksi:'축시 (01~03시)', inshi:'인시 (03~05시)', myosi:'묘시 (05~07시)', jinshi:'진시 (07~09시)', sashi:'사시 (09~11시)', oshi:'오시 (11~13시)', mishi:'미시 (13~15시)', shinshi:'신시 (15~17시)', yushi:'유시 (17~19시)', sulshi:'술시 (19~21시)', haeshi:'해시 (21~23시)' },
     },
     tarot:{
@@ -67,7 +67,7 @@ export default {
       resultTitle:'두 사람의 사주 궁합 비교',resultIntro:'각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.',personLabel:'성별 미선택',
       year:'연주',month:'월주',day:'일주',hour:'시주',dayMaster:'일간',elements:'오행',
       relationTitle:'일간 오행 관계',same:'비슷한 기준과 관심사를 바탕으로 편안한 공감대를 만들 수 있어요.',firstSupports:'첫 번째 사람의 기운이 상대방을 북돋워 함께 성장하기 좋은 조합이에요.',secondSupports:'상대방의 기운이 첫 번째 사람에게 힘을 보태는 조합이에요.',firstControls:'첫 번째 사람이 방향을 빠르게 잡을 수 있어, 상대의 의견을 확인하면 조화가 좋아져요.',secondControls:'상대방이 방향을 주도하기 쉬운 조합이라, 서로의 선택권을 존중하는 것이 중요해요.',
-      scoreTitle:'궁합 점수와 한줄 요약',complementTitle:'오행 보완 분석',cardsTitle:'분야별 궁합',adviceTitle:'관계를 위한 조언',communicationTitle:'성격·소통',affectionTitle:'연애·애정',cooperationTitle:'현실·협업',
+      scoreTitle:'궁합 점수와 한줄 요약',complementTitle:'오행 보완 분석',cardsTitle:'분야별 궁합',adviceTitle:'관계를 위한 조언',communicationTitle:'성격·소통',affectionTitle:'연애·애정',friendshipTitle:'우정·신뢰',cooperationTitle:'현실·협업',
       communication:'비슷한 기준이 공감대를 만들지만, 서로 같은 생각일 것이라 넘겨짚지 않는 편이 좋습니다. 궁금한 점은 직접 확인해 보세요.',
       affection:'가까운 관계에서는 서로의 소통 방식과 기대를 살피고, 원하는 바를 구체적으로 나누어 보세요.',
       cooperation:'함께 나타나는 오행은 익숙하게 협력할 수 있는 영역입니다. 강점에 따라 역할을 나누고 약한 부분은 계획으로 보완해 보세요.',

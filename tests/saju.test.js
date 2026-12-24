@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateSaju, calculateSamjae, compareSaju, getTerm } from '../src/saju.js';
+import { calculateSaju, calculateSamjae, compareSaju, getTerm, isValidSexagenaryPillar, getGyeokgukDisplayBasis } from '../src/saju.js';
 import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
 import { buildTodayFortune } from '../src/today-fortune.js';
@@ -51,6 +51,20 @@ test('gyeokguk uses exposed month-branch hidden stems in root-to-residual order'
   assert.equal(special.gyeokguk.tenGod,'비견');
   const yangin=calculateSaju({...options,birthISO:'1988-07-12'});
   assert.equal(yangin.gyeokguk.special,'yangin');
+});
+
+test('gyeokguk display basis never fabricates an invalid sexagenary pillar',()=>{
+  for(let index=0;index<60;index++)assert.ok(isValidSexagenaryPillar(`${['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'][index%10]}${['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'][index%12]}`));
+  assert.equal(isValidSexagenaryPillar('庚巳'),false);
+  for(const birthISO of ['1971-09-18','1990-01-14','1988-07-12']){
+    const chart=calculateSaju({birthISO,calendar:'양력',time:'12:00',timeKnown:true,birthPlace:'seoul'});
+    assert.ok(Object.values(chart.pillars).filter(Boolean).every(isValidSexagenaryPillar));
+    const basis=getGyeokgukDisplayBasis(chart.gyeokguk,chart.pillars.month);
+    assert.equal(basis,chart.gyeokguk.stem);
+    assert.ok(['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'].includes(basis));
+  }
+  assert.equal(getGyeokgukDisplayBasis({stem:'not-a-stem'},'甲子'),'甲子');
+  assert.equal(getGyeokgukDisplayBasis({stem:'not-a-stem'},'庚巳'),'—');
 });
 
 test('daeun direction, start age, 10-year pillars, and current cycle use the engine result', () => {
@@ -268,11 +282,22 @@ test('compatibility copy resolves for every relationship type and all three deta
     setLanguage(language);
     const lines=[t('compatibilityCopy.balance.headline'),t('compatibilityCopy.balance.noPairHeadline'),t('compatibilityCopy.balance.pair',{giver:'A',receiver:'B',element:'Wood',effect:t('compatibilityCopy.balance.effects.wood')}),t('compatibilityCopy.balance.noPair',{shared:'Wood, Earth'}),t('compatibilityCopy.labels.works'),t('compatibilityCopy.labels.friction')];
     for(const relation of relationKeys){
-      for(const key of ['communication','affection','cooperation'])for(const field of ['headline','good','friction'])lines.push(t(`compatibilityCopy.cards.${key}.${field}.${relation}`,{first:'A',second:'B',firstDay:'Eul-chuk',secondDay:'Byeong-o'}));
+      for(const key of ['communication','affection','friendship','cooperation'])for(const field of ['headline','good','friction'])lines.push(t(`compatibilityCopy.cards.${key}.${field}.${relation}`,{first:'A',second:'B',firstDay:'Eul-chuk',secondDay:'Byeong-o'}));
       lines.push(t(`compatibilityCopy.advice.${relation}`,{first:'A',second:'B'}));
     }
+    assert.equal(t('modal.compat.friendshipTitle'),language==='ko'?'우정·신뢰':'Friendship and Trust');
+    assert.ok(!/love|affection|dating|연애|애정/i.test(t('compatibilityCopy.cards.friendship.headline.same')));
     for(const element of ['wood','fire','earth','metal','water']){lines.push(t(`compatibilityCopy.balance.effects.${element}`));lines.push(t(`compatibilityCopy.elementNames.${element}`))}
     assert.ok(lines.every(line=>line&&!line.startsWith('compatibilityCopy.')),`${language} has an unresolved compatibility key`);
+  }
+  setLanguage('ko');
+});
+
+test('notification toast and blank compatibility partner are localized in both languages',()=>{
+  for(const language of ['ko','en']){
+    setLanguage(language);
+    assert.equal(t('navigation.noNotifications'),language==='ko'?'새로운 알림이 없습니다':'No new notifications');
+    assert.equal(t('modal.common.partner'),language==='ko'?'상대방':'Partner');
   }
   setLanguage('ko');
 });

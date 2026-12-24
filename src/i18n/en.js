@@ -12,7 +12,7 @@ export default {
   sidebar: {
     brand: 'Fortune Guide', menu: 'MENU', myPage: 'MY PAGE', home: 'Home', today: "Today's Fortune",
     saju: 'Traditional Saju', compatibility: 'Compatibility', tarot: 'Daily Tarot',
-    dream: 'Dream Reading', profile: 'My Profile', saved: 'Saved Readings',
+    dream: 'Dream Reading', profile: 'My Profile', profileNameDefault: 'My Fortune', profileDateDefault: 'Add your details', saved: 'Saved Readings',
     footer1: 'A small hint for today', footer2: 'to help you begin a brighter day.',
   },
   hero: {
@@ -35,7 +35,7 @@ export default {
     common: {
       name: 'Name', birthPlace:'Birth Time Zone', gender: 'Gender', noSelection: 'Prefer not to say', male: 'Male', female: 'Female', birthDate: 'Date of birth',
       birthTime: 'Birth time', timeUnknown: 'Unknown', calendar: 'Calendar', solar: 'Solar', lunar: 'Lunar', leapMonth: 'Leap month',
-      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share app', shareApp: 'Share', appShareTitle: 'Fortune Secret', appShareText: 'Check your daily fortune, traditional Saju, compatibility, and tarot for free.', appCopied: 'App link copied', copied: 'Link copied.', copyFailed: 'Could not copy the link.', done: 'Done', close: 'Close',
+      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share app', shareApp: 'Share', appShareTitle: 'Fortune Secret', appShareText: 'Check your daily fortune, traditional Saju, compatibility, and tarot for free.', appCopied: 'App link copied', copied: 'Link copied.', copyFailed: 'Could not copy the link.', partner: 'Partner', done: 'Done', close: 'Close',
       periods: { jasi:'Rat hour (23:00–01:00)', chuksi:'Ox hour (01:00–03:00)', inshi:'Tiger hour (03:00–05:00)', myosi:'Rabbit hour (05:00–07:00)', jinshi:'Dragon hour (07:00–09:00)', sashi:'Snake hour (09:00–11:00)', oshi:'Horse hour (11:00–13:00)', mishi:'Goat hour (13:00–15:00)', shinshi:'Monkey hour (15:00–17:00)', yushi:'Rooster hour (17:00–19:00)', sulshi:'Dog hour (19:00–21:00)', haeshi:'Pig hour (21:00–23:00)' },
     },
     tarot:{
@@ -67,7 +67,7 @@ export default {
       resultTitle:'Saju Compatibility Overview',resultIntro:'Each chart is calculated separately using its birth date, calendar, and birth time.',personLabel:'Gender not provided',
       year:'Year',month:'Month',day:'Day',hour:'Hour',dayMaster:'Day master',elements:'Elements',
       relationTitle:'Day Master Element Relationship',same:'Shared values and interests may make it easy to find common ground.',firstSupports:'The first person’s energy may encourage the second person’s growth.',secondSupports:'The second person’s energy may offer support to the first person.',firstControls:'The first person may set the direction quickly; checking in can help keep both perspectives in view.',secondControls:'The second person may tend to lead, so respecting each other’s choices is especially helpful.',
-      scoreTitle:'Compatibility Score and Summary',complementTitle:'Element Balance',cardsTitle:'Compatibility by Area',adviceTitle:'A Note for the Relationship',communicationTitle:'Communication and Temperament',affectionTitle:'Love and Affection',cooperationTitle:'Work and Daily Life',
+      scoreTitle:'Compatibility Score and Summary',complementTitle:'Element Balance',cardsTitle:'Compatibility by Area',adviceTitle:'A Note for the Relationship',communicationTitle:'Communication and Temperament',affectionTitle:'Love and Affection',friendshipTitle:'Friendship and Trust',cooperationTitle:'Work and Daily Life',
       communication:'Shared standards can create understanding, but avoid assuming you always think alike. Ask directly when something is unclear.',
       affection:'In close relationships, notice each other’s communication styles and expectations, and share what you need clearly.',
       cooperation:'Shared elements can point to familiar areas for teamwork. Divide roles around each person’s strengths and use a plan to support weaker areas.',

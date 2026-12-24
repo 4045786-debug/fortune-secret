@@ -2102,11 +2102,13 @@ var ManseryeokApp = (() => {
     formatSajuTime: () => formatSajuTime,
     getBirthPlace: () => getBirthPlace,
     getDailyReading: () => getDailyReading,
+    getGyeokgukDisplayBasis: () => getGyeokgukDisplayBasis,
     getTerm: () => getTerm,
     getTraditionalHour: () => getTraditionalHour,
     getUserZodiac: () => getUserZodiac,
     interpretDream: () => interpretDream,
     interpretSaju: () => interpretSaju,
+    isValidSexagenaryPillar: () => isValidSexagenaryPillar,
     solarTermKst: () => solarTermKst,
     tarotCards: () => tarotCards,
     traditionalHourForTime: () => traditionalHourForTime,
@@ -2177,6 +2179,15 @@ var ManseryeokApp = (() => {
   var branchHangul = ["\uC790", "\uCD95", "\uC778", "\uBB18", "\uC9C4", "\uC0AC", "\uC624", "\uBBF8", "\uC2E0", "\uC720", "\uC220", "\uD574"];
   var monthBranchHiddenStems = { \u5B50: ["\u7678"], \u4E11: ["\u5DF1", "\u7678", "\u8F9B"], \u5BC5: ["\u7532", "\u4E19", "\u620A"], \u536F: ["\u4E59"], \u8FB0: ["\u620A", "\u4E59", "\u7678"], \u5DF3: ["\u4E19", "\u620A", "\u5E9A"], \u5348: ["\u4E01", "\u5DF1"], \u672A: ["\u5DF1", "\u4E01", "\u4E59"], \u7533: ["\u5E9A", "\u58EC", "\u620A"], \u9149: ["\u8F9B"], \u620C: ["\u620A", "\u8F9B", "\u4E01"], \u4EA5: ["\u58EC", "\u7532"] };
   var samjaeGroups = [{ birth: ["\u5BC5", "\u5348", "\u620C"], years: ["\u7533", "\u9149", "\u620C"] }, { birth: ["\u5DF3", "\u9149", "\u4E11"], years: ["\u4EA5", "\u5B50", "\u4E11"] }, { birth: ["\u7533", "\u5B50", "\u8FB0"], years: ["\u5BC5", "\u536F", "\u8FB0"] }, { birth: ["\u4EA5", "\u536F", "\u672A"], years: ["\u5DF3", "\u5348", "\u672A"] }];
+  function isValidSexagenaryPillar(pillar) {
+    if (typeof pillar !== "string" || pillar.length !== 2) return false;
+    const stemIndex = hanjaStems.indexOf(pillar[0]), branchIndex = hanjaBranches.indexOf(pillar[1]);
+    return stemIndex >= 0 && branchIndex >= 0 && stemIndex % 2 === branchIndex % 2;
+  }
+  function getGyeokgukDisplayBasis(gyeokguk, monthPillar) {
+    if (gyeokguk && hanjaStems.includes(gyeokguk.stem)) return gyeokguk.stem;
+    return isValidSexagenaryPillar(monthPillar) ? monthPillar : "\u2014";
+  }
   function calculateSamjae(birthBranch, year) {
     const group = samjaeGroups.find((item) => item.birth.includes(birthBranch));
     if (!group) return { years: [], status: "none" };
@@ -2230,6 +2241,7 @@ var ManseryeokApp = (() => {
       day: obj.day.hanja,
       hour: input.timeKnown ? obj.hour.hanja : null
     };
+    if (Object.values(pillars).some((pillar) => pillar !== null && !isValidSexagenaryPillar(pillar))) throw new Error("Calculated pillar is not a valid sexagenary pair");
     const elements = { \uBAA9: 0, \uD654: 0, \uD1A0: 0, \uAE08: 0, \uC218: 0 };
     for (const name of ["year", "month", "day", ...input.timeKnown ? ["hour"] : []]) {
       const pillar = result[name];
