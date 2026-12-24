@@ -44,9 +44,6 @@ for (const file of htmlFiles) {
   if (description) html = html.replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*("\s*\/?>)/i, `$1${description}$2`);
   if (title) html = html.replace(/(<meta\s+name="twitter:title"\s+content=")[^"]*("\s*\/?>)/i, `$1${title}$2`);
 
-  // English routes keep Korean footer links available after an in-app language switch.
-  // Their initial no-JS fallback is English, matching the rest of the static document.
-  html = html.replace(/(<nav class="legal-links legal-links-ko"[^>]*>)([\s\S]*?)(<\/nav>)/, '$1<a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a><a href="/terms">Terms</a>$3');
   await writeFile(file, html);
 }
 console.log(`Prerendered ${htmlFiles.length} English static pages.`);
