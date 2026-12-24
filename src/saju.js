@@ -7,7 +7,17 @@ const hanjaBranches = ['子','丑','寅','卯','辰','巳','午','未','申','�
 const stemHangul = ['갑','을','병','정','무','기','경','신','임','계'];
 const branchHangul = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
 const monthBranchHiddenStems={子:['癸'],丑:['己','癸','辛'],寅:['甲','丙','戊'],卯:['乙'],辰:['戊','乙','癸'],巳:['丙','戊','庚'],午:['丁','己'],未:['己','丁','乙'],申:['庚','壬','戊'],酉:['辛'],戌:['戊','辛','丁'],亥:['壬','甲']};
+const TEN_GOD_ORDER=['비견','겁재','식신','상관','편재','정재','편관','정관','편인','정인'];
 const samjaeGroups=[{birth:['寅','午','戌'],years:['申','酉','戌']},{birth:['巳','酉','丑'],years:['亥','子','丑']},{birth:['申','子','辰'],years:['寅','卯','辰']},{birth:['亥','卯','未'],years:['巳','午','未']}];
+
+export function getTopTenGods(tenGods){
+  const counts=new Map();
+  for(const pillar of Object.values(tenGods||{}))for(const position of ['stem','branch']){
+    const god=pillar?.[position];
+    if(TEN_GOD_ORDER.includes(god))counts.set(god,(counts.get(god)||0)+1);
+  }
+  return [...counts].sort(([a,countA],[b,countB])=>countB-countA||TEN_GOD_ORDER.indexOf(a)-TEN_GOD_ORDER.indexOf(b)).slice(0,2).map(([god])=>god);
+}
 
 export function isValidSexagenaryPillar(pillar){
   if(typeof pillar!=='string'||pillar.length!==2)return false;

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateSaju, calculateSamjae, compareSaju, getTerm, isValidSexagenaryPillar, getGyeokgukDisplayBasis } from '../src/saju.js';
+import { calculateSaju, calculateSamjae, compareSaju, getTerm, isValidSexagenaryPillar, getGyeokgukDisplayBasis, getTopTenGods } from '../src/saju.js';
 import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
 import { buildTodayFortune } from '../src/today-fortune.js';
@@ -65,17 +65,21 @@ test('gyeokguk skips exposed Peer and Rob Wealth stems unless the month main ste
   setLanguage('ko');
 });
 
-test('English core-trait card expands Day Master with its stem, element, and trait',()=>{
-  const chart=calculateSaju({birthISO:'1950-05-15',time:'16:30',timeKnown:true,calendar:'양력',birthPlace:'seoul'});
+test('English superpower cards pair the top Ten-God label with an explanation',()=>{
   setLanguage('en');
-  const stem=t(`ganji.stems.${chart.dayMaster.hanja}`);
-  const element=t('elements.금');
   const label=t('modal.saju.report.secondWeapon');
-  const value=t('modal.saju.report.dayMasterValue',{stem,hanja:chart.dayMaster.hanja,polarity:'Yang',element,trait:t('modal.saju.report.dayMasterTraits.metal')});
   assert.equal(label,'Core Trait');
-  assert.equal(value,'Day Master · Gyeong (庚) · Yang Metal — clarity and resolve');
-  assert.notEqual(value,'Day Master');
+  assert.equal(t('modal.saju.report.gods.겁재'),'Bold initiative');
+  assert.match(t('modal.saju.report.godNotes.겁재'),/act quickly/);
+  assert.equal(t('modal.saju.report.gods.정재'),'Steady wealth');
+  assert.match(t('modal.saju.report.godNotes.정재'),/stable results/);
   setLanguage('ko');
+});
+
+test('superpower cards rank Ten Gods by frequency and exclude Day Master',()=>{
+  const ranked=getTopTenGods({year:{stem:'겁재',branch:'정재'},month:{stem:'겁재',branch:'정재'},day:{stem:'일간',branch:'정재'},hour:{stem:'겁재',branch:'정인'}});
+  assert.deepEqual(ranked,['겁재','정재']);
+  assert.deepEqual(getTopTenGods({year:{stem:'식신',branch:'일간'},day:{stem:'일간',branch:'식신'}}),['식신']);
 });
 
 test('gyeokguk display basis never fabricates an invalid sexagenary pillar',()=>{

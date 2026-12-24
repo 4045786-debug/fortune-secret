@@ -117,7 +117,7 @@ export default {
       barCount:'{count}개 · {percent}%',
       coreText:'일간 {stem}은 {element} 기운과 연결됩니다. 일주 {day}와 함께 살펴보며 타고난 성향과 균형을 돌아보는 전통 해석입니다.',
       currentYear:'{year}년 현재 흐름과 조언 · {pillar}', currentAdvice:'올해의 간지 {pillar}와 일간 {stem}({element})의 관계를 참고해 우선순위와 일정을 차분히 살펴보세요. 작은 행동을 꾸준히 이어가는 편이 도움이 됩니다.',
-      tenGodsTitle:'기둥별 십신', tenGods:{'비견':'비견','겁재':'겁재','식신':'식신','상관':'상관','편재':'편재','정재':'정재','편관':'편관','정관':'정관','편인':'편인','정인':'정인','일간':'일간'}, pillarYear:'연주',pillarMonth:'월주',pillarDay:'일주',pillarHour:'시주', stemLabel:'천간',branchLabel:'지지',
+      tenGodsTitle:'기둥별 십신', strengthTitle:'십신으로 보는 강점',mainWeapon:'첫 번째 무기',secondWeapon:'두 번째 무기',tenGodStrengths:{'비견':'독립심과 자기 기준을 바탕으로 꾸준히 협력하는 힘입니다.','겁재':'기회를 빠르게 포착하고 사람들과 함께 실행하는 추진력입니다.','식신':'기술과 아이디어를 차분히 키워 결과물로 나누는 힘입니다.','상관':'익숙한 틀을 새롭게 보고 생각을 분명하게 표현하는 힘입니다.','편재':'사람과 자원을 연결해 현실적인 기회를 발견하는 감각입니다.','정재':'계획과 책임감을 바탕으로 안정적인 결과를 쌓는 힘입니다.','편관':'압박 속에서도 용기 있게 판단하고 움직이는 추진력입니다.','정관':'분명한 기준과 신뢰를 바탕으로 질서 있게 일을 이루는 힘입니다.','편인':'깊이 탐구하고 남들이 놓친 흐름을 알아차리는 통찰력입니다.','정인':'배움을 차곡차곡 쌓고 지식과 도움을 나누는 힘입니다.'},secondaryFallback:'명식에서 한 가지 십신이 두드러집니다. 이 강점을 꾸준히 살펴보세요.', tenGods:{'비견':'비견','겁재':'겁재','식신':'식신','상관':'상관','편재':'편재','정재':'정재','편관':'편관','정관':'정관','편인':'편인','정인':'정인','일간':'일간'}, pillarYear:'연주',pillarMonth:'월주',pillarDay:'일주',pillarHour:'시주', stemLabel:'천간',branchLabel:'지지',
       daeunTitle:'대운 흐름',daeunCount:'대운수 {age}세',forward:'순행',reverse:'역행',currentLuck:'현재 대운',ageRange:'{start}–{end}세',luckNoGender:'성별을 입력하면 대운 흐름을 계산할 수 있습니다.',
       yearlyTitle:'세운 흐름 · 향후 5년',yearlyLine:'{year}년 · {pillar} · {tenGod}',
       samjaeTitle:'올해 삼재 확인',samjaeYears:'삼재 연도: {years}',samjaeEntering:'들삼재 · 1년차',samjaePressing:'눌삼재 · 2년차',samjaeExiting:'날삼재 · 3년차',samjaeNone:'올해는 삼재에 해당하지 않습니다.',

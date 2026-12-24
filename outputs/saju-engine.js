@@ -2104,6 +2104,7 @@ var ManseryeokApp = (() => {
     getDailyReading: () => getDailyReading,
     getGyeokgukDisplayBasis: () => getGyeokgukDisplayBasis,
     getTerm: () => getTerm,
+    getTopTenGods: () => getTopTenGods,
     getTraditionalHour: () => getTraditionalHour,
     getUserZodiac: () => getUserZodiac,
     interpretDream: () => interpretDream,
@@ -2178,7 +2179,16 @@ var ManseryeokApp = (() => {
   var stemHangul = ["\uAC11", "\uC744", "\uBCD1", "\uC815", "\uBB34", "\uAE30", "\uACBD", "\uC2E0", "\uC784", "\uACC4"];
   var branchHangul = ["\uC790", "\uCD95", "\uC778", "\uBB18", "\uC9C4", "\uC0AC", "\uC624", "\uBBF8", "\uC2E0", "\uC720", "\uC220", "\uD574"];
   var monthBranchHiddenStems = { \u5B50: ["\u7678"], \u4E11: ["\u5DF1", "\u7678", "\u8F9B"], \u5BC5: ["\u7532", "\u4E19", "\u620A"], \u536F: ["\u4E59"], \u8FB0: ["\u620A", "\u4E59", "\u7678"], \u5DF3: ["\u4E19", "\u620A", "\u5E9A"], \u5348: ["\u4E01", "\u5DF1"], \u672A: ["\u5DF1", "\u4E01", "\u4E59"], \u7533: ["\u5E9A", "\u58EC", "\u620A"], \u9149: ["\u8F9B"], \u620C: ["\u620A", "\u8F9B", "\u4E01"], \u4EA5: ["\u58EC", "\u7532"] };
+  var TEN_GOD_ORDER = ["\uBE44\uACAC", "\uAC81\uC7AC", "\uC2DD\uC2E0", "\uC0C1\uAD00", "\uD3B8\uC7AC", "\uC815\uC7AC", "\uD3B8\uAD00", "\uC815\uAD00", "\uD3B8\uC778", "\uC815\uC778"];
   var samjaeGroups = [{ birth: ["\u5BC5", "\u5348", "\u620C"], years: ["\u7533", "\u9149", "\u620C"] }, { birth: ["\u5DF3", "\u9149", "\u4E11"], years: ["\u4EA5", "\u5B50", "\u4E11"] }, { birth: ["\u7533", "\u5B50", "\u8FB0"], years: ["\u5BC5", "\u536F", "\u8FB0"] }, { birth: ["\u4EA5", "\u536F", "\u672A"], years: ["\u5DF3", "\u5348", "\u672A"] }];
+  function getTopTenGods(tenGods) {
+    const counts = /* @__PURE__ */ new Map();
+    for (const pillar of Object.values(tenGods || {})) for (const position of ["stem", "branch"]) {
+      const god = pillar?.[position];
+      if (TEN_GOD_ORDER.includes(god)) counts.set(god, (counts.get(god) || 0) + 1);
+    }
+    return [...counts].sort(([a, countA], [b, countB]) => countB - countA || TEN_GOD_ORDER.indexOf(a) - TEN_GOD_ORDER.indexOf(b)).slice(0, 2).map(([god]) => god);
+  }
   function isValidSexagenaryPillar(pillar) {
     if (typeof pillar !== "string" || pillar.length !== 2) return false;
     const stemIndex = hanjaStems.indexOf(pillar[0]), branchIndex = hanjaBranches.indexOf(pillar[1]);
