@@ -82,11 +82,13 @@ for (const file of files) {
       html = html.replace(/(<a\s+class="home"\s+href=")\/(">← Home<\/a>)/i, '$1/en$2');
     }
   }
-  if (/^(?:en[\\/])?(?:about|privacy|contact|terms)[\\/]index\.html$/i.test(relativePath)
-    && !/\.page-foot\s+\.legal-links\s*\{/i.test(html)) {
-    html = html.replace(/<\/style>/i, '    .page-foot .legal-links{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:14px}\n  </style>');
-  }
   if (/^(?:en[\\/])?(?:about|privacy|contact|terms)[\\/]index\.html$/i.test(relativePath)) {
+    if (!/\.page-foot\s*\{[^}]*display:\s*flex/i.test(html)) {
+      html = html.replace(/<\/style>/i, '    .page-foot{display:flex;flex-direction:column;align-items:center;gap:8px}\n  </style>');
+    }
+    if (!/\.page-foot\s+\.legal-links\s*\{/i.test(html)) {
+      html = html.replace(/<\/style>/i, '    .page-foot .legal-links{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:14px}\n  </style>');
+    }
     html = html.replace(/\r?\n[ \t]*\r?\n(?=    \.page-foot \.legal-links)/, '\n');
   }
   const description = pageDescription(html, relativePath);
