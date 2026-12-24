@@ -78,6 +78,9 @@ for (const file of files) {
   } else if (/<html\s+lang="en"/i.test(html)) {
     html = html.replace(/<nav\b(?=[^>]*\bclass="[^"]*\blegal-links-ko\b[^"]*")[^>]*>[\s\S]*?<\/nav>/i, '');
     html = setFooterNav(html, 'legal-links-en', enFooterLinks);
+    if (/^en[\\/]((about|privacy|contact|terms))[\\/]index\.html$/i.test(relativePath)) {
+      html = html.replace(/(<a\s+class="home"\s+href=")\/(">← Home<\/a>)/i, '$1/en$2');
+    }
   }
   const description = pageDescription(html, relativePath);
   if (!description) throw new Error(`No page description found for ${relativePath}`);
