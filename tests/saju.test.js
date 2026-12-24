@@ -40,17 +40,29 @@ test('gyeokguk uses exposed month-branch hidden stems in root-to-residual order'
   assert.equal(noExposure.gyeokguk.tenGod,'정관');
   assert.equal(noExposure.gyeokguk.basis,'monthBranchMain');
   const residual=calculateSaju({...options,birthISO:'1980-02-05'});
-  assert.equal(residual.gyeokguk.stem,'戊');
-  assert.equal(residual.gyeokguk.tenGod,'비견');
+  assert.equal(residual.gyeokguk.stem,'甲');
+  assert.equal(residual.gyeokguk.tenGod,'편관');
   const middle=calculateSaju({...options,birthISO:'1970-02-06'});
-  assert.equal(middle.gyeokguk.stem,'丙');
-  assert.equal(middle.gyeokguk.tenGod,'겁재');
+  assert.equal(middle.gyeokguk.stem,'戊');
+  assert.equal(middle.gyeokguk.tenGod,'상관');
   const special=calculateSaju({...options,birthISO:'1990-01-14'});
   assert.equal(special.tenGods.month.stem,'편인'); // Previous month-stem result
   assert.equal(special.gyeokguk.special,'geonrok');
   assert.equal(special.gyeokguk.tenGod,'비견');
   const yangin=calculateSaju({...options,birthISO:'1988-07-12'});
   assert.equal(yangin.gyeokguk.special,'yangin');
+});
+
+test('gyeokguk skips exposed Peer and Rob Wealth stems unless the month main stem is special',()=>{
+  const chart=calculateSaju({birthISO:'1950-05-15',time:'16:30',timeKnown:true,calendar:'양력',birthPlace:'seoul'});
+  assert.deepEqual(chart.pillars,{year:'庚寅',month:'辛巳',day:'庚戌',hour:'甲申'});
+  assert.deepEqual(chart.gyeokguk,{tenGod:'편관',stem:'丙',branch:'巳',basis:'monthBranchMain',special:null});
+  const basis=getGyeokgukDisplayBasis(chart.gyeokguk,chart.pillars.month);
+  assert.equal(t('modal.saju.gyeokgukTenGod',{tenGod:chart.gyeokguk.tenGod})+` · ${basis}`,'월지 지장간 십신 · 편관 · 丙');
+  setLanguage('en');
+  assert.equal(t('modal.saju.gyeokgukGods.편관'),'Seven Killings / Drive (Pyeon-gwan)');
+  assert.equal(t('modal.saju.gyeokgukTenGod',{tenGod:t('modal.saju.gyeokgukGods.편관')})+` · ${basis}`,'Month-branch hidden-stem Ten God · Seven Killings / Drive (Pyeon-gwan) · 丙');
+  setLanguage('ko');
 });
 
 test('gyeokguk display basis never fabricates an invalid sexagenary pillar',()=>{
