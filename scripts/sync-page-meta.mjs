@@ -76,7 +76,7 @@ for (const file of files) {
     html = html.replace(/<nav\b(?=[^>]*\bclass="[^"]*\blegal-links-en\b[^"]*")[^>]*>[\s\S]*?<\/nav>/i, '');
     html = setFooterNav(html, 'legal-links-ko', koFooterLinks);
   } else if (/<html\s+lang="en"/i.test(html)) {
-    html = setFooterNav(html, 'legal-links-ko', koFooterLinks);
+    html = html.replace(/<nav\b(?=[^>]*\bclass="[^"]*\blegal-links-ko\b[^"]*")[^>]*>[\s\S]*?<\/nav>/i, '');
     html = setFooterNav(html, 'legal-links-en', enFooterLinks);
   }
   const description = pageDescription(html, relativePath);
