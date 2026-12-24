@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#1A1A1A" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="운세비결" />
+  <meta name="apple-mobile-web-app-title" content="Fortune Secret" />
   <meta name="google-site-verification" content="lhfB_QuNRbm37cx9afWNORqmE6JOXie06d3lNFhpP1M" />
   <meta name="naver-site-verification" content="d7567d6d10b4468d41ea9f6b7185c2da77a01ab5" />
   <meta name="description" content="Choose a card and explore its symbols as a prompt for the day. The selected card’s traditional imagery is connected to themes in relationships, work, and money. Tarot does not establish a fixed future; it can offer another perspective on a question y…" />
@@ -16,12 +16,13 @@
 <link rel="alternate" hreflang="en" href="https://www.ifortuneguide.com/en/tarot" />
 <link rel="alternate" hreflang="x-default" href="https://www.ifortuneguide.com/tarot" />
 <meta property="og:title" content="Daily Tarot | Fortune Secret" />
+<meta property="og:site_name" content="Fortune Secret" />
 <meta property="og:description" content="Choose a card and explore its symbols as a prompt for the day. The selected card’s traditional imagery is connected to themes in relationships, work, and money. Tarot does not establish a fixed future; it can offer another perspective on a question y…" />
 <meta property="og:url" content="https://www.ifortuneguide.com/en/tarot" />
 <meta property="og:image" content="https://www.ifortuneguide.com/icons/icon-512.png" />
 
 
-  <meta name="twitter:title" content="2027 신년운세 무료 · 토정비결·사주 | 운세비결" />
+  <meta name="twitter:title" content="Daily Tarot | Fortune Secret" />
   <meta name="twitter:description" content="2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요." />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
@@ -400,7 +401,7 @@
 <body>
   <div class="shell">
     <aside>
-      <a class="brand" href="/en"><div class="brand-mark">福</div><div><b data-i18n="sidebar.brand">운세비결</b><small>YOUR DAILY GUIDE</small></div></a>
+      <a class="brand" href="/en"><div class="brand-mark">福</div><div><b data-i18n="sidebar.brand">Fortune Secret</b><small>YOUR DAILY GUIDE</small></div></a>
       <div class="profile"><div class="avatar">🌿</div><div><strong id="profileName" data-i18n="sidebar.profileNameDefault">나의 운세</strong><span id="profileDate" data-i18n="sidebar.profileDateDefault">정보를 등록해 주세요</span></div></div>
       <div class="language-switch" role="group" aria-label="Language"><a href="/tarot" data-language="ko" aria-pressed="true">KR</a><span>|</span><a href="/en/tarot" data-language="en" aria-pressed="false">EN</a></div>
       <div class="nav-label">MENU</div>
@@ -411,7 +412,7 @@
       <div class="aside-foot"><span data-i18n="sidebar.footer1">오늘의 작은 힌트가</span><br><span data-i18n="sidebar.footer2">좋은 하루의 시작이 되기를.</span></div>
     </aside>
     <main>
-      <div class="topbar"><div class="crumb"><span data-i18n="sidebar.brand">운세비결</span> <span style="color:#c2c0b7"> / </span> <span data-i18n="navigation.home">오늘</span></div><div class="top-actions"><button type="button" class="share-app-top" id="shareAppTop" data-i18n="modal.common.shareApp">앱 공유</button><span class="today-pill" id="datePill"></span><button class="icon-btn" aria-label="알림" data-i18n-aria="navigation.notification" onclick="toast(UnseI18n.t('navigation.noNotifications'))">♧</button><small class="share-app-status" id="shareAppTopStatus" role="status"></small></div></div>
+      <div class="topbar"><div class="crumb"><span data-i18n="sidebar.brand">Fortune Secret</span> <span style="color:#c2c0b7"> / </span> <span data-i18n="navigation.home">오늘</span></div><div class="top-actions"><button type="button" class="share-app-top" id="shareAppTop" data-i18n="modal.common.shareApp">앱 공유</button><span class="today-pill" id="datePill"></span><button class="icon-btn" aria-label="알림" data-i18n-aria="navigation.notification" onclick="toast(UnseI18n.t('navigation.noNotifications'))">♧</button><small class="share-app-status" id="shareAppTopStatus" role="status"></small></div></div>
       <section class="hero">
         <div class="eyebrow"><span data-i18n="hero.eyebrow">TODAY'S FORTUNE</span> · <span id="heroDate"></span></div>
         <div class="hero-title"><span data-i18n="hero.line1">오늘의 흐름을 읽고,</span><br><em data-i18n="hero.line2">좋은 기운을 만나보세요.</em></div>
@@ -438,7 +439,7 @@
         <a class="menu-card" href="/en/tojeong"><span class="g">📜</span><div><b data-i18n="home.tojeong">토정비결</b><small data-i18n="home.tojeongDesc">한 해의 흐름 살펴보기</small></div></a>
         <a class="menu-card" href="/en/sinnyeon"><span class="g">🌅</span><div><b data-i18n="home.newYear">신년운세</b><small data-i18n="home.newYearDesc">새해를 여는 운세</small></div></a>
       </section>
-      <footer><span data-i18n="home.footerTitle">운세비결 · 오늘의 작은 길잡이</span><span data-i18n="home.footerNote">운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">앱 설치하기</button><button class="about-link" data-open="about" data-i18n="about.button">운세비결 소개</button><nav class="legal-links legal-links-ko" aria-label="안내 페이지"><a href="/about">소개</a><a href="/privacy">개인정보처리방침</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a></nav><nav class="legal-links legal-links-en" aria-label="Site information"><a href="/en/about">About</a><a href="/en/privacy">Privacy</a><a href="/en/contact">Contact</a><a href="/en/terms">Terms</a></nav></footer>
+      <footer><span data-i18n="home.footerTitle">Fortune Secret · A little guidance for today</span><span data-i18n="home.footerNote">운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">앱 설치하기</button><button class="about-link" data-open="about" data-i18n="about.button">운세비결 소개</button><nav class="legal-links legal-links-ko" aria-label="안내 페이지"><a href="/about">소개</a><a href="/privacy">개인정보처리방침</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a></nav><nav class="legal-links legal-links-en" aria-label="Site information"><a href="/en/about">About</a><a href="/en/privacy">Privacy</a><a href="/en/contact">Contact</a><a href="/en/terms">Terms</a></nav></footer>
     </main>
   </div>
   <nav class="mobile-nav"><a class="active" href="/en"><i>⌂</i><span data-i18n="sidebar.home">홈</span></a><a href="/en/today"><i>☼</i><span data-i18n="navigation.mobileToday">오늘운세</span></a><a href="/en/saju"><i>☯</i><span data-i18n="navigation.mobileSaju">사주</span></a><a href="/en/gunghap"><i>♡</i><span data-i18n="navigation.mobileCompatibility">궁합</span></a><button data-open="profile"><i>♙</i><span data-i18n="navigation.mobileProfile">MY</span></button></nav>
