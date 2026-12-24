@@ -1,6 +1,6 @@
 const relationKeys=['same','firstSupports','secondSupports','firstControls','secondControls'];
 export default {
-  balance:{headline:'서로 다른 기운을 생활의 장점으로 바꾸는 조합',noPairHeadline:'같은 강점을 함께 키우고, 빈자리는 역할로 메우는 조합',pair:'{giver}에게 비교적 많은 {element} 기운이 {receiver}의 부족한 부분을 보탭니다. {effect} 이 기운은 함께 결정하거나 일상을 꾸릴 때 상대가 놓친 역할을 채워주는 식으로 드러납니다.',pairSingle:'{giver}에게 있는 {element} 기운이 {receiver}에게 없는 부분을 채워줍니다. {effect} 이 기운은 함께 결정하거나 일상을 꾸릴 때 상대가 놓친 역할을 채워주는 식으로 드러납니다.',noPair:'뚜렷하게 채워주는 오행보다 함께 가진 {shared} 기운이 이 관계의 공통 기반입니다. 두 사람이 편한 방식은 빠르게 맞지만, 비슷한 약점도 동시에 드러날 수 있어 역할을 나누면 균형이 좋아집니다.',effects:{wood:'새로운 시도와 성장을 밀어줍니다.',fire:'감정과 의사를 밖으로 표현하는 데 힘을 보탭니다.',earth:'계획을 생활 속 실행과 안정으로 붙잡아 줍니다.',metal:'결정 기준과 마무리를 선명하게 해줍니다.',water:'상대의 입장을 듣고 상황에 맞게 조절하는 여유를 보탭니다.'}},
+  balance:{headline:'서로 다른 기운을 생활의 장점으로 바꾸는 조합',noPairHeadline:'같은 강점을 함께 키우고, 빈자리는 역할로 메우는 조합',pair:'{giver}에게 비교적 많은 {element} 기운이 {receiver}의 부족한 부분을 보탭니다. {effect}',pairSingle:'{giver}에게 있는 {element} 기운이 {receiver}에게 없는 부분을 채워줍니다. {effect}',dailyLife:'이 기운은 함께 결정하거나 일상을 꾸릴 때 상대가 놓친 역할을 채워주는 식으로 드러납니다.',noPair:'뚜렷하게 채워주는 오행보다 함께 가진 {shared} 기운이 이 관계의 공통 기반입니다. 두 사람이 편한 방식은 빠르게 맞지만, 비슷한 약점도 동시에 드러날 수 있어 역할을 나누면 균형이 좋아집니다.',effects:{wood:'새로운 시도와 성장을 밀어줍니다.',fire:'감정과 의사를 밖으로 표현하는 데 힘을 보탭니다.',earth:'계획을 생활 속 실행과 안정으로 붙잡아 줍니다.',metal:'결정 기준과 마무리를 선명하게 해줍니다.',water:'상대의 입장을 듣고 상황에 맞게 조절하는 여유를 보탭니다.'}},
   elementNames:{wood:'목',fire:'화',earth:'토',metal:'금',water:'수'},
   labels:{works:'잘 맞는 포인트',friction:'부딪히는 포인트'},
   cards:{
