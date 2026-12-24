@@ -285,6 +285,17 @@ test('compatibility copy resolves for every relationship type and all three deta
       for(const key of ['communication','affection','friendship','cooperation'])for(const field of ['headline','good','friction'])lines.push(t(`compatibilityCopy.cards.${key}.${field}.${relation}`,{first:'A',second:'B',firstDay:'Eul-chuk',secondDay:'Byeong-o'}));
       lines.push(t(`compatibilityCopy.advice.${relation}`,{first:'A',second:'B'}));
     }
+    const modes=['friends','dating','couples','colleagues'];
+    for(const mode of modes){
+      lines.push(t(`compatibilityCopy.cooperationByMode.${mode}.title`));
+      for(const section of ['good','friction'])for(const relation of relationKeys)lines.push(t(`compatibilityCopy.cooperationByMode.${mode}.${section}.${relation}`,{first:'A',second:'B'}));
+    }
+    for(const section of ['good','friction']){
+      const modeCopy=modes.slice(0,3).map(mode=>t(`compatibilityCopy.cooperationByMode.${mode}.${section}.same`,{first:'A',second:'B'}));
+      assert.equal(new Set(modeCopy).size,3,`${language} ${section} copy should differ across friends, dating, and couples`);
+    }
+    const modeCopyText=modes.flatMap(mode=>['good','friction'].flatMap(section=>relationKeys.map(relation=>t(`compatibilityCopy.cooperationByMode.${mode}.${section}.${relation}`,{first:'A',second:'B'})))).join(' ');
+    assert.ok(language==='ko'?/더치페이/.test(modeCopyText)&&/저축 목표/.test(modeCopyText)&&/마감/.test(modeCopyText):/split costs/.test(modeCopyText)&&/savings goals/.test(modeCopyText)&&/deadlines/.test(modeCopyText));
     assert.equal(t('modal.compat.friendshipTitle'),language==='ko'?'우정·신뢰':'Friendship and Trust');
     assert.ok(!/love|affection|dating|연애|애정/i.test(t('compatibilityCopy.cards.friendship.headline.same')));
     for(const element of ['wood','fire','earth','metal','water']){lines.push(t(`compatibilityCopy.balance.effects.${element}`));lines.push(t(`compatibilityCopy.elementNames.${element}`))}
