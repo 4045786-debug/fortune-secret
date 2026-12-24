@@ -58,6 +58,11 @@ export default {
     },
     compat:{
       title:'전통 궁합',description:'두 사람의 정보를 입력해 서로의 조화로운 점을 알아보세요.',partnerInfo:'상대방 정보',partnerHint:'이름은 선택 입력이며, 나머지 항목은 명식 계산에 필요합니다.',partnerName:'이름 (선택)',partnerGender:'성별',partnerGenderSelect:'선택해 주세요',
+      modeSelector:'관계 유형 선택',modeFriends:'친구',modeDating:'연인',modeMarriage:'결혼',modeCouples:'부부',modeFocusTitle:'이 관계에서 살펴볼 점',
+      modeFriendsDesc:'대화가 잘 통하는 지점과 편안한 거리감을 살펴보고, 의리와 배려를 나누는 방법 및 갈등이 생길 때 주의할 점을 확인해 보세요.',modeFriendsTopics:'대화 코드|편한 거리감|의리·배려|갈등 주의보',
+      modeDatingDesc:'서로에게 끌리는 이유와 감정 표현 방식을 살펴보고, 오해나 답이 늦을 때 생기는 다툼을 줄이는 관계 팁을 확인해 보세요.',modeDatingTopics:'끌림 포인트|감정 표현|오해·읽씹 주의|관계 팁',
+      modeMarriageDesc:'생활과 돈을 바라보는 기준, 현실적인 역할 분담을 살펴보고 오래 함께 지낼 때 안정감을 만드는 방법을 확인해 보세요.',modeMarriageTopics:'현실적인 합|경제·생활관|역할 분담|장기 안정성',
+      modeCouplesDesc:'함께 사는 일상의 리듬과 스트레스를 푸는 방식을 살펴보고 서로의 기운을 북돋우는 태도와 실천 조언을 확인해 보세요.',modeCouplesTopics:'생활 리듬|스트레스 해소|서로를 살리는 태도|실천 조언',
       resultTitle:'두 사람의 사주 궁합 비교',resultIntro:'각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.',personLabel:'성별 미선택',
       year:'연주',month:'월주',day:'일주',hour:'시주',dayMaster:'일간',elements:'오행',
       relationTitle:'일간 오행 관계',same:'비슷한 기준과 관심사를 바탕으로 편안한 공감대를 만들 수 있어요.',firstSupports:'첫 번째 사람의 기운이 상대방을 북돋워 함께 성장하기 좋은 조합이에요.',secondSupports:'상대방의 기운이 첫 번째 사람에게 힘을 보태는 조합이에요.',firstControls:'첫 번째 사람이 방향을 빠르게 잡을 수 있어, 상대의 의견을 확인하면 조화가 좋아져요.',secondControls:'상대방이 방향을 주도하기 쉬운 조합이라, 서로의 선택권을 존중하는 것이 중요해요.',
@@ -69,6 +74,8 @@ export default {
       advice:'마음이 다를 때 상대의 의도를 추측하기보다 구체적으로 확인해 보세요. 정기적으로 일정과 기대를 맞추는 짧은 대화가 도움이 됩니다.',
       disclaimer:'점수와 풀이 문구는 두 사람의 일간·오행 분포를 요약한 참고 정보입니다. 관계의 결과를 단정하지 않습니다.',
     },
+    mindset:{title:'성격·스트레스 분석',description:'세 가지 선택과 사주 기질을 함께 살펴보는 자기이해 리포트입니다.',intro:'심리·진로·조직관리 분야에서 널리 쓰이는 6가지 자기이해 도구(성격 5요인, MBTI, 갤럽 강점, 다중지능, 홀랜드 직업흥미, 방어기제)를 사주 기질과 연결해 풀어드립니다.',q1Title:'1. 일을 처리할 때 나는',plan:'계획을 세우고 루틴대로 진행하는 편',flow:'상황에 따라 즉흥적으로 몰입하는 편',q2Title:'2. 스트레스를 받으면 나는',withdraw:'말을 줄이고 혼자 피하는 편',analyze:'원인을 논리적으로 분석하는 편',burst:'참다가 한 번에 표현하는 편',work:'일에 더 몰두하는 편',q3Title:'3. 에너지가 차오를 때는',alone:'혼자 깊이 파고들 때',people:'사람들과 어울릴 때',recognition:'노력을 인정받을 때',choosePrompt:'세 문항을 모두 선택하면 사주 기질과 교차한 결과가 나타납니다.',summaryTitle:'나의 심리 유형',stressTitle:'스트레스 반응과 실전 팁',bigFiveTitle:'성격 5요인 추정 그래프',estimateNote:'선택 답변과 오행 분포를 조합한 참고용 추정치이며 정식 검사 점수가 아닙니다.',typeAlone:'고독한 실전형 탐구자',typePeople:'관계 중심 조율자',typeRecognition:'인정 속에서 성장하는 추진자',jLike:'계획 선호 (J 유사 경향)',pLike:'유연한 진행 선호 (P 유사 경향)',defenseWithdraw:'거리를 두며 감정을 정리하는 경향',defenseAnalyze:'이해하고 구조화하며 안정을 찾는 경향',defenseBurst:'쌓인 긴장을 빠르게 밖으로 표현하는 경향',defenseWork:'일과 성과에 집중해 긴장을 다루는 경향',tipWithdraw:'혼자 정리할 시간을 정한 뒤, 필요한 요청을 한 문장으로 나눠 보세요.',tipAnalyze:'분석을 마칠 시간을 정하고, 다음에 할 수 있는 작은 행동 하나를 고르세요.',tipBurst:'반응하기 전 잠시 자리를 옮기고, 감정과 요청을 나눠 말해 보세요.',tipWork:'짧은 휴식과 업무 종료 시각을 계획에 넣어 회복 시간을 지켜 보세요.',openness:'개방성',conscientiousness:'성실성',extraversion:'외향성',agreeableness:'우호성',neuroticism:'신경성',clash:'충',punishment:'형',wonjin:'원진',noBranchSignal:'뚜렷한 충·형·원진 조합 없음',mbtiLike:'MBTI 유사 경향 참고: {style}',disclaimer:'본 분석은 전통 명리학과 현대 심리학 이론(성격 5요인, MBTI, 방어기제 등)을 참고해 재구성한 자기이해·참고용 리포트.'},
+    career:{title:'강점·직업 리포트',description:'사주 기질을 일터에서 잘 쓰는 방법을 살펴보세요.',intro:'심리·진로·조직관리 분야에서 널리 쓰이는 6가지 자기이해 도구(성격 5요인, MBTI, 갤럽 강점, 다중지능, 홀랜드 직업흥미, 방어기제)를 사주 기질과 연결해 풀어드립니다.',roleTitle:'나의 기본 포지션',strengthTitle:'잘 쓰는 실무 무기 · 강점 키워드',intelligenceTitle:'다중지능 · 잘 쓰는 사고 방식',interestTitle:'홀랜드 직업흥미 · 어울리는 역할',environmentTitle:'나를 살리는 업무 환경 · 치트키',booster:'{element} 기운을 보완하는 환경',gyeokgukTag:'격국 참고',tenGodTag:'십신 참고',yongshinTag:'용신·보완 오행 참고',disclaimer:'본 분석은 전통 명리학과 현대 심리학 이론(강점, 다중지능, 직업흥미 등)을 참고해 재구성한 자기이해·참고용 리포트입니다.',done:'확인',tips:{wood:'배울 기회와 작은 실험이 있는 환경에서 계획을 한 단계씩 키워 보세요.',fire:'햇빛과 움직임, 빠른 피드백이 있는 환경에서 짧은 목표를 나눠 추진해 보세요.',earth:'정돈된 일정과 꾸준한 루틴을 만들고 할 일을 작은 단위로 마무리해 보세요.',metal:'기준과 우선순위가 분명한 환경을 만들고 집중을 깨는 일을 덜어 보세요.',water:'조용히 생각할 여백을 두고 정보를 정리한 뒤 한두 가지 우선순위에 집중해 보세요.'},profiles:{maker:{role:'메이커·제작자',strengths:'아이디어 구체화|표현과 설득|끝까지 완성',intelligences:'언어 지능|공간 지능',interests:'예술형 (A)|현실형 (R)',examples:'콘텐츠 기획·제작, 디자인, 교육 자료 개발, 제품·서비스 개선'},operator:{role:'운영자',strengths:'자원 배분|실행 관리|기회 포착',intelligences:'논리·수학 지능|대인관계 지능',interests:'진취형 (E)|현실형 (R)',examples:'사업 운영, 영업 기획, 프로젝트 관리, 고객·파트너 운영'},manager:{role:'관리자',strengths:'기준 세우기|조율과 책임|일정한 실행',intelligences:'대인관계 지능|자기이해 지능',interests:'사회형 (S)|진취형 (E)',examples:'팀 리딩, 조직 운영, 인사·교육, 품질·프로세스 관리'},analyst:{role:'분석가',strengths:'정보 정리|원인 분석|깊이 있는 학습',intelligences:'논리·수학 지능|언어 지능',interests:'탐구형 (I)|관습형 (C)',examples:'리서치, 데이터 분석, 전략 지원, 문서·정책 검토'},solo:{role:'독립 플레이어',strengths:'자기 주도|빠른 시도|차별화된 관점',intelligences:'자기이해 지능|공간 지능',interests:'현실형 (R)|예술형 (A)',examples:'프리랜스 전문직, 1인 사업, 현장 전문 역할, 독립 프로젝트'}}},
     today: {
       title: '오늘의 운세', description: '생년월일을 바탕으로 오늘의 흐름을 확인해 보세요.',
       resultTitle: '{name}님의 오늘의 운세', dayPillar: '일진 {pillar}', dayElements: '오늘의 오행 {stem}·{branch}', userElement: '일간 {stem}({element})',
@@ -133,8 +140,10 @@ export default {
   home: {
     sectionTitle: '오늘, 이런 건 어때요?', sectionSubtitle: '궁금한 운세를 골라 가볍게 살펴보세요.', more: '전체 보기　→',
     quickToday: '오늘의 운세', quickTodayDesc: '오늘 하루의 종합 흐름',
+    quickStrengths: '강점·직업 리포트', quickStrengthsDesc: '사주 × 강점·직업으로 찾는 내 무기',
+    quickMindset: '성격·스트레스 분석', quickMindsetDesc: '사주 × 성격·방어기제로 보는 내 마음',
     quickTarot: '오늘의 타로', quickTarotDesc: '마음이 끌리는 카드 한 장',
-    quickCompatibility: '전통 궁합', quickCompatibilityDesc: '두 사람의 인연 알아보기',
+    quickCompatibility: '사주 궁합', quickCompatibilityDesc: '친구 · 연인 · 결혼 · 부부',
     quickSaju: '전통 사주', quickSajuDesc: '나의 타고난 기운과 성향',
     dailyTitle: '오늘의 운세 한눈에', dailyPillar: '일진 {pillar} · 오늘의 기운',
     summary: {
