@@ -93,6 +93,7 @@ var UnseI18n = (() => {
     tojeongCopy: tojeong_copy_ko_default,
     newYearCopy: new_year_copy_ko_default,
     compatibilityCopy: compatibility_copy_ko_default,
+    seo: { title: "2027 신년운세 무료 · 토정비결·사주 | 운세비결", description: "2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요." },
     about: { button: "운세비결 소개", title: "운세비결 소개", subtitle: "계산 기준과 콘텐츠 안내", intro: "운세비결은 전통 명리와 달력 정보를 바탕으로 오늘과 한 해의 흐름을 살펴보는 참고용 서비스입니다.", featuresTitle: "주요 기능", engine: "검증된 만세력 엔진 manseryeok 2.0.0으로 사주 네 기둥을 계산합니다. 선택한 출생지의 시간대·경도(진태양시)·균시차·역사적 서머타임과 야자시(splitJasi) 보정을 적용하며, 주요 검증 명식 5개 테스트가 모두 일치했습니다.", terms: "24절기와 입춘 절입 기준을 반영하고, 음력·윤달 날짜 변환을 지원합니다.", hours: "출생 시각을 12시진 이름과 시간 범위로 안내합니다.", yearly: "매년 토정비결과 신년운세 콘텐츠를 제공합니다.", verified: "주요 명식 결과를 다섯 가지 기준 사례와 대조해 확인했습니다.", note: "운세와 해석은 재미와 참고를 위한 콘텐츠입니다." },
     language: { ko: "한국어", en: "영어" },
     sidebar: {
@@ -539,6 +540,7 @@ var UnseI18n = (() => {
     tojeongCopy: tojeong_copy_en_default,
     newYearCopy: new_year_copy_en_default,
     compatibilityCopy: compatibility_copy_en_default,
+    seo: { title: "Free 2027 Korean Fortune · Saju & Tojeong | Fortune Guide", description: "Explore free 2027 Korean New Year fortune, traditional Saju Four Pillars (Manseryeok 2.0.0), Tojeong reading, compatibility, and daily fortune." },
     about: { button: "About", title: "About Fortune Guide", subtitle: "Calculation methods and content", intro: "Fortune Guide offers reference readings about the day and year ahead, drawing on traditional East Asian calendrical and fortune concepts.", featuresTitle: "Features", engine: "Four Pillars are calculated with the verified Manseryeok engine, manseryeok 2.0.0. Calculations apply the selected birthplace’s time zone, longitude (true solar time), equation of time, historical daylight saving rules, and split Zi-hour (splitJasi) correction. All five key reference charts match their expected results.", terms: "The calculation follows the 24 solar terms and Start of Spring boundary, and supports lunar and leap-month date conversion.", hours: "Birth times are shown with the names and ranges of the twelve traditional double-hours.", yearly: "Provides annual Tojeong Reading and New Year Fortune contents.", verified: "Core chart results have been checked against five reference cases.", note: "Readings are for reference and enjoyment." },
     language: { ko: "Korean", en: "English" },
     sidebar: {

@@ -5,6 +5,7 @@ export default {
   tojeongCopy,
   newYearCopy,
   compatibilityCopy,
+  seo: { title:'Free 2027 Korean Fortune · Saju & Tojeong | Fortune Guide', description:'Explore free 2027 Korean New Year fortune, traditional Saju Four Pillars (Manseryeok 2.0.0), Tojeong reading, compatibility, and daily fortune.' },
   about: { button:'About', title:'About Fortune Guide', subtitle:'Calculation methods and content', intro:'Fortune Guide offers reference readings about the day and year ahead, drawing on traditional East Asian calendrical and fortune concepts.', featuresTitle:'Features', engine:'Four Pillars are calculated with the verified Manseryeok engine, manseryeok 2.0.0. Calculations apply the selected birthplace’s time zone, longitude (true solar time), equation of time, historical daylight saving rules, and split Zi-hour (splitJasi) correction. All five key reference charts match their expected results.', terms:'The calculation follows the 24 solar terms and Start of Spring boundary, and supports lunar and leap-month date conversion.', hours:'Birth times are shown with the names and ranges of the twelve traditional double-hours.', yearly:'Provides annual Tojeong Reading and New Year Fortune contents.', verified:'Core chart results have been checked against five reference cases.', note:'Readings are for reference and enjoyment.' },
 
   language: { ko: 'Korean', en: 'English' },

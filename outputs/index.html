@@ -7,6 +7,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="운세비결" />
+  <meta name="description" content="2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요." />
+  <meta property="og:title" content="2027 신년운세 무료 · 토정비결·사주 | 운세비결" />
+  <meta property="og:description" content="2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요." />
+  <meta name="twitter:title" content="2027 신년운세 무료 · 토정비결·사주 | 운세비결" />
+  <meta name="twitter:description" content="2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요." />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <title>2027 신년운세 무료 · 토정비결·사주 | 운세비결</title>
@@ -435,7 +440,7 @@
   <script>
     const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
     const STEM_ELEMENTS={甲:'목',乙:'목',丙:'화',丁:'화',戊:'토',己:'토',庚:'금',辛:'금',壬:'수',癸:'수'},BRANCH_ELEMENTS={子:'수',丑:'토',寅:'목',卯:'목',辰:'토',巳:'화',午:'화',未:'토',申:'금',酉:'금',戌:'토',亥:'수'};
-    function applyLanguage(){const language=UnseI18n.getLanguage()==='en'?'en':'ko';document.documentElement.lang=language;$$('[data-i18n]').forEach(node=>node.textContent=UnseI18n.t(node.dataset.i18n));$$('[data-i18n-aria]').forEach(node=>node.setAttribute('aria-label',UnseI18n.t(node.dataset.i18nAria)));$$('[data-language]').forEach(button=>{const selected=button.dataset.language===language;button.setAttribute('aria-pressed',String(selected));button.classList.toggle('active',selected)})}
+    function applyLanguage(){const language=UnseI18n.getLanguage()==='en'?'en':'ko',title=UnseI18n.t('seo.title'),description=UnseI18n.t('seo.description');document.documentElement.lang=language;document.title=title;document.querySelector('meta[name="description"]')?.setAttribute('content',description);document.querySelector('meta[property="og:title"]')?.setAttribute('content',title);document.querySelector('meta[property="og:description"]')?.setAttribute('content',description);document.querySelector('meta[name="twitter:title"]')?.setAttribute('content',title);document.querySelector('meta[name="twitter:description"]')?.setAttribute('content',description);$$('[data-i18n]').forEach(node=>node.textContent=UnseI18n.t(node.dataset.i18n));$$('[data-i18n-aria]').forEach(node=>node.setAttribute('aria-label',UnseI18n.t(node.dataset.i18nAria)));$$('[data-language]').forEach(button=>{const selected=button.dataset.language===language;button.setAttribute('aria-pressed',String(selected));button.classList.toggle('active',selected)})}
     $$('[data-language]').forEach(button=>button.addEventListener('click',()=>UnseI18n.setLanguage(button.dataset.language)));UnseI18n.subscribe(()=>{applyLanguage();renderToday();$$('select[name=\"birthPlace\"],select[name=\"partnerBirthPlace\"]').forEach(select=>{const selected=select.value;select.innerHTML=ManseryeokApp.BIRTH_PLACES.map(place=>`<option value=\"${place.id}\">${UnseI18n.getLanguage()==='en'?place.en:place.ko}</option>`).join('');select.value=selected})});applyLanguage();
     let saved=JSON.parse(localStorage.getItem('unseProfile')||'null');
     const localNow=()=>new Date(),localISO=date=>`${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
