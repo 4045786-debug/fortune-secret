@@ -5,7 +5,7 @@ export default {
   tojeongCopy,
   newYearCopy,
   compatibilityCopy,
-  about: { button:'운세비결 소개', title:'운세비결 소개', subtitle:'계산 기준과 콘텐츠 안내', intro:'운세비결은 전통 명리와 달력 정보를 바탕으로 오늘과 한 해의 흐름을 살펴보는 참고용 서비스입니다.', featuresTitle:'주요 기능', engine:'검증된 만세력 엔진 manseryeok 2.0.0으로 사주 네 기둥을 계산합니다. 선택한 출생지의 시간대·경도(진태양시)·균시차·역사적 서머타임과 야자시(splitJasi) 보정을 적용하며, 주요 검증 명식 5개 테스트가 모두 일치했습니다.', terms:'24절기와 입춘 절입 기준을 반영하고, 음력·윤달 날짜 변환을 지원합니다.', hours:'출생 시각을 12시진 이름과 시간 범위로 안내합니다.', yearly:'매년 토정비결과 신년운세 콘텐츠를 제공합니다.', note:'운세와 해석은 재미와 참고를 위한 콘텐츠입니다.' },
+  about: { button:'운세비결 소개', title:'운세비결 소개', subtitle:'계산 기준과 콘텐츠 안내', intro:'운세비결은 전통 명리와 달력 정보를 바탕으로 오늘과 한 해의 흐름을 살펴보는 참고용 서비스입니다.', featuresTitle:'주요 기능', engine:'검증된 만세력 엔진 manseryeok 2.0.0으로 사주 네 기둥을 계산합니다. 선택한 출생지의 시간대·경도(진태양시)·균시차·역사적 서머타임과 야자시(splitJasi) 보정을 적용하며, 주요 검증 명식 5개 테스트가 모두 일치했습니다.', terms:'24절기와 입춘 절입 기준을 반영하고, 음력·윤달 날짜 변환을 지원합니다.', hours:'출생 시각을 12시진 이름과 시간 범위로 안내합니다.', yearly:'매년 토정비결과 신년운세 콘텐츠를 제공합니다.', verified:'주요 명식 결과를 다섯 가지 기준 사례와 대조해 확인했습니다.', note:'운세와 해석은 재미와 참고를 위한 콘텐츠입니다.' },
 
   language: { ko: '한국어', en: '영어' },
   sidebar: {
@@ -57,7 +57,7 @@ export default {
       fieldRelationship:'상대의 마음을 살피고 솔직하고 편안한 대화를 이어가 보세요.',fieldWork:'우선순위를 정하고 필요한 준비를 작은 단계로 나누어 진행해 보세요.',fieldMoney:'비용과 조건을 확인하고 감당할 수 있는 범위에서 결정하세요.',
     },
     compat:{
-      title:'전통 궁합',description:'두 사람의 정보를 입력해 서로의 조화로운 점을 알아보세요.',partnerInfo:'상대방 정보',partnerHint:'이름은 선택 입력이며, 나머지 항목은 명식 계산에 필요합니다.',partnerName:'이름 (선택)',partnerGender:'성별',partnerGenderSelect:'선택해 주세요',
+      title:'전통 궁합',description:'두 사람의 정보를 입력해 서로의 조화로운 점을 알아보세요.',partnerInfo:'상대방 정보',partnerHint:'이름과 성별은 선택 항목이며, 생년월일과 달력 기준은 명식 계산에 필요합니다.',partnerName:'이름 (선택)',partnerGender:'성별',partnerGenderSelect:'선택 안 함',
       modeSelector:'관계 유형 선택',modeFriends:'친구',modeDating:'연인',modeMarriage:'결혼',modeCouples:'부부',modeFocusTitle:'이 관계에서 살펴볼 점',
       modeFriendsDesc:'대화가 잘 통하는 지점과 편안한 거리감을 살펴보고, 의리와 배려를 나누는 방법 및 갈등이 생길 때 주의할 점을 확인해 보세요.',modeFriendsTopics:'대화 코드|편한 거리감|의리·배려|갈등 주의보',
       modeDatingDesc:'서로에게 끌리는 이유와 감정 표현 방식을 살펴보고, 오해나 답이 늦을 때 생기는 다툼을 줄이는 관계 팁을 확인해 보세요.',modeDatingTopics:'끌림 포인트|감정 표현|오해·읽씹 주의|관계 팁',
