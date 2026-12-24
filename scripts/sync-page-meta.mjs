@@ -1,0 +1,73 @@
+import { readFile, readdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+
+const outputRoot = path.resolve('outputs');
+const files = [];
+async function collect(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) await collect(full);
+    else if (entry.isFile() && entry.name.endsWith('.html')) files.push(full);
+  }
+}
+
+function decodeEntities(value) {
+  return value
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&#x([\da-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)))
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)));
+}
+
+function plainText(html) {
+  return decodeEntities(html.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+
+function firstSentence(text) {
+  const sentences = text.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g)?.map(part => part.trim()).filter(Boolean) || [];
+  if (!sentences.length) return text;
+  let result = sentences[0];
+  for (const sentence of sentences.slice(1)) {
+    if (result.length + sentence.length + 1 > 170) break;
+    result += ` ${sentence}`;
+  }
+  if (result.length <= 200) return result;
+  const cut = result.slice(0, 170).replace(/\s+\S*$/, '');
+  return `${cut}…`;
+}
+
+function escapeAttribute(value) {
+  return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
+
+function setMeta(html, attribute, value, description) {
+  const escaped = escapeAttribute(description);
+  const matcher = new RegExp(`<meta\\b(?=[^>]*\\b${attribute}="${value}")[^>]*>`, 'i');
+  if (matcher.test(html)) return html.replace(matcher, tag => /\bcontent="[^"]*"/i.test(tag)
+    ? tag.replace(/\bcontent="[^"]*"/i, `content="${escaped}"`)
+    : tag.replace(/\s*\/?\s*>$/, ` content="${escaped}" />`));
+  return html.replace(/<\/head>/i, `  <meta ${attribute}="${value}" content="${escaped}" />\n</head>`);
+}
+
+function pageDescription(html, relativePath) {
+  if (relativePath === 'index.html') return '전통 사주와 오늘의 운세, 궁합·타로·꿈풀이를 한곳에서 확인하세요. 입력 정보는 기기에 저장됩니다.';
+  if (relativePath === path.join('en', 'index.html')) return 'Explore daily fortune, traditional Saju, compatibility, tarot, and dream readings with Fortune Secret.';
+  const intro = html.match(/<section\s+class="seo-content"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/i)?.[1];
+  if (intro) return firstSentence(plainText(intro));
+  return html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1] || '';
+}
+
+await collect(outputRoot);
+for (const file of files) {
+  const relativePath = path.relative(outputRoot, file);
+  let html = await readFile(file, 'utf8');
+  const description = pageDescription(html, relativePath);
+  if (!description) throw new Error(`No page description found for ${relativePath}`);
+  html = setMeta(html, 'name', 'description', description);
+  html = setMeta(html, 'property', 'og:description', description);
+  html = setMeta(html, 'name', 'twitter:description', description);
+  await writeFile(file, html);
+}
+console.log(`Synchronized unique descriptions across ${files.length} static HTML pages.`);
