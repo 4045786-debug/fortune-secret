@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ifortuneguide.com/</loc>
-  </url>
+  <url><loc>https://www.ifortuneguide.com/</loc></url>
+  <url><loc>https://www.ifortuneguide.com/about</loc></url>
+  <url><loc>https://www.ifortuneguide.com/privacy</loc></url>
+  <url><loc>https://www.ifortuneguide.com/contact</loc></url>
+  <url><loc>https://www.ifortuneguide.com/terms</loc></url>
+  <url><loc>https://www.ifortuneguide.com/en/about</loc></url>
+  <url><loc>https://www.ifortuneguide.com/en/privacy</loc></url>
+  <url><loc>https://www.ifortuneguide.com/en/contact</loc></url>
+  <url><loc>https://www.ifortuneguide.com/en/terms</loc></url>
 </urlset>
