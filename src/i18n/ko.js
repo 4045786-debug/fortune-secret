@@ -180,7 +180,7 @@ export default {
     title: '운세 둘러보기', subtitle: '원하는 운세를 선택해 바로 확인해 보세요.',
     items: { today:'오늘의 운세', saju:'전통 사주', compat:'전통 궁합', tarot:'오늘의 타로', dream:'꿈풀이', weekly:'주간 로또운', tojeong:'2027년 토정비결', year:'2027년 신년운세', bio:'오늘의 바이오리듬', zodiac:'오늘의 띠별운세', reading:'오늘은', calendar:'오늘의 길일' },
   },
-  shareCard: { save:'이미지로 저장', share:'공유하기', compatibility:'궁합 카드', zodiac:'띠별 오늘의 운세', saju:'전통 사주', score:'궁합', points:'점', luckyColor:'행운의 색', luckyNumber:'행운의 숫자', watermark:'운세비결 | ifortuneguide.com', shareText:'운세비결 결과 카드', saved:'카드를 저장했어요.', fallback:'카드를 저장하고 링크를 복사했어요.', failed:'카드를 만들지 못했어요. 다시 시도해 주세요.' },
+  shareCard: { save:'이미지로 저장', share:'공유하기', compatibility:'궁합 카드', today:'오늘의 운세', zodiac:'띠별 오늘의 운세', score:'궁합', points:'점', luckyColor:'행운의 색', luckyNumber:'행운의 숫자', todayEnergy:'오늘의 기운', watermark:'운세비결 | ifortuneguide.com', shareText:'운세비결 결과 카드', saved:'카드를 저장했어요.', fallback:'카드를 저장하고 링크를 복사했어요.', failed:'카드를 만들지 못했어요. 다시 시도해 주세요.' },
   install: {
     button:'앱 설치하기', title:'운세비결 앱 설치', subtitle:'홈 화면에 추가해 앱처럼 이용해 보세요.',
     ios:'Safari 하단의 공유 버튼(□↑)을 누른 뒤 \'홈 화면에 추가\'를 선택하면 앱처럼 사용할 수 있습니다.',
