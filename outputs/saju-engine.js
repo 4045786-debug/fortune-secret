@@ -3181,7 +3181,14 @@ var ManseryeokApp = (() => {
       image.src = new URL(path, document.location.origin).href;
       if (image.decode) await image.decode();
       else await loaded;
-      ctx.drawImage(image, 0, 0, CARD_SIZE.width, CARD_SIZE.height);
+      ctx.save();
+      try {
+        ctx.filter = type === "zodiac" ? "contrast(1.18) saturate(1.22) brightness(0.96)" : "none";
+        ctx.drawImage(image, 0, 0, CARD_SIZE.width, CARD_SIZE.height);
+      } finally {
+        ctx.filter = "none";
+        ctx.restore();
+      }
     } catch {
       drawFallback(ctx, type);
     }
@@ -3217,7 +3224,7 @@ var ManseryeokApp = (() => {
     }
   }
   function drawZodiacRibbon(ctx, text) {
-    const points = [[215, 164], [270, 105], [810, 105], [865, 164], [810, 223], [270, 223]];
+    const points = [[230, 364], [280, 310], [800, 310], [850, 364], [800, 418], [280, 418]];
     ctx.save();
     ctx.shadowColor = "rgba(54,43,25,.2)";
     ctx.shadowBlur = 14;
@@ -3234,12 +3241,12 @@ var ManseryeokApp = (() => {
     ctx.shadowBlur = 0;
     ctx.shadowOffsetY = 0;
     ctx.beginPath();
-    ctx.moveTo(248, 164);
-    ctx.lineTo(290, 119);
-    ctx.lineTo(790, 119);
-    ctx.lineTo(832, 164);
-    ctx.lineTo(790, 209);
-    ctx.lineTo(290, 209);
+    ctx.moveTo(268, 364);
+    ctx.lineTo(310, 324);
+    ctx.lineTo(770, 324);
+    ctx.lineTo(812, 364);
+    ctx.lineTo(770, 404);
+    ctx.lineTo(310, 404);
     ctx.closePath();
     ctx.strokeStyle = "rgba(255,231,170,.72)";
     ctx.lineWidth = 2;
@@ -3247,27 +3254,15 @@ var ManseryeokApp = (() => {
     ctx.fillStyle = "#FFF8E8";
     ctx.font = `900 56px ${FONT_STACK}`;
     ctx.textAlign = "center";
-    ctx.fillText(text, 540, 181);
-    for (const x of [278, 802]) {
+    ctx.fillText(text, 540, 384);
+    for (const x of [284, 796]) {
       ctx.save();
-      ctx.translate(x, 164);
+      ctx.translate(x, 364);
       ctx.rotate(Math.PI / 4);
       ctx.fillStyle = "#F2B830";
       ctx.fillRect(-7, -7, 14, 14);
       ctx.restore();
     }
-    ctx.restore();
-  }
-  function drawZodiacFrame(ctx) {
-    ctx.save();
-    ctx.strokeStyle = "#0F4C3A";
-    ctx.lineWidth = 8;
-    roundedRect(ctx, 34, 34, 1012, 1852, 46);
-    ctx.stroke();
-    ctx.strokeStyle = "#B8860B";
-    ctx.lineWidth = 4;
-    roundedRect(ctx, 53, 53, 974, 1814, 34);
-    ctx.stroke();
     ctx.restore();
   }
   function drawCloudFlourish(ctx, x, y, flip = 1) {
@@ -3314,14 +3309,14 @@ var ManseryeokApp = (() => {
     ctx.restore();
   }
   function drawZodiacPortrait(ctx, image, emoji) {
-    const centerX = 540, centerY = 1505, radius = 210;
-    const halo = ctx.createRadialGradient(centerX, centerY, 50, centerX, centerY, 270);
+    const centerX = 540, centerY = 1485, radius = 200;
+    const halo = ctx.createRadialGradient(centerX, centerY, 50, centerX, centerY, 215);
     halo.addColorStop(0, "rgba(255,218,112,.58)");
     halo.addColorStop(0.72, "rgba(255,218,112,.36)");
     halo.addColorStop(1, "rgba(255,218,112,0)");
     ctx.fillStyle = halo;
     ctx.beginPath();
-    ctx.arc(centerX, centerY, 270, 0, Math.PI * 2);
+    ctx.arc(centerX, centerY, 215, 0, Math.PI * 2);
     ctx.fill();
     if (!image) {
       ctx.fillStyle = "#332e28";
@@ -3377,10 +3372,8 @@ var ManseryeokApp = (() => {
     const accent = type === "compatibility" ? "#a64d5a" : "#365b48";
     ctx.textAlign = "center";
     ctx.textBaseline = "alphabetic";
-    if (type === "zodiac") {
-      drawZodiacFrame(ctx);
-      drawZodiacRibbon(ctx, labels.badge);
-    } else {
+    if (type === "zodiac") drawZodiacRibbon(ctx, labels.badge);
+    else {
       ctx.fillStyle = accent;
       ctx.font = `700 48px ${FONT_STACK}`;
       roundedRect(ctx, 300, 145, 480, 96, 48);
@@ -3457,19 +3450,19 @@ var ManseryeokApp = (() => {
     } else if (type === "zodiac") {
       ctx.fillStyle = "#1A120E";
       ctx.font = `900 124px ${FONT_STACK}`;
-      wrapText(ctx, data.title, 540, 390, 930, 130, 1);
+      wrapText(ctx, data.title, 540, 560, 930, 130, 1);
       ctx.fillStyle = "#0B3B2D";
       ctx.font = `900 86px ${FONT_STACK}`;
-      drawCloudFlourish(ctx, 110, 486, 1);
-      drawCloudFlourish(ctx, 970, 486, -1);
-      ctx.fillText(data.subtitle || "", 540, 520);
-      roundedRect(ctx, 70, 590, 940, 458, 42);
+      drawCloudFlourish(ctx, 110, 630, 1);
+      drawCloudFlourish(ctx, 970, 630, -1);
+      ctx.fillText(data.subtitle || "", 540, 665);
+      roundedRect(ctx, 70, 730, 940, 430, 42);
       ctx.fillStyle = "rgba(255,250,242,.93)";
       ctx.fill();
       ctx.strokeStyle = "#B8860B";
       ctx.lineWidth = 6;
       ctx.stroke();
-      const centerX = 250, centerY = 818, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
+      const centerX = 250, centerY = 945, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
       ctx.beginPath();
       ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
       ctx.strokeStyle = "#F2B830";
@@ -3494,24 +3487,24 @@ var ManseryeokApp = (() => {
       ctx.fillText(scoreText, scoreLeft, centerY + 23);
       ctx.font = `900 62px ${FONT_STACK}`;
       ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
-      drawScoreLeaves(ctx, centerX, 910);
+      drawScoreLeaves(ctx, centerX, 1035);
       ctx.beginPath();
-      ctx.moveTo(445, 650);
-      ctx.lineTo(445, 988);
+      ctx.moveTo(445, 790);
+      ctx.lineTo(445, 1125);
       ctx.strokeStyle = "#DCC27F";
       ctx.lineWidth = 3;
       ctx.stroke();
       ctx.textAlign = "left";
       ctx.fillStyle = "#0B3B2D";
       ctx.font = `900 50px ${FONT_STACK}`;
-      wrapText(ctx, data.summary, 490, 720, 485, 62, 3);
+      wrapText(ctx, data.summary, 490, 850, 485, 62, 3);
       ctx.fillStyle = "#1A120E";
       ctx.font = `700 36px ${FONT_STACK}`;
-      wrapText(ctx, data.detail || "", 490, 900, 485, 46, 3);
+      wrapText(ctx, data.detail || "", 490, 1030, 485, 46, 3);
       const keywords = (data.keywords || []).slice(0, 3);
       const pillWidth = 300, pillHeight = 96, pillGap = 24, pillStartX = (CARD_SIZE.width - (pillWidth * 3 + pillGap * 2)) / 2;
       keywords.forEach((keyword, index) => {
-        const x = pillStartX + index * (pillWidth + pillGap), y = 1080;
+        const x = pillStartX + index * (pillWidth + pillGap), y = 1180;
         roundedRect(ctx, x, y, pillWidth, pillHeight, 38);
         const gradient = ctx.createLinearGradient(x, y, x + pillWidth, y + pillHeight);
         gradient.addColorStop(0, "#FDE7B2");
@@ -3554,7 +3547,7 @@ var ManseryeokApp = (() => {
     ctx.textAlign = "center";
     ctx.fillStyle = type === "zodiac" ? "#0B3B2D" : accent;
     ctx.font = `800 32px ${FONT_STACK}`;
-    ctx.fillText(labels.watermark, 540, 1840);
+    ctx.fillText(labels.watermark, 540, type === "zodiac" ? 1830 : 1840);
   }
   async function createShareCard(type, data, labels) {
     const canvas = document.createElement("canvas");
