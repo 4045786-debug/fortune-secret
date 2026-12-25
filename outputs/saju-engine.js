@@ -3100,33 +3100,31 @@ var ManseryeokApp = (() => {
 
   // src/share-card.js
   var CARD_SIZE = { width: 1080, height: 1920 };
-  var FONT_DO_HYEON = '"Do Hyeon", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
-  var FONT_SERIF = '"Noto Serif KR", "Apple SD Gothic Neo", "Malgun Gothic", serif';
-  var FONT_SANS = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+  var FONT_DO_HYEON = '"DoHyeonLocal"';
+  var FONT_SERIF = '"NotoSerifKRLocal", "Noto Serif KR", "Apple SD Gothic Neo", "Malgun Gothic", serif';
+  var FONT_SANS = '"NotoSansKRLocal", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
   var FONT_STACK = FONT_SANS;
   var ELEMENT_COLORS = { \uBAA9: "#4f8b66", \uD654: "#d66b55", \uD1A0: "#bd9851", \uAE08: "#8c9ba6", \uC218: "#577da2" };
   var zodiacFontsPromise;
+  var LOCAL_FONT_FACES = [
+    { family: "DoHyeonLocal", url: "/fonts/DoHyeon-Regular.ttf", weight: "400" },
+    { family: "NotoSerifKRLocal", url: "/fonts/NotoSerifKR-Korean-Variable.woff2", weight: "700 900", unicodeRange: "U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF" },
+    { family: "NotoSerifKRLocal", url: "/fonts/NotoSerifKR-Latin-Variable.woff2", weight: "700 900", unicodeRange: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD" },
+    { family: "NotoSansKRLocal", url: "/fonts/NotoSansKR-Korean-Variable.woff2", weight: "500 700", unicodeRange: "U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF" },
+    { family: "NotoSansKRLocal", url: "/fonts/NotoSansKR-Latin-Variable.woff2", weight: "500 700", unicodeRange: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD" }
+  ];
   function ensureZodiacFonts() {
-    if (!document.fonts) return Promise.resolve();
+    if (!document.fonts || typeof FontFace === "undefined") return Promise.resolve();
     if (!zodiacFontsPromise) zodiacFontsPromise = (async () => {
-      let link = document.querySelector("link[data-zodiac-card-fonts]") || [...document.querySelectorAll('link[rel="stylesheet"]')].find((item) => item.href.includes("fonts.googleapis.com/css2") && item.href.includes("Do+Hyeon"));
-      if (!link) {
-        link = document.createElement("link");
-        link.rel = "stylesheet";
-        link.href = "https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap";
-        link.dataset.zodiacCardFonts = "true";
-        const loaded = new Promise((resolve) => {
-          link.addEventListener("load", resolve, { once: true });
-          link.addEventListener("error", resolve, { once: true });
-        });
-        document.head.append(link);
-        await loaded;
-      }
+      await Promise.all(LOCAL_FONT_FACES.map(async ({ family, url, weight, unicodeRange }) => {
+        const face = new FontFace(family, `url("${url}")`, { weight, ...unicodeRange ? { unicodeRange } : {} });
+        document.fonts.add(await face.load());
+      }));
       await Promise.all([
-        document.fonts.load('400 48px "Do Hyeon"'),
-        document.fonts.load('900 118px "Noto Serif KR"'),
-        document.fonts.load('500 30px "Noto Sans KR"'),
-        document.fonts.load('700 36px "Noto Sans KR"')
+        document.fonts.load('400 48px "DoHyeonLocal"'),
+        document.fonts.load('900 118px "NotoSerifKRLocal"'),
+        document.fonts.load('500 30px "NotoSansKRLocal"'),
+        document.fonts.load('700 36px "NotoSansKRLocal"')
       ]);
       await document.fonts.ready;
     })();
