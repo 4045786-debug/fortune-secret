@@ -506,6 +506,17 @@ test('Tojeong uses the traditional 8-6-3 calculation and names the sample gua', 
   assert.equal(result.guaParts.dayPillar,'壬申');
   assert.equal(result.guaParts.traditionalName,'양적대고 수롱천금(陽翟大賈 手弄千金)');
 });
+test('Tojeong body, guidance, and cautions distinguish all 144 gua in Korean and English', () => {
+  for (const dictionary of [ko, en]) {
+    for (const field of ['body','guide','caution']) {
+      const readings=new Set();
+      for (let upper=0;upper<8;upper++) for (let middle=0;middle<6;middle++) for (let lower=0;lower<3;lower++) {
+        readings.add([dictionary.tojeongCopy.guaReading.upper[upper][field],dictionary.tojeongCopy.guaReading.middle[middle][field],dictionary.tojeongCopy.guaReading.lower[lower][field]].join(' '));
+      }
+      assert.equal(readings.size,144,`${field} should be unique across 144 gua`);
+    }
+  }
+});
 test('Saju and career report use the same strongest Ten God career recommendation', () => {
   const chart=calculateSaju({birthISO:'1988-07-01',calendar:'양력',time:'12:00',timeKnown:true,gender:'남자',birthPlace:'seoul'});
   const [primary]=getTopTenGods(chart.tenGods),recommendation=getCareerRecommendation(chart);

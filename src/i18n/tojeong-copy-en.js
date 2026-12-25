@@ -16,4 +16,29 @@ export default {
   },
   guides:[{title:'Push forward: offers with clear rewards and responsibility',text:'Take the lead on a promotion, renewal, or project when ownership of results is clear. A real schedule and reward bring more value than a vague promise.'},{title:'Build together: people who have earned your trust',text:'Make the next plan with a colleague or client you have already delivered results with. Clear roles and settlement terms protect both the relationship and the money.'}],
   cautions:[{title:'Avoid: major spending on an emotional high',text:'Revisit an investment, gift, or impulse purchase the next day. Do not guarantee someone else’s debt or make a hard-to-reverse joint commitment for them.'},{title:'Limit: open-ended extra responsibility',text:'Do not take on work without a deadline, owner, or reward. Expansion that damages sleep or the quality of existing work can blur the results you have earned.'}],
+  guaReading:{
+    upper:[
+      {body:'Initiative and a fresh start open the year’s larger pattern.',guide:'Begin with a small trial and check the response.',caution:'Do not launch several commitments before the groundwork is ready.'},
+      {body:'Flexible exchange and coordination with others connect effort to results.',guide:'Hear the other person out and make shared terms specific.',caution:'Do not let a pleasant atmosphere replace clear terms.'},
+      {body:'Visible skill and clear expression attract useful opportunities.',guide:'Show your intent and results with clear words and evidence.',caution:'Keep confidence from crowding out careful checks and listening.'},
+      {body:'Movement and change can reveal a way through a stalled matter.',guide:'Choose the first step in a delayed task and act on it.',caution:'Do not unsettle existing promises while rushing a change.'},
+      {body:'Steady trust and balance make lasting results more likely.',guide:'Set a repeatable process and clear responsibilities first.',caution:'Do not use stability as a reason to postpone a needed choice.'},
+      {body:'Time spent observing and learning prepares the next opening.',guide:'Gather useful facts and advice, then set your decision criteria.',caution:'Do not let concern keep pushing the moment to act further away.'},
+      {body:'A sound foundation and measured pace strengthen what you have built.',guide:'Narrow your priorities and finish them one at a time.',caution:'Do not assume a familiar method is always the right one.'},
+      {body:'Care and cooperation bring the people around you together.',guide:'Ask for the help you need and agree on who will do what.',caution:'Do not give away all your time and share while caring for others.'},
+    ],
+    middle:[
+      {body:'Money and resources become steadier when cash flow and contract terms are clear.',guide:'Check income, costs, and settlement dates in concrete figures.',caution:'Do not increase spending or investment without a recovery plan.'},
+      {body:'Work and achievement depend on turning your role into a visible result.',guide:'Agree on the owner, completion standard, and reward before starting.',caution:'Do not take on an offer with unclear responsibility or compensation.'},
+      {body:'Relationships improve when expectations are shared and promises are kept.',guide:'Ask what each person needs and agree on the next commitment.',caution:'Do not reach a conclusion while guesses or hurt feelings are unspoken.'},
+      {body:'Progress gains strength when you simplify the order of your work.',guide:'Finish the most important next step before moving to another.',caution:'Do not scatter your focus by starting too many things at once.'},
+      {body:'A change or choice needs a small trial to test whether it works in practice.',guide:'Test it at a manageable scale and record what happens.',caution:'Do not commit major costs or a long-term promise before checking.'},
+      {body:'Protecting your daily rhythm gives other efforts a stronger base.',guide:'Reserve time for rest and sleep before filling the schedule.',caution:'Do not keep adding tasks while ignoring signs of fatigue.'},
+    ],
+    lower:[
+      {body:'Consistent small steps can turn the current flow into visible progress.',guide:'Choose one action to finish this week and get started.',caution:'Do not change direction repeatedly before checking what has improved.'},
+      {body:'A second look and trusted advice can close gaps in a decision.',guide:'Review the terms once more with someone you trust before deciding.',caution:'Do not make a promise based only on an unverified claim or optimism.'},
+      {body:'Slowing down and clearing loose ends can limit losses and prepare the next opening.',guide:'Tidy the schedule and costs, then choose your next step with room to think.',caution:'Do not add spending or responsibility in an anxious attempt to catch up.'},
+    ],
+  },
 };

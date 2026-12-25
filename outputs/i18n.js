@@ -48,7 +48,32 @@ var UnseI18n = (() => {
       low: ["새 출발을 여러 개 잡지 말고 일정과 고정비부터 줄이세요.", "말로만 합의하지 말고 역할과 약속을 다시 확인하세요.", "판을 키우지 말고 진행 중인 일부터 마감하세요.", "새 지출보다 미완료 업무와 비용을 정리하세요.", "선금·위약금·책임 범위를 확인할 때까지 계약을 보류하세요.", "추가 일정을 줄이고 회복 시간을 먼저 비우세요.", "부탁을 전부 받지 말고 담당 범위를 나누세요.", "큰 계약과 충동구매를 늦추고 환불·회수 조건부터 챙기세요.", "불안해서 방향을 급히 바꾸지 말고 검증된 방식으로 손실을 막으세요.", "무리한 확장·투자를 얹지 말고 현재 성과를 마무리하세요.", "꼭 필요한 일만 남겨 컨디션과 약속을 지키세요.", "새 계획보다 미수금·남은 업무·지출 정리가 우선입니다."]
     },
     guides: [{ title: "밀어붙일 때: 보상과 책임이 분명한 제안", text: "성과가 누구 몫인지 정해진 승진·재계약·프로젝트 제안은 주도적으로 잡으세요. 일정과 보상이 붙은 일이 실속을 만듭니다." }, { title: "힘을 모을 때: 이미 신뢰가 쌓인 사람과 한 팀", text: "함께 결과를 내 본 동료·거래처와 다음 일을 구체화하세요. 역할과 정산 기준을 나누면 관계와 돈을 함께 지킬 수 있습니다." }],
-    cautions: [{ title: "막을 것: 감정이 올라온 날의 큰 지출", text: "들뜬 날의 투자·선물·충동구매는 다음 날 다시 판단하세요. 보증이나 공동명의처럼 되돌리기 어려운 약속은 대신 서지 마세요." }, { title: "줄일 것: 끝이 정해지지 않은 추가 책임", text: "마감·담당·보상이 없는 일은 그대로 떠안지 마세요. 수면과 기존 일의 품질을 무너뜨릴 만큼 확장하면 성과도 흐려집니다." }]
+    cautions: [{ title: "막을 것: 감정이 올라온 날의 큰 지출", text: "들뜬 날의 투자·선물·충동구매는 다음 날 다시 판단하세요. 보증이나 공동명의처럼 되돌리기 어려운 약속은 대신 서지 마세요." }, { title: "줄일 것: 끝이 정해지지 않은 추가 책임", text: "마감·담당·보상이 없는 일은 그대로 떠안지 마세요. 수면과 기존 일의 품질을 무너뜨릴 만큼 확장하면 성과도 흐려집니다." }],
+    guaReading: {
+      upper: [
+        { body: "새로운 시작과 주도권이 올해의 흐름을 엽니다.", guide: "먼저 작은 시도를 시작하고 반응을 확인하세요.", caution: "준비가 덜 된 상태에서 일을 한꺼번에 벌이지 마세요." },
+        { body: "사람 사이의 조율과 유연한 교류가 성과를 잇습니다.", guide: "상대의 사정을 듣고 합의점을 구체적으로 정하세요.", caution: "좋은 분위기만 믿고 중요한 조건을 넘기지 마세요." },
+        { body: "밝게 드러나는 실력과 분명한 표현이 기회를 부릅니다.", guide: "결과와 의도를 알기 쉬운 말과 자료로 보여주세요.", caution: "자신감이 앞서 확인과 경청을 놓치지 않도록 하세요." },
+        { body: "움직임과 변화 속에서 막힌 일을 풀 실마리를 찾습니다.", guide: "멈춘 과제의 첫 단계를 정해 바로 실행하세요.", caution: "변화를 서두르느라 기존 약속을 흔들지 마세요." },
+        { body: "신뢰와 균형을 다질수록 꾸준한 결실이 쌓입니다.", guide: "반복 가능한 방식과 책임 범위를 먼저 세우세요.", caution: "안정에 기대어 필요한 결정을 미루지 마세요." },
+        { body: "살피고 배우는 시간이 다음 기회를 준비합니다.", guide: "자료와 조언을 모아 선택 기준을 정리하세요.", caution: "걱정만 키우며 행동 시점을 계속 늦추지 마세요." },
+        { body: "기초를 정돈하고 속도를 조절하면 기반이 단단해집니다.", guide: "우선순위를 좁혀 한 가지씩 마무리하세요.", caution: "익숙한 방식이 항상 맞다고 단정하지 마세요." },
+        { body: "꾸준한 돌봄과 협력이 주변의 힘을 모읍니다.", guide: "필요한 도움을 나누고 서로 맡을 일을 합의하세요.", caution: "모두를 챙기느라 자신의 시간과 몫을 비우지 마세요." }
+      ],
+      middle: [
+        { body: "재물과 자원은 현금 흐름과 계약 조건을 살필수록 안정됩니다.", guide: "수입·비용·정산 시점을 숫자로 확인하세요.", caution: "회수 계획 없는 지출이나 투자를 늘리지 마세요." },
+        { body: "직업과 성취는 맡은 역할을 눈에 보이는 결과로 바꾸는 데 달렸습니다.", guide: "완료 기준과 담당자, 보상을 시작 전에 맞추세요.", caution: "역할과 보상이 모호한 제안을 덥석 맡지 마세요." },
+        { body: "관계의 흐름은 기대를 나누고 약속을 지키는 데서 살아납니다.", guide: "서로 바라는 점을 먼저 묻고 다음 약속을 정하세요.", caution: "추측이나 서운함을 쌓아 둔 채 결론 내리지 마세요." },
+        { body: "진행 속도는 순서를 단순하게 만들수록 힘을 얻습니다.", guide: "가장 중요한 한 단계부터 끝내고 다음으로 넘어가세요.", caution: "동시에 너무 많은 일을 시작해 집중을 흩뜨리지 마세요." },
+        { body: "변화와 선택은 작은 시험을 거쳐 현실성을 확인해야 합니다.", guide: "감당 가능한 규모로 시험하고 결과를 기록하세요.", caution: "검증 전부터 큰 비용이나 장기 약속을 걸지 마세요." },
+        { body: "몸과 일상의 리듬을 지키는 일이 다른 성과의 바탕입니다.", guide: "휴식과 수면 시간을 일정에 먼저 확보하세요.", caution: "피로 신호를 무시하고 일정을 계속 추가하지 마세요." }
+      ],
+      lower: [
+        { body: "작은 실행을 꾸준히 이어가면 흐름이 구체적인 진전으로 이어집니다.", guide: "이번 주 안에 끝낼 한 가지 행동을 정해 시작하세요.", caution: "작은 성과를 확인하기 전에 방향을 자주 바꾸지 마세요." },
+        { body: "주변의 조언과 확인을 거치면 선택의 빈틈을 줄일 수 있습니다.", guide: "결정 전에 믿을 만한 사람과 조건을 한 번 더 검토하세요.", caution: "확인되지 않은 말이나 낙관만으로 약속하지 마세요." },
+        { body: "속도를 낮추고 정리할 것을 정리하면 손실을 막고 다음 기회를 맞습니다.", guide: "일정과 비용을 정돈한 뒤 여유를 두고 다음 수를 고르세요.", caution: "급한 만회 심리로 지출이나 책임을 더 키우지 마세요." }
+      ]
+    }
   };
 
   // src/i18n/new-year-copy-ko.js
@@ -553,7 +578,32 @@ var UnseI18n = (() => {
       low: ["Do not launch several new things at once. Cut schedule pressure and fixed costs first.", "Do not rely on verbal agreement alone. Reconfirm roles and promises before deciding.", "Avoid scaling up for a quick win. Finish the work already underway.", "Clear unfinished work and expenses before adding new spending.", "Hold off until upfront costs, penalties, and liability are clear.", "Reduce extra plans and block recovery time first.", "Do not accept every request. Define who owns each task.", "Delay big contracts and impulse purchases; check refund and recovery terms first.", "Do not change direction out of anxiety. Use a proven approach to limit losses.", "Avoid adding a risky expansion or investment. Finish current results safely.", "Keep only essential commitments so you can protect your energy and promises.", "Clear unpaid invoices, unfinished work, and spending before making new plans."]
     },
     guides: [{ title: "Push forward: offers with clear rewards and responsibility", text: "Take the lead on a promotion, renewal, or project when ownership of results is clear. A real schedule and reward bring more value than a vague promise." }, { title: "Build together: people who have earned your trust", text: "Make the next plan with a colleague or client you have already delivered results with. Clear roles and settlement terms protect both the relationship and the money." }],
-    cautions: [{ title: "Avoid: major spending on an emotional high", text: "Revisit an investment, gift, or impulse purchase the next day. Do not guarantee someone else’s debt or make a hard-to-reverse joint commitment for them." }, { title: "Limit: open-ended extra responsibility", text: "Do not take on work without a deadline, owner, or reward. Expansion that damages sleep or the quality of existing work can blur the results you have earned." }]
+    cautions: [{ title: "Avoid: major spending on an emotional high", text: "Revisit an investment, gift, or impulse purchase the next day. Do not guarantee someone else’s debt or make a hard-to-reverse joint commitment for them." }, { title: "Limit: open-ended extra responsibility", text: "Do not take on work without a deadline, owner, or reward. Expansion that damages sleep or the quality of existing work can blur the results you have earned." }],
+    guaReading: {
+      upper: [
+        { body: "Initiative and a fresh start open the year’s larger pattern.", guide: "Begin with a small trial and check the response.", caution: "Do not launch several commitments before the groundwork is ready." },
+        { body: "Flexible exchange and coordination with others connect effort to results.", guide: "Hear the other person out and make shared terms specific.", caution: "Do not let a pleasant atmosphere replace clear terms." },
+        { body: "Visible skill and clear expression attract useful opportunities.", guide: "Show your intent and results with clear words and evidence.", caution: "Keep confidence from crowding out careful checks and listening." },
+        { body: "Movement and change can reveal a way through a stalled matter.", guide: "Choose the first step in a delayed task and act on it.", caution: "Do not unsettle existing promises while rushing a change." },
+        { body: "Steady trust and balance make lasting results more likely.", guide: "Set a repeatable process and clear responsibilities first.", caution: "Do not use stability as a reason to postpone a needed choice." },
+        { body: "Time spent observing and learning prepares the next opening.", guide: "Gather useful facts and advice, then set your decision criteria.", caution: "Do not let concern keep pushing the moment to act further away." },
+        { body: "A sound foundation and measured pace strengthen what you have built.", guide: "Narrow your priorities and finish them one at a time.", caution: "Do not assume a familiar method is always the right one." },
+        { body: "Care and cooperation bring the people around you together.", guide: "Ask for the help you need and agree on who will do what.", caution: "Do not give away all your time and share while caring for others." }
+      ],
+      middle: [
+        { body: "Money and resources become steadier when cash flow and contract terms are clear.", guide: "Check income, costs, and settlement dates in concrete figures.", caution: "Do not increase spending or investment without a recovery plan." },
+        { body: "Work and achievement depend on turning your role into a visible result.", guide: "Agree on the owner, completion standard, and reward before starting.", caution: "Do not take on an offer with unclear responsibility or compensation." },
+        { body: "Relationships improve when expectations are shared and promises are kept.", guide: "Ask what each person needs and agree on the next commitment.", caution: "Do not reach a conclusion while guesses or hurt feelings are unspoken." },
+        { body: "Progress gains strength when you simplify the order of your work.", guide: "Finish the most important next step before moving to another.", caution: "Do not scatter your focus by starting too many things at once." },
+        { body: "A change or choice needs a small trial to test whether it works in practice.", guide: "Test it at a manageable scale and record what happens.", caution: "Do not commit major costs or a long-term promise before checking." },
+        { body: "Protecting your daily rhythm gives other efforts a stronger base.", guide: "Reserve time for rest and sleep before filling the schedule.", caution: "Do not keep adding tasks while ignoring signs of fatigue." }
+      ],
+      lower: [
+        { body: "Consistent small steps can turn the current flow into visible progress.", guide: "Choose one action to finish this week and get started.", caution: "Do not change direction repeatedly before checking what has improved." },
+        { body: "A second look and trusted advice can close gaps in a decision.", guide: "Review the terms once more with someone you trust before deciding.", caution: "Do not make a promise based only on an unverified claim or optimism." },
+        { body: "Slowing down and clearing loose ends can limit losses and prepare the next opening.", guide: "Tidy the schedule and costs, then choose your next step with room to think.", caution: "Do not add spending or responsibility in an anxious attempt to catch up." }
+      ]
+    }
   };
 
   // src/i18n/new-year-copy-en.js
