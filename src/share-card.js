@@ -85,12 +85,67 @@ function drawElements(ctx, elements = {}, centerX = 540, centerY = 1220, radius 
   }
 }
 
+function drawZodiacRibbon(ctx, text) {
+  const points = [[215, 164], [270, 105], [810, 105], [865, 164], [810, 223], [270, 223]];
+  ctx.save();
+  ctx.shadowColor = 'rgba(54,43,25,.2)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 6;
+  ctx.beginPath(); points.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath();
+  ctx.fillStyle = '#0F4C3A'; ctx.fill(); ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 9; ctx.stroke();
+  ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.beginPath(); ctx.moveTo(248, 164); ctx.lineTo(290, 119); ctx.lineTo(790, 119); ctx.lineTo(832, 164); ctx.lineTo(790, 209); ctx.lineTo(290, 209); ctx.closePath();
+  ctx.strokeStyle = 'rgba(255,231,170,.72)'; ctx.lineWidth = 2; ctx.stroke();
+  ctx.fillStyle = '#FFF8E8'; ctx.font = `700 47px ${FONT_STACK}`; ctx.textAlign = 'center'; ctx.fillText(text, 540, 181);
+  for (const x of [278, 802]) {
+    ctx.save(); ctx.translate(x, 164); ctx.rotate(Math.PI / 4); ctx.fillStyle = '#F2B830'; ctx.fillRect(-7, -7, 14, 14); ctx.restore();
+  }
+  ctx.restore();
+}
+
+function drawCloudFlourish(ctx, x, y, flip = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(flip, 1);
+  ctx.strokeStyle = '#D4A644'; ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.moveTo(0, 5); ctx.bezierCurveTo(38, -20, 60, -16, 78, 4); ctx.bezierCurveTo(91, 21, 119, 18, 140, -1); ctx.bezierCurveTo(124, 25, 99, 36, 76, 21); ctx.bezierCurveTo(54, 7, 30, 7, 0, 5); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(31, -12); ctx.bezierCurveTo(43, -38, 69, -40, 82, -19); ctx.bezierCurveTo(92, -5, 80, 5, 67, -2); ctx.bezierCurveTo(59, -7, 62, -18, 72, -19); ctx.stroke();
+  ctx.restore();
+}
+
+function drawScoreLeaves(ctx, centerX, y) {
+  ctx.save(); ctx.strokeStyle = '#C89B32'; ctx.fillStyle = '#E4B746'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+  for (const side of [-1, 1]) {
+    ctx.beginPath(); ctx.moveTo(centerX, y + 16); ctx.quadraticCurveTo(centerX + side * 36, y - 2, centerX + side * 78, y + 2); ctx.stroke();
+    for (let index = 0; index < 4; index++) {
+      const leafX = centerX + side * (22 + index * 14), leafY = y + 11 - index * 3;
+      ctx.beginPath(); ctx.ellipse(leafX, leafY, 11, 5, side * -.5, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  ctx.restore();
+}
+
+function drawZodiacPortrait(ctx, image, emoji) {
+  const centerX = 540, centerY = 1505, radius = 210;
+  const halo = ctx.createRadialGradient(centerX, centerY, 50, centerX, centerY, 295);
+  halo.addColorStop(0, 'rgba(255,218,112,.58)'); halo.addColorStop(.72, 'rgba(255,218,112,.36)'); halo.addColorStop(1, 'rgba(255,218,112,0)');
+  ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(centerX, centerY, 295, 0, Math.PI * 2); ctx.fill();
+  if (!image) {
+    ctx.fillStyle = '#332e28'; ctx.font = `700 300px ${FONT_STACK}`; ctx.textAlign = 'center'; ctx.fillText(emoji || '☯', centerX, centerY + 100); return;
+  }
+  ctx.save(); ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+  ctx.fillStyle = '#fffaf2'; ctx.shadowColor = 'rgba(54,43,25,.25)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10; ctx.fill();
+  ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.clip();
+  ctx.drawImage(image, centerX - radius, centerY - radius, radius * 2, radius * 2); ctx.restore();
+  ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 7; ctx.stroke();
+}
+
 async function drawCard(ctx, type, data, labels) {
   const accent = type === 'compatibility' ? '#a64d5a' : '#365b48';
   ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-  ctx.fillStyle = accent; ctx.font = `700 48px ${FONT_STACK}`;
-  roundedRect(ctx, 300, 145, 480, 96, 48); ctx.fillStyle = '#fffaf2'; ctx.fill();
-  ctx.fillStyle = accent; ctx.fillText(labels.badge, 540, 207);
+  if (type === 'zodiac') drawZodiacRibbon(ctx, labels.badge);
+  else {
+    ctx.fillStyle = accent; ctx.font = `700 48px ${FONT_STACK}`;
+    roundedRect(ctx, 300, 145, 480, 96, 48); ctx.fillStyle = '#fffaf2'; ctx.fill();
+    ctx.fillStyle = accent; ctx.fillText(labels.badge, 540, 207);
+  }
 
   if (type === 'compatibility') {
     ctx.fillStyle = '#332e28'; ctx.font = `700 88px ${FONT_STACK}`;
@@ -124,30 +179,45 @@ async function drawCard(ctx, type, data, labels) {
       ctx.fillText(`${item.score}${labels.points}`, x + 222, 1490);
     });
   } else if (type === 'zodiac') {
-    ctx.fillStyle = '#332e28'; ctx.font = `700 84px ${FONT_STACK}`;
-    wrapText(ctx, data.title, 540, 375, 900, 96, 2);
-    ctx.fillStyle = accent; ctx.font = `700 70px ${FONT_STACK}`; ctx.fillText(data.subtitle || '', 540, 495);
-    roundedRect(ctx, 110, 605, 860, 300, 42); ctx.fillStyle = 'rgba(255,250,242,.9)'; ctx.fill();
-    ctx.fillStyle = '#554e45'; ctx.font = `600 48px ${FONT_STACK}`;
-    wrapText(ctx, data.summary, 540, 725, 760, 66, 2);
-    ctx.fillStyle = accent; ctx.font = `700 52px ${FONT_STACK}`;
-    roundedRect(ctx, 105, 1000, 870, 140, 70); ctx.fillStyle = '#fffaf2'; ctx.fill();
-    ctx.fillStyle = accent; ctx.fillText(`${labels.luckyColor} ${data.color}   ${labels.luckyNumber} ${data.number}`, 540, 1088);
+    ctx.fillStyle = '#231815'; ctx.font = `800 112px ${FONT_STACK}`;
+    wrapText(ctx, data.title, 540, 378, 930, 125, 1);
+    ctx.fillStyle = '#0F4C3A'; ctx.font = `800 74px ${FONT_STACK}`;
+    drawCloudFlourish(ctx, 110, 476, 1); drawCloudFlourish(ctx, 970, 476, -1);
+    ctx.fillText(data.subtitle || '', 540, 505);
+
+    roundedRect(ctx, 52, 590, 976, 458, 42); ctx.fillStyle = 'rgba(255,250,242,.93)'; ctx.fill();
+    ctx.strokeStyle = '#E0B75D'; ctx.lineWidth = 4; ctx.stroke();
+    const centerX = 250, centerY = 818, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
+    ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#F2B830'; ctx.lineWidth = 28; ctx.stroke();
+    ctx.beginPath(); ctx.arc(centerX, centerY, radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * score / 100); ctx.strokeStyle = '#0F4C3A'; ctx.lineWidth = 28; ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt';
+    const scoreText = String(score), unitText = labels.points || '점';
+    ctx.font = `800 116px ${FONT_STACK}`; const numberWidth = ctx.measureText(scoreText).width;
+    ctx.font = `800 53px ${FONT_STACK}`; const unitWidth = ctx.measureText(unitText).width;
+    const scoreLeft = centerX - (numberWidth + unitWidth - 4) / 2;
+    ctx.textAlign = 'left'; ctx.fillStyle = '#542817'; ctx.font = `800 116px ${FONT_STACK}`; ctx.fillText(scoreText, scoreLeft, centerY + 23);
+    ctx.font = `800 53px ${FONT_STACK}`; ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
+    drawScoreLeaves(ctx, centerX, 910);
+
+    ctx.beginPath(); ctx.moveTo(445, 650); ctx.lineTo(445, 988); ctx.strokeStyle = '#DCC27F'; ctx.lineWidth = 3; ctx.stroke();
+    ctx.textAlign = 'left'; ctx.fillStyle = '#0F4C3A'; ctx.font = `800 44px ${FONT_STACK}`;
+    wrapText(ctx, data.summary, 490, 720, 485, 58, 3);
+    ctx.fillStyle = '#542817'; ctx.font = `500 31px ${FONT_STACK}`;
+    wrapText(ctx, data.detail || '', 490, 910, 485, 44, 3);
+
+    const keywords = (data.keywords || []).slice(0, 3);
+    const pillWidth = 300, pillHeight = 76, pillGap = 24, pillStartX = (CARD_SIZE.width - (pillWidth * 3 + pillGap * 2)) / 2;
+    keywords.forEach((keyword, index) => {
+      const x = pillStartX + index * (pillWidth + pillGap), y = 1110;
+      roundedRect(ctx, x, y, pillWidth, pillHeight, 38);
+      const gradient = ctx.createLinearGradient(x, y, x + pillWidth, y + pillHeight); gradient.addColorStop(0, '#FDE7B2'); gradient.addColorStop(1, '#F6CE7B');
+      ctx.save(); ctx.shadowColor = 'rgba(88,57,20,.16)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 4; ctx.fillStyle = gradient; ctx.fill(); ctx.restore();
+      ctx.strokeStyle = '#C99A45'; ctx.lineWidth = 2; ctx.stroke();
+      const text = String(keyword).startsWith('#') ? String(keyword) : `#${keyword}`;
+      ctx.fillStyle = '#542817'; ctx.font = `700 28px ${FONT_STACK}`; ctx.textAlign = 'center';
+      wrapText(ctx, text, x + pillWidth / 2, y + 48, pillWidth - 28, 32, 2);
+    });
     const image = await loadZodiacImage(data);
-    if (image) {
-      const centerX = 540, centerY = 1490, radius = 160;
-      ctx.save();
-      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
-      ctx.fillStyle = '#fffaf2'; ctx.shadowColor = 'rgba(54,43,25,.24)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 8; ctx.fill();
-      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
-      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.clip();
-      ctx.drawImage(image, centerX - radius, centerY - radius, radius * 2, radius * 2);
-      ctx.restore();
-      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
-      ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 6; ctx.stroke();
-    } else {
-      ctx.font = `700 300px ${FONT_STACK}`; ctx.fillText(data.emoji || '☯', 540, 1545);
-    }
+    drawZodiacPortrait(ctx, image, data.emoji);
   }
 
   if (type === 'compatibility') {
@@ -159,7 +229,7 @@ async function drawCard(ctx, type, data, labels) {
     drawElements(ctx, data.firstElements, 275, 1230, 150);
     drawElements(ctx, data.secondElements, 805, 1230, 150);
   }
-  ctx.fillStyle = accent; ctx.font = `600 26px ${FONT_STACK}`;
+  ctx.textAlign = 'center'; ctx.fillStyle = accent; ctx.font = `600 26px ${FONT_STACK}`;
   ctx.fillText(labels.watermark, 540, 1840);
 }
 
@@ -173,6 +243,12 @@ export async function createShareCard(type, data, labels) {
 }
 
 export function mountShareCardActions(container, type, data, labels, onNotice) {
+  const cardData = type === 'zodiac' ? {
+    ...data,
+    score: Number(container.querySelector('.today-score b')?.textContent || data.score || 0),
+    detail: container.querySelector('.today-overview p')?.textContent || data.detail || '',
+    keywords: Array.from(container.querySelectorAll('.dream-keywords .dream-keyword')).slice(0, 3).map(item => item.textContent.trim()),
+  } : data;
   const actions = document.createElement('div');
   actions.className = 'share-card-actions';
   actions.style.cssText = 'display:flex;gap:10px;margin:18px 0 4px';
@@ -187,9 +263,9 @@ export function mountShareCardActions(container, type, data, labels, onNotice) {
     const link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = filename;
     link.click(); setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   };
-  const makeFile = async () => new File([await createShareCard(type, data, labels)], filename, { type: 'image/png' });
+  const makeFile = async () => new File([await createShareCard(type, cardData, labels)], filename, { type: 'image/png' });
   saveButton.addEventListener('click', async () => {
-    try { download(await createShareCard(type, data, labels)); notify(labels.saved); }
+    try { download(await createShareCard(type, cardData, labels)); notify(labels.saved); }
     catch { notify(labels.failed); }
   });
   shareButton.addEventListener('click', async () => {
