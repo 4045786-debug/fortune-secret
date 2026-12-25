@@ -433,7 +433,7 @@ var UnseI18n = (() => {
         watchChung: "충 (沖)",
         watchHyeong: "형 (刑)",
         watchWonjin: "원진 (怨嗔)",
-        watchInteractionLine: "{firstSource} {first}와 {secondSource} {second}가 만나 {signal} 작용을 만들 수 있습니다.",
+        watchInteractionLine: "{firstSource} {first}{firstParticle} {secondSource} {second}{secondParticle} 만나 {signal} 작용을 만들 수 있습니다.",
         watchNoInteraction: "원국, 대운, 올해 세운 사이에서 뚜렷한 해당 작용이 확인되지 않았습니다.",
         watchSourceNatal: "원국의",
         watchSourceDaeun: "현재 대운의",

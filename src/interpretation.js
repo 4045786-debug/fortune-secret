@@ -1,4 +1,4 @@
-import { calculateSaju, getCurrentSajuYear } from './saju.js';
+import { calculateSaju, getCurrentSajuYear, koreanParticle } from './saju.js';
 
 const STEMS = {
   甲:{nature:'곧게 자라는 큰 나무처럼 원칙과 성장 욕구가 뚜렷합니다.',strength:'목표를 세우고 꾸준히 밀어붙이는 힘, 사람을 이끄는 책임감이 장점입니다.',care:'속도를 늦추거나 다른 의견을 듣는 일을 답답해할 수 있어, 계획을 작은 단계로 나누면 유연성이 살아납니다.'},
@@ -71,7 +71,8 @@ export function interpretSaju(chart, now = new Date()) {
   const yearElement=ELEMENT_FOR_STEM[currentYearPillar[0]];
   const dayElement=ELEMENT_FOR_STEM[dayStem];
   const yearRelation=relation(yearElement,dayElement);
-  const currentAdvice=`${currentYear}년 간지 ${currentYearPillar}의 천간 오행(${yearElement})은 일간 ${dayStem}(${dayElement})을 ${yearRelation} 관계로 봅니다. ${yearElement===dayElement?'비슷한 관심사를 가진 사람과 협력하되 역할과 경계를 분명히 정해 보세요.':GENERATES[yearElement]===dayElement?'배우고 지원받을 기회를 활용하되 받은 도움을 실행 계획으로 연결해 보세요.':GENERATES[dayElement]===yearElement?'생각과 결과물을 나누기 좋은 때로 삼고, 무리한 확장보다 작은 완료 경험을 쌓아 보세요.':CONTROLS[yearElement]===dayElement?'외부 요구에 휩쓸리지 않도록 우선순위와 일정의 여유를 먼저 확보하세요.':'성과나 자원에 관한 제안은 조건을 꼼꼼히 비교하고 감당할 범위에서 선택하세요.'} ${hourPillar?'시주까지 포함한 여덟 글자를 참고해':'시간 미상으로 여섯 글자를 참고해'} 한 번에 크게 바꾸기보다 꾸준히 이어갈 한 가지 행동을 정해 보세요.`;
+  const dayRelation=yearElement===dayElement?`일간 ${dayStem}(${dayElement})${koreanParticle(dayStem,'과','와')} 같은 오행으로 봅니다.`:`일간 ${dayStem}(${dayElement})${koreanParticle(dayStem,'을','를')} ${yearRelation} 관계로 봅니다.`;
+  const currentAdvice=`${currentYear}년 간지 ${currentYearPillar}의 천간 오행(${yearElement})은 ${dayRelation} ${yearElement===dayElement?'비슷한 관심사를 가진 사람과 협력하되 역할과 경계를 분명히 정해 보세요.':GENERATES[yearElement]===dayElement?'배우고 지원받을 기회를 활용하되 받은 도움을 실행 계획으로 연결해 보세요.':GENERATES[dayElement]===yearElement?'생각과 결과물을 나누기 좋은 때로 삼고, 무리한 확장보다 작은 완료 경험을 쌓아 보세요.':CONTROLS[yearElement]===dayElement?'외부 요구에 휩쓸리지 않도록 우선순위와 일정의 여유를 먼저 확보하세요.':'성과나 자원에 관한 제안은 조건을 꼼꼼히 비교하고 감당할 범위에서 선택하세요.'} ${hourPillar?'시주까지 포함한 여덟 글자를 참고해':'시간 미상으로 여섯 글자를 참고해'} 한 번에 크게 바꾸기보다 꾸준히 이어갈 한 가지 행동을 정해 보세요.`;
   return {
     total, bars, dominant, low, distributionSummary,
     corePersonality:`${dayStem} 일간은 ${stem.nature} ${stem.strength} ${stem.care} 일주 ${pillars.day}의 ${branchText}`,

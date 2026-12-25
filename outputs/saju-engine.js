@@ -2110,6 +2110,7 @@ var ManseryeokApp = (() => {
     interpretDream: () => interpretDream,
     interpretSaju: () => interpretSaju,
     isValidSexagenaryPillar: () => isValidSexagenaryPillar,
+    koreanParticle: () => koreanParticle,
     solarTermKst: () => solarTermKst,
     tarotCards: () => tarotCards,
     traditionalHourForTime: () => traditionalHourForTime,
@@ -2195,6 +2196,17 @@ var ManseryeokApp = (() => {
     wonjin: [["\u5B50", "\u672A"], ["\u4E11", "\u5348"], ["\u5BC5", "\u9149"], ["\u536F", "\u7533"], ["\u8FB0", "\u4EA5"], ["\u5DF3", "\u620C"]]
   };
   var selfPunishmentBranches = ["\u8FB0", "\u5348", "\u9149", "\u4EA5"];
+  var HANJA_READINGS = { \u5B50: "\uC790", \u4E11: "\uCD95", \u5BC5: "\uC778", \u536F: "\uBB18", \u8FB0: "\uC9C4", \u5DF3: "\uC0AC", \u5348: "\uC624", \u672A: "\uBBF8", \u7533: "\uC2E0", \u9149: "\uC720", \u620C: "\uC220", \u4EA5: "\uD574", \u7532: "\uAC11", \u4E59: "\uC744", \u4E19: "\uBCD1", \u4E01: "\uC815", \u620A: "\uBB34", \u5DF1: "\uAE30", \u5E9A: "\uACBD", \u8F9B: "\uC2E0", \u58EC: "\uC784", \u7678: "\uACC4" };
+  function koreanParticle(word, withBatchim, withoutBatchim) {
+    const chars = [...String(word ?? "")], last = chars.at(-1);
+    if (!last) return withoutBatchim;
+    const code = last.charCodeAt(0);
+    if (code >= 44032 && code <= 55203) return (code - 44032) % 28 ? withBatchim : withoutBatchim;
+    const hanja = [...chars].reverse().find((char) => HANJA_READINGS[char]);
+    const reading = HANJA_READINGS[hanja];
+    if (!reading) return withoutBatchim;
+    return (reading.charCodeAt(0) - 44032) % 28 ? withBatchim : withoutBatchim;
+  }
   function getCurrentSajuYear(date = /* @__PURE__ */ new Date()) {
     const year = date.getFullYear();
     return date >= (0, import_manseryeok.getSolarTerm)(year, 2).date ? year : year - 1;
@@ -2439,7 +2451,8 @@ var ManseryeokApp = (() => {
     const yearElement = ELEMENT_FOR_STEM[currentYearPillar[0]];
     const dayElement = ELEMENT_FOR_STEM[dayStem];
     const yearRelation = relation(yearElement, dayElement);
-    const currentAdvice = `${currentYear}\uB144 \uAC04\uC9C0 ${currentYearPillar}\uC758 \uCC9C\uAC04 \uC624\uD589(${yearElement})\uC740 \uC77C\uAC04 ${dayStem}(${dayElement})\uC744 ${yearRelation} \uAD00\uACC4\uB85C \uBD05\uB2C8\uB2E4. ${yearElement === dayElement ? "\uBE44\uC2B7\uD55C \uAD00\uC2EC\uC0AC\uB97C \uAC00\uC9C4 \uC0AC\uB78C\uACFC \uD611\uB825\uD558\uB418 \uC5ED\uD560\uACFC \uACBD\uACC4\uB97C \uBD84\uBA85\uD788 \uC815\uD574 \uBCF4\uC138\uC694." : GENERATES[yearElement] === dayElement ? "\uBC30\uC6B0\uACE0 \uC9C0\uC6D0\uBC1B\uC744 \uAE30\uD68C\uB97C \uD65C\uC6A9\uD558\uB418 \uBC1B\uC740 \uB3C4\uC6C0\uC744 \uC2E4\uD589 \uACC4\uD68D\uC73C\uB85C \uC5F0\uACB0\uD574 \uBCF4\uC138\uC694." : GENERATES[dayElement] === yearElement ? "\uC0DD\uAC01\uACFC \uACB0\uACFC\uBB3C\uC744 \uB098\uB204\uAE30 \uC88B\uC740 \uB54C\uB85C \uC0BC\uACE0, \uBB34\uB9AC\uD55C \uD655\uC7A5\uBCF4\uB2E4 \uC791\uC740 \uC644\uB8CC \uACBD\uD5D8\uC744 \uC313\uC544 \uBCF4\uC138\uC694." : CONTROLS[yearElement] === dayElement ? "\uC678\uBD80 \uC694\uAD6C\uC5D0 \uD729\uC4F8\uB9AC\uC9C0 \uC54A\uB3C4\uB85D \uC6B0\uC120\uC21C\uC704\uC640 \uC77C\uC815\uC758 \uC5EC\uC720\uB97C \uBA3C\uC800 \uD655\uBCF4\uD558\uC138\uC694." : "\uC131\uACFC\uB098 \uC790\uC6D0\uC5D0 \uAD00\uD55C \uC81C\uC548\uC740 \uC870\uAC74\uC744 \uAF3C\uAF3C\uD788 \uBE44\uAD50\uD558\uACE0 \uAC10\uB2F9\uD560 \uBC94\uC704\uC5D0\uC11C \uC120\uD0DD\uD558\uC138\uC694."} ${hourPillar ? "\uC2DC\uC8FC\uAE4C\uC9C0 \uD3EC\uD568\uD55C \uC5EC\uB35F \uAE00\uC790\uB97C \uCC38\uACE0\uD574" : "\uC2DC\uAC04 \uBBF8\uC0C1\uC73C\uB85C \uC5EC\uC12F \uAE00\uC790\uB97C \uCC38\uACE0\uD574"} \uD55C \uBC88\uC5D0 \uD06C\uAC8C \uBC14\uAFB8\uAE30\uBCF4\uB2E4 \uAFB8\uC900\uD788 \uC774\uC5B4\uAC08 \uD55C \uAC00\uC9C0 \uD589\uB3D9\uC744 \uC815\uD574 \uBCF4\uC138\uC694.`;
+    const dayRelation = yearElement === dayElement ? `\uC77C\uAC04 ${dayStem}(${dayElement})${koreanParticle(dayStem, "\uACFC", "\uC640")} \uAC19\uC740 \uC624\uD589\uC73C\uB85C \uBD05\uB2C8\uB2E4.` : `\uC77C\uAC04 ${dayStem}(${dayElement})${koreanParticle(dayStem, "\uC744", "\uB97C")} ${yearRelation} \uAD00\uACC4\uB85C \uBD05\uB2C8\uB2E4.`;
+    const currentAdvice = `${currentYear}\uB144 \uAC04\uC9C0 ${currentYearPillar}\uC758 \uCC9C\uAC04 \uC624\uD589(${yearElement})\uC740 ${dayRelation} ${yearElement === dayElement ? "\uBE44\uC2B7\uD55C \uAD00\uC2EC\uC0AC\uB97C \uAC00\uC9C4 \uC0AC\uB78C\uACFC \uD611\uB825\uD558\uB418 \uC5ED\uD560\uACFC \uACBD\uACC4\uB97C \uBD84\uBA85\uD788 \uC815\uD574 \uBCF4\uC138\uC694." : GENERATES[yearElement] === dayElement ? "\uBC30\uC6B0\uACE0 \uC9C0\uC6D0\uBC1B\uC744 \uAE30\uD68C\uB97C \uD65C\uC6A9\uD558\uB418 \uBC1B\uC740 \uB3C4\uC6C0\uC744 \uC2E4\uD589 \uACC4\uD68D\uC73C\uB85C \uC5F0\uACB0\uD574 \uBCF4\uC138\uC694." : GENERATES[dayElement] === yearElement ? "\uC0DD\uAC01\uACFC \uACB0\uACFC\uBB3C\uC744 \uB098\uB204\uAE30 \uC88B\uC740 \uB54C\uB85C \uC0BC\uACE0, \uBB34\uB9AC\uD55C \uD655\uC7A5\uBCF4\uB2E4 \uC791\uC740 \uC644\uB8CC \uACBD\uD5D8\uC744 \uC313\uC544 \uBCF4\uC138\uC694." : CONTROLS[yearElement] === dayElement ? "\uC678\uBD80 \uC694\uAD6C\uC5D0 \uD729\uC4F8\uB9AC\uC9C0 \uC54A\uB3C4\uB85D \uC6B0\uC120\uC21C\uC704\uC640 \uC77C\uC815\uC758 \uC5EC\uC720\uB97C \uBA3C\uC800 \uD655\uBCF4\uD558\uC138\uC694." : "\uC131\uACFC\uB098 \uC790\uC6D0\uC5D0 \uAD00\uD55C \uC81C\uC548\uC740 \uC870\uAC74\uC744 \uAF3C\uAF3C\uD788 \uBE44\uAD50\uD558\uACE0 \uAC10\uB2F9\uD560 \uBC94\uC704\uC5D0\uC11C \uC120\uD0DD\uD558\uC138\uC694."} ${hourPillar ? "\uC2DC\uC8FC\uAE4C\uC9C0 \uD3EC\uD568\uD55C \uC5EC\uB35F \uAE00\uC790\uB97C \uCC38\uACE0\uD574" : "\uC2DC\uAC04 \uBBF8\uC0C1\uC73C\uB85C \uC5EC\uC12F \uAE00\uC790\uB97C \uCC38\uACE0\uD574"} \uD55C \uBC88\uC5D0 \uD06C\uAC8C \uBC14\uAFB8\uAE30\uBCF4\uB2E4 \uAFB8\uC900\uD788 \uC774\uC5B4\uAC08 \uD55C \uAC00\uC9C0 \uD589\uB3D9\uC744 \uC815\uD574 \uBCF4\uC138\uC694.`;
     return {
       total,
       bars,

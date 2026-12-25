@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateSaju, calculateSamjae, compareSaju, getTerm, getCurrentSajuYear, getBranchInteractions, isValidSexagenaryPillar, getGyeokgukDisplayBasis, getTopTenGods } from '../src/saju.js';
+import { calculateSaju, calculateSamjae, compareSaju, getTerm, getCurrentSajuYear, getBranchInteractions, isValidSexagenaryPillar, getGyeokgukDisplayBasis, getTopTenGods, koreanParticle } from '../src/saju.js';
 import { getSolarTerm } from 'manseryeok';
 import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
@@ -45,6 +45,27 @@ test('1988 Seoul sample includes the current Daeun branch in clash and Wonjin ch
 test('a repeated annual branch is not misclassified as a clash', () => {
   const interactions=getBranchInteractions({year:'丙午',month:'戊午',day:'庚午',hour:'壬午'},null,'丙午');
   assert.equal(interactions.clash,null);
+});
+
+test('Korean particles follow the Hangul reading of stems and branches',()=>{
+  assert.equal(koreanParticle('辰','과','와'),'과');
+  assert.equal(koreanParticle('戌','이','가'),'이');
+  assert.equal(koreanParticle('巳','과','와'),'와');
+  assert.equal(koreanParticle('午','이','가'),'가');
+  assert.equal(koreanParticle('丁(화)','과','와'),'과');
+  assert.equal(koreanParticle('丁(화)','을','를'),'을');
+});
+
+test('all Ten Gods have concise notes for balanced Daeun cards',()=>{
+  for(const god of ['비견','겁재','식신','상관','편재','정재','편관','정관','편인','정인']){
+    assert.ok(ko.modal.saju.tenGodStrengths[god],`Korean note missing: ${god}`);
+    assert.ok(en.modal.saju.report.godNotes[god],`English note missing: ${god}`);
+  }
+});
+
+test('same-element year advice names the Day Master and its matching element naturally',()=>{
+  const advice=interpretSaju(calculateSaju({birthISO:'2026-12-18',calendar:'양력',timeKnown:false}),new Date('2026-12-25T12:00:00+09:00')).currentAdvice;
+  assert.match(advice,/일간 丙\(화\)과 같은 오행으로 봅니다/);
 });
 
 

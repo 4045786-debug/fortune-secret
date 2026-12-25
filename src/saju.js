@@ -17,6 +17,18 @@ const branchRelations={
 };
 const selfPunishmentBranches=['辰','午','酉','亥'];
 
+const HANJA_READINGS={子:'자',丑:'축',寅:'인',卯:'묘',辰:'진',巳:'사',午:'오',未:'미',申:'신',酉:'유',戌:'술',亥:'해',甲:'갑',乙:'을',丙:'병',丁:'정',戊:'무',己:'기',庚:'경',辛:'신',壬:'임',癸:'계'};
+export function koreanParticle(word,withBatchim,withoutBatchim){
+  const chars=[...String(word??'')],last=chars.at(-1);
+  if(!last)return withoutBatchim;
+  const code=last.charCodeAt(0);
+  if(code>=0xAC00&&code<=0xD7A3)return (code-0xAC00)%28?withBatchim:withoutBatchim;
+  const hanja=[...chars].reverse().find(char=>HANJA_READINGS[char]);
+  const reading=HANJA_READINGS[hanja];
+  if(!reading)return withoutBatchim;
+  return (reading.charCodeAt(0)-0xAC00)%28?withBatchim:withoutBatchim;
+}
+
 export function getCurrentSajuYear(date=new Date()){
   const year=date.getFullYear();
   return date>=getSolarTerm(year,2).date?year:year-1;
