@@ -10,6 +10,33 @@ const monthBranchHiddenStems={子:['癸'],丑:['己','癸','辛'],寅:['甲','�
 const TEN_GOD_ORDER=['비견','겁재','식신','상관','편재','정재','편관','정관','편인','정인'];
 const samjaeGroups=[{birth:['寅','午','戌'],years:['申','酉','戌']},{birth:['巳','酉','丑'],years:['亥','子','丑']},{birth:['申','子','辰'],years:['寅','卯','辰']},{birth:['亥','卯','未'],years:['巳','午','未']}];
 const hourPeriodIds=['jasi','chuksi','inshi','myosi','jinshi','sashi','oshi','mishi','shinshi','yushi','sulshi','haeshi'];
+const branchRelations={
+  clash:[['子','午'],['丑','未'],['寅','申'],['卯','酉'],['辰','戌'],['巳','亥']],
+  punishment:[['子','卯'],['寅','巳'],['巳','申'],['申','寅'],['丑','戌'],['戌','未'],['未','丑']],
+  wonjin:[['子','未'],['丑','午'],['寅','酉'],['卯','申'],['辰','亥'],['巳','戌']],
+};
+const selfPunishmentBranches=['辰','午','酉','亥'];
+
+export function getCurrentSajuYear(date=new Date()){
+  const year=date.getFullYear();
+  return date>=getSolarTerm(year,2).date?year:year-1;
+}
+
+export function getBranchInteractions(pillars,daeunPillar=null,annualPillar=null){
+  const sources=['year','month','day','hour'].map(key=>({branch:pillars?.[key]?.[1],source:'natal'})).filter(item=>item.branch);
+  if(daeunPillar)sources.push({branch:String(daeunPillar).slice(-1),source:'daeun'});
+  if(annualPillar)sources.push({branch:String(annualPillar).slice(-1),source:'annual'});
+  return Object.fromEntries(Object.entries(branchRelations).map(([type,pairs])=>{
+    let match=null;
+    for(let i=0;i<sources.length&&!match;i++)for(let j=i+1;j<sources.length;j++){
+      const first=sources[i],second=sources[j];
+      const paired=first.branch!==second.branch&&pairs.some(pair=>(pair[0]===first.branch&&pair[1]===second.branch)||(pair[1]===first.branch&&pair[0]===second.branch));
+      const repeated=type==='punishment'&&first.branch===second.branch&&selfPunishmentBranches.includes(first.branch);
+      if(paired||repeated){match={type,first,second};break}
+    }
+    return [type,match];
+  }));
+}
 
 function hourPeriodForTime(time){
   const [hour,minute]=String(time||'00:00').split(':').map(Number),decimal=hour+minute/60;
@@ -107,19 +134,20 @@ export function calculateSaju(input) {
   const dayMaster = stemHangul[hanjaStems.indexOf(dayMasterHanja)];
   const tenGods=Object.fromEntries(['year','month','day','hour'].map(name=>[name,input.timeKnown?result.tenGods?.[name]||null:name==='hour'?null:result.tenGods?.[name]||null]));
   const monthBranch=pillars.month[1],hiddenStems=monthBranchHiddenStems[monthBranch]||[],visibleStems=[pillars.year[0],pillars.month[0],...(input.timeKnown&&pillars.hour?[pillars.hour[0]]:[])],monthMainTenGod=hiddenStems[0]?getTenGod(dayMaster,stemHangul[hanjaStems.indexOf(hiddenStems[0])]):null,exposedHiddenStem=hiddenStems.find(stem=>visibleStems.includes(stem)&&!['비견','겁재'].includes(getTenGod(dayMaster,stemHangul[hanjaStems.indexOf(stem)]))),gyeokgukStem=exposedHiddenStem||hiddenStems[0],gyeokgukTenGod=gyeokgukStem?getTenGod(dayMaster,stemHangul[hanjaStems.indexOf(gyeokgukStem)]):null,gyeokguk={tenGod:gyeokgukTenGod,stem:gyeokgukStem,branch:monthBranch,basis:exposedHiddenStem?'exposedHiddenStem':'monthBranchMain',special:monthMainTenGod==='비견'?'geonrok':monthMainTenGod==='겁재'?'yangin':null};
-  const birthYear=Number(input.birthISO.slice(0,4)),now=new Date(),localYear=now.getFullYear(),age=Math.max(0,localYear-birthYear-(now.getMonth()+1<month||now.getMonth()+1===month&&now.getDate()<day?1:0));
+  const birthYear=Number(input.birthISO.slice(0,4)),now=new Date(),localYear=now.getFullYear(),currentYear=getCurrentSajuYear(now),age=Math.max(0,localYear-birthYear-(now.getMonth()+1<month||now.getMonth()+1===month&&now.getDate()<day?1:0));
   const pillarHanja=korean=>{const stem=stemHangul.indexOf(korean[0]),branch=branchHangul.indexOf(korean[1]);return `${hanjaStems[stem]}${hanjaBranches[branch]}`};
   const luckPillars=result.luckPillars?{...result.luckPillars,pillars:result.luckPillars.pillars.map(item=>({...item,hanja:pillarHanja(item.korean),tenGod:getTenGod(dayMaster,item.pillar.heavenlyStem)})),current:result.luckPillars.pillars.find((item,index,all)=>age>=item.age&&(index===all.length-1||age<all[index+1].age))||null}:null;
   const yearStemIndex=y=>((y-4)%10+10)%10,yearBranchIndex=y=>((y-4)%12+12)%12;
-  const yearly=Array.from({length:5},(_,i)=>{const year=localYear+i,stem=hanjaStems[yearStemIndex(year)],branch=hanjaBranches[yearBranchIndex(year)],element=getHeavenlyStemElement(stemHangul[yearStemIndex(year)]),relation=getTenGod(dayMaster,stemHangul[yearStemIndex(year)]);return {year,pillar:`${stem}${branch}`,tenGod:relation,element}});
-  const samjae=calculateSamjae(pillars.year[1],localYear);
+  const yearly=Array.from({length:5},(_,i)=>{const year=currentYear+i,stem=hanjaStems[yearStemIndex(year)],branch=hanjaBranches[yearBranchIndex(year)],element=getHeavenlyStemElement(stemHangul[yearStemIndex(year)]),relation=getTenGod(dayMaster,stemHangul[yearStemIndex(year)]);return {year,pillar:`${stem}${branch}`,tenGod:relation,element}});
+  const samjae=calculateSamjae(pillars.year[1],currentYear);
+  const branchInteractions=getBranchInteractions(pillars,luckPillars?.current?.hanja,yearly[0]?.pillar);
   const starsMap={nobleman:{甲:['丑','未'],戊:['丑','未'],庚:['丑','未'],乙:['子','申'],己:['子','申'],丙:['亥','酉'],丁:['亥','酉'],辛:['寅','午'],壬:['卯','巳'],癸:['卯','巳']},peach:{申:'酉',子:'酉',辰:'酉',寅:'卯',午:'卯',戌:'卯',巳:'午',酉:'午',丑:'午',亥:'子',卯:'子',未:'子'},travel:{申:'寅',子:'寅',辰:'寅',寅:'申',午:'申',戌:'申',巳:'亥',酉:'亥',丑:'亥',亥:'巳',卯:'巳',未:'巳'},canopy:{申:'辰',子:'辰',辰:'辰',寅:'戌',午:'戌',戌:'戌',巳:'丑',酉:'丑',丑:'丑',亥:'未',卯:'未',未:'未'}};
   const chartBranches=Object.entries(pillars).filter(([key,value])=>value&& (key!=='hour'||input.timeKnown)).map(([key,value])=>({pillar:key,branch:value[1]}));
   const starTargets={nobleman:starsMap.nobleman[dayMasterHanja],peach:[...new Set([starsMap.peach[pillars.year[1]],starsMap.peach[pillars.day[1]]])],travel:[...new Set([starsMap.travel[pillars.year[1]],starsMap.travel[pillars.day[1]]])],canopy:[...new Set([starsMap.canopy[pillars.year[1]],starsMap.canopy[pillars.day[1]]])]};
   const stars=Object.entries(starTargets).map(([key,targets])=>{const list=Array.isArray(targets)?targets:[targets];const matches=chartBranches.filter(item=>list.includes(item.branch));return {key,targets:list,has:matches.length>0,matches}});
   const favorableElement=Object.keys(elements).reduce((best,key)=>elements[key]<elements[best]?key:best,Object.keys(elements)[0]);
   const favorableInfo={목:{color:'초록색',direction:'동쪽',number:'3·8',tip:'새로운 배움을 짧게 시작하고 계획을 한 단계씩 키워 보세요.'},화:{color:'빨강·주황',direction:'남쪽',number:'2·7',tip:'햇빛과 가벼운 움직임을 더하고 따뜻한 대화를 나눠 보세요.'},토:{color:'노랑·베이지',direction:'중앙·남서쪽',number:'5·10',tip:'생활 공간과 일정을 정돈하고 꾸준한 루틴을 만들어 보세요.'},금:{color:'흰색·회색',direction:'서쪽',number:'4·9',tip:'물건과 할 일을 정리해 우선순위를 간결하게 세워 보세요.'},수:{color:'검정·남색',direction:'북쪽',number:'1·6',tip:'잠깐 멈춰 생각을 기록하고 휴식과 수분을 챙겨 보세요.'}}[favorableElement];
-  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, timeCorrection, currentYear:localYear, age };
+  return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, timeCorrection, currentYear, branchInteractions, age };
 }
 
 /** Calculate both charts and compare their day-master elements transparently. */

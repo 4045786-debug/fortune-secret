@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateSaju, calculateSamjae, compareSaju, getTerm, isValidSexagenaryPillar, getGyeokgukDisplayBasis, getTopTenGods } from '../src/saju.js';
+import { calculateSaju, calculateSamjae, compareSaju, getTerm, getCurrentSajuYear, getBranchInteractions, isValidSexagenaryPillar, getGyeokgukDisplayBasis, getTopTenGods } from '../src/saju.js';
+import { getSolarTerm } from 'manseryeok';
 import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
 import { buildTodayFortune } from '../src/today-fortune.js';
@@ -17,6 +18,27 @@ import en from '../src/i18n/en.js';
 import { setLanguage, t } from '../src/i18n/index.js';
 
 // User-provided golden cases stay in this test file, never in production logic.
+
+test('current Saju year changes at the exact Lichun instant and yearly cards start there', () => {
+  const lichun=getSolarTerm(2026,2).date;
+  assert.equal(getCurrentSajuYear(new Date(lichun.getTime()-1)),2025);
+  assert.equal(getCurrentSajuYear(lichun),2026);
+  const chart=calculateSaju({birthISO:'1990-05-10',calendar:'양력',timeKnown:false});
+  assert.equal(chart.yearly[0].year,chart.currentYear);
+});
+
+test('branch caution signals identify branches and their natal or annual source', () => {
+  const interactions=getBranchInteractions({year:'甲子',month:'丙寅',day:'乙亥',hour:null},null,'丙午');
+  assert.deepEqual(interactions.clash,{type:'clash',first:{branch:'子',source:'natal'},second:{branch:'午',source:'annual'}});
+  const natal=getBranchInteractions({year:'甲子',month:'丙午',day:'乙亥',hour:null});
+  assert.equal(natal.clash.first.source,'natal');
+  assert.equal(natal.clash.second.source,'natal');
+});
+
+test('a repeated annual branch is not misclassified as a clash', () => {
+  const interactions=getBranchInteractions({year:'丙午',month:'戊午',day:'庚午',hour:'壬午'},null,'丙午');
+  assert.equal(interactions.clash,null);
+});
 
 
 

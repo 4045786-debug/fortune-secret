@@ -1,4 +1,4 @@
-import { calculateSaju } from './saju.js';
+import { calculateSaju, getCurrentSajuYear } from './saju.js';
 
 const STEMS = {
   甲:{nature:'곧게 자라는 큰 나무처럼 원칙과 성장 욕구가 뚜렷합니다.',strength:'목표를 세우고 꾸준히 밀어붙이는 힘, 사람을 이끄는 책임감이 장점입니다.',care:'속도를 늦추거나 다른 의견을 듣는 일을 답답해할 수 있어, 계획을 작은 단계로 나누면 유연성이 살아납니다.'},
@@ -66,8 +66,8 @@ export function interpretSaju(chart, now = new Date()) {
     {key:'health',element:low[0],low:low.slice(0,2),hasHour:Boolean(hourPillar)},
   ];
   const kstParts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).map(part=>[part.type,part.value]));
-  const currentYear=Number(kstParts.year);
-  const currentYearPillar=deriveYearPillar(currentYear,Number(kstParts.month),Number(kstParts.day));
+  const currentYear=getCurrentSajuYear(now);
+  const currentYearPillar=chart.yearly?.find(item=>item.year===currentYear)?.pillar||deriveYearPillar(currentYear,Number(kstParts.month),Number(kstParts.day));
   const yearElement=ELEMENT_FOR_STEM[currentYearPillar[0]];
   const dayElement=ELEMENT_FOR_STEM[dayStem];
   const yearRelation=relation(yearElement,dayElement);

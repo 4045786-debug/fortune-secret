@@ -2189,6 +2189,34 @@ var ManseryeokApp = (() => {
   var TEN_GOD_ORDER = ["\uBE44\uACAC", "\uAC81\uC7AC", "\uC2DD\uC2E0", "\uC0C1\uAD00", "\uD3B8\uC7AC", "\uC815\uC7AC", "\uD3B8\uAD00", "\uC815\uAD00", "\uD3B8\uC778", "\uC815\uC778"];
   var samjaeGroups = [{ birth: ["\u5BC5", "\u5348", "\u620C"], years: ["\u7533", "\u9149", "\u620C"] }, { birth: ["\u5DF3", "\u9149", "\u4E11"], years: ["\u4EA5", "\u5B50", "\u4E11"] }, { birth: ["\u7533", "\u5B50", "\u8FB0"], years: ["\u5BC5", "\u536F", "\u8FB0"] }, { birth: ["\u4EA5", "\u536F", "\u672A"], years: ["\u5DF3", "\u5348", "\u672A"] }];
   var hourPeriodIds = ["jasi", "chuksi", "inshi", "myosi", "jinshi", "sashi", "oshi", "mishi", "shinshi", "yushi", "sulshi", "haeshi"];
+  var branchRelations = {
+    clash: [["\u5B50", "\u5348"], ["\u4E11", "\u672A"], ["\u5BC5", "\u7533"], ["\u536F", "\u9149"], ["\u8FB0", "\u620C"], ["\u5DF3", "\u4EA5"]],
+    punishment: [["\u5B50", "\u536F"], ["\u5BC5", "\u5DF3"], ["\u5DF3", "\u7533"], ["\u7533", "\u5BC5"], ["\u4E11", "\u620C"], ["\u620C", "\u672A"], ["\u672A", "\u4E11"]],
+    wonjin: [["\u5B50", "\u672A"], ["\u4E11", "\u5348"], ["\u5BC5", "\u9149"], ["\u536F", "\u7533"], ["\u8FB0", "\u4EA5"], ["\u5DF3", "\u620C"]]
+  };
+  var selfPunishmentBranches = ["\u8FB0", "\u5348", "\u9149", "\u4EA5"];
+  function getCurrentSajuYear(date = /* @__PURE__ */ new Date()) {
+    const year = date.getFullYear();
+    return date >= (0, import_manseryeok.getSolarTerm)(year, 2).date ? year : year - 1;
+  }
+  function getBranchInteractions(pillars, daeunPillar = null, annualPillar = null) {
+    const sources = ["year", "month", "day", "hour"].map((key) => ({ branch: pillars?.[key]?.[1], source: "natal" })).filter((item) => item.branch);
+    if (daeunPillar) sources.push({ branch: String(daeunPillar).slice(-1), source: "daeun" });
+    if (annualPillar) sources.push({ branch: String(annualPillar).slice(-1), source: "annual" });
+    return Object.fromEntries(Object.entries(branchRelations).map(([type, pairs]) => {
+      let match = null;
+      for (let i = 0; i < sources.length && !match; i++) for (let j = i + 1; j < sources.length; j++) {
+        const first = sources[i], second = sources[j];
+        const paired = first.branch !== second.branch && pairs.some((pair) => pair[0] === first.branch && pair[1] === second.branch || pair[1] === first.branch && pair[0] === second.branch);
+        const repeated = type === "punishment" && first.branch === second.branch && selfPunishmentBranches.includes(first.branch);
+        if (paired || repeated) {
+          match = { type, first, second };
+          break;
+        }
+      }
+      return [type, match];
+    }));
+  }
   function hourPeriodForTime(time) {
     const [hour, minute] = String(time || "00:00").split(":").map(Number), decimal = hour + minute / 60;
     if (decimal >= 23.5 || decimal < 1.5) return "jasi";
@@ -2285,7 +2313,7 @@ var ManseryeokApp = (() => {
     const dayMaster = stemHangul[hanjaStems.indexOf(dayMasterHanja)];
     const tenGods = Object.fromEntries(["year", "month", "day", "hour"].map((name) => [name, input.timeKnown ? result.tenGods?.[name] || null : name === "hour" ? null : result.tenGods?.[name] || null]));
     const monthBranch = pillars.month[1], hiddenStems = monthBranchHiddenStems[monthBranch] || [], visibleStems = [pillars.year[0], pillars.month[0], ...input.timeKnown && pillars.hour ? [pillars.hour[0]] : []], monthMainTenGod = hiddenStems[0] ? (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[hanjaStems.indexOf(hiddenStems[0])]) : null, exposedHiddenStem = hiddenStems.find((stem) => visibleStems.includes(stem) && !["\uBE44\uACAC", "\uAC81\uC7AC"].includes((0, import_manseryeok.getTenGod)(dayMaster, stemHangul[hanjaStems.indexOf(stem)]))), gyeokgukStem = exposedHiddenStem || hiddenStems[0], gyeokgukTenGod = gyeokgukStem ? (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[hanjaStems.indexOf(gyeokgukStem)]) : null, gyeokguk = { tenGod: gyeokgukTenGod, stem: gyeokgukStem, branch: monthBranch, basis: exposedHiddenStem ? "exposedHiddenStem" : "monthBranchMain", special: monthMainTenGod === "\uBE44\uACAC" ? "geonrok" : monthMainTenGod === "\uAC81\uC7AC" ? "yangin" : null };
-    const birthYear = Number(input.birthISO.slice(0, 4)), now = /* @__PURE__ */ new Date(), localYear = now.getFullYear(), age = Math.max(0, localYear - birthYear - (now.getMonth() + 1 < month || now.getMonth() + 1 === month && now.getDate() < day ? 1 : 0));
+    const birthYear = Number(input.birthISO.slice(0, 4)), now = /* @__PURE__ */ new Date(), localYear = now.getFullYear(), currentYear = getCurrentSajuYear(now), age = Math.max(0, localYear - birthYear - (now.getMonth() + 1 < month || now.getMonth() + 1 === month && now.getDate() < day ? 1 : 0));
     const pillarHanja = (korean) => {
       const stem = stemHangul.indexOf(korean[0]), branch = branchHangul.indexOf(korean[1]);
       return `${hanjaStems[stem]}${hanjaBranches[branch]}`;
@@ -2293,10 +2321,11 @@ var ManseryeokApp = (() => {
     const luckPillars = result.luckPillars ? { ...result.luckPillars, pillars: result.luckPillars.pillars.map((item) => ({ ...item, hanja: pillarHanja(item.korean), tenGod: (0, import_manseryeok.getTenGod)(dayMaster, item.pillar.heavenlyStem) })), current: result.luckPillars.pillars.find((item, index, all) => age >= item.age && (index === all.length - 1 || age < all[index + 1].age)) || null } : null;
     const yearStemIndex = (y) => ((y - 4) % 10 + 10) % 10, yearBranchIndex = (y) => ((y - 4) % 12 + 12) % 12;
     const yearly = Array.from({ length: 5 }, (_, i) => {
-      const year2 = localYear + i, stem = hanjaStems[yearStemIndex(year2)], branch = hanjaBranches[yearBranchIndex(year2)], element = (0, import_manseryeok.getHeavenlyStemElement)(stemHangul[yearStemIndex(year2)]), relation2 = (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[yearStemIndex(year2)]);
+      const year2 = currentYear + i, stem = hanjaStems[yearStemIndex(year2)], branch = hanjaBranches[yearBranchIndex(year2)], element = (0, import_manseryeok.getHeavenlyStemElement)(stemHangul[yearStemIndex(year2)]), relation2 = (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[yearStemIndex(year2)]);
       return { year: year2, pillar: `${stem}${branch}`, tenGod: relation2, element };
     });
-    const samjae = calculateSamjae(pillars.year[1], localYear);
+    const samjae = calculateSamjae(pillars.year[1], currentYear);
+    const branchInteractions = getBranchInteractions(pillars, luckPillars?.current?.hanja, yearly[0]?.pillar);
     const starsMap = { nobleman: { \u7532: ["\u4E11", "\u672A"], \u620A: ["\u4E11", "\u672A"], \u5E9A: ["\u4E11", "\u672A"], \u4E59: ["\u5B50", "\u7533"], \u5DF1: ["\u5B50", "\u7533"], \u4E19: ["\u4EA5", "\u9149"], \u4E01: ["\u4EA5", "\u9149"], \u8F9B: ["\u5BC5", "\u5348"], \u58EC: ["\u536F", "\u5DF3"], \u7678: ["\u536F", "\u5DF3"] }, peach: { \u7533: "\u9149", \u5B50: "\u9149", \u8FB0: "\u9149", \u5BC5: "\u536F", \u5348: "\u536F", \u620C: "\u536F", \u5DF3: "\u5348", \u9149: "\u5348", \u4E11: "\u5348", \u4EA5: "\u5B50", \u536F: "\u5B50", \u672A: "\u5B50" }, travel: { \u7533: "\u5BC5", \u5B50: "\u5BC5", \u8FB0: "\u5BC5", \u5BC5: "\u7533", \u5348: "\u7533", \u620C: "\u7533", \u5DF3: "\u4EA5", \u9149: "\u4EA5", \u4E11: "\u4EA5", \u4EA5: "\u5DF3", \u536F: "\u5DF3", \u672A: "\u5DF3" }, canopy: { \u7533: "\u8FB0", \u5B50: "\u8FB0", \u8FB0: "\u8FB0", \u5BC5: "\u620C", \u5348: "\u620C", \u620C: "\u620C", \u5DF3: "\u4E11", \u9149: "\u4E11", \u4E11: "\u4E11", \u4EA5: "\u672A", \u536F: "\u672A", \u672A: "\u672A" } };
     const chartBranches = Object.entries(pillars).filter(([key, value]) => value && (key !== "hour" || input.timeKnown)).map(([key, value]) => ({ pillar: key, branch: value[1] }));
     const starTargets = { nobleman: starsMap.nobleman[dayMasterHanja], peach: [.../* @__PURE__ */ new Set([starsMap.peach[pillars.year[1]], starsMap.peach[pillars.day[1]]])], travel: [.../* @__PURE__ */ new Set([starsMap.travel[pillars.year[1]], starsMap.travel[pillars.day[1]]])], canopy: [.../* @__PURE__ */ new Set([starsMap.canopy[pillars.year[1]], starsMap.canopy[pillars.day[1]]])] };
@@ -2307,7 +2336,7 @@ var ManseryeokApp = (() => {
     });
     const favorableElement = Object.keys(elements).reduce((best, key) => elements[key] < elements[best] ? key : best, Object.keys(elements)[0]);
     const favorableInfo = { \uBAA9: { color: "\uCD08\uB85D\uC0C9", direction: "\uB3D9\uCABD", number: "3\xB78", tip: "\uC0C8\uB85C\uC6B4 \uBC30\uC6C0\uC744 \uC9E7\uAC8C \uC2DC\uC791\uD558\uACE0 \uACC4\uD68D\uC744 \uD55C \uB2E8\uACC4\uC529 \uD0A4\uC6CC \uBCF4\uC138\uC694." }, \uD654: { color: "\uBE68\uAC15\xB7\uC8FC\uD669", direction: "\uB0A8\uCABD", number: "2\xB77", tip: "\uD587\uBE5B\uACFC \uAC00\uBCBC\uC6B4 \uC6C0\uC9C1\uC784\uC744 \uB354\uD558\uACE0 \uB530\uB73B\uD55C \uB300\uD654\uB97C \uB098\uB220 \uBCF4\uC138\uC694." }, \uD1A0: { color: "\uB178\uB791\xB7\uBCA0\uC774\uC9C0", direction: "\uC911\uC559\xB7\uB0A8\uC11C\uCABD", number: "5\xB710", tip: "\uC0DD\uD65C \uACF5\uAC04\uACFC \uC77C\uC815\uC744 \uC815\uB3C8\uD558\uACE0 \uAFB8\uC900\uD55C \uB8E8\uD2F4\uC744 \uB9CC\uB4E4\uC5B4 \uBCF4\uC138\uC694." }, \uAE08: { color: "\uD770\uC0C9\xB7\uD68C\uC0C9", direction: "\uC11C\uCABD", number: "4\xB79", tip: "\uBB3C\uAC74\uACFC \uD560 \uC77C\uC744 \uC815\uB9AC\uD574 \uC6B0\uC120\uC21C\uC704\uB97C \uAC04\uACB0\uD558\uAC8C \uC138\uC6CC \uBCF4\uC138\uC694." }, \uC218: { color: "\uAC80\uC815\xB7\uB0A8\uC0C9", direction: "\uBD81\uCABD", number: "1\xB76", tip: "\uC7A0\uAE50 \uBA48\uCDB0 \uC0DD\uAC01\uC744 \uAE30\uB85D\uD558\uACE0 \uD734\uC2DD\uACFC \uC218\uBD84\uC744 \uCC59\uACA8 \uBCF4\uC138\uC694." } }[favorableElement];
-    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, timeCorrection, currentYear: localYear, age };
+    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, timeCorrection, currentYear, branchInteractions, age };
   }
   function compareSaju(firstInput, secondInput) {
     const first = calculateSaju(firstInput);
@@ -2405,8 +2434,8 @@ var ManseryeokApp = (() => {
       { key: "health", element: low[0], low: low.slice(0, 2), hasHour: Boolean(hourPillar) }
     ];
     const kstParts = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now).map((part) => [part.type, part.value]));
-    const currentYear = Number(kstParts.year);
-    const currentYearPillar = deriveYearPillar(currentYear, Number(kstParts.month), Number(kstParts.day));
+    const currentYear = getCurrentSajuYear(now);
+    const currentYearPillar = chart.yearly?.find((item) => item.year === currentYear)?.pillar || deriveYearPillar(currentYear, Number(kstParts.month), Number(kstParts.day));
     const yearElement = ELEMENT_FOR_STEM[currentYearPillar[0]];
     const dayElement = ELEMENT_FOR_STEM[dayStem];
     const yearRelation = relation(yearElement, dayElement);
