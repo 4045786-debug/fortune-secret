@@ -389,7 +389,8 @@
     #modalBody .result .daily-note{font-size:15px;line-height:1.65}
     #modalBody .result .lucky-chip,#modalBody .result .lucky-chip b{font-size:14px;line-height:1.5}
     #modalBody:has(.result>small) .result>small,#modalBody:has(.weekly-note) .weekly-note{font-size:12.5px!important;line-height:1.55!important;color:#777!important}
-</style>
+    .foot-guide{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:14px}.foot-guide a{color:#24583d;text-decoration:none}
+  </style>
 <style>.saju-term-tag{display:inline-block;margin-left:4px;padding:2px 6px;border:1px solid #e5e8e3;border-radius:999px;background:#f7f8f6;color:#89918a;font-size:10px;font-weight:400;line-height:1.2;vertical-align:middle}.saju-title-helper{font-size:10px;font-weight:400;color:#818980;letter-spacing:0;vertical-align:middle}.saju-intro-strong{font-weight:700!important}.saju-robwealth-note{display:block;margin-top:3px;color:#89918a;font-size:.78em;font-weight:400;line-height:1.3}</style>
 
 <style>.saju-en-result .saju-favorable-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.saju-en-result .saju-favorable-grid span{box-sizing:border-box;min-width:0;max-width:100%;padding:9px 6px;overflow:hidden}.saju-en-result .saju-favorable-grid span>small{min-width:0;font-size:11px;line-height:1.2;white-space:normal;overflow-wrap:anywhere;word-break:normal}.saju-en-result .saju-favorable-grid span>b{min-width:0;overflow-wrap:anywhere;word-break:normal}@media(max-width:650px){.saju-en-result .saju-favorable-grid{gap:5px}.saju-en-result .saju-favorable-grid span{padding:8px 5px}.saju-en-result .saju-favorable-grid span>small{font-size:10px}}@media(max-width:360px){.saju-en-result .saju-favorable-grid{gap:4px}.saju-en-result .saju-favorable-grid span{padding:7px 3px}.saju-en-result .saju-favorable-grid span>small{font-size:9px}}</style>
@@ -403,7 +404,7 @@
       <div class="nav-label">MENU</div>
       <nav class="nav" id="sideNav">
         <a class="active" href="/"><i>⌂</i><span data-i18n="sidebar.home">홈</span></a><a href="/today"><i>☼</i><span data-i18n="sidebar.today">오늘의 운세</span></a><a href="/saju"><i>☯</i><span data-i18n="sidebar.saju">전통 사주</span></a><a href="/gunghap"><i>♡</i><span data-i18n="sidebar.compatibility">전통 궁합</span></a><a href="/tarot"><i>✦</i><span data-i18n="sidebar.tarot">오늘의 타로</span></a><a href="/dream"><i>☾</i><span data-i18n="sidebar.dream">꿈풀이</span></a>
-      </nav>
+      <a class="guide-entry" href="/ilju"><i>▤</i><span>사주·타로 사전</span></a></nav>
       <div class="nav-label" data-i18n="sidebar.myPage">MY PAGE</div><nav class="nav"><button data-open="profile"><i>♙</i><span data-i18n="sidebar.profile">내 정보 관리</span></button><button data-open="saved"><i>☆</i><span data-i18n="sidebar.saved">저장한 운세</span></button></nav>
       <div class="aside-foot"><span data-i18n="sidebar.footer1">오늘의 작은 힌트가</span><br><span data-i18n="sidebar.footer2">좋은 하루의 시작이 되기를.</span></div>
     </aside>
@@ -434,7 +435,7 @@
         <a class="menu-card" href="/tojeong"><span class="g">📜</span><div><b data-i18n="home.tojeong">토정비결</b><small data-i18n="home.tojeongDesc">한 해의 흐름 살펴보기</small></div></a>
         <a class="menu-card" href="/sinnyeon"><span class="g">🌅</span><div><b data-i18n="home.newYear">신년운세</b><small data-i18n="home.newYearDesc">새해를 여는 운세</small></div></a>
       </section>
-      <footer><span data-i18n="home.footerTitle">운세비결 · 오늘의 작은 길잡이</span><span data-i18n="home.footerNote">운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">앱 설치하기</button><button class="about-link" data-open="about" data-i18n="about.button">운세비결 소개</button><nav class="legal-links legal-links-ko" aria-label="안내 페이지"><a href="/about">소개</a><a href="/privacy">개인정보처리방침</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a></nav></footer>
+      <footer><span data-i18n="home.footerTitle">운세비결 · 오늘의 작은 길잡이</span><span data-i18n="home.footerNote">운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">앱 설치하기</button><button class="about-link" data-open="about" data-i18n="about.button">운세비결 소개</button><nav class="legal-links legal-links-ko" aria-label="안내 페이지"><a href="/about">소개</a><a href="/privacy">개인정보처리방침</a><a href="/contact">문의하기</a><a href="/terms">이용약관</a></nav><nav class="foot-guide" aria-label="사주·타로 사전"><a href="/ilju">사주·타로 사전</a><a href="/ilju">일주</a><a href="/glossary">용어</a><a href="/tarot/cards">타로</a><a href="/dream/dict">꿈</a></nav></footer>
     </main>
   </div>
   <nav class="mobile-nav"><a class="active" href="/"><i>⌂</i><span data-i18n="sidebar.home">홈</span></a><a href="/today"><i>☼</i><span data-i18n="navigation.mobileToday">오늘운세</span></a><a href="/saju"><i>☯</i><span data-i18n="navigation.mobileSaju">사주</span></a><a href="/gunghap"><i>♡</i><span data-i18n="navigation.mobileCompatibility">궁합</span></a><button data-open="profile"><i>♙</i><span data-i18n="navigation.mobileProfile">MY</span></button></nav>

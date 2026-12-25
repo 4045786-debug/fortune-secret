@@ -392,7 +392,8 @@
     #modalBody .result .daily-note{font-size:15px;line-height:1.65}
     #modalBody .result .lucky-chip,#modalBody .result .lucky-chip b{font-size:14px;line-height:1.5}
     #modalBody:has(.result>small) .result>small,#modalBody:has(.weekly-note) .weekly-note{font-size:12.5px!important;line-height:1.55!important;color:#777!important}
-</style>
+    .foot-guide{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:14px}.foot-guide a{color:#24583d;text-decoration:none}
+  </style>
 <style>.saju-term-tag{display:inline-block;margin-left:4px;padding:2px 6px;border:1px solid #e5e8e3;border-radius:999px;background:#f7f8f6;color:#89918a;font-size:10px;font-weight:400;line-height:1.2;vertical-align:middle}.saju-title-helper{font-size:10px;font-weight:400;color:#818980;letter-spacing:0;vertical-align:middle}.saju-intro-strong{font-weight:700!important}.saju-robwealth-note{display:block;margin-top:3px;color:#89918a;font-size:.78em;font-weight:400;line-height:1.3}</style>
 
 <style>.saju-en-result .saju-favorable-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.saju-en-result .saju-favorable-grid span{box-sizing:border-box;min-width:0;max-width:100%;padding:9px 6px;overflow:hidden}.saju-en-result .saju-favorable-grid span>small{min-width:0;font-size:11px;line-height:1.2;white-space:normal;overflow-wrap:anywhere;word-break:normal}.saju-en-result .saju-favorable-grid span>b{min-width:0;overflow-wrap:anywhere;word-break:normal}@media(max-width:650px){.saju-en-result .saju-favorable-grid{gap:5px}.saju-en-result .saju-favorable-grid span{padding:8px 5px}.saju-en-result .saju-favorable-grid span>small{font-size:10px}}@media(max-width:360px){.saju-en-result .saju-favorable-grid{gap:4px}.saju-en-result .saju-favorable-grid span{padding:7px 3px}.saju-en-result .saju-favorable-grid span>small{font-size:9px}}</style>
@@ -406,7 +407,7 @@
       <div class="nav-label">MENU</div>
       <nav class="nav" id="sideNav">
         <a class="active" href="/en"><i>⌂</i><span data-i18n="sidebar.home">Home</span></a><a href="/en/today"><i>☼</i><span data-i18n="sidebar.today">Today's Fortune</span></a><a href="/en/saju"><i>☯</i><span data-i18n="sidebar.saju">Traditional Saju</span></a><a href="/en/gunghap"><i>♡</i><span data-i18n="sidebar.compatibility">Compatibility</span></a><a href="/en/tarot"><i>✦</i><span data-i18n="sidebar.tarot">Daily Tarot</span></a><a href="/en/dream"><i>☾</i><span data-i18n="sidebar.dream">Dream Reading</span></a>
-      </nav>
+      <a class="guide-entry" href="/en/ilju"><i>▤</i><span>Saju &amp; Tarot Guide</span></a></nav>
       <div class="nav-label" data-i18n="sidebar.myPage">MY PAGE</div><nav class="nav"><button data-open="profile"><i>♙</i><span data-i18n="sidebar.profile">My Profile</span></button><button data-open="saved"><i>☆</i><span data-i18n="sidebar.saved">Saved Readings</span></button></nav>
       <div class="aside-foot"><span data-i18n="sidebar.footer1">A small hint for today</span><br><span data-i18n="sidebar.footer2">to help you begin a brighter day.</span></div>
     </aside>
@@ -437,7 +438,7 @@
         <a class="menu-card" href="/en/tojeong"><span class="g">📜</span><div><b data-i18n="home.tojeong">Tojeong Reading</b><small data-i18n="home.tojeongDesc">A look at the year ahead</small></div></a>
         <a class="menu-card" href="/en/sinnyeon"><span class="g">🌅</span><div><b data-i18n="home.newYear">New Year Reading</b><small data-i18n="home.newYearDesc">A reading to welcome the new year</small></div></a>
       </section>
-      <footer><span data-i18n="home.footerTitle">Fortune Secret · A little guidance for today</span><span data-i18n="home.footerNote">Fortune readings are for light reference and enjoyment.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">Install App</button><button class="about-link" data-open="about" data-i18n="about.button">About</button><nav class="legal-links legal-links-en" aria-label="Site information"><a href="/en/about">About</a><a href="/en/privacy">Privacy</a><a href="/en/contact">Contact</a><a href="/en/terms">Terms</a></nav></footer>
+      <footer><span data-i18n="home.footerTitle">Fortune Secret · A little guidance for today</span><span data-i18n="home.footerNote">Fortune readings are for light reference and enjoyment.</span><button class="install-app-button" id="installApp" type="button" data-i18n="install.button">Install App</button><button class="about-link" data-open="about" data-i18n="about.button">About</button><nav class="legal-links legal-links-en" aria-label="Site information"><a href="/en/about">About</a><a href="/en/privacy">Privacy</a><a href="/en/contact">Contact</a><a href="/en/terms">Terms</a></nav><nav class="foot-guide" aria-label="Saju &amp; Tarot Guide"><a href="/en/ilju">Saju &amp; Tarot Guide</a><a href="/en/ilju">Day Pillars</a><a href="/en/glossary">Glossary</a><a href="/en/tarot/cards">Tarot</a><a href="/en/dream/dict">Dreams</a></nav></footer>
     </main>
   </div>
   <nav class="mobile-nav"><a class="active" href="/en"><i>⌂</i><span data-i18n="sidebar.home">Home</span></a><a href="/en/today"><i>☼</i><span data-i18n="navigation.mobileToday">Fortune</span></a><a href="/en/saju"><i>☯</i><span data-i18n="navigation.mobileSaju">Saju</span></a><a href="/en/gunghap"><i>♡</i><span data-i18n="navigation.mobileCompatibility">Match</span></a><button data-open="profile"><i>♙</i><span data-i18n="navigation.mobileProfile">MY</span></button></nav>
