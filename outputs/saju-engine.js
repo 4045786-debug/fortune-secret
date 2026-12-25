@@ -3123,9 +3123,10 @@ var ManseryeokApp = (() => {
         await loaded;
       }
       await Promise.all([
-        document.fonts.load('700 48px "Do Hyeon"'),
+        document.fonts.load('400 48px "Do Hyeon"'),
         document.fonts.load('900 118px "Noto Serif KR"'),
-        document.fonts.load('500 30px "Noto Sans KR"')
+        document.fonts.load('500 30px "Noto Sans KR"'),
+        document.fonts.load('700 36px "Noto Sans KR"')
       ]);
       await document.fonts.ready;
     })();
