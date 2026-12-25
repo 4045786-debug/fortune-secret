@@ -3100,8 +3100,33 @@ var ManseryeokApp = (() => {
 
   // src/share-card.js
   var CARD_SIZE = { width: 1080, height: 1920 };
-  var FONT_STACK = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+  var FONT_DO_HYEON = '"Do Hyeon", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+  var FONT_SERIF = '"Noto Serif KR", "Apple SD Gothic Neo", "Malgun Gothic", serif';
+  var FONT_SANS = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+  var FONT_STACK = FONT_SANS;
   var ELEMENT_COLORS = { \uBAA9: "#4f8b66", \uD654: "#d66b55", \uD1A0: "#bd9851", \uAE08: "#8c9ba6", \uC218: "#577da2" };
+  var zodiacFontsPromise;
+  function ensureZodiacFonts() {
+    if (!document.fonts) return Promise.resolve();
+    if (!zodiacFontsPromise) zodiacFontsPromise = (async () => {
+      let link = document.querySelector("link[data-zodiac-card-fonts]") || [...document.querySelectorAll('link[rel="stylesheet"]')].find((item) => item.href.includes("fonts.googleapis.com/css2") && item.href.includes("Do+Hyeon"));
+      if (!link) {
+        link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = "https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap";
+        link.dataset.zodiacCardFonts = "true";
+        const loaded = new Promise((resolve) => {
+          link.addEventListener("load", resolve, { once: true });
+          link.addEventListener("error", resolve, { once: true });
+        });
+        document.head.append(link);
+        await loaded;
+      }
+      await document.fonts.ready;
+      await Promise.all([document.fonts.load('400 56px "Do Hyeon"'), document.fonts.load('900 120px "Noto Serif KR"'), document.fonts.load('700 36px "Noto Sans KR"')]);
+    })();
+    return zodiacFontsPromise;
+  }
   var ZODIAC_IMAGE_BY_EMOJI = { "\u{1F42D}": "rat", "\u{1F42E}": "ox", "\u{1F42F}": "tiger", "\u{1F430}": "rabbit", "\u{1F409}": "dragon", "\u{1F40D}": "snake", "\u{1F434}": "horse", "\u{1F411}": "sheep", "\u{1F435}": "monkey", "\u{1F414}": "rooster", "\u{1F436}": "dog", "\u{1F437}": "pig" };
   var ZODIAC_IMAGE_BY_NAME = { \uC950: "rat", rat: "rat", \uC18C: "ox", ox: "ox", \uD638\uB791\uC774: "tiger", tiger: "tiger", \uD1A0\uB07C: "rabbit", rabbit: "rabbit", \uC6A9: "dragon", dragon: "dragon", \uBC40: "snake", snake: "snake", \uB9D0: "horse", horse: "horse", \uC591: "sheep", sheep: "sheep", goat: "sheep", \uC6D0\uC22D\uC774: "monkey", monkey: "monkey", \uB2ED: "rooster", rooster: "rooster", \uAC1C: "dog", dog: "dog", \uB3FC\uC9C0: "pig", pig: "pig" };
   async function loadZodiacImage(data) {
@@ -3155,9 +3180,32 @@ var ManseryeokApp = (() => {
     lines.forEach((item, index) => ctx.fillText(item, x, y + index * lineHeight));
     return lines.length;
   }
+  function wrapWords(ctx, text, x, y, maxWidth, lineHeight, maxLines = 2) {
+    const words = String(text || "").trim().split(/\s+/u).filter(Boolean);
+    const lines = [];
+    let line = "";
+    for (const word of words) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > maxWidth) {
+        lines.push(line);
+        line = word;
+      } else line = next;
+    }
+    if (line) lines.push(line);
+    if (lines.length > maxLines) {
+      const kept = lines.slice(0, maxLines);
+      let last = kept[maxLines - 1];
+      while (last.length > 1 && ctx.measureText(`${last}\u2026`).width > maxWidth) last = last.slice(0, -1);
+      kept[maxLines - 1] = `${last}\u2026`;
+      lines.splice(0, lines.length, ...kept);
+    }
+    lines.forEach((item, index) => ctx.fillText(item, x, y + index * lineHeight));
+    return lines.length;
+  }
   function drawFallback(ctx, type) {
     ctx.fillStyle = type === "compatibility" ? "#FDF4F2" : "#FBF7EF";
     ctx.fillRect(0, 0, CARD_SIZE.width, CARD_SIZE.height);
+    if (type === "zodiac") return;
     ctx.strokeStyle = type === "compatibility" ? "#d9a7a2" : "#aeb99c";
     ctx.lineWidth = 3;
     ctx.strokeRect(38, 38, CARD_SIZE.width - 76, CARD_SIZE.height - 76);
@@ -3251,8 +3299,9 @@ var ManseryeokApp = (() => {
     ctx.strokeStyle = "rgba(255,231,170,.72)";
     ctx.lineWidth = 2;
     ctx.stroke();
+    const badgeSize = String(text || "").length > 15 ? 48 : 56;
     ctx.fillStyle = "#FFF8E8";
-    ctx.font = `900 56px ${FONT_STACK}`;
+    ctx.font = `900 ${badgeSize}px ${FONT_DO_HYEON}`;
     ctx.textAlign = "center";
     ctx.fillText(text, 540, 384);
     for (const x of [284, 796]) {
@@ -3448,19 +3497,19 @@ var ManseryeokApp = (() => {
         ctx.fillText(`${item.score}${labels.points}`, x + 222, 1490);
       });
     } else if (type === "zodiac") {
-      ctx.fillStyle = "#1A120E";
-      ctx.font = `900 124px ${FONT_STACK}`;
+      ctx.fillStyle = "#231815";
+      ctx.font = `900 124px ${FONT_DO_HYEON}`;
       wrapText(ctx, data.title, 540, 560, 930, 130, 1);
-      ctx.fillStyle = "#0B3B2D";
-      ctx.font = `900 86px ${FONT_STACK}`;
+      ctx.fillStyle = "#0F4C3A";
+      ctx.font = `900 86px ${FONT_DO_HYEON}`;
       drawCloudFlourish(ctx, 110, 630, 1);
       drawCloudFlourish(ctx, 970, 630, -1);
       ctx.fillText(data.subtitle || "", 540, 665);
       roundedRect(ctx, 70, 730, 940, 430, 42);
-      ctx.fillStyle = "rgba(255,250,242,.93)";
+      ctx.fillStyle = "rgba(255,250,240,.9)";
       ctx.fill();
-      ctx.strokeStyle = "#B8860B";
-      ctx.lineWidth = 6;
+      ctx.strokeStyle = "#D4AF37";
+      ctx.lineWidth = 4;
       ctx.stroke();
       const centerX = 250, centerY = 945, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
       ctx.beginPath();
@@ -3476,16 +3525,16 @@ var ManseryeokApp = (() => {
       ctx.stroke();
       ctx.lineCap = "butt";
       const scoreText = String(score), unitText = labels.points || "\uC810";
-      ctx.font = `900 132px ${FONT_STACK}`;
+      ctx.font = `900 132px ${FONT_SERIF}`;
       const numberWidth = ctx.measureText(scoreText).width;
-      ctx.font = `900 62px ${FONT_STACK}`;
+      ctx.font = `900 62px ${FONT_SERIF}`;
       const unitWidth = ctx.measureText(unitText).width;
       const scoreLeft = centerX - (numberWidth + unitWidth - 4) / 2;
       ctx.textAlign = "left";
-      ctx.fillStyle = "#1A120E";
-      ctx.font = `900 132px ${FONT_STACK}`;
+      ctx.fillStyle = "#4A230D";
+      ctx.font = `900 132px ${FONT_SERIF}`;
       ctx.fillText(scoreText, scoreLeft, centerY + 23);
-      ctx.font = `900 62px ${FONT_STACK}`;
+      ctx.font = `900 62px ${FONT_SERIF}`;
       ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
       drawScoreLeaves(ctx, centerX, 1035);
       ctx.beginPath();
@@ -3495,12 +3544,12 @@ var ManseryeokApp = (() => {
       ctx.lineWidth = 3;
       ctx.stroke();
       ctx.textAlign = "left";
-      ctx.fillStyle = "#0B3B2D";
-      ctx.font = `900 50px ${FONT_STACK}`;
-      wrapText(ctx, data.summary, 490, 850, 485, 62, 3);
       ctx.fillStyle = "#1A120E";
-      ctx.font = `700 36px ${FONT_STACK}`;
-      wrapText(ctx, data.detail || "", 490, 1030, 485, 46, 3);
+      ctx.font = `900 38px ${FONT_DO_HYEON}`;
+      wrapWords(ctx, data.summary, 465, 850, 520, 60, 2);
+      ctx.fillStyle = "#2B2118";
+      ctx.font = `500 28px ${FONT_SANS}`;
+      wrapWords(ctx, data.detail || "", 465, 1010, 520, 44, 2);
       const keywords = (data.keywords || []).slice(0, 3);
       const pillWidth = 300, pillHeight = 96, pillGap = 24, pillStartX = (CARD_SIZE.width - (pillWidth * 3 + pillGap * 2)) / 2;
       keywords.forEach((keyword, index) => {
@@ -3521,7 +3570,7 @@ var ManseryeokApp = (() => {
         ctx.stroke();
         const text = String(keyword).startsWith("#") ? String(keyword) : `#${keyword}`;
         ctx.fillStyle = "#1A120E";
-        ctx.font = `800 34px ${FONT_STACK}`;
+        ctx.font = `700 36px ${FONT_SANS}`;
         ctx.textAlign = "center";
         wrapText(ctx, text, x + pillWidth / 2, y + 60, pillWidth - 28, 38, 2);
       });
@@ -3546,10 +3595,11 @@ var ManseryeokApp = (() => {
     }
     ctx.textAlign = "center";
     ctx.fillStyle = type === "zodiac" ? "#0B3B2D" : accent;
-    ctx.font = `800 32px ${FONT_STACK}`;
+    ctx.font = `700 34px ${FONT_SANS}`;
     ctx.fillText(labels.watermark, 540, type === "zodiac" ? 1830 : 1840);
   }
   async function createShareCard(type, data, labels) {
+    if (type === "zodiac") await ensureZodiacFonts();
     const canvas = document.createElement("canvas");
     canvas.width = CARD_SIZE.width;
     canvas.height = CARD_SIZE.height;

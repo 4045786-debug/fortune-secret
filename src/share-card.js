@@ -1,6 +1,25 @@
 const CARD_SIZE = { width: 1080, height: 1920 };
-const FONT_STACK = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+const FONT_DO_HYEON = '"Do Hyeon", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+const FONT_SERIF = '"Noto Serif KR", "Apple SD Gothic Neo", "Malgun Gothic", serif';
+const FONT_SANS = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+const FONT_STACK = FONT_SANS;
 const ELEMENT_COLORS = { 목: '#4f8b66', 화: '#d66b55', 토: '#bd9851', 금: '#8c9ba6', 수: '#577da2' };
+let zodiacFontsPromise;
+
+function ensureZodiacFonts() {
+  if (!document.fonts) return Promise.resolve();
+  if (!zodiacFontsPromise) zodiacFontsPromise = (async () => {
+    let link = document.querySelector('link[data-zodiac-card-fonts]') || [...document.querySelectorAll('link[rel="stylesheet"]')].find(item => item.href.includes('fonts.googleapis.com/css2') && item.href.includes('Do+Hyeon'));
+    if (!link) {
+      link = document.createElement('link'); link.rel = 'stylesheet'; link.href = 'https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap'; link.dataset.zodiacCardFonts = 'true';
+      const loaded = new Promise(resolve => { link.addEventListener('load', resolve, { once: true }); link.addEventListener('error', resolve, { once: true }); });
+      document.head.append(link); await loaded;
+    }
+    await document.fonts.ready;
+    await Promise.all([document.fonts.load('400 56px "Do Hyeon"'), document.fonts.load('900 120px "Noto Serif KR"'), document.fonts.load('700 36px "Noto Sans KR"')]);
+  })();
+  return zodiacFontsPromise;
+}
 const ZODIAC_IMAGE_BY_EMOJI = { '🐭': 'rat', '🐮': 'ox', '🐯': 'tiger', '🐰': 'rabbit', '🐉': 'dragon', '🐍': 'snake', '🐴': 'horse', '🐑': 'sheep', '🐵': 'monkey', '🐔': 'rooster', '🐶': 'dog', '🐷': 'pig' };
 const ZODIAC_IMAGE_BY_NAME = { 쥐: 'rat', rat: 'rat', 소: 'ox', ox: 'ox', 호랑이: 'tiger', tiger: 'tiger', 토끼: 'rabbit', rabbit: 'rabbit', 용: 'dragon', dragon: 'dragon', 뱀: 'snake', snake: 'snake', 말: 'horse', horse: 'horse', 양: 'sheep', sheep: 'sheep', goat: 'sheep', 원숭이: 'monkey', monkey: 'monkey', 닭: 'rooster', rooster: 'rooster', 개: 'dog', dog: 'dog', 돼지: 'pig', pig: 'pig' };
 
@@ -41,9 +60,29 @@ function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines = 4) {
   return lines.length;
 }
 
+function wrapWords(ctx, text, x, y, maxWidth, lineHeight, maxLines = 2) {
+  const words = String(text || '').trim().split(/\s+/u).filter(Boolean);
+  const lines = []; let line = '';
+  for (const word of words) {
+    const next = line ? `${line} ${word}` : word;
+    if (line && ctx.measureText(next).width > maxWidth) { lines.push(line); line = word; }
+    else line = next;
+  }
+  if (line) lines.push(line);
+  if (lines.length > maxLines) {
+    const kept = lines.slice(0, maxLines); let last = kept[maxLines - 1];
+    while (last.length > 1 && ctx.measureText(`${last}…`).width > maxWidth) last = last.slice(0, -1);
+    kept[maxLines - 1] = `${last}…`;
+    lines.splice(0, lines.length, ...kept);
+  }
+  lines.forEach((item, index) => ctx.fillText(item, x, y + index * lineHeight));
+  return lines.length;
+}
+
 function drawFallback(ctx, type) {
   ctx.fillStyle = type === 'compatibility' ? '#FDF4F2' : '#FBF7EF';
   ctx.fillRect(0, 0, CARD_SIZE.width, CARD_SIZE.height);
+  if (type === 'zodiac') return;
   ctx.strokeStyle = type === 'compatibility' ? '#d9a7a2' : '#aeb99c';
   ctx.lineWidth = 3;
   ctx.strokeRect(38, 38, CARD_SIZE.width - 76, CARD_SIZE.height - 76);
@@ -98,7 +137,8 @@ function drawZodiacRibbon(ctx, text) {
   ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
   ctx.beginPath(); ctx.moveTo(268, 364); ctx.lineTo(310, 324); ctx.lineTo(770, 324); ctx.lineTo(812, 364); ctx.lineTo(770, 404); ctx.lineTo(310, 404); ctx.closePath();
   ctx.strokeStyle = 'rgba(255,231,170,.72)'; ctx.lineWidth = 2; ctx.stroke();
-  ctx.fillStyle = '#FFF8E8'; ctx.font = `900 56px ${FONT_STACK}`; ctx.textAlign = 'center'; ctx.fillText(text, 540, 384);
+  const badgeSize = String(text || '').length > 15 ? 48 : 56;
+  ctx.fillStyle = '#FFF8E8'; ctx.font = `900 ${badgeSize}px ${FONT_DO_HYEON}`; ctx.textAlign = 'center'; ctx.fillText(text, 540, 384);
   for (const x of [284, 796]) {
     ctx.save(); ctx.translate(x, 364); ctx.rotate(Math.PI / 4); ctx.fillStyle = '#F2B830'; ctx.fillRect(-7, -7, 14, 14); ctx.restore();
   }
@@ -197,30 +237,30 @@ async function drawCard(ctx, type, data, labels) {
       ctx.fillText(`${item.score}${labels.points}`, x + 222, 1490);
     });
   } else if (type === 'zodiac') {
-    ctx.fillStyle = '#1A120E'; ctx.font = `900 124px ${FONT_STACK}`;
+    ctx.fillStyle = '#231815'; ctx.font = `900 124px ${FONT_DO_HYEON}`;
     wrapText(ctx, data.title, 540, 560, 930, 130, 1);
-    ctx.fillStyle = '#0B3B2D'; ctx.font = `900 86px ${FONT_STACK}`;
+    ctx.fillStyle = '#0F4C3A'; ctx.font = `900 86px ${FONT_DO_HYEON}`;
     drawCloudFlourish(ctx, 110, 630, 1); drawCloudFlourish(ctx, 970, 630, -1);
     ctx.fillText(data.subtitle || '', 540, 665);
 
-    roundedRect(ctx, 70, 730, 940, 430, 42); ctx.fillStyle = 'rgba(255,250,242,.93)'; ctx.fill();
-    ctx.strokeStyle = '#B8860B'; ctx.lineWidth = 6; ctx.stroke();
+    roundedRect(ctx, 70, 730, 940, 430, 42); ctx.fillStyle = 'rgba(255,250,240,.9)'; ctx.fill();
+    ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 4; ctx.stroke();
     const centerX = 250, centerY = 945, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
     ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#F2B830'; ctx.lineWidth = 28; ctx.stroke();
     ctx.beginPath(); ctx.arc(centerX, centerY, radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * score / 100); ctx.strokeStyle = '#0F4C3A'; ctx.lineWidth = 28; ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt';
     const scoreText = String(score), unitText = labels.points || '점';
-    ctx.font = `900 132px ${FONT_STACK}`; const numberWidth = ctx.measureText(scoreText).width;
-    ctx.font = `900 62px ${FONT_STACK}`; const unitWidth = ctx.measureText(unitText).width;
+    ctx.font = `900 132px ${FONT_SERIF}`; const numberWidth = ctx.measureText(scoreText).width;
+    ctx.font = `900 62px ${FONT_SERIF}`; const unitWidth = ctx.measureText(unitText).width;
     const scoreLeft = centerX - (numberWidth + unitWidth - 4) / 2;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#1A120E'; ctx.font = `900 132px ${FONT_STACK}`; ctx.fillText(scoreText, scoreLeft, centerY + 23);
-    ctx.font = `900 62px ${FONT_STACK}`; ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
+    ctx.textAlign = 'left'; ctx.fillStyle = '#4A230D'; ctx.font = `900 132px ${FONT_SERIF}`; ctx.fillText(scoreText, scoreLeft, centerY + 23);
+    ctx.font = `900 62px ${FONT_SERIF}`; ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
     drawScoreLeaves(ctx, centerX, 1035);
 
     ctx.beginPath(); ctx.moveTo(445, 790); ctx.lineTo(445, 1125); ctx.strokeStyle = '#DCC27F'; ctx.lineWidth = 3; ctx.stroke();
-    ctx.textAlign = 'left'; ctx.fillStyle = '#0B3B2D'; ctx.font = `900 50px ${FONT_STACK}`;
-    wrapText(ctx, data.summary, 490, 850, 485, 62, 3);
-    ctx.fillStyle = '#1A120E'; ctx.font = `700 36px ${FONT_STACK}`;
-    wrapText(ctx, data.detail || '', 490, 1030, 485, 46, 3);
+    ctx.textAlign = 'left'; ctx.fillStyle = '#1A120E'; ctx.font = `900 38px ${FONT_DO_HYEON}`;
+    wrapWords(ctx, data.summary, 465, 850, 520, 60, 2);
+    ctx.fillStyle = '#2B2118'; ctx.font = `500 28px ${FONT_SANS}`;
+    wrapWords(ctx, data.detail || '', 465, 1010, 520, 44, 2);
 
     const keywords = (data.keywords || []).slice(0, 3);
     const pillWidth = 300, pillHeight = 96, pillGap = 24, pillStartX = (CARD_SIZE.width - (pillWidth * 3 + pillGap * 2)) / 2;
@@ -231,7 +271,7 @@ async function drawCard(ctx, type, data, labels) {
       ctx.save(); ctx.shadowColor = 'rgba(88,57,20,.16)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 4; ctx.fillStyle = gradient; ctx.fill(); ctx.restore();
       ctx.strokeStyle = '#C99A45'; ctx.lineWidth = 2; ctx.stroke();
       const text = String(keyword).startsWith('#') ? String(keyword) : `#${keyword}`;
-      ctx.fillStyle = '#1A120E'; ctx.font = `800 34px ${FONT_STACK}`; ctx.textAlign = 'center';
+      ctx.fillStyle = '#1A120E'; ctx.font = `700 36px ${FONT_SANS}`; ctx.textAlign = 'center';
       wrapText(ctx, text, x + pillWidth / 2, y + 60, pillWidth - 28, 38, 2);
     });
     const image = await loadZodiacImage(data);
@@ -247,11 +287,12 @@ async function drawCard(ctx, type, data, labels) {
     drawElements(ctx, data.firstElements, 275, 1230, 150);
     drawElements(ctx, data.secondElements, 805, 1230, 150);
   }
-  ctx.textAlign = 'center'; ctx.fillStyle = type === 'zodiac' ? '#0B3B2D' : accent; ctx.font = `800 32px ${FONT_STACK}`;
+  ctx.textAlign = 'center'; ctx.fillStyle = type === 'zodiac' ? '#0B3B2D' : accent; ctx.font = `700 34px ${FONT_SANS}`;
   ctx.fillText(labels.watermark, 540, type === 'zodiac' ? 1830 : 1840);
 }
 
 export async function createShareCard(type, data, labels) {
+  if (type === 'zodiac') await ensureZodiacFonts();
   const canvas = document.createElement('canvas');
   canvas.width = CARD_SIZE.width; canvas.height = CARD_SIZE.height;
   const ctx = canvas.getContext('2d');
