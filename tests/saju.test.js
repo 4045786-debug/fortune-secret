@@ -522,6 +522,8 @@ test('Saju and career report use the same strongest Ten God career recommendatio
   const [primary]=getTopTenGods(chart.tenGods),recommendation=getCareerRecommendation(chart);
   assert.equal(primary,'상관');
   assert.deepEqual(recommendation,{tenGod:'상관',family:'maker'});
+  assert.equal(ko.modal.saju.detailSignature.replace('{tenGod}',ko.modal.saju.tenGods[primary]).replace('{tenGodObjectParticle}','을'),'가장 많은 십신 상관을 기준으로 본 해석입니다.');
+  assert.equal(en.modal.saju.detailSignature.replace('{tenGod}',en.modal.saju.tenGods[primary]),'This reading is based on your most frequent Ten God: Hurting Officer.');
   assert.equal(ko.modal.career.profiles[recommendation.family].examples,'마케팅·광고, 영상·미디어, 영업·PR, 콘텐츠 기획·제작');
   assert.equal(en.modal.career.profiles[recommendation.family].examples,'Marketing and advertising, video and media, sales and PR, content strategy and production');
 });
