@@ -12,7 +12,8 @@ export default {
   sidebar: {
     brand: '운세비결', menu: 'MENU', myPage: 'MY PAGE', home: '홈', today: '오늘의 운세',
     saju: '전통 사주', compatibility: '전통 궁합', tarot: '오늘의 타로',
-    dream: '꿈풀이', profile: '내 정보 관리', profileNameDefault: '나의 운세', profileDateDefault: '정보를 등록해 주세요', saved: '저장한 운세',
+    dream: '꿈풀이', zodiac: '오늘의 띠별운세', tojeong: '토정비결', newYear: '신년운세', guide: '사주·타로 사전',
+    profile: '내 정보 관리', profileNameDefault: '나의 운세', profileDateDefault: '정보를 등록해 주세요', saved: '저장한 운세',
     footer1: '오늘의 작은 힌트가', footer2: '좋은 하루의 시작이 되기를.',
   },
   hero: {

@@ -12,7 +12,8 @@ export default {
   sidebar: {
     brand: 'Fortune Secret', menu: 'MENU', myPage: 'MY PAGE', home: 'Home', today: "Today's Fortune",
     saju: 'Traditional Saju', compatibility: 'Compatibility', tarot: 'Daily Tarot',
-    dream: 'Dream Reading', profile: 'My Profile', profileNameDefault: 'My Fortune', profileDateDefault: 'Add your details', saved: 'Saved Readings',
+    dream: 'Dream Reading', zodiac: 'Daily Zodiac', tojeong: 'Tojeong Reading', newYear: 'New Year Reading', guide: 'Saju & Tarot Guide',
+    profile: 'My Profile', profileNameDefault: 'My Fortune', profileDateDefault: 'Add your details', saved: 'Saved Readings',
     footer1: 'A small hint for today', footer2: 'to help you begin a brighter day.',
   },
   hero: {
