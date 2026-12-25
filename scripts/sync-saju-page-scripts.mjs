@@ -1,7 +1,18 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const sourcePath = 'outputs/index.html';
-const targetPaths = ['outputs/saju/index.html', 'outputs/en/saju/index.html'];
+const targetPaths = [
+  'outputs/saju/index.html', 'outputs/en/saju/index.html',
+  'outputs/tojeong/index.html', 'outputs/en/tojeong/index.html',
+  'outputs/sinnyeon/index.html', 'outputs/en/sinnyeon/index.html',
+  'outputs/today/index.html', 'outputs/en/today/index.html',
+  'outputs/gunghap/index.html', 'outputs/en/gunghap/index.html',
+  'outputs/tarot/index.html', 'outputs/en/tarot/index.html',
+  'outputs/dream/index.html', 'outputs/en/dream/index.html',
+  'outputs/ddi/index.html', 'outputs/en/ddi/index.html',
+  'outputs/report/strengths/index.html', 'outputs/en/report/strengths/index.html',
+  'outputs/report/personality/index.html', 'outputs/en/report/personality/index.html',
+];
 const scriptPattern = /<script\b[^>]*>[\s\S]*?<\/script>/gi;
 
 const sourceHtml = await readFile(sourcePath, 'utf8');
@@ -18,4 +29,4 @@ for (const targetPath of targetPaths) {
   await writeFile(targetPath, updated);
 }
 
-console.log(`Synced Saju render logic to ${targetPaths.length} static pages.`);
+console.log(`Synced shared app render logic to ${targetPaths.length} static pages.`);

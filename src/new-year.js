@@ -1,5 +1,5 @@
 import { calculateSaju } from './saju.js';
-import { traditionalTimeLabel } from './compatibility.js';
+import { correctedBirthTimeLabel } from './compatibility.js';
 
 const ELEMENTS=['목','화','토','금','수'];
 const ELEMENT_THEME={
@@ -36,6 +36,6 @@ export function buildNewYear(profile=null,year=2027){
   const quarters=QUARTERS.map(([quarter,season,keyword,advice],index)=>({quarter,season,keyword,advice,score:clamp(score+QUARTER_SCORE_OFFSETS[(index+rotation)%QUARTER_SCORE_OFFSETS.length])}));
   const points=[{title:'행운의 색상',value:theme.color},{title:'행운의 방향',value:theme.direction},{title:'행운의 계절',value:theme.season},{title:'추천 습관',value:theme.habit}];
   const resolution=chart?`${chart.dayMaster.hanja} 일간과 ${element} 오행의 강점을 살려, 올해는 꾸준히 이어갈 수 있는 목표 하나를 정해 보세요.`:'올해는 실천 가능한 목표 하나를 정하고, 매달 작은 진전을 확인해 보세요.';
-  const timeLabel=chart?traditionalTimeLabel(profile.time,profile.timePeriod):'시간 정보 없음';
-  return {year,yearPillar,score,overall,summary,keywords:theme.keywords,categories,quarters,points,resolution,element,dayMaster:chart?.dayMaster||null,pillars:chart?.pillars||null,birthISO:chart?profile.birthISO:null,timeLabel,hasChart:Boolean(chart)};
+  const timeLabel=chart?correctedBirthTimeLabel(chart,profile):'시간 정보 없음';
+  return {year,yearPillar,score,overall,summary,keywords:theme.keywords,categories,quarters,points,resolution,element,dayMaster:chart?.dayMaster||null,pillars:chart?.pillars||null,birthISO:chart?profile.birthISO:null,timeLabel,timePeriodId:chart?.timeCorrection?.periodId||null,hasChart:Boolean(chart)};
 }

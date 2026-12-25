@@ -3,6 +3,10 @@ import path from 'node:path';
 import translations from '../src/i18n/en.js';
 
 const root = path.resolve('outputs/en');
+const sourceHtml = await readFile(path.resolve('outputs/index.html'), 'utf8');
+const scriptPattern = /<script\b[^>]*>[\s\S]*?<\/script>/gi;
+const appScript = [...sourceHtml.matchAll(scriptPattern)].at(-1)?.[0];
+if (!appScript) throw new Error('No inline app script found in outputs/index.html');
 const htmlFiles = [];
 async function collect(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -38,6 +42,11 @@ for (const file of htmlFiles) {
   html = html.replace('<span id="fortuneDay">하루의 기운</span>', '<span id="fortuneDay">Today’s energy</span>');
   html = html.replace('aria-label="안내 페이지"', 'aria-label="Site information"');
   html = html.replace('<h2 id="modalTitle">내 정보</h2><p id="modalDesc">정보를 입력하고 나만의 운세를 시작하세요.</p>', '<h2 id="modalTitle">My Profile</h2><p id="modalDesc">Add your details to get started.</p>');
+  if (html.includes('function showModal(')) {
+    const appScripts=[...html.matchAll(scriptPattern)],target=appScripts.at(-1);
+    if (!target) throw new Error(`No inline app script found in ${file}`);
+    html=html.slice(0,target.index)+appScript+html.slice(target.index+target[0].length);
+  }
 
   const description = html.match(/<meta\s+name="description"\s+content="([^"]*)"\s*\/?\s*>/i)?.[1];
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];

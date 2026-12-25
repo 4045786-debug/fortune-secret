@@ -28,9 +28,20 @@ export function traditionalHourForTime(time) {
   return decimal>=23.5 || decimal<1.5 ? TWELVE_HOURS[0] : TWELVE_HOURS.find(item=>decimal>=item.start&&decimal<item.end) || TWELVE_HOURS[0];
 }
 export function traditionalTimeLabel(time, periodId) {
-  if (!time || time==='시간 모름') return '시간 모름';
+  if (!time || time==='시간 모름') {
+    const savedPeriod=getTraditionalHour(periodId);
+    return savedPeriod ? `${savedPeriod.name} (${savedPeriod.range})` : '시간 모름';
+  }
   const period=getTraditionalHour(periodId)||traditionalHourForTime(time);
   return period ? `${period.name} (${period.range})` : time;
+}
+
+// Prefer the period computed from the corrected solar time whenever a chart exists.
+// The saved period remains a compatibility fallback for older profiles and charts
+// without a known birth time.
+export function correctedBirthTimeLabel(chart, profile) {
+  const periodId=chart?.timeCorrection?.periodId||profile?.timePeriod||traditionalHourForTime(profile?.time)?.id;
+  return traditionalTimeLabel(profile?.time,periodId);
 }
 
 export function formatSajuTime(hour,minute){

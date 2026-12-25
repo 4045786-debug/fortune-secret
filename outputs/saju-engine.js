@@ -1045,8 +1045,8 @@ var ManseryeokApp = (() => {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
       exports.isValidSolarDate = isValidSolarDate;
-      exports.lunarToSolar = lunarToSolar2;
-      exports.solarToLunar = solarToLunar2;
+      exports.lunarToSolar = lunarToSolar3;
+      exports.solarToLunar = solarToLunar3;
       var lunar_data_1 = require_lunar_data();
       var validation_1 = require_validation();
       var MS_PER_DAY = 864e5;
@@ -1060,7 +1060,7 @@ var ManseryeokApp = (() => {
         const d = new Date(Date.UTC(year, month - 1, day));
         return d.getUTCFullYear() === year && d.getUTCMonth() === month - 1 && d.getUTCDate() === day;
       }
-      function lunarToSolar2(year, month, day, isLeapMonth) {
+      function lunarToSolar3(year, month, day, isLeapMonth) {
         (0, validation_1.assertIntegerInRange)(year, lunar_data_1.LUNAR_MIN_YEAR, lunar_data_1.LUNAR_MAX_YEAR, "\uC74C\uB825 \uC5F0\uB3C4(year)");
         (0, validation_1.assertIntegerInRange)(month, 1, 12, "\uC74C\uB825 \uC6D4(month)");
         (0, validation_1.assertBoolean)(isLeapMonth, "\uC724\uB2EC \uC5EC\uBD80(isLeapMonth)");
@@ -1091,7 +1091,7 @@ var ManseryeokApp = (() => {
           day: solar.getUTCDate()
         };
       }
-      function solarToLunar2(year, month, day) {
+      function solarToLunar3(year, month, day) {
         if (!isValidSolarDate(year, month, day)) {
           throw new RangeError(`\uC720\uD6A8\uD558\uC9C0 \uC54A\uC740 \uC591\uB825 \uB0A0\uC9DC\uC785\uB2C8\uB2E4: ${year}-${month}-${day}`);
         }
@@ -2099,8 +2099,10 @@ var ManseryeokApp = (() => {
     buildZodiacFortune: () => buildZodiacFortune,
     calculateSaju: () => calculateSaju,
     compareSaju: () => compareSaju,
+    correctedBirthTimeLabel: () => correctedBirthTimeLabel,
     formatSajuTime: () => formatSajuTime,
     getBirthPlace: () => getBirthPlace,
+    getCareerRecommendation: () => getCareerRecommendation,
     getDailyReading: () => getDailyReading,
     getGyeokgukDisplayBasis: () => getGyeokgukDisplayBasis,
     getTerm: () => getTerm,
@@ -2577,9 +2579,16 @@ var ManseryeokApp = (() => {
     return decimal >= 23.5 || decimal < 1.5 ? TWELVE_HOURS[0] : TWELVE_HOURS.find((item) => decimal >= item.start && decimal < item.end) || TWELVE_HOURS[0];
   }
   function traditionalTimeLabel(time, periodId) {
-    if (!time || time === "\uC2DC\uAC04 \uBAA8\uB984") return "\uC2DC\uAC04 \uBAA8\uB984";
+    if (!time || time === "\uC2DC\uAC04 \uBAA8\uB984") {
+      const savedPeriod = getTraditionalHour(periodId);
+      return savedPeriod ? `${savedPeriod.name} (${savedPeriod.range})` : "\uC2DC\uAC04 \uBAA8\uB984";
+    }
     const period = getTraditionalHour(periodId) || traditionalHourForTime(time);
     return period ? `${period.name} (${period.range})` : time;
+  }
+  function correctedBirthTimeLabel(chart, profile) {
+    const periodId = chart?.timeCorrection?.periodId || profile?.timePeriod || traditionalHourForTime(profile?.time)?.id;
+    return traditionalTimeLabel(profile?.time, periodId);
   }
   function formatSajuTime(hour, minute) {
     const h = Number(hour), m = Number(minute);
@@ -2737,6 +2746,7 @@ var ManseryeokApp = (() => {
   }
 
   // src/tojeong.js
+  var import_manseryeok2 = __toESM(require_dist(), 1);
   var ELEMENTS4 = ["\uBAA9", "\uD654", "\uD1A0", "\uAE08", "\uC218"];
   var KEYWORDS2 = { \uBAA9: ["\uC548\uC815\uC131\uC7A5", "\uAE30\uD68C\uD3EC\uCC29", "\uC18D\uB3C4\uC870\uC808"], \uD654: ["\uD65C\uB825\uD68C\uBCF5", "\uAD00\uACC4\uD655\uC7A5", "\uC18D\uB3C4\uC870\uC808"], \uD1A0: ["\uAE30\uBC18\uB2E4\uC9C0\uAE30", "\uC2E4\uC18D\uAD00\uB9AC", "\uC548\uC815\uC131\uC7A5"], \uAE08: ["\uAE30\uC900\uC815\uB9AC", "\uAE30\uD68C\uD3EC\uCC29", "\uAF3C\uAF3C\uD55C\uD655\uC778"], \uC218: ["\uC720\uC5F0\uD55C\uD750\uB984", "\uB9C8\uC74C\uC815\uB9AC", "\uC18D\uB3C4\uC870\uC808"] };
   var MONTH_THEMES = [["\uACC4\uD68D", "\uC791\uC740 \uBAA9\uD45C\uBD80\uD130 \uC138\uC6CC \uBCF4\uC138\uC694."], ["\uAD00\uACC4", "\uBA3C\uC800 \uC548\uBD80\uB97C \uAC74\uB124\uBA74 \uD611\uB825\uC774 \uC26C\uC6CC\uC9D1\uB2C8\uB2E4."], ["\uC9D1\uC911", "\uC911\uC694\uD55C \uC77C\uC740 \uC21C\uC11C\uB97C \uC815\uD574 \uCC98\uB9AC\uD574 \uBCF4\uC138\uC694."], ["\uC815\uB9AC", "\uBBF8\uB904 \uB454 \uC77C\uC744 \uD558\uB098\uC529 \uB9C8\uBB34\uB9AC\uD558\uAE30 \uC88B\uC2B5\uB2C8\uB2E4."], ["\uAE30\uD68C", "\uC0C8 \uC81C\uC548\uC740 \uC870\uAC74\uC744 \uD655\uC778\uD55C \uB4A4 \uC6C0\uC9C1\uC774\uC138\uC694."], ["\uADE0\uD615", "\uC77C\uC815\uC5D0 \uC5EC\uC720\uB97C \uB450\uACE0 \uCCB4\uB825\uC744 \uC0B4\uD3B4\uBCF4\uC138\uC694."], ["\uD611\uB825", "\uC5ED\uD560\uACFC \uAE30\uB300\uB97C \uBBF8\uB9AC \uB098\uB204\uBA74 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4."], ["\uC810\uAC80", "\uACC4\uC57D\uACFC \uC9C0\uCD9C \uB0B4\uC5ED\uC744 \uB2E4\uC2DC \uD655\uC778\uD574 \uBCF4\uC138\uC694."], ["\uC804\uD658", "\uC775\uC219\uD55C \uBC29\uC2DD\uC5D0 \uC791\uC740 \uBCC0\uD654\uB97C \uC2DC\uB3C4\uD574 \uBCF4\uC138\uC694."], ["\uC218\uD655", "\uC313\uC544 \uC628 \uB178\uB825\uC774 \uACB0\uACFC\uB85C \uC774\uC5B4\uC9C0\uB294\uC9C0 \uC810\uAC80\uD558\uC138\uC694."], ["\uD734\uC2DD", "\uC18D\uB3C4\uB97C \uB0AE\uCD94\uACE0 \uD68C\uBCF5 \uC2DC\uAC04\uC744 \uB9C8\uB828\uD574 \uBCF4\uC138\uC694."], ["\uB9C8\uBB34\uB9AC", "\uC62C\uD574\uC758 \uC131\uACFC\uB97C \uB3CC\uC544\uBCF4\uACE0 \uB2E4\uC74C \uACC4\uD68D\uC744 \uC138\uC6CC \uBCF4\uC138\uC694."]];
@@ -2751,6 +2761,39 @@ var ManseryeokApp = (() => {
   function clamp2(value, min = 0, max = 100) {
     return Math.max(min, Math.min(max, value));
   }
+  var STEM_NUMBER = { \u7532: 9, \u5DF1: 9, \u4E59: 8, \u5E9A: 8, \u4E19: 7, \u8F9B: 7, \u4E01: 6, \u58EC: 6, \u620A: 5, \u7678: 5 };
+  var BRANCH_NUMBER = { \u5B50: 11, \u4E11: 13, \u5BC5: 10, \u536F: 10, \u8FB0: 13, \u5DF3: 9, \u5348: 9, \u672A: 13, \u7533: 12, \u9149: 12, \u620C: 13, \u4EA5: 11 };
+  var MONTH_BRANCH_NUMBER = { \u5B50: 9, \u4E11: 8, \u5BC5: 7, \u536F: 6, \u8FB0: 5, \u5DF3: 4, \u5348: 9, \u672A: 8, \u7533: 7, \u9149: 6, \u620C: 5, \u4EA5: 4 };
+  var DAY_BRANCH_NUMBER = { \u5B50: 9, \u4E11: 11, \u5BC5: 8, \u536F: 8, \u8FB0: 11, \u5DF3: 7, \u5348: 7, \u672A: 11, \u7533: 10, \u9149: 10, \u620C: 11, \u4EA5: 9 };
+  var UPPER_TRIGRAM = { 1: ["\uAC74\uAD18", "\u4E7E", "Qian"], 2: ["\uD0DC\uAD18", "\u514C", "Dui"], 3: ["\uB9AC\uAD18", "\u96E2", "Li"], 4: ["\uC9C4\uAD18", "\u9707", "Zhen"], 5: ["\uC190\uAD18", "\u5DFD", "Xun"], 6: ["\uAC10\uAD18", "\u574E", "Kan"], 7: ["\uAC04\uAD18", "\u826E", "Gen"], 8: ["\uACE4\uAD18", "\u5764", "Kun"] };
+  var remainder = (value, divisor) => value % divisor || divisor;
+  function traditionalGua(profile, year) {
+    if (!profile?.birthISO || !/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(profile.birthISO)) return null;
+    const [birthYear, birthMonth, birthDay] = profile.birthISO.split("-").map(Number);
+    let lunarBirth;
+    try {
+      lunarBirth = profile.calendar === "\uC591\uB825" ? (0, import_manseryeok2.solarToLunar)(birthYear, birthMonth, birthDay) : { year: birthYear, month: birthMonth, day: birthDay, isLeapMonth: profile.calendar === "\uC74C\uB825 \uC724\uB2EC" };
+    } catch {
+      return null;
+    }
+    if (!lunarBirth || lunarBirth.month < 1 || lunarBirth.month > 12 || lunarBirth.day < 1 || lunarBirth.day > 30) return null;
+    const first = (0, import_manseryeok2.lunarToSolar)(year, lunarBirth.month, 1, false), next = lunarBirth.month === 12 ? (0, import_manseryeok2.lunarToSolar)(year + 1, 1, 1, false) : (0, import_manseryeok2.lunarToSolar)(year, lunarBirth.month + 1, 1, false);
+    if (!first || !next) return null;
+    const lunarMonthDays = Math.round((Date.UTC(next.year, next.month - 1, next.day) - Date.UTC(first.year, first.month - 1, first.day)) / 864e5);
+    const targetSolar = (0, import_manseryeok2.lunarToSolar)(year, lunarBirth.month, Math.min(lunarBirth.day, lunarMonthDays), false);
+    if (!targetSolar) return null;
+    const yearChart = calculateSaju({ birthISO: `${year}-08-01`, calendar: "\uC591\uB825", timeKnown: false, birthPlace: profile.birthPlace || "seoul" });
+    const dayChart = calculateSaju({ birthISO: `${targetSolar.year}-${String(targetSolar.month).padStart(2, "0")}-${String(targetSolar.day).padStart(2, "0")}`, calendar: "\uC591\uB825", timeKnown: false, birthPlace: profile.birthPlace || "seoul" });
+    const yearPillar = yearChart.pillars.year, monthBranches = ["\u5BC5", "\u536F", "\u8FB0", "\u5DF3", "\u5348", "\u672A", "\u7533", "\u9149", "\u620C", "\u4EA5", "\u5B50", "\u4E11"], monthStemStarts = { \u7532: "\u4E19", \u5DF1: "\u4E19", \u4E59: "\u620A", \u5E9A: "\u620A", \u4E19: "\u5E9A", \u8F9B: "\u5E9A", \u4E01: "\u58EC", \u58EC: "\u58EC", \u620A: "\u7532", \u7678: "\u7532" }, stems = ["\u7532", "\u4E59", "\u4E19", "\u4E01", "\u620A", "\u5DF1", "\u5E9A", "\u8F9B", "\u58EC", "\u7678"], monthBranch = monthBranches[lunarBirth.month - 1], monthStem = stems[(stems.indexOf(monthStemStarts[yearPillar[0]]) + lunarBirth.month - 1) % 10], monthPillar = `${monthStem}${monthBranch}`, dayPillar = dayChart.pillars.day;
+    const age = year - lunarBirth.year + 1;
+    const upper = remainder(age + STEM_NUMBER[yearPillar[0]] + BRANCH_NUMBER[yearPillar[1]], 8);
+    const middle = remainder(lunarMonthDays + STEM_NUMBER[monthPillar[0]] + MONTH_BRANCH_NUMBER[monthPillar[1]], 6);
+    const lower = remainder(lunarBirth.day + STEM_NUMBER[dayPillar[0]] + DAY_BRANCH_NUMBER[dayPillar[1]], 3);
+    const number = upper * 100 + middle * 10 + lower;
+    const traditionalName = number === 331 ? "\uC591\uC801\uB300\uACE0 \uC218\uB871\uCC9C\uAE08(\u967D\u7FDF\u5927\u8CC8 \u624B\u5F04\u5343\u91D1)" : `${UPPER_TRIGRAM[upper][0]} \xB7 \uC911\uAD18 ${middle} \xB7 \uD558\uAD18 ${lower}`;
+    const traditionalNameEn = number === 331 ? "Great Merchant of Yangzhai, Handling a Thousand in Gold (\u967D\u7FDF\u5927\u8CC8 \u624B\u5F04\u5343\u91D1)" : `${UPPER_TRIGRAM[upper][2]} trigram \xB7 middle ${middle} \xB7 lower ${lower}`;
+    return { number, upper, middle, lower, yearPillar, monthPillar, dayPillar, lunarBirth, lunarMonthDays, age, upperName: UPPER_TRIGRAM[upper], traditionalName, traditionalNameEn };
+  }
   function buildTojeong(profile = null, year = 2027) {
     let chart = null;
     if (profile?.birthISO && /^\d{4}-\d{2}-\d{2}$/.test(profile.birthISO)) try {
@@ -2763,7 +2806,8 @@ var ManseryeokApp = (() => {
     const yearPillar = year === 2027 ? "\u4E01\u672A" : "\uC5F0\uC6B4";
     const seed = hash2(`${identity}|${year}|${yearPillar}`);
     const score = 60 + seed % 31;
-    const gua = seed % 144 + 1;
+    const guaParts = traditionalGua(profile, year);
+    const gua = guaParts?.number ?? null;
     const keywords = KEYWORDS2[element];
     const overall = score >= 82 ? "\uCC28\uBD84\uD55C \uC900\uBE44\uAC00 \uAE30\uD68C\uB97C \uC548\uC815\uC801\uC73C\uB85C \uD0A4\uC6B0\uB294 \uD55C \uD574\uC608\uC694." : score >= 70 ? "\uC775\uC219\uD55C \uAE30\uBC18\uC744 \uB2E4\uC9C0\uBA70 \uC791\uC740 \uBCC0\uD654\uB97C \uC2DC\uB3C4\uD558\uAE30 \uC88B\uC740 \uD750\uB984\uC774\uC5D0\uC694." : "\uD070 \uACB0\uC815\uBCF4\uB2E4 \uC0DD\uD65C\uC758 \uADE0\uD615\uACFC \uAFB8\uC900\uD55C \uC810\uAC80\uC774 \uB3C4\uC6C0\uC774 \uB418\uB294 \uD55C \uD574\uC608\uC694.";
     const summary = chart ? `${year}\uB144 \u4E01\u672A\uC758 \uC628\uD654\uD55C \uAE30\uC6B4\uACFC ${element} \uAE30\uC6B4\uC758 \uD2B9\uC131\uC744 \uD568\uAED8 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC77C\uAC04 ${chart.dayMaster.hanja}(${chart.dayMaster.hangul})\uC744 \uC911\uC2EC\uC73C\uB85C \uBCF4\uBA74, \uC62C\uD574\uB294 \uC548\uC815\uB41C \uAE30\uBC18\uC744 \uB2E4\uC9C0\uACE0 \uC8FC\uBCC0\uACFC \uC870\uD654\uB97C \uC774\uB8E8\uBA70 \uAFB8\uC900\uD788 \uACB0\uC2E4\uC744 \uC313\uB294 \uD750\uB984\uC774\uC5D0\uC694. \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uCDA9\uBD84\uD788 \uC0B4\uD53C\uACE0, \uC5EC\uC720 \uC788\uB294 \uC18D\uB3C4\uB85C \uC2E4\uC18D\uC744 \uB2E4\uC838 \uBCF4\uC138\uC694. \uC6B4\uC758 \uD750\uB984\uC740 \uC0DD\uD65C \uC18D \uD310\uB2E8\uC744 \uB3D5\uB294 \uCC38\uACE0\uB85C \uD65C\uC6A9\uD558\uB294 \uD3B8\uC774 \uC88B\uC2B5\uB2C8\uB2E4.` : `${year}\uB144 \u4E01\u672A\uC758 \uC628\uD654\uD558\uACE0 \uC870\uD654\uB85C\uC6B4 \uC0C1\uC9D5\uC744 \uBC14\uD0D5\uC73C\uB85C \uC62C\uD574\uC758 \uD070 \uD750\uB984\uC744 \uC0B4\uD3B4\uBD05\uB2C8\uB2E4. \uC548\uC815\uC801\uC778 \uC77C\uC0C1\uC744 \uC9C0\uD0A4\uBA70 \uC8FC\uBCC0\uACFC \uD611\uB825\uD558\uACE0, \uC791\uC740 \uACB0\uC2E4\uC744 \uAFB8\uC900\uD788 \uC313\uB294 \uD0DC\uB3C4\uAC00 \uB3C4\uC6C0\uC774 \uB3FC\uC694. \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uC870\uAC74\uC744 \uCDA9\uBD84\uD788 \uD655\uC778\uD558\uACE0 \uC5EC\uC720 \uC788\uAC8C \uC9C4\uD589\uD574 \uBCF4\uC138\uC694. \uAC1C\uC778\uC758 \uC0DD\uB144 \uC815\uBCF4\uAC00 \uC5C6\uC5B4 \uC77C\uBC18\uC801\uC778 \uC5F0\uC6B4 \uD480\uC774\uB85C \uC548\uB0B4\uD569\uB2C8\uB2E4.`;
@@ -2780,7 +2824,14 @@ var ManseryeokApp = (() => {
     });
     const guides = [`\uC77C\uAC04 ${chart?.dayMaster.hanja || "\uC77C\uAC04"}\uACFC ${element} \uAE30\uC6B4\uC744 \uCC38\uACE0\uD574, \uD070 \uBAA9\uD45C\uB97C \uC6D4\uBCC4 \uC2E4\uD589 \uACC4\uD68D\uC73C\uB85C \uB098\uB204\uC5B4 \uBCF4\uC138\uC694.`, `\uAE30\uD68C\uAC00 \uC654\uC744 \uB54C\uB294 \uC8FC\uBCC0\uACFC \uC0C1\uC758\uD558\uACE0 \uD655\uC778 \uAC00\uB2A5\uD55C \uC870\uAC74\uBD80\uD130 \uC815\uB9AC\uD558\uBA74 \uC548\uC815\uC801\uC73C\uB85C \uC120\uD0DD\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.`];
     const cautions = ["\uAE09\uD55C \uACB0\uC815\uC774\uB098 \uAC10\uC815\uC801\uC778 \uC9C0\uCD9C\uC740 \uD558\uB8E8 \uC815\uB3C4 \uC2DC\uAC04\uC744 \uB450\uACE0 \uB2E4\uC2DC \uC0B4\uD3B4\uBCF4\uC138\uC694.", "\uBC14\uC05C \uC2DC\uAE30\uC5D0\uB294 \uBD80\uD0C1\uC744 \uD63C\uC790 \uB5A0\uC548\uC9C0 \uB9D0\uACE0 \uC77C\uC815\uACFC \uC5ED\uD560\uC744 \uBBF8\uB9AC \uC870\uC815\uD574 \uBCF4\uC138\uC694."];
-    return { year, yearPillar, score, overall, gua, keywords, summary, categories, monthly, guides, cautions, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, hasChart: Boolean(chart) };
+    return { year, yearPillar, score, overall, gua, guaParts, keywords, summary, categories, monthly, guides, cautions, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, timeLabel: chart ? correctedBirthTimeLabel(chart, profile) : "\uC2DC\uAC04 \uC815\uBCF4 \uC5C6\uC74C", timePeriodId: chart?.timeCorrection?.periodId || null, hasChart: Boolean(chart) };
+  }
+
+  // src/career-recommendation.js
+  var FAMILY_BY_TEN_GOD = { \uC2DD\uC2E0: "maker", \uC0C1\uAD00: "maker", \uD3B8\uC7AC: "operator", \uC815\uC7AC: "operator", \uD3B8\uAD00: "manager", \uC815\uAD00: "manager", \uD3B8\uC778: "analyst", \uC815\uC778: "analyst", \uBE44\uACAC: "solo", \uAC81\uC7AC: "solo" };
+  function getCareerRecommendation(chart) {
+    const tenGod = getTopTenGods(chart?.tenGods)[0] || chart?.gyeokguk?.tenGod || "\uBE44\uACAC";
+    return { tenGod, family: FAMILY_BY_TEN_GOD[tenGod] || "analyst" };
   }
 
   // src/new-year.js
@@ -2831,8 +2882,8 @@ var ManseryeokApp = (() => {
     const quarters = QUARTERS.map(([quarter, season, keyword, advice2], index) => ({ quarter, season, keyword, advice: advice2, score: clamp3(score + QUARTER_SCORE_OFFSETS[(index + rotation) % QUARTER_SCORE_OFFSETS.length]) }));
     const points = [{ title: "\uD589\uC6B4\uC758 \uC0C9\uC0C1", value: theme.color }, { title: "\uD589\uC6B4\uC758 \uBC29\uD5A5", value: theme.direction }, { title: "\uD589\uC6B4\uC758 \uACC4\uC808", value: theme.season }, { title: "\uCD94\uCC9C \uC2B5\uAD00", value: theme.habit }];
     const resolution = chart ? `${chart.dayMaster.hanja} \uC77C\uAC04\uACFC ${element} \uC624\uD589\uC758 \uAC15\uC810\uC744 \uC0B4\uB824, \uC62C\uD574\uB294 \uAFB8\uC900\uD788 \uC774\uC5B4\uAC08 \uC218 \uC788\uB294 \uBAA9\uD45C \uD558\uB098\uB97C \uC815\uD574 \uBCF4\uC138\uC694.` : "\uC62C\uD574\uB294 \uC2E4\uCC9C \uAC00\uB2A5\uD55C \uBAA9\uD45C \uD558\uB098\uB97C \uC815\uD558\uACE0, \uB9E4\uB2EC \uC791\uC740 \uC9C4\uC804\uC744 \uD655\uC778\uD574 \uBCF4\uC138\uC694.";
-    const timeLabel = chart ? traditionalTimeLabel(profile.time, profile.timePeriod) : "\uC2DC\uAC04 \uC815\uBCF4 \uC5C6\uC74C";
-    return { year, yearPillar, score, overall, summary, keywords: theme.keywords, categories, quarters, points, resolution, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, birthISO: chart ? profile.birthISO : null, timeLabel, hasChart: Boolean(chart) };
+    const timeLabel = chart ? correctedBirthTimeLabel(chart, profile) : "\uC2DC\uAC04 \uC815\uBCF4 \uC5C6\uC74C";
+    return { year, yearPillar, score, overall, summary, keywords: theme.keywords, categories, quarters, points, resolution, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, birthISO: chart ? profile.birthISO : null, timeLabel, timePeriodId: chart?.timeCorrection?.periodId || null, hasChart: Boolean(chart) };
   }
 
   // src/biorhythm.js
@@ -2877,8 +2928,13 @@ var ManseryeokApp = (() => {
     const restPeriod = TWELVE_HOURS[periodIndex];
     const best = [...rhythms].sort((a, b) => b.value - a.value)[0];
     const dateText = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now);
-    const birthTime = traditionalTimeLabel(profile?.time, profile?.timePeriod);
-    return { date: today, dateText, birthISO: hasBirth ? profile.birthISO : null, birthTime, hasBirth, days, score, summary, keywords, rhythms, series, restPeriod: `${restPeriod.name} (${restPeriod.range})`, bestActivity: best.key === "physical" ? "\uAC00\uBCBC\uC6B4 \uC0B0\uCC45\uC774\uB098 \uC2A4\uD2B8\uB808\uCE6D" : best.key === "emotional" ? "\uD3B8\uC548\uD55C \uB300\uD654\uB098 \uCDE8\uBBF8 \uC2DC\uAC04" : "\uC77D\uAE30\xB7\uC815\uB9AC\uCC98\uB7FC \uC9D1\uC911\uC774 \uD544\uC694\uD55C \uC77C", avoid: lowest.value <= -40 ? "\uACFC\uD55C \uC77C\uC815\uACFC \uB2A6\uC740 \uC2DC\uAC04\uAE4C\uC9C0 \uC774\uC5B4\uC9C0\uB294 \uD65C\uB3D9" : "\uD55C \uBC88\uC5D0 \uC5EC\uB7EC \uC77C\uC744 \uBAB0\uC544\uC11C \uCC98\uB9AC\uD558\uAE30", tip: "\uBAB8\uC758 \uC2E0\uD638\uB97C \uC0B4\uD53C\uBA70 \uD560 \uC77C\uACFC \uC274 \uC2DC\uAC04\uC744 \uD568\uAED8 \uACC4\uD68D\uD574 \uBCF4\uC138\uC694." };
+    let chart = null;
+    if (hasBirth && profile?.time && profile.time !== "\uC2DC\uAC04 \uBAA8\uB984") try {
+      chart = calculateSaju({ birthISO: profile.birthISO, time: profile.time, timeKnown: true, calendar: profile.calendar || "\uC591\uB825", gender: profile.gender, birthPlace: profile.birthPlace || "seoul" });
+    } catch {
+    }
+    const birthTime = correctedBirthTimeLabel(chart, profile);
+    return { date: today, dateText, birthISO: hasBirth ? profile.birthISO : null, birthTime, timePeriodId: chart?.timeCorrection?.periodId || null, hasBirth, days, score, summary, keywords, rhythms, series, restPeriod: `${restPeriod.name} (${restPeriod.range})`, bestActivity: best.key === "physical" ? "\uAC00\uBCBC\uC6B4 \uC0B0\uCC45\uC774\uB098 \uC2A4\uD2B8\uB808\uCE6D" : best.key === "emotional" ? "\uD3B8\uC548\uD55C \uB300\uD654\uB098 \uCDE8\uBBF8 \uC2DC\uAC04" : "\uC77D\uAE30\xB7\uC815\uB9AC\uCC98\uB7FC \uC9D1\uC911\uC774 \uD544\uC694\uD55C \uC77C", avoid: lowest.value <= -40 ? "\uACFC\uD55C \uC77C\uC815\uACFC \uB2A6\uC740 \uC2DC\uAC04\uAE4C\uC9C0 \uC774\uC5B4\uC9C0\uB294 \uD65C\uB3D9" : "\uD55C \uBC88\uC5D0 \uC5EC\uB7EC \uC77C\uC744 \uBAB0\uC544\uC11C \uCC98\uB9AC\uD558\uAE30", tip: "\uBAB8\uC758 \uC2E0\uD638\uB97C \uC0B4\uD53C\uBA70 \uD560 \uC77C\uACFC \uC274 \uC2DC\uAC04\uC744 \uD568\uAED8 \uACC4\uD68D\uD574 \uBCF4\uC138\uC694." };
   }
 
   // src/zodiac-fortune.js
@@ -2986,7 +3042,7 @@ var ManseryeokApp = (() => {
   }
 
   // src/almanac.js
-  var import_manseryeok2 = __toESM(require_dist(), 1);
+  var import_manseryeok3 = __toESM(require_dist(), 1);
   var STEMS2 = ["\u7532", "\u4E59", "\u4E19", "\u4E01", "\u620A", "\u5DF1", "\u5E9A", "\u8F9B", "\u58EC", "\u7678"];
   var BRANCHES2 = ["\u5B50", "\u4E11", "\u5BC5", "\u536F", "\u8FB0", "\u5DF3", "\u5348", "\u672A", "\u7533", "\u9149", "\u620C", "\u4EA5"];
   var STEM_KO = ["\uAC11", "\uC744", "\uBCD1", "\uC815", "\uBB34", "\uAE30", "\uACBD", "\uC2E0", "\uC784", "\uACC4"];
@@ -3019,7 +3075,7 @@ var ManseryeokApp = (() => {
     const chart = calculateSaju({ birthISO: dateISO, calendar: "\uC591\uB825", timeKnown: false });
     const dayPillar = chart.pillars.day;
     const dayHangul = `${STEM_KO[STEMS2.indexOf(dayPillar[0])]}${BRANCH_KO[BRANCHES2.indexOf(dayPillar[1])]}`;
-    const lunar = (0, import_manseryeok2.solarToLunar)(year, month, day);
+    const lunar = (0, import_manseryeok3.solarToLunar)(year, month, day);
     const lunarText = `${lunar.isLeapMonth ? "\uC724" : ""}\uC74C\uB825 ${lunar.year}\uB144 ${lunar.month}\uC6D4 ${lunar.day}\uC77C`;
     const noHands = [9, 10, 19, 20, 29, 30].includes(lunar.day);
     const seed = hash6(`${dateISO}|${dayPillar}|${lunar.month}-${lunar.day}`);

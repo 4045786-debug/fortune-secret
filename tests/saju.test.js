@@ -6,7 +6,8 @@ import { BIRTH_PLACES } from '../src/birth-places.js';
 import { interpretSaju } from '../src/interpretation.js';
 import { buildTodayFortune } from '../src/today-fortune.js';
 import { tarotCards } from '../src/tarot.js';
-import { analyzeCompatibility, formatSajuTime, getTraditionalHour, traditionalHourForTime, traditionalTimeLabel } from '../src/compatibility.js';
+import { analyzeCompatibility, formatSajuTime, getTraditionalHour, traditionalHourForTime, traditionalTimeLabel, correctedBirthTimeLabel } from '../src/compatibility.js';
+import { getCareerRecommendation } from '../src/career-recommendation.js';
 import { buildWeeklyLotto } from '../src/weekly-lotto.js';
 import { interpretDream } from '../src/dream.js';
 import { buildTojeong } from '../src/tojeong.js';
@@ -484,6 +485,34 @@ test('2027 Tojeong reading uses Jeong-mi and reflects a saved saju chart', () =>
   const personalized=buildTojeong({birthISO:'1971-09-18',calendar:'양력',time:'10:00',timePeriod:'sashi'});
   assert.equal(personalized.hasChart,true);
   assert.deepEqual(personalized.pillars,{year:'辛亥',month:'丁酉',day:'丙午',hour:'癸巳'});
+});
+test('corrected birth hour is shared by Saju, Tojeong, New Year, and biorhythm', () => {
+  const profile={birthISO:'1988-07-01',calendar:'양력',time:'12:00',timePeriod:'oshi',gender:'남자',birthPlace:'seoul'};
+  const chart=calculateSaju({...profile,timeKnown:true});
+  assert.equal(chart.timeCorrection.solar,'10:24');
+  assert.equal(chart.timeCorrection.periodId,'sashi');
+  assert.equal(correctedBirthTimeLabel(chart,profile),'사시 (09~11시)');
+  assert.equal(traditionalTimeLabel(undefined,'sashi'),'사시 (09~11시)');
+  assert.equal(buildTojeong(profile,2027).timeLabel,'사시 (09~11시)');
+  assert.equal(buildNewYear(profile,2027).timeLabel,'사시 (09~11시)');
+  assert.equal(buildBiorhythm(profile,new Date(2026,11,18)).birthTime,'사시 (09~11시)');
+});
+test('Tojeong uses the traditional 8-6-3 calculation and names the sample gua', () => {
+  const result=buildTojeong({birthISO:'1988-07-01',calendar:'양력',time:'12:00',gender:'남자',birthPlace:'seoul'},2027);
+  assert.deepEqual([result.guaParts.upper,result.guaParts.middle,result.guaParts.lower],[3,3,1]);
+  assert.equal(result.gua,331);
+  assert.equal(result.guaParts.yearPillar,'丁未');
+  assert.equal(result.guaParts.monthPillar,'丙午');
+  assert.equal(result.guaParts.dayPillar,'壬申');
+  assert.equal(result.guaParts.traditionalName,'양적대고 수롱천금(陽翟大賈 手弄千金)');
+});
+test('Saju and career report use the same strongest Ten God career recommendation', () => {
+  const chart=calculateSaju({birthISO:'1988-07-01',calendar:'양력',time:'12:00',timeKnown:true,gender:'남자',birthPlace:'seoul'});
+  const [primary]=getTopTenGods(chart.tenGods),recommendation=getCareerRecommendation(chart);
+  assert.equal(primary,'상관');
+  assert.deepEqual(recommendation,{tenGod:'상관',family:'maker'});
+  assert.equal(ko.modal.career.profiles[recommendation.family].examples,'마케팅·광고, 영상·미디어, 영업·PR, 콘텐츠 기획·제작');
+  assert.equal(en.modal.career.profiles[recommendation.family].examples,'Marketing and advertising, video and media, sales and PR, content strategy and production');
 });
 test('Tojeong KR/EN render copy resolves overall, all area cards, and score-banded monthly readings', () => {
   const result=buildTojeong({birthISO:'1971-09-18',calendar:'양력',timeKnown:false,gender:'남자'},2027);

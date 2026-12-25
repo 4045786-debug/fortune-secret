@@ -3,10 +3,11 @@ export { calculateSaju, compareSaju, getTerm, solarTermKst, isValidSexagenaryPil
 export { interpretSaju } from './interpretation.js';
 export { buildTodayFortune } from './today-fortune.js';
 export { tarotCards } from './tarot.js';
-export { analyzeCompatibility, formatSajuTime, TWELVE_HOURS, getTraditionalHour, traditionalHourForTime, traditionalTimeLabel } from './compatibility.js';
+export { analyzeCompatibility, formatSajuTime, TWELVE_HOURS, getTraditionalHour, traditionalHourForTime, traditionalTimeLabel, correctedBirthTimeLabel } from './compatibility.js';
 export { buildWeeklyLotto } from './weekly-lotto.js';
 export { interpretDream } from './dream.js';
 export { buildTojeong } from './tojeong.js';
+export { getCareerRecommendation } from './career-recommendation.js';
 export { buildNewYear } from './new-year.js';
 export { buildBiorhythm } from './biorhythm.js';
 export { ZODIACS, getUserZodiac, buildZodiacFortune } from './zodiac-fortune.js';
