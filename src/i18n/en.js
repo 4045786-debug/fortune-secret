@@ -33,8 +33,9 @@ export default {
   modal: {
     profile:{title:'My Profile',description:'Save the basic details used for your readings.'},
     common: {
-      name: 'Name', birthPlace:'Birth Time Zone', gender: 'Gender', noSelection: 'Prefer not to say', male: 'Male', female: 'Female', birthDate: 'Date of birth',
-      birthTime: 'Birth time', timeUnknown: 'Unknown', calendar: 'Calendar', solar: 'Solar', lunar: 'Lunar', leapMonth: 'Leap month',
+      name: 'Name', birthPlace:'Birth city', customPlace:'Enter manually', customPlaceName:'City name', timezone:'Time zone (IANA)', timezoneInvalid:'Enter a valid IANA time zone.', longitude:'Longitude (east + / west −)', gender: 'Gender', noSelection: 'Prefer not to say', male: 'Male', female: 'Female', birthDate: 'Date of birth',
+      birthTime: 'Birth time', timeUnknown: 'Unknown', timeCorrection:'Input {input} → Solar {solar} ({period})', timeCorrectionChanged:'Solar-time correction shifted the traditional hour.', calendar: 'Calendar', solar: 'Solar', lunar: 'Lunar', leapMonth: 'Leap month',
+      periodNames:{jasi:'Jasi',chuksi:'Chuksi',inshi:'Insi',myosi:'Myosi',jinshi:'Jinsi',sashi:'Sasi',oshi:'Osi',mishi:'Misi',shinshi:'Sinsi',yushi:'Yusi',sulshi:'Sulsi',haeshi:'Haesi'},
       savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share app', shareApp: 'Share', appShareTitle: 'Fortune Secret', appShareText: 'Check your daily fortune, traditional Saju, compatibility, and tarot for free.', appCopied: 'App link copied', copied: 'Link copied.', copyFailed: 'Could not copy the link.', partner: 'Partner', done: 'Done', close: 'Close',
       periods: { jasi:'Rat hour (23:00–01:00)', chuksi:'Ox hour (01:00–03:00)', inshi:'Tiger hour (03:00–05:00)', myosi:'Rabbit hour (05:00–07:00)', jinshi:'Dragon hour (07:00–09:00)', sashi:'Snake hour (09:00–11:00)', oshi:'Horse hour (11:00–13:00)', mishi:'Goat hour (13:00–15:00)', shinshi:'Monkey hour (15:00–17:00)', yushi:'Rooster hour (17:00–19:00)', sulshi:'Dog hour (19:00–21:00)', haeshi:'Pig hour (21:00–23:00)' },
     },

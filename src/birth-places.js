@@ -37,6 +37,12 @@ export const BIRTH_PLACES = [
   { id:'utc-plus-8-45', offset:'+08:45', en:'(UTC+08:45) Eucla', ko:'(UTC+08:45) 유클라', timezone:'Australia/Eucla', longitude:128.8833 },
   { id:'seoul', offset:'+09:00', en:'(UTC+09:00) Seoul (KST)', ko:'(UTC+09:00) 서울 (KST)', timezone:'Asia/Seoul', longitude:126.978 },
   { id:'busan', offset:'+09:00', en:'(UTC+09:00) Busan, South Korea', ko:'(UTC+09:00) 부산, 대한민국', timezone:'Asia/Seoul', longitude:129.0756 },
+  { id:'daegu', offset:'+09:00', en:'(UTC+09:00) Daegu, South Korea', ko:'(UTC+09:00) 대구, 대한민국', timezone:'Asia/Seoul', longitude:128.6014 },
+  { id:'incheon', offset:'+09:00', en:'(UTC+09:00) Incheon, South Korea', ko:'(UTC+09:00) 인천, 대한민국', timezone:'Asia/Seoul', longitude:126.7052 },
+  { id:'gwangju', offset:'+09:00', en:'(UTC+09:00) Gwangju, South Korea', ko:'(UTC+09:00) 광주, 대한민국', timezone:'Asia/Seoul', longitude:126.8526 },
+  { id:'daejeon', offset:'+09:00', en:'(UTC+09:00) Daejeon, South Korea', ko:'(UTC+09:00) 대전, 대한민국', timezone:'Asia/Seoul', longitude:127.3845 },
+  { id:'ulsan', offset:'+09:00', en:'(UTC+09:00) Ulsan, South Korea', ko:'(UTC+09:00) 울산, 대한민국', timezone:'Asia/Seoul', longitude:129.3114 },
+  { id:'jeju', offset:'+09:00', en:'(UTC+09:00) Jeju, South Korea', ko:'(UTC+09:00) 제주, 대한민국', timezone:'Asia/Seoul', longitude:126.5312 },
   { id:'tokyo', offset:'+09:00', en:'(UTC+09:00) Tokyo (JST)', ko:'(UTC+09:00) 도쿄 (JST)', timezone:'Asia/Tokyo', longitude:139.6917 },
   { id:'utc-plus-9-30', offset:'+09:30', en:'(UTC+09:30) Adelaide', ko:'(UTC+09:30) 애들레이드', timezone:'Australia/Adelaide', longitude:138.6007 },
   { id:'sydney', offset:'+10:00', en:'(UTC+10:00) Sydney, Melbourne (AEST)', ko:'(UTC+10:00) 시드니·멜버른 (AEST)', timezone:'Australia/Sydney', longitude:151.2093 },
@@ -48,4 +54,7 @@ export const BIRTH_PLACES = [
   { id:'utc-plus-13', offset:'+13:00', en:'(UTC+13:00) Samoa, Tonga', ko:'(UTC+13:00) 사모아·통가', timezone:'Pacific/Apia', longitude:-171.7514 },
   { id:'utc-plus-14', offset:'+14:00', en:'(UTC+14:00) Kiritimati Island', ko:'(UTC+14:00) 키리티마티섬', timezone:'Pacific/Kiritimati', longitude:-157.4 },
 ];
-export function getBirthPlace(id='seoul') { return BIRTH_PLACES.find(place=>place.id===id)||BIRTH_PLACES.find(place=>place.id==='seoul'); }
+export function getBirthPlace(id='seoul') {
+  if(id&&typeof id==='object'&&typeof id.timezone==='string'&&Number.isFinite(Number(id.longitude)))return {...id,longitude:Number(id.longitude)};
+  return BIRTH_PLACES.find(place=>place.id===id)||BIRTH_PLACES.find(place=>place.id==='seoul');
+}

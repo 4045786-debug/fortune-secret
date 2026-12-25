@@ -159,6 +159,26 @@ test('selected North American birth places apply their own time zones and longit
   assert.deepEqual(calculateSaju({ ...base, birthPlace:'vancouver' }).pillars, { year:'壬辰', month:'壬寅', day:'乙未', hour:'乙酉' });
 });
 
+test('Seoul time correction keeps the solar hour branch on either side of the Sasi to Osi boundary',()=>{
+  const before=calculateSaju({birthISO:'1990-05-10',time:'11:15',timeKnown:true,calendar:'양력',birthPlace:'seoul'});
+  const after=calculateSaju({birthISO:'1990-05-10',time:'11:45',timeKnown:true,calendar:'양력',birthPlace:'seoul'});
+  assert.equal(before.timeCorrection.periodId,'sashi');
+  assert.equal(before.timeCorrection.changed,true);
+  assert.equal(before.pillars.hour,'辛巳');
+  assert.equal(after.timeCorrection.periodId,'oshi');
+  assert.equal(after.timeCorrection.changed,false);
+  assert.equal(after.pillars.hour,'壬午');
+});
+
+test('additional Korean cities and manually entered city coordinates reach the chart engine',()=>{
+  for(const id of ['daegu','incheon','gwangju','daejeon','ulsan','jeju'])assert.ok(BIRTH_PLACES.some(place=>place.id===id),id);
+  const input={birthISO:'1990-05-10',time:'11:15',timeKnown:true,calendar:'양력'};
+  const seoul=calculateSaju({...input,birthPlace:'seoul'});
+  const custom=calculateSaju({...input,birthPlace:{id:'custom',name:'Seoul',timezone:'Asia/Seoul',longitude:126.978}});
+  assert.deepEqual(custom.pillars,seoul.pillars);
+  assert.deepEqual(custom.timeCorrection,seoul.timeCorrection);
+});
+
 test('1971-09-18, unknown birth time: year/month/day pillars and blank hour', () => {
   const r = calculateSaju({ birthISO:'1971-09-18', calendar:'양력', timeKnown:false, gender:'남자' });
   assert.deepEqual(r.pillars, { year:'辛亥', month:'丁酉', day:'丙午', hour:null });

@@ -33,8 +33,9 @@ export default {
   modal: {
     profile:{title:'내 정보',description:'운세 풀이에 사용할 기본 정보를 등록할 수 있어요.'},
     common: {
-      name: '이름', birthPlace:'출생지 시간대', gender: '성별', noSelection: '선택 안 함', male: '남자', female: '여자', birthDate: '생년월일',
-      birthTime: '태어난 시간', timeUnknown: '시간 모름', calendar: '달력 기준', solar: '양력', lunar: '음력', leapMonth: '윤달',
+      name: '이름', birthPlace:'출생 도시', customPlace:'직접 입력', customPlaceName:'도시 이름', timezone:'시간대 (IANA)', timezoneInvalid:'유효한 IANA 시간대를 입력해 주세요.', longitude:'경도 (동경 + / 서경 −)', gender: '성별', noSelection: '선택 안 함', male: '남자', female: '여자', birthDate: '생년월일',
+      birthTime: '태어난 시간', timeUnknown: '시간 모름', timeCorrection:'입력 {input} → 보정 {solar} ({period})', timeCorrectionChanged:'진태양시 보정으로 적용 시진이 달라졌습니다.', calendar: '달력 기준', solar: '양력', lunar: '음력', leapMonth: '윤달',
+      periodNames:{jasi:'자시',chuksi:'축시',inshi:'인시',myosi:'묘시',jinshi:'진시',sashi:'사시',oshi:'오시',mishi:'미시',shinshi:'신시',yushi:'유시',sulshi:'술시',haeshi:'해시'},
       savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '전통 사주, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
       periods: { jasi:'자시 (23~01시)', chuksi:'축시 (01~03시)', inshi:'인시 (03~05시)', myosi:'묘시 (05~07시)', jinshi:'진시 (07~09시)', sashi:'사시 (09~11시)', oshi:'오시 (11~13시)', mishi:'미시 (13~15시)', shinshi:'신시 (15~17시)', yushi:'유시 (17~19시)', sulshi:'술시 (19~21시)', haeshi:'해시 (21~23시)' },
     },

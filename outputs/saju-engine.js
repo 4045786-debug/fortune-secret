@@ -1271,7 +1271,7 @@ var ManseryeokApp = (() => {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
       exports.apparentSolarLongitude = apparentSolarLongitude;
-      exports.equationOfTimeMinutes = equationOfTimeMinutes;
+      exports.equationOfTimeMinutes = equationOfTimeMinutes2;
       exports.solveSolarLongitudeInstant = solveSolarLongitudeInstant;
       var DEG2RAD = Math.PI / 180;
       var RAD2DEG = 180 / Math.PI;
@@ -1300,7 +1300,7 @@ var ManseryeokApp = (() => {
         const apparent = trueLong - 569e-5 - 478e-5 * Math.sin(omega * DEG2RAD);
         return normalizeDegrees(apparent);
       }
-      function equationOfTimeMinutes(ms) {
+      function equationOfTimeMinutes2(ms) {
         const jd = julianDayFromMs(ms);
         const { L0, M, e, epsilon } = solarElements(jd);
         const epsRad = epsilon * DEG2RAD;
@@ -2156,6 +2156,12 @@ var ManseryeokApp = (() => {
     { id: "utc-plus-8-45", offset: "+08:45", en: "(UTC+08:45) Eucla", ko: "(UTC+08:45) \uC720\uD074\uB77C", timezone: "Australia/Eucla", longitude: 128.8833 },
     { id: "seoul", offset: "+09:00", en: "(UTC+09:00) Seoul (KST)", ko: "(UTC+09:00) \uC11C\uC6B8 (KST)", timezone: "Asia/Seoul", longitude: 126.978 },
     { id: "busan", offset: "+09:00", en: "(UTC+09:00) Busan, South Korea", ko: "(UTC+09:00) \uBD80\uC0B0, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 129.0756 },
+    { id: "daegu", offset: "+09:00", en: "(UTC+09:00) Daegu, South Korea", ko: "(UTC+09:00) \uB300\uAD6C, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 128.6014 },
+    { id: "incheon", offset: "+09:00", en: "(UTC+09:00) Incheon, South Korea", ko: "(UTC+09:00) \uC778\uCC9C, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 126.7052 },
+    { id: "gwangju", offset: "+09:00", en: "(UTC+09:00) Gwangju, South Korea", ko: "(UTC+09:00) \uAD11\uC8FC, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 126.8526 },
+    { id: "daejeon", offset: "+09:00", en: "(UTC+09:00) Daejeon, South Korea", ko: "(UTC+09:00) \uB300\uC804, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 127.3845 },
+    { id: "ulsan", offset: "+09:00", en: "(UTC+09:00) Ulsan, South Korea", ko: "(UTC+09:00) \uC6B8\uC0B0, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 129.3114 },
+    { id: "jeju", offset: "+09:00", en: "(UTC+09:00) Jeju, South Korea", ko: "(UTC+09:00) \uC81C\uC8FC, \uB300\uD55C\uBBFC\uAD6D", timezone: "Asia/Seoul", longitude: 126.5312 },
     { id: "tokyo", offset: "+09:00", en: "(UTC+09:00) Tokyo (JST)", ko: "(UTC+09:00) \uB3C4\uCFC4 (JST)", timezone: "Asia/Tokyo", longitude: 139.6917 },
     { id: "utc-plus-9-30", offset: "+09:30", en: "(UTC+09:30) Adelaide", ko: "(UTC+09:30) \uC560\uB4E4\uB808\uC774\uB4DC", timezone: "Australia/Adelaide", longitude: 138.6007 },
     { id: "sydney", offset: "+10:00", en: "(UTC+10:00) Sydney, Melbourne (AEST)", ko: "(UTC+10:00) \uC2DC\uB4DC\uB2C8\xB7\uBA5C\uBC84\uB978 (AEST)", timezone: "Australia/Sydney", longitude: 151.2093 },
@@ -2168,6 +2174,7 @@ var ManseryeokApp = (() => {
     { id: "utc-plus-14", offset: "+14:00", en: "(UTC+14:00) Kiritimati Island", ko: "(UTC+14:00) \uD0A4\uB9AC\uD2F0\uB9C8\uD2F0\uC12C", timezone: "Pacific/Kiritimati", longitude: -157.4 }
   ];
   function getBirthPlace(id = "seoul") {
+    if (id && typeof id === "object" && typeof id.timezone === "string" && Number.isFinite(Number(id.longitude))) return { ...id, longitude: Number(id.longitude) };
     return BIRTH_PLACES.find((place) => place.id === id) || BIRTH_PLACES.find((place) => place.id === "seoul");
   }
 
@@ -2181,6 +2188,12 @@ var ManseryeokApp = (() => {
   var monthBranchHiddenStems = { \u5B50: ["\u7678"], \u4E11: ["\u5DF1", "\u7678", "\u8F9B"], \u5BC5: ["\u7532", "\u4E19", "\u620A"], \u536F: ["\u4E59"], \u8FB0: ["\u620A", "\u4E59", "\u7678"], \u5DF3: ["\u4E19", "\u620A", "\u5E9A"], \u5348: ["\u4E01", "\u5DF1"], \u672A: ["\u5DF1", "\u4E01", "\u4E59"], \u7533: ["\u5E9A", "\u58EC", "\u620A"], \u9149: ["\u8F9B"], \u620C: ["\u620A", "\u8F9B", "\u4E01"], \u4EA5: ["\u58EC", "\u7532"] };
   var TEN_GOD_ORDER = ["\uBE44\uACAC", "\uAC81\uC7AC", "\uC2DD\uC2E0", "\uC0C1\uAD00", "\uD3B8\uC7AC", "\uC815\uC7AC", "\uD3B8\uAD00", "\uC815\uAD00", "\uD3B8\uC778", "\uC815\uC778"];
   var samjaeGroups = [{ birth: ["\u5BC5", "\u5348", "\u620C"], years: ["\u7533", "\u9149", "\u620C"] }, { birth: ["\u5DF3", "\u9149", "\u4E11"], years: ["\u4EA5", "\u5B50", "\u4E11"] }, { birth: ["\u7533", "\u5B50", "\u8FB0"], years: ["\u5BC5", "\u536F", "\u8FB0"] }, { birth: ["\u4EA5", "\u536F", "\u672A"], years: ["\u5DF3", "\u5348", "\u672A"] }];
+  var hourPeriodIds = ["jasi", "chuksi", "inshi", "myosi", "jinshi", "sashi", "oshi", "mishi", "shinshi", "yushi", "sulshi", "haeshi"];
+  function hourPeriodForTime(time) {
+    const [hour, minute] = String(time || "00:00").split(":").map(Number), decimal = hour + minute / 60;
+    if (decimal >= 23.5 || decimal < 1.5) return "jasi";
+    return hourPeriodIds[Math.floor((decimal + 1) / 2)] || "jasi";
+  }
   function getTopTenGods(tenGods) {
     const counts = /* @__PURE__ */ new Map();
     for (const pillar of Object.values(tenGods || {})) for (const position of ["stem", "branch"]) {
@@ -2251,6 +2264,14 @@ var ManseryeokApp = (() => {
       day: obj.day.hanja,
       hour: input.timeKnown ? obj.hour.hanja : null
     };
+    let timeCorrection = null;
+    if (input.timeKnown) {
+      const instantUTC = Date.UTC(calcYear, calcMonth - 1, calcDay, calcHour, calcMinute) - 540 * 6e4;
+      const apparentMs = instantUTC + (place.longitude * 4 + (0, import_manseryeok.equationOfTimeMinutes)(instantUTC)) * 6e4;
+      const apparent = new Date(apparentMs), solarTime = `${String(apparent.getUTCHours()).padStart(2, "0")}:${String(apparent.getUTCMinutes()).padStart(2, "0")}`;
+      const periodId = hourPeriodIds[hanjaBranches.indexOf(pillars.hour[1])] || "jasi";
+      timeCorrection = { input: input.time, solar: solarTime, periodId, changed: hourPeriodForTime(input.time) !== periodId };
+    }
     if (Object.values(pillars).some((pillar) => pillar !== null && !isValidSexagenaryPillar(pillar))) throw new Error("Calculated pillar is not a valid sexagenary pair");
     const elements = { \uBAA9: 0, \uD654: 0, \uD1A0: 0, \uAE08: 0, \uC218: 0 };
     for (const name of ["year", "month", "day", ...input.timeKnown ? ["hour"] : []]) {
@@ -2286,7 +2307,7 @@ var ManseryeokApp = (() => {
     });
     const favorableElement = Object.keys(elements).reduce((best, key) => elements[key] < elements[best] ? key : best, Object.keys(elements)[0]);
     const favorableInfo = { \uBAA9: { color: "\uCD08\uB85D\uC0C9", direction: "\uB3D9\uCABD", number: "3\xB78", tip: "\uC0C8\uB85C\uC6B4 \uBC30\uC6C0\uC744 \uC9E7\uAC8C \uC2DC\uC791\uD558\uACE0 \uACC4\uD68D\uC744 \uD55C \uB2E8\uACC4\uC529 \uD0A4\uC6CC \uBCF4\uC138\uC694." }, \uD654: { color: "\uBE68\uAC15\xB7\uC8FC\uD669", direction: "\uB0A8\uCABD", number: "2\xB77", tip: "\uD587\uBE5B\uACFC \uAC00\uBCBC\uC6B4 \uC6C0\uC9C1\uC784\uC744 \uB354\uD558\uACE0 \uB530\uB73B\uD55C \uB300\uD654\uB97C \uB098\uB220 \uBCF4\uC138\uC694." }, \uD1A0: { color: "\uB178\uB791\xB7\uBCA0\uC774\uC9C0", direction: "\uC911\uC559\xB7\uB0A8\uC11C\uCABD", number: "5\xB710", tip: "\uC0DD\uD65C \uACF5\uAC04\uACFC \uC77C\uC815\uC744 \uC815\uB3C8\uD558\uACE0 \uAFB8\uC900\uD55C \uB8E8\uD2F4\uC744 \uB9CC\uB4E4\uC5B4 \uBCF4\uC138\uC694." }, \uAE08: { color: "\uD770\uC0C9\xB7\uD68C\uC0C9", direction: "\uC11C\uCABD", number: "4\xB79", tip: "\uBB3C\uAC74\uACFC \uD560 \uC77C\uC744 \uC815\uB9AC\uD574 \uC6B0\uC120\uC21C\uC704\uB97C \uAC04\uACB0\uD558\uAC8C \uC138\uC6CC \uBCF4\uC138\uC694." }, \uC218: { color: "\uAC80\uC815\xB7\uB0A8\uC0C9", direction: "\uBD81\uCABD", number: "1\xB76", tip: "\uC7A0\uAE50 \uBA48\uCDB0 \uC0DD\uAC01\uC744 \uAE30\uB85D\uD558\uACE0 \uD734\uC2DD\uACFC \uC218\uBD84\uC744 \uCC59\uACA8 \uBCF4\uC138\uC694." } }[favorableElement];
-    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, currentYear: localYear, age };
+    return { pillars, elements, dayMaster: { hanja: dayMasterHanja, hangul: dayMaster }, lunarSolar, tenGods, gyeokguk, luckPillars, yearly, samjae, stars, favorableElement, favorableInfo, timeCorrection, currentYear: localYear, age };
   }
   function compareSaju(firstInput, secondInput) {
     const first = calculateSaju(firstInput);
