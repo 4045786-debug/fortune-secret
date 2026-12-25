@@ -103,7 +103,7 @@ async function drawBackground(ctx, type) {
     if (image.decode) await image.decode(); else await loaded;
     ctx.save();
     try {
-      ctx.filter = type === 'zodiac' ? 'contrast(1.18) saturate(1.22) brightness(0.96)' : 'none';
+      ctx.filter = type === 'zodiac' ? 'contrast(1.15) saturate(1.18) brightness(0.97)' : 'none';
       ctx.drawImage(image, 0, 0, CARD_SIZE.width, CARD_SIZE.height);
     } finally { ctx.filter = 'none'; ctx.restore(); }
   } catch { drawFallback(ctx, type); }
@@ -129,18 +129,18 @@ function drawElements(ctx, elements = {}, centerX = 540, centerY = 1220, radius 
 }
 
 function drawZodiacRibbon(ctx, text) {
-  const points = [[230, 364], [280, 310], [800, 310], [850, 364], [800, 418], [280, 418]];
+  const points = [[260, 173], [290, 125], [790, 125], [820, 173], [790, 221], [290, 221]];
   ctx.save();
-  ctx.shadowColor = 'rgba(54,43,25,.2)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 6;
+  ctx.shadowColor = 'rgba(54,43,25,.2)'; ctx.shadowBlur = 12; ctx.shadowOffsetY = 5;
   ctx.beginPath(); points.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath();
-  ctx.fillStyle = '#0F4C3A'; ctx.fill(); ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 9; ctx.stroke();
+  ctx.fillStyle = '#0F4C3A'; ctx.fill(); ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 6; ctx.stroke();
   ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
-  ctx.beginPath(); ctx.moveTo(268, 364); ctx.lineTo(310, 324); ctx.lineTo(770, 324); ctx.lineTo(812, 364); ctx.lineTo(770, 404); ctx.lineTo(310, 404); ctx.closePath();
+  ctx.beginPath(); ctx.moveTo(282, 173); ctx.lineTo(312, 137); ctx.lineTo(768, 137); ctx.lineTo(798, 173); ctx.lineTo(768, 209); ctx.lineTo(312, 209); ctx.closePath();
   ctx.strokeStyle = 'rgba(255,231,170,.72)'; ctx.lineWidth = 2; ctx.stroke();
-  const badgeSize = String(text || '').length > 15 ? 48 : 56;
-  ctx.fillStyle = '#FFF8E8'; ctx.font = `900 ${badgeSize}px ${FONT_DO_HYEON}`; ctx.textAlign = 'center'; ctx.fillText(text, 540, 384);
-  for (const x of [284, 796]) {
-    ctx.save(); ctx.translate(x, 364); ctx.rotate(Math.PI / 4); ctx.fillStyle = '#F2B830'; ctx.fillRect(-7, -7, 14, 14); ctx.restore();
+  ctx.fillStyle = '#FFFFFF'; ctx.font = `400 52px ${FONT_DO_HYEON}`; ctx.textAlign = 'center';
+  ctx.letterSpacing = '1px'; ctx.fillText(text, 540, 190); ctx.letterSpacing = '0px';
+  for (const x of [286, 794]) {
+    ctx.save(); ctx.translate(x, 173); ctx.rotate(Math.PI / 4); ctx.fillStyle = '#F2B830'; ctx.fillRect(-6, -6, 12, 12); ctx.restore();
   }
   ctx.restore();
 }
@@ -166,10 +166,10 @@ function drawScoreLeaves(ctx, centerX, y) {
 }
 
 function drawZodiacPortrait(ctx, image, emoji) {
-  const centerX = 540, centerY = 1485, radius = 200;
-  const halo = ctx.createRadialGradient(centerX, centerY, 50, centerX, centerY, 215);
+  const centerX = 540, centerY = 1465, radius = 238;
+  const halo = ctx.createRadialGradient(centerX, centerY, 50, centerX, centerY, 270);
   halo.addColorStop(0, 'rgba(255,218,112,.58)'); halo.addColorStop(.72, 'rgba(255,218,112,.36)'); halo.addColorStop(1, 'rgba(255,218,112,0)');
-  ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(centerX, centerY, 215, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(centerX, centerY, 270, 0, Math.PI * 2); ctx.fill();
   if (!image) {
     ctx.fillStyle = '#332e28'; ctx.font = `700 300px ${FONT_STACK}`; ctx.textAlign = 'center'; ctx.fillText(emoji || '☯', centerX, centerY + 100); return;
   }
@@ -192,7 +192,7 @@ function drawZodiacPortrait(ctx, image, emoji) {
   ctx.save(); ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.clip();
   ctx.drawImage(image, sourceX, 0, sourceSize, sourceSize, centerX - radius, centerY - radius, radius * 2, radius * 2);
   ctx.restore();
-  ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#C89B2B'; ctx.lineWidth = 10; ctx.stroke();
+  ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 6; ctx.stroke();
 }
 
 async function drawCard(ctx, type, data, labels) {
@@ -237,42 +237,44 @@ async function drawCard(ctx, type, data, labels) {
       ctx.fillText(`${item.score}${labels.points}`, x + 222, 1490);
     });
   } else if (type === 'zodiac') {
-    ctx.fillStyle = '#231815'; ctx.font = `900 124px ${FONT_DO_HYEON}`;
-    wrapText(ctx, data.title, 540, 560, 930, 130, 1);
-    ctx.fillStyle = '#0F4C3A'; ctx.font = `900 86px ${FONT_DO_HYEON}`;
-    drawCloudFlourish(ctx, 110, 630, 1); drawCloudFlourish(ctx, 970, 630, -1);
-    ctx.fillText(data.subtitle || '', 540, 665);
+    ctx.fillStyle = '#1E140E'; ctx.font = `400 132px ${FONT_DO_HYEON}`;
+    ctx.textAlign = 'center'; ctx.fillText(data.title, 540, 350);
+    ctx.fillStyle = '#0F4C3A'; ctx.font = `400 96px ${FONT_DO_HYEON}`;
+    drawCloudFlourish(ctx, 150, 485, 1); drawCloudFlourish(ctx, 930, 485, -1);
+    ctx.fillText(data.subtitle || '', 540, 485);
 
-    roundedRect(ctx, 70, 730, 940, 430, 42); ctx.fillStyle = 'rgba(255,250,240,.9)'; ctx.fill();
-    ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 4; ctx.stroke();
-    const centerX = 250, centerY = 945, radius = 148, score = Math.max(0, Math.min(100, Number(data.score) || 0));
+    roundedRect(ctx, 68, 585, 944, 430, 40);
+    ctx.save(); ctx.shadowColor = 'rgba(54,43,25,.14)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 5;
+    ctx.fillStyle = 'rgba(255,250,240,.92)'; ctx.fill(); ctx.restore();
+    ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 3; ctx.stroke();
+    const centerX = 262, centerY = 800, radius = 142, score = Math.max(0, Math.min(100, Number(data.score) || 0));
     ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.strokeStyle = '#F2B830'; ctx.lineWidth = 28; ctx.stroke();
     ctx.beginPath(); ctx.arc(centerX, centerY, radius, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * score / 100); ctx.strokeStyle = '#0F4C3A'; ctx.lineWidth = 28; ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt';
     const scoreText = String(score), unitText = labels.points || '점';
-    ctx.font = `900 132px ${FONT_SERIF}`; const numberWidth = ctx.measureText(scoreText).width;
-    ctx.font = `900 62px ${FONT_SERIF}`; const unitWidth = ctx.measureText(unitText).width;
+    ctx.font = `900 118px ${FONT_SERIF}`; const numberWidth = ctx.measureText(scoreText).width;
+    ctx.font = `400 52px ${FONT_DO_HYEON}`; const unitWidth = ctx.measureText(unitText).width;
     const scoreLeft = centerX - (numberWidth + unitWidth - 4) / 2;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#4A230D'; ctx.font = `900 132px ${FONT_SERIF}`; ctx.fillText(scoreText, scoreLeft, centerY + 23);
-    ctx.font = `900 62px ${FONT_SERIF}`; ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 23);
-    drawScoreLeaves(ctx, centerX, 1035);
+    ctx.textAlign = 'left'; ctx.fillStyle = '#4A230D'; ctx.font = `900 118px ${FONT_SERIF}`; ctx.fillText(scoreText, scoreLeft, centerY + 40);
+    ctx.font = `400 52px ${FONT_DO_HYEON}`; ctx.fillText(unitText, scoreLeft + numberWidth - 2, centerY + 38);
+    drawScoreLeaves(ctx, centerX, 875);
 
-    ctx.beginPath(); ctx.moveTo(445, 790); ctx.lineTo(445, 1125); ctx.strokeStyle = '#DCC27F'; ctx.lineWidth = 3; ctx.stroke();
-    ctx.textAlign = 'left'; ctx.fillStyle = '#1A120E'; ctx.font = `900 38px ${FONT_DO_HYEON}`;
-    wrapWords(ctx, data.summary, 465, 850, 520, 60, 2);
-    ctx.fillStyle = '#2B2118'; ctx.font = `500 28px ${FONT_SANS}`;
-    wrapWords(ctx, data.detail || '', 465, 1010, 520, 44, 2);
+    ctx.beginPath(); ctx.moveTo(445, 645); ctx.lineTo(445, 955); ctx.strokeStyle = '#E0C47E'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.textAlign = 'left'; ctx.fillStyle = '#1A120E'; ctx.font = `400 48px ${FONT_DO_HYEON}`;
+    wrapWords(ctx, data.summary, 485, 690, 490, 63.36, 2);
+    ctx.fillStyle = '#2B2118'; ctx.font = `500 34px ${FONT_SANS}`;
+    wrapWords(ctx, data.detail || '', 485, 840, 490, 48.28, 2);
 
     const keywords = (data.keywords || []).slice(0, 3);
-    const pillWidth = 300, pillHeight = 96, pillGap = 24, pillStartX = (CARD_SIZE.width - (pillWidth * 3 + pillGap * 2)) / 2;
+    const pillWidth = (944 - 56) / 3, pillHeight = 84, pillGap = 28, pillStartX = 68;
     keywords.forEach((keyword, index) => {
-      const x = pillStartX + index * (pillWidth + pillGap), y = 1180;
+      const x = pillStartX + index * (pillWidth + pillGap), y = 1065;
       roundedRect(ctx, x, y, pillWidth, pillHeight, 38);
-      const gradient = ctx.createLinearGradient(x, y, x + pillWidth, y + pillHeight); gradient.addColorStop(0, '#FDE7B2'); gradient.addColorStop(1, '#F6CE7B');
+      const gradient = ctx.createLinearGradient(x, y, x + pillWidth, y + pillHeight); gradient.addColorStop(0, '#FDE7B2'); gradient.addColorStop(1, '#F5CB70');
       ctx.save(); ctx.shadowColor = 'rgba(88,57,20,.16)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 4; ctx.fillStyle = gradient; ctx.fill(); ctx.restore();
-      ctx.strokeStyle = '#C99A45'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.strokeStyle = '#C89B2B'; ctx.lineWidth = 2; ctx.stroke();
       const text = String(keyword).startsWith('#') ? String(keyword) : `#${keyword}`;
-      ctx.fillStyle = '#1A120E'; ctx.font = `700 36px ${FONT_SANS}`; ctx.textAlign = 'center';
-      wrapText(ctx, text, x + pillWidth / 2, y + 60, pillWidth - 28, 38, 2);
+      ctx.fillStyle = '#1E140E'; ctx.font = `700 36px ${FONT_SANS}`; ctx.textAlign = 'center';
+      ctx.fillText(text, x + pillWidth / 2, y + 55);
     });
     const image = await loadZodiacImage(data);
     drawZodiacPortrait(ctx, image, data.emoji);
@@ -287,8 +289,8 @@ async function drawCard(ctx, type, data, labels) {
     drawElements(ctx, data.firstElements, 275, 1230, 150);
     drawElements(ctx, data.secondElements, 805, 1230, 150);
   }
-  ctx.textAlign = 'center'; ctx.fillStyle = type === 'zodiac' ? '#0B3B2D' : accent; ctx.font = `700 34px ${FONT_SANS}`;
-  ctx.fillText(labels.watermark, 540, type === 'zodiac' ? 1830 : 1840);
+  ctx.textAlign = 'center'; ctx.fillStyle = type === 'zodiac' ? '#1E140E' : accent; ctx.font = type === 'zodiac' ? `700 30px ${FONT_SANS}` : `700 34px ${FONT_SANS}`;
+  ctx.fillText(labels.watermark, 540, type === 'zodiac' ? 1825 : 1840);
 }
 
 export async function createShareCard(type, data, labels) {
