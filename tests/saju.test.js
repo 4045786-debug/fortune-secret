@@ -35,6 +35,13 @@ test('branch caution signals identify branches and their natal or annual source'
   assert.equal(natal.clash.second.source,'natal');
 });
 
+test('1988 Seoul sample includes the current Daeun branch in clash and Wonjin checks', () => {
+  const chart=calculateSaju({birthISO:'1988-07-01',time:'12:00',timeKnown:true,calendar:'양력',gender:'남자',birthPlace:'seoul'});
+  assert.equal(chart.luckPillars.current.hanja,'壬戌');
+  assert.deepEqual(chart.branchInteractions.clash,{type:'clash',first:{branch:'辰',source:'natal'},second:{branch:'戌',source:'daeun'}});
+  assert.deepEqual(chart.branchInteractions.wonjin,{type:'wonjin',first:{branch:'巳',source:'natal'},second:{branch:'戌',source:'daeun'}});
+});
+
 test('a repeated annual branch is not misclassified as a clash', () => {
   const interactions=getBranchInteractions({year:'丙午',month:'戊午',day:'庚午',hour:'壬午'},null,'丙午');
   assert.equal(interactions.clash,null);

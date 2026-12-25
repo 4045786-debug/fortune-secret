@@ -2318,7 +2318,7 @@ var ManseryeokApp = (() => {
       const stem = stemHangul.indexOf(korean[0]), branch = branchHangul.indexOf(korean[1]);
       return `${hanjaStems[stem]}${hanjaBranches[branch]}`;
     };
-    const luckPillars = result.luckPillars ? { ...result.luckPillars, pillars: result.luckPillars.pillars.map((item) => ({ ...item, hanja: pillarHanja(item.korean), tenGod: (0, import_manseryeok.getTenGod)(dayMaster, item.pillar.heavenlyStem) })), current: result.luckPillars.pillars.find((item, index, all) => age >= item.age && (index === all.length - 1 || age < all[index + 1].age)) || null } : null;
+    const luckPillarItems = result.luckPillars?.pillars.map((item) => ({ ...item, hanja: pillarHanja(item.korean), tenGod: (0, import_manseryeok.getTenGod)(dayMaster, item.pillar.heavenlyStem) })) || [], currentLuckPillar = result.luckPillars?.pillars.find((item, index, all) => age >= item.age && (index === all.length - 1 || age < all[index + 1].age)) || null, luckPillars = result.luckPillars ? { ...result.luckPillars, pillars: luckPillarItems, current: luckPillarItems.find((item) => item.age === currentLuckPillar?.age) || null } : null;
     const yearStemIndex = (y) => ((y - 4) % 10 + 10) % 10, yearBranchIndex = (y) => ((y - 4) % 12 + 12) % 12;
     const yearly = Array.from({ length: 5 }, (_, i) => {
       const year2 = currentYear + i, stem = hanjaStems[yearStemIndex(year2)], branch = hanjaBranches[yearBranchIndex(year2)], element = (0, import_manseryeok.getHeavenlyStemElement)(stemHangul[yearStemIndex(year2)]), relation2 = (0, import_manseryeok.getTenGod)(dayMaster, stemHangul[yearStemIndex(year2)]);
