@@ -1,6 +1,21 @@
 const CARD_SIZE = { width: 1080, height: 1920 };
 const FONT_STACK = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
 const ELEMENT_COLORS = { 목: '#4f8b66', 화: '#d66b55', 토: '#bd9851', 금: '#8c9ba6', 수: '#577da2' };
+const ZODIAC_IMAGE_BY_EMOJI = { '🐭': 'rat', '🐮': 'ox', '🐯': 'tiger', '🐰': 'rabbit', '🐉': 'dragon', '🐍': 'snake', '🐴': 'horse', '🐑': 'sheep', '🐵': 'monkey', '🐔': 'rooster', '🐶': 'dog', '🐷': 'pig' };
+const ZODIAC_IMAGE_BY_NAME = { 쥐: 'rat', rat: 'rat', 소: 'ox', ox: 'ox', 호랑이: 'tiger', tiger: 'tiger', 토끼: 'rabbit', rabbit: 'rabbit', 용: 'dragon', dragon: 'dragon', 뱀: 'snake', snake: 'snake', 말: 'horse', horse: 'horse', 양: 'sheep', sheep: 'sheep', goat: 'sheep', 원숭이: 'monkey', monkey: 'monkey', 닭: 'rooster', rooster: 'rooster', 개: 'dog', dog: 'dog', 돼지: 'pig', pig: 'pig' };
+
+async function loadZodiacImage(data) {
+  const label = String(data.subtitle || data.title || '').trim().toLowerCase();
+  const name = ZODIAC_IMAGE_BY_EMOJI[data.emoji] || Object.entries(ZODIAC_IMAGE_BY_NAME).find(([sign]) => label.includes(sign))?.[1];
+  if (!name) return null;
+  try {
+    const image = new Image();
+    const loaded = new Promise((resolve, reject) => { image.onload = resolve; image.onerror = reject; });
+    image.src = new URL(`/images/zodiac/${name}.png`, document.location.origin).href;
+    if (image.decode) await image.decode(); else await loaded;
+    return image;
+  } catch { return null; }
+}
 
 function roundedRect(ctx, x, y, width, height, radius) {
   ctx.beginPath();
@@ -70,7 +85,7 @@ function drawElements(ctx, elements = {}, centerX = 540, centerY = 1220, radius 
   }
 }
 
-function drawCard(ctx, type, data, labels) {
+async function drawCard(ctx, type, data, labels) {
   const accent = type === 'compatibility' ? '#a64d5a' : '#365b48';
   ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
   ctx.fillStyle = accent; ctx.font = `700 48px ${FONT_STACK}`;
@@ -118,7 +133,21 @@ function drawCard(ctx, type, data, labels) {
     ctx.fillStyle = accent; ctx.font = `700 52px ${FONT_STACK}`;
     roundedRect(ctx, 105, 1000, 870, 140, 70); ctx.fillStyle = '#fffaf2'; ctx.fill();
     ctx.fillStyle = accent; ctx.fillText(`${labels.luckyColor} ${data.color}   ${labels.luckyNumber} ${data.number}`, 540, 1088);
-    ctx.font = `700 300px ${FONT_STACK}`; ctx.fillText(data.emoji || '☯', 540, 1545);
+    const image = await loadZodiacImage(data);
+    if (image) {
+      const centerX = 540, centerY = 1490, radius = 160;
+      ctx.save();
+      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+      ctx.fillStyle = '#fffaf2'; ctx.shadowColor = 'rgba(54,43,25,.24)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 8; ctx.fill();
+      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2); ctx.clip();
+      ctx.drawImage(image, centerX - radius, centerY - radius, radius * 2, radius * 2);
+      ctx.restore();
+      ctx.beginPath(); ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+      ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 6; ctx.stroke();
+    } else {
+      ctx.font = `700 300px ${FONT_STACK}`; ctx.fillText(data.emoji || '☯', 540, 1545);
+    }
   }
 
   if (type === 'compatibility') {
@@ -139,7 +168,7 @@ export async function createShareCard(type, data, labels) {
   canvas.width = CARD_SIZE.width; canvas.height = CARD_SIZE.height;
   const ctx = canvas.getContext('2d');
   await drawBackground(ctx, type);
-  drawCard(ctx, type, data, labels);
+  await drawCard(ctx, type, data, labels);
   return new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG creation failed')), 'image/png'));
 }
 

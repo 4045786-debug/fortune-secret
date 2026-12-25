@@ -1,8 +1,8 @@
-const CACHE_NAME='fortune-secret-static-v84';
+const CACHE_NAME='fortune-secret-static-v85';
 const PRECACHE=[
   './','./index.html','./manifest.json','./saju-engine.js','./i18n.js','./images/card-bg/saju-zodiac-bg.png','./images/card-bg/gunghap-bg.png',
   './icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',
-  ...['rat','ox','tiger','rabbit','dragon','snake','horse','goat','monkey','rooster','dog','pig'].map(sign=>`./images/zodiac/${sign}.png`),
+  ...['rat','ox','tiger','rabbit','dragon','snake','horse','sheep','monkey','rooster','dog','pig'].map(sign=>`./images/zodiac/${sign}.png`),
 ];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(PRECACHE)).then(()=>self.skipWaiting()));

@@ -3102,6 +3102,26 @@ var ManseryeokApp = (() => {
   var CARD_SIZE = { width: 1080, height: 1920 };
   var FONT_STACK = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
   var ELEMENT_COLORS = { \uBAA9: "#4f8b66", \uD654: "#d66b55", \uD1A0: "#bd9851", \uAE08: "#8c9ba6", \uC218: "#577da2" };
+  var ZODIAC_IMAGE_BY_EMOJI = { "\u{1F42D}": "rat", "\u{1F42E}": "ox", "\u{1F42F}": "tiger", "\u{1F430}": "rabbit", "\u{1F409}": "dragon", "\u{1F40D}": "snake", "\u{1F434}": "horse", "\u{1F411}": "sheep", "\u{1F435}": "monkey", "\u{1F414}": "rooster", "\u{1F436}": "dog", "\u{1F437}": "pig" };
+  var ZODIAC_IMAGE_BY_NAME = { \uC950: "rat", rat: "rat", \uC18C: "ox", ox: "ox", \uD638\uB791\uC774: "tiger", tiger: "tiger", \uD1A0\uB07C: "rabbit", rabbit: "rabbit", \uC6A9: "dragon", dragon: "dragon", \uBC40: "snake", snake: "snake", \uB9D0: "horse", horse: "horse", \uC591: "sheep", sheep: "sheep", goat: "sheep", \uC6D0\uC22D\uC774: "monkey", monkey: "monkey", \uB2ED: "rooster", rooster: "rooster", \uAC1C: "dog", dog: "dog", \uB3FC\uC9C0: "pig", pig: "pig" };
+  async function loadZodiacImage(data) {
+    const label = String(data.subtitle || data.title || "").trim().toLowerCase();
+    const name = ZODIAC_IMAGE_BY_EMOJI[data.emoji] || Object.entries(ZODIAC_IMAGE_BY_NAME).find(([sign]) => label.includes(sign))?.[1];
+    if (!name) return null;
+    try {
+      const image = new Image();
+      const loaded = new Promise((resolve, reject) => {
+        image.onload = resolve;
+        image.onerror = reject;
+      });
+      image.src = new URL(`/images/zodiac/${name}.png`, document.location.origin).href;
+      if (image.decode) await image.decode();
+      else await loaded;
+      return image;
+    } catch {
+      return null;
+    }
+  }
   function roundedRect(ctx, x, y, width, height, radius) {
     ctx.beginPath();
     if (ctx.roundRect) {
@@ -3196,7 +3216,7 @@ var ManseryeokApp = (() => {
       ctx.fillText(String(elements[point.key] || 0), point.x, point.y + 46);
     }
   }
-  function drawCard(ctx, type, data, labels) {
+  async function drawCard(ctx, type, data, labels) {
     const accent = type === "compatibility" ? "#a64d5a" : "#365b48";
     ctx.textAlign = "center";
     ctx.textBaseline = "alphabetic";
@@ -3292,8 +3312,34 @@ var ManseryeokApp = (() => {
       ctx.fill();
       ctx.fillStyle = accent;
       ctx.fillText(`${labels.luckyColor} ${data.color}   ${labels.luckyNumber} ${data.number}`, 540, 1088);
-      ctx.font = `700 300px ${FONT_STACK}`;
-      ctx.fillText(data.emoji || "\u262F", 540, 1545);
+      const image = await loadZodiacImage(data);
+      if (image) {
+        const centerX = 540, centerY = 1490, radius = 160;
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+        ctx.fillStyle = "#fffaf2";
+        ctx.shadowColor = "rgba(54,43,25,.24)";
+        ctx.shadowBlur = 20;
+        ctx.shadowOffsetY = 8;
+        ctx.fill();
+        ctx.shadowColor = "transparent";
+        ctx.shadowBlur = 0;
+        ctx.shadowOffsetY = 0;
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.drawImage(image, centerX - radius, centerY - radius, radius * 2, radius * 2);
+        ctx.restore();
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, radius, 0, Math.PI * 2);
+        ctx.strokeStyle = "#D4AF37";
+        ctx.lineWidth = 6;
+        ctx.stroke();
+      } else {
+        ctx.font = `700 300px ${FONT_STACK}`;
+        ctx.fillText(data.emoji || "\u262F", 540, 1545);
+      }
     }
     if (type === "compatibility") {
       ctx.fillStyle = "#554e45";
@@ -3321,7 +3367,7 @@ var ManseryeokApp = (() => {
     canvas.height = CARD_SIZE.height;
     const ctx = canvas.getContext("2d");
     await drawBackground(ctx, type);
-    drawCard(ctx, type, data, labels);
+    await drawCard(ctx, type, data, labels);
     return new Promise((resolve, reject) => canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("PNG creation failed")), "image/png"));
   }
   function mountShareCardActions(container, type, data, labels, onNotice) {
