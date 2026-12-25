@@ -13,3 +13,4 @@ export { buildBiorhythm } from './biorhythm.js';
 export { ZODIACS, getUserZodiac, buildZodiacFortune } from './zodiac-fortune.js';
 export { getDailyReading } from './daily-reading.js';
 export { buildAlmanac } from './almanac.js';
+export { mountShareCardActions } from './share-card.js';

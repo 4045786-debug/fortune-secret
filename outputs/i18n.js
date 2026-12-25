@@ -546,6 +546,7 @@ var UnseI18n = (() => {
       subtitle: "원하는 운세를 선택해 바로 확인해 보세요.",
       items: { today: "오늘의 운세", saju: "전통 사주", compat: "전통 궁합", tarot: "오늘의 타로", dream: "꿈풀이", weekly: "주간 로또운", tojeong: "2027년 토정비결", year: "2027년 신년운세", bio: "오늘의 바이오리듬", zodiac: "오늘의 띠별운세", reading: "오늘은", calendar: "오늘의 길일" }
     },
+    shareCard: { save: "이미지로 저장", share: "공유하기", compatibility: "궁합 카드", zodiac: "띠별 오늘의 운세", saju: "전통 사주", score: "궁합", points: "점", luckyColor: "행운의 색", luckyNumber: "행운의 숫자", watermark: "운세비결 | ifortuneguide.com", shareText: "운세비결 결과 카드", saved: "카드를 저장했어요.", fallback: "카드를 저장하고 링크를 복사했어요.", failed: "카드를 만들지 못했어요. 다시 시도해 주세요." },
     install: {
       button: "앱 설치하기",
       title: "운세비결 앱 설치",
@@ -1060,6 +1061,7 @@ var UnseI18n = (() => {
       subtitle: "Choose a reading to get started.",
       items: { today: "Today's Fortune", saju: "Traditional Saju", compat: "Traditional Compatibility", tarot: "Today's Tarot", dream: "Dream Meaning", weekly: "Weekly Lucky Numbers", tojeong: "2027 Tojeong Reading", year: "2027 New Year Reading", bio: "Biorhythm", zodiac: "Daily Zodiac", reading: "Today's Reflection", calendar: "Auspicious Days" }
     },
+    shareCard: { save: "Save image", share: "Share", compatibility: "Compatibility Card", zodiac: "Daily Zodiac Fortune", saju: "Saju Destiny Card", score: "Compatibility", points: "pts", luckyColor: "Lucky color", luckyNumber: "Lucky number", watermark: "Fortune Secret | ifortuneguide.com", shareText: "Fortune Secret result card", saved: "The card was saved.", fallback: "The card was saved and the link was copied.", failed: "Could not create the card. Please try again." },
     install: {
       button: "Install App",
       title: "Install Fortune Secret",
