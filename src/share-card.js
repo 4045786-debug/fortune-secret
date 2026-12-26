@@ -228,7 +228,7 @@ const COMPATIBILITY_CARD_CSS = `
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Latin-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 .compatibility-capture,.compatibility-capture *{box-sizing:border-box}
 .compatibility-card{position:relative;width:1080px;height:1440px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.compatibility-card .c-bg{position:absolute;object-fit:contain;object-position:top left;transform:scale(1.02);transform-origin:center center}
+.compatibility-card .c-bg{position:absolute;object-fit:cover;object-position:center center;transform:scale(1.14,1.02);transform-origin:center center}
 .compatibility-card .c-text{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center}
 .compatibility-card .c-badge{display:flex;align-items:center;justify-content:center;padding:0;color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;text-align:center;white-space:nowrap}
 .compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
