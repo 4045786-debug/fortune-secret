@@ -16934,27 +16934,28 @@ ${mirrored.join("\n")}`);
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Korean-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Latin-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 .unse-reading-card,.unse-reading-card *{box-sizing:border-box}
-.unse-reading-card{position:relative;display:flex;flex-direction:column;gap:28px;width:1080px;height:1920px;overflow:hidden;padding:82px 78px 72px;background:radial-gradient(ellipse at 95% 5%,#e5d8b9 0,transparent 27%),linear-gradient(145deg,#fbf7ef,#f1eadc);color:#282c25;font-family:NotoSansKRLocal,"Noto Sans KR","Malgun Gothic",sans-serif}
-.unse-reading-card:before{position:absolute;inset:28px;border:2px solid #d8c7a0;border-radius:34px;content:"";pointer-events:none}
+.unse-reading-card{position:relative;display:flex;flex-direction:column;justify-content:center;gap:30px;width:1080px;height:1920px;overflow:hidden;padding:130px 118px 155px;background:linear-gradient(rgba(255,252,245,.08),rgba(255,252,245,.08)),url("/assets/share-card-hanji-bg.png") center/100% 100% no-repeat;color:#282c25;font-family:NotoSansKRLocal,"Noto Sans KR","Malgun Gothic",sans-serif}
+.unse-reading-card:before{position:absolute;inset:52px;border:2px solid rgba(216,199,160,.85);border-radius:34px;content:"";pointer-events:none}
 .unse-reading-card .r-brand{position:relative;align-self:center;padding:18px 38px;border:2px solid #d7c295;border-radius:999px;background:#fffaf1;color:#365b48;font-size:30px;font-weight:800;letter-spacing:.04em}
-.unse-reading-card .r-title{position:relative;margin:18px 0 0;color:#26372d;font-size:62px;font-weight:800;line-height:1.24;text-align:center;overflow-wrap:anywhere}
+.unse-reading-card .r-title{position:relative;margin:0;color:#26372d;font-size:62px;font-weight:800;line-height:1.24;text-align:center;overflow-wrap:anywhere;word-break:keep-all}
 .unse-reading-card .r-name{margin:-10px 0 0;color:#79633c;font-size:40px;font-weight:700;text-align:center}
-.unse-reading-card .r-score{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:8px 0 0;padding:22px 28px;border:2px solid #e2d4b8;border-radius:28px;background:#fffaf2;color:#365b48}
+.unse-reading-card .r-score{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:0;padding:22px 28px;border:2px solid #e2d4b8;border-radius:28px;background:rgba(255,252,245,.88);color:#365b48}
 .unse-reading-card .r-score strong{font-family:NotoSerifKRLocal,NotoSansKRLocal,serif;font-size:142px;font-weight:900;line-height:1}
 .unse-reading-card .r-score span{font-size:42px;font-weight:700}
-.unse-reading-card .r-summary{margin:0;padding:30px 34px;border-left:8px solid #b88a42;border-radius:18px;background:#fffaf2;color:#34352f;font-size:38px;font-weight:600;line-height:1.55;overflow-wrap:anywhere}
+.unse-reading-card .r-summary{margin:0;padding:30px 34px;border-left:8px solid #b88a42;border-radius:18px;background:rgba(255,252,245,.88);color:#34352f;font-size:36px;font-weight:600;line-height:1.55;overflow-wrap:anywhere;word-break:keep-all}
 .unse-reading-card .r-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .unse-reading-card .r-tags span{padding:14px 20px;border:2px solid #ded1b7;border-radius:999px;background:#fffaf2;color:#4c634f;font-size:28px;font-weight:700}
 .unse-reading-card .r-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.unse-reading-card .r-field{min-height:112px;padding:20px 24px;border:2px solid #e1d5bf;border-radius:22px;background:#fffaf2}
+.unse-reading-card .r-field{min-width:0;min-height:112px;padding:20px 24px;border:2px solid #e1d5bf;border-radius:22px;background:rgba(255,252,245,.88)}
+.unse-reading-card .r-field-wide{grid-column:1/-1}
 .unse-reading-card .r-field small{display:block;margin-bottom:8px;color:#8a6d3d;font-size:25px;font-weight:700}
-.unse-reading-card .r-field strong{display:block;color:#2e3f32;font-size:32px;font-weight:800;line-height:1.35;overflow-wrap:anywhere}
-.unse-reading-card .r-elements{display:grid;gap:18px;padding:24px 28px;border:2px solid #e1d5bf;border-radius:24px;background:#fffaf2}
+.unse-reading-card .r-field strong{display:block;color:#2e3f32;font-size:30px;font-weight:800;line-height:1.35;overflow-wrap:anywhere;word-break:keep-all}
+.unse-reading-card .r-elements{display:grid;gap:18px;padding:24px 28px;border:2px solid #e1d5bf;border-radius:24px;background:rgba(255,252,245,.88)}
 .unse-reading-card .r-element{display:grid;grid-template-columns:90px 1fr 62px;align-items:center;gap:18px;color:#3b463b;font-size:27px;font-weight:700}
 .unse-reading-card .r-track{height:19px;overflow:hidden;border-radius:999px;background:#e7e2d8}
 .unse-reading-card .r-track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#8eaa83,#365b48)}
 .unse-reading-card .r-element b{text-align:right}
-.unse-reading-card .r-watermark{position:absolute;right:0;bottom:50px;left:0;color:#365b48;font-size:28px;font-weight:700;text-align:center}
+.unse-reading-card .r-watermark{position:absolute;right:0;bottom:84px;left:0;color:#365b48;font-size:28px;font-weight:700;text-align:center}
 `;
   function cleanReadingValue(value2) {
     const text = String(value2 ?? "").trim();
@@ -17003,7 +17004,7 @@ ${mirrored.join("\n")}`);
       const list = card.querySelector(".r-fields");
       fields2.forEach((item) => {
         const field = document.createElement("div");
-        field.className = "r-field";
+        field.className = `r-field${/^(?:4대 분야|Four areas|월별 흐름|Monthly outlook)$/i.test(cleanReadingValue(item.label)) ? " r-field-wide" : ""}`;
         const label = document.createElement("small");
         label.textContent = cleanReadingValue(item.label);
         const value2 = document.createElement("strong");
