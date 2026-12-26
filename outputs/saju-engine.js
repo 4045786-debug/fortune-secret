@@ -16596,21 +16596,21 @@ ${mirrored.join("\n")}`);
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Korean-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Latin-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 .compatibility-capture,.compatibility-capture *{box-sizing:border-box}
-.compatibility-card{position:relative;width:1080px;height:1440px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.compatibility-card .c-bg{position:absolute;object-fit:cover;object-position:center center;transform:scale(1.14,1.02);transform-origin:center center}
-.compatibility-card .c-text{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center}
-.compatibility-card .c-badge{display:flex;align-items:center;justify-content:center;padding:0;color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;text-align:center;white-space:nowrap}
-.compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.compatibility-card .c-name{display:block;width:340px;overflow:hidden;text-overflow:clip}
-.compatibility-card .c-name:first-child{transform:translateX(30px)}
-.compatibility-card .c-name:last-child{transform:translateX(-30px)}
-.compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 76px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.compatibility-card .c-score{gap:16px;color:#FFF9F3;font:400 64px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.compatibility-card .c-score-number{margin:0 4px;color:#F5D033;font:900 84px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
-.compatibility-card .c-summary{left:50%;display:flex;align-items:center;justify-content:center;padding:0 22px;color:#251713;font:700 40px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-align:center;word-break:keep-all;overflow-wrap:normal;transform:translateX(-50%)}
-.compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85);transform:translateY(6px)}
-.compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-capture .compatibility-card{position:relative;width:1080px;height:1440px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-capture .compatibility-card .c-bg{position:absolute;object-fit:cover;object-position:center center;transform:scale(1.14,1.02);transform-origin:center center}
+.compatibility-capture .compatibility-card .c-text{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center}
+.compatibility-capture .compatibility-card .c-badge{display:flex;align-items:center;justify-content:center;padding:0;color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;text-align:center;white-space:nowrap}
+.compatibility-capture .compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-capture .compatibility-card .c-name{display:block;width:340px;overflow:hidden;text-overflow:clip}
+.compatibility-capture .compatibility-card .c-name:first-child{transform:translateX(30px)}
+.compatibility-capture .compatibility-card .c-name:last-child{transform:translateX(-30px)}
+.compatibility-capture .compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 76px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-capture .compatibility-card .c-score{gap:16px;color:#FFF9F3;font:400 64px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-capture .compatibility-card .c-score-number{margin:0 4px;color:#F5D033;font:900 84px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
+.compatibility-capture .compatibility-card .c-summary{left:50%;display:flex;align-items:center;justify-content:center;padding:0 22px;color:#251713;font:700 40px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-align:center;word-break:keep-all;overflow-wrap:normal;transform:translateX(-50%)}
+.compatibility-capture .compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85);transform:translateY(6px)}
+.compatibility-capture .compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-capture .compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 `;
   function layoutStyle(layout) {
     return `left:${layout.x}px;top:${layout.y}px;width:${layout.width}px;height:${layout.height}px`;
