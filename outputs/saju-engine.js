@@ -16571,18 +16571,18 @@ ${mirrored.join("\n")}`);
     summary: { x: 158, y: 546, width: 764, height: 140 },
     elements: {
       first: {
-        \uBAA9: { x: 247, y: 738, width: 120, height: 120 },
-        \uC218: { x: 122, y: 827, width: 120, height: 120 },
-        \uD654: { x: 372, y: 827, width: 120, height: 120 },
-        \uAE08: { x: 164, y: 971, width: 120, height: 120 },
-        \uD1A0: { x: 325, y: 971, width: 120, height: 120 }
+        \uBAA9: { x: 214, y: 734, width: 120, height: 120 },
+        \uC218: { x: 72, y: 824, width: 120, height: 120 },
+        \uD654: { x: 357, y: 824, width: 120, height: 120 },
+        \uAE08: { x: 120, y: 971, width: 120, height: 120 },
+        \uD1A0: { x: 303, y: 971, width: 120, height: 120 }
       },
       second: {
-        \uBAA9: { x: 715, y: 738, width: 120, height: 120 },
-        \uC218: { x: 589, y: 827, width: 120, height: 120 },
-        \uD654: { x: 839, y: 827, width: 120, height: 120 },
-        \uAE08: { x: 640, y: 971, width: 120, height: 120 },
-        \uD1A0: { x: 800, y: 971, width: 120, height: 120 }
+        \uBAA9: { x: 748, y: 734, width: 120, height: 120 },
+        \uC218: { x: 604, y: 824, width: 120, height: 120 },
+        \uD654: { x: 889, y: 824, width: 120, height: 120 },
+        \uAE08: { x: 662, y: 971, width: 120, height: 120 },
+        \uD1A0: { x: 845, y: 971, width: 120, height: 120 }
       }
     },
     watermark: { x: 0, y: 1340, width: 1080, height: 52 }
