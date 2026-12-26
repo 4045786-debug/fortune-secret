@@ -16367,7 +16367,8 @@ ${mirrored.join("\n")}`);
   var ELEMENT_COLORS = { \uBAA9: "#4f8b66", \uD654: "#d66b55", \uD1A0: "#bd9851", \uAE08: "#8c9ba6", \uC218: "#577da2" };
   var zodiacFontsPromise;
   var LOCAL_FONT_FACES = [
-    { family: "DoHyeonLocal", url: "/fonts/DoHyeon-Regular.ttf", weight: "400" },
+    { family: "Do Hyeon", url: "/fonts/DoHyeon-Regular.ttf", weight: "400" },
+    { family: "JuaLocal", url: "/fonts/Jua-Regular.ttf", weight: "400" },
     { family: "NotoSerifKRLocal", url: "/fonts/NotoSerifKR-Korean-Variable.woff2", weight: "700 900", unicodeRange: "U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF" },
     { family: "NotoSerifKRLocal", url: "/fonts/NotoSerifKR-Latin-Variable.woff2", weight: "700 900", unicodeRange: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD" },
     { family: "NotoSansKRLocal", url: "/fonts/NotoSansKR-Korean-Variable.woff2", weight: "500 700", unicodeRange: "U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF" },
@@ -16381,7 +16382,8 @@ ${mirrored.join("\n")}`);
         document.fonts.add(await face.load());
       }));
       await Promise.all([
-        document.fonts.load('400 54px "DoHyeonLocal"'),
+        document.fonts.load('400 40px "Do Hyeon"'),
+        document.fonts.load('400 56px "JuaLocal"'),
         document.fonts.load('900 128px "NotoSerifKRLocal"'),
         document.fonts.load('500 38px "NotoSansKRLocal"'),
         document.fonts.load('700 36px "NotoSansKRLocal"')
@@ -16462,7 +16464,8 @@ ${mirrored.join("\n")}`);
     return `--x:${x}px;--y:${y}px;--w:${width}px;--h:${height}px`;
   }
   var ZODIAC_CARD_CSS = `
-@font-face{font-family:DoHyeonLocal;src:url("/fonts/DoHyeon-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
+@font-face{font-family:"Do Hyeon";src:url("/fonts/DoHyeon-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
+@font-face{font-family:JuaLocal;src:url("/fonts/Jua-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Korean-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Latin-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Korean-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
@@ -16470,12 +16473,13 @@ ${mirrored.join("\n")}`);
 .unse-zodiac-card,.unse-zodiac-card *{box-sizing:border-box}
 .unse-zodiac-card{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FBF7EF url("/images/zodiac-today-bg.png") center/100% 100% no-repeat;color:#1E140E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .unse-zodiac-card .z-overlay{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:flex;align-items:center;justify-content:center;text-align:center}
-.unse-zodiac-card .z-badge{color:#fff;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
-.unse-zodiac-card .z-date{color:#1E140E;font:400 132px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-sign{color:#0F4C3A;font:400 96px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-score{color:#4A230D;font:400 128px/1 DoHyeonLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-badge,.unse-zodiac-card .z-date,.unse-zodiac-card .z-sign,.unse-zodiac-card .z-score,.unse-zodiac-card .z-summary{text-shadow:none;-webkit-font-smoothing:auto}
+.unse-zodiac-card .z-badge{color:#fff;font:400 52px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
+.unse-zodiac-card .z-date{color:#1E140E;font:400 132px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:normal;white-space:nowrap}
+.unse-zodiac-card .z-sign{color:#0F4C3A;font:400 96px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:normal;white-space:nowrap}
+.unse-zodiac-card .z-score{color:#4A230D;font:900 128px/1 NotoSerifKRLocal,"Noto Serif KR",serif;letter-spacing:normal}
 .unse-zodiac-card .z-summary,.unse-zodiac-card .z-detail{word-break:keep-all;overflow-wrap:normal;white-space:normal;text-align:left;align-items:center;justify-content:flex-start}
-.unse-zodiac-card .z-summary{color:#1A120E;font:400 54px/1.08 DoHyeonLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-summary{color:#1A120E;font:700 50px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;letter-spacing:normal}
 .unse-zodiac-card .z-detail{color:#2B2118;font:500 38px/1.2 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .unse-zodiac-card .z-pill{color:#1E140E;font:700 36px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .unse-zodiac-card .z-portrait{overflow:hidden;border-radius:50%;z-index:1}
@@ -16548,6 +16552,11 @@ ${mirrored.join("\n")}`);
         image.onload = resolve;
         image.onerror = reject2;
       })));
+      await document.fonts.load('400 40px "Do Hyeon"');
+      await document.fonts.load('400 56px "JuaLocal"');
+      await document.fonts.load('900 128px "NotoSerifKRLocal"');
+      await document.fonts.load('700 50px "NotoSansKRLocal"');
+      await document.fonts.ready;
       const dataUrl = await toPng(card, { width: CARD_SIZE.width, height: CARD_SIZE.height, pixelRatio: 1, cacheBust: false });
       return await (await fetch(dataUrl)).blob();
     } finally {
