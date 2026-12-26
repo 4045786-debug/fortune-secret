@@ -16473,7 +16473,7 @@ ${mirrored.join("\n")}`);
 .unse-zodiac-card .z-badge{color:#fff;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
 .unse-zodiac-card .z-date{color:#1E140E;font:400 132px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .unse-zodiac-card .z-sign{color:#0F4C3A;font:400 96px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-score{color:#4A230D;font:900 128px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
+.unse-zodiac-card .z-score{color:#4A230D;font:400 128px/1 DoHyeonLocal,"Noto Sans KR",sans-serif}
 .unse-zodiac-card .z-summary,.unse-zodiac-card .z-detail{word-break:keep-all;overflow-wrap:normal;white-space:normal;text-align:left;align-items:center;justify-content:flex-start}
 .unse-zodiac-card .z-summary{color:#1A120E;font:400 54px/1.08 DoHyeonLocal,"Noto Sans KR",sans-serif}
 .unse-zodiac-card .z-detail{color:#2B2118;font:500 38px/1.2 NotoSansKRLocal,"Noto Sans KR",sans-serif}
