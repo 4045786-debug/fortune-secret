@@ -41,7 +41,7 @@ export default {
       periods: { jasi:'자시 (23~01시)', chuksi:'축시 (01~03시)', inshi:'인시 (03~05시)', myosi:'묘시 (05~07시)', jinshi:'진시 (07~09시)', sashi:'사시 (09~11시)', oshi:'오시 (11~13시)', mishi:'미시 (13~15시)', shinshi:'신시 (15~17시)', yushi:'유시 (17~19시)', sulshi:'술시 (19~21시)', haeshi:'해시 (21~23시)' },
     },
     tarot:{
-      title:'오늘의 타로',description:'마음속 질문을 떠올리고 카드 한 장으로 오늘의 흐름을 살펴보세요.',prompt:'마음속 질문을 떠올리고 카드를 골라보세요.',pick:'마음에 닿는 카드를 선택해 보세요.',retry:'다른 카드 다시 뽑기',done:'확인',
+      title:'오늘의 타로',description:'마음속 질문을 떠올리고 카드 한 장으로 오늘의 흐름을 살펴보세요.',prompt:'마음속 질문을 떠올리고 카드를 골라보세요.',pick:'마음에 닿는 카드를 선택해 보세요.',cardSelectLabel:'타로 카드 {number}번 선택',cardSelectedLabel:'선택한 타로 카드 {number}번: {title}',dictionaryLink:'타로 카드 사전에서 자세히 보기',retry:'다른 카드 다시 뽑기',done:'확인',
       fields:{relationship:'연애·대인',work:'일·학업',money:'금전·선택'},
       cards:{
         c0:{title:'바보 — 가벼운 첫걸음',keywords:'시작 · 호기심 · 가능성',reading:'새로운 기회가 가까이 있지만 모든 조건이 갖춰지기를 기다릴 필요는 없습니다. 작은 시도로 방향을 확인하고, 충동적인 결정은 한 번 더 살펴보세요.'},

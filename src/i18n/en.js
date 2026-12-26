@@ -41,7 +41,7 @@ export default {
       periods: { jasi:'Rat hour (23:00–01:00)', chuksi:'Ox hour (01:00–03:00)', inshi:'Tiger hour (03:00–05:00)', myosi:'Rabbit hour (05:00–07:00)', jinshi:'Dragon hour (07:00–09:00)', sashi:'Snake hour (09:00–11:00)', oshi:'Horse hour (11:00–13:00)', mishi:'Goat hour (13:00–15:00)', shinshi:'Monkey hour (15:00–17:00)', yushi:'Rooster hour (17:00–19:00)', sulshi:'Dog hour (19:00–21:00)', haeshi:'Pig hour (21:00–23:00)' },
     },
     tarot:{
-      title:'Daily Tarot',description:'Hold a question in mind and choose one card for a light reading.',prompt:'Think of a question and choose a card.',pick:'Choose the card that speaks to you.',retry:'Draw another card',done:'Done',
+      title:'Daily Tarot',description:'Hold a question in mind and choose one card for a light reading.',prompt:'Think of a question and choose a card.',pick:'Choose the card that speaks to you.',cardSelectLabel:'Tarot card {number}',cardSelectedLabel:'Selected tarot card {number}: {title}',dictionaryLink:'Read this card in the Tarot guide',retry:'Draw another card',done:'Done',
       fields:{relationship:'Love and relationships',work:'Work and study',money:'Money and choices'},
       cards:{
         c0:{title:'The Fool — A Fresh Start',keywords:'Beginnings · Curiosity · Possibility',reading:'A new opportunity may be near, but you do not need to wait until every condition is perfect. Try a small step to see where it leads, and pause before making an impulsive commitment.'},
