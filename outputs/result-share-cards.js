@@ -123,10 +123,12 @@ function attach() {
   const yearDone = body.querySelector('#newYearDone');
   const tojeongDone = body.querySelector('#tojeongDone');
   const readingDone = body.querySelector('#readingDone');
+  const readingContainer = readingDone?.parentElement;
+  const isSajuResult = readingContainer && (readingContainer.matches('.saju-en-result,.saju-tengods,.saju-advanced') || readingContainer.querySelector('.saju-en-result,.saju-tengods,.saju-advanced'));
   const target = yearDone ? { done: yearDone, type: 'newYear', data: newYearData(yearDone.parentElement) }
     : tojeongDone ? { done: tojeongDone, type: 'tojeong', data: tojeongData(tojeongDone.parentElement) }
-      : readingDone && readingDone.parentElement.querySelector('.saju-en-result,.saju-tengods,.saju-advanced')
-        ? { done: readingDone, type: 'saju', data: sajuData(readingDone.parentElement) } : null;
+      : readingDone && isSajuResult
+        ? { done: readingDone, type: 'saju', data: sajuData(readingContainer) } : null;
   if (!target || target.done.dataset.resultShareMounted) return;
   target.done.dataset.resultShareMounted = 'true';
   app.mountShareCardActions(target.done.parentElement, target.type, target.data, captureLabels(target.type), message => window.toast?.(message));

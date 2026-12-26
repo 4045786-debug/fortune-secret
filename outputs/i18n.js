@@ -1091,7 +1091,7 @@ var UnseI18n = (() => {
       subtitle: "Choose a reading to get started.",
       items: { today: "Today's Fortune", saju: "Lifetime Fortune", compat: "Traditional Compatibility", tarot: "Today's Tarot", dream: "Dream Meaning", weekly: "Weekly Lucky Numbers", tojeong: "2027 Tojeong Reading", year: "2027 New Year Reading", bio: "Biorhythm", zodiac: "Daily Zodiac", reading: "Today's Reflection", calendar: "Auspicious Days" }
     },
-    shareCard: { save: "Save image", share: "Share", compatibility: "Compatibility Card", today: "Today's Fortune", zodiac: "Daily Zodiac Fortune", newYear: "New Year Reading", tojeong: "Tojeong Reading", saju: "Day Pillar", score: "Compatibility", points: "pts", luckyColor: "Lucky color", luckyNumber: "Lucky number", todayEnergy: "Today's score", watermark: "Fortune Secret | ifortuneguide.com", shareText: "Fortune Secret result card", saved: "The card was saved.", fallback: "The card was saved and the link was copied.", failed: "Could not create the card. Please try again." },
+    shareCard: { save: "Save Image", share: "Share", compatibility: "Compatibility Card", today: "Today's Fortune", zodiac: "Daily Zodiac Fortune", newYear: "New Year Reading", tojeong: "Tojeong Reading", saju: "Day Pillar", score: "Compatibility", points: "pts", luckyColor: "Lucky color", luckyNumber: "Lucky number", todayEnergy: "Today's score", watermark: "Fortune Secret | ifortuneguide.com", shareText: "Fortune Secret result card", saved: "The card was saved.", fallback: "The card was saved and the link was copied.", failed: "Could not create the card. Please try again." },
     install: {
       button: "Install App",
       title: "Install Fortune Secret",
