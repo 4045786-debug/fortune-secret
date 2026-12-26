@@ -68,7 +68,7 @@ export default {
       modeCouplesDesc:'함께 사는 일상의 리듬과 스트레스를 푸는 방식을 살펴보고 서로의 기운을 북돋우는 태도와 실천 조언을 확인해 보세요.',modeCouplesTopics:'생활 리듬|스트레스 해소|서로를 살리는 태도|실천 조언',
       resultTitle:'두 사람의 사주 궁합 비교',resultIntro:'각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.',personLabel:'성별 미선택',
       year:'연주',month:'월주',day:'일주',hour:'시주',dayMaster:'일간',elements:'오행',
-      relationTitle:'일간 오행 관계',same:'비슷한 기준과 관심사를 바탕으로 편안한 공감대를 만들 수 있어요.',firstSupports:'첫 번째 사람의 기운이 상대방을 북돋워 함께 성장하기 좋은 조합이에요.',secondSupports:'상대방의 기운이 첫 번째 사람에게 힘을 보태는 조합이에요.',firstControls:'첫 번째 사람이 방향을 빠르게 잡을 수 있어, 상대의 의견을 확인하면 조화가 좋아져요.',secondControls:'상대방이 방향을 주도하기 쉬운 조합이라, 서로의 선택권을 존중하는 것이 중요해요.',
+      relationTitle:'일간 오행 관계',same:'두 사람이 공유하는 기준과 관심사를 바탕으로 편안한 공감대를 만들 수 있어요.',firstSupports:'{first}의 기운이 {second}에게 힘을 북돋워 함께 성장하기 좋은 조합이에요.',secondSupports:'{second}의 기운이 {first}에게 힘을 보태는 조합이에요.',firstControls:'{first} 쪽에서 방향을 빠르게 제안할 수 있어, {second}의 의견을 확인하면 조화가 좋아져요.',secondControls:'{second} 쪽에서 방향을 주도하기 쉬워, 서로의 선택권을 존중하는 것이 중요해요.',
       scoreTitle:'궁합 점수와 한줄 요약',complementTitle:'오행 보완 분석',cardsTitle:'분야별 궁합',adviceTitle:'관계를 위한 조언',communicationTitle:'성격·소통',affectionTitle:'연애·애정',friendshipTitle:'우정·신뢰',cooperationTitle:'현실·협업',
       communication:'비슷한 기준이 공감대를 만들지만, 서로 같은 생각일 것이라 넘겨짚지 않는 편이 좋습니다. 궁금한 점은 직접 확인해 보세요.',
       affection:'가까운 관계에서는 서로의 소통 방식과 기대를 살피고, 원하는 바를 구체적으로 나누어 보세요.',
