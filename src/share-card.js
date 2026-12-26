@@ -178,7 +178,7 @@ export const COMPATIBILITY_CARD_LAYOUT = Object.freeze({
   badge: { x: 330, y: 118, width: 420, height: 98 },
   names: { x: 145, y: 265, width: 790, height: 110 },
   score: { x: 300, y: 414, width: 480, height: 106 },
-  summary: { x: 158, y: 558, width: 764, height: 140 },
+  summary: { x: 158, y: 546, width: 764, height: 140 },
   elements: {
     first: {
       목: { x: 247, y: 738, width: 120, height: 120 },
@@ -210,7 +210,7 @@ const COMPATIBILITY_CARD_CSS = `
 .compatibility-card{position:relative;width:1080px;height:1440px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-bg{position:absolute;object-fit:contain;object-position:top left;transform:scale(1.02);transform-origin:center center}
 .compatibility-card .c-text{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center}
-.compatibility-card .c-badge{color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
+.compatibility-card .c-badge{display:flex;align-items:center;justify-content:center;padding:0;color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;text-align:center;white-space:nowrap}
 .compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .compatibility-card .c-name{display:block;width:340px;overflow:hidden;text-overflow:clip}
 .compatibility-card .c-name:first-child{transform:translateX(30px)}
@@ -218,7 +218,7 @@ const COMPATIBILITY_CARD_CSS = `
 .compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 76px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-score{gap:16px;color:#FFF9F3;font:400 64px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .compatibility-card .c-score-number{margin:0 4px;color:#F5D033;font:900 84px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
-.compatibility-card .c-summary{padding:8px 22px;color:#251713;font:700 40px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal}
+.compatibility-card .c-summary{left:50%;display:flex;align-items:center;justify-content:center;padding:0 22px;color:#251713;font:700 40px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-align:center;word-break:keep-all;overflow-wrap:normal;transform:translateX(-50%)}
 .compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85);transform:translateY(6px)}
 .compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
@@ -293,6 +293,7 @@ async function createCompatibilityHtmlCard(data, labels) {
   place('.c-names', layout.names);
   place('.c-score', layout.score);
   place('.c-summary', layout.summary);
+  card.querySelector('.c-summary').style.left = '50%';
   place('.c-watermark', layout.watermark);
   const setText = (selector, value) => { card.querySelector(selector).textContent = String(value ?? ''); };
   setText('[data-compat-badge]', labels.badge || labels.compatibility);
