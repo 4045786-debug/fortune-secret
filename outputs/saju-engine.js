@@ -16547,7 +16547,7 @@ ${mirrored.join("\n")}`);
   }
   var COMPATIBILITY_CARD_LAYOUT = Object.freeze({
     background: { x: 0, y: 0, width: 1080, height: 1440 },
-    badge: { x: 330, y: 118, width: 420, height: 98 },
+    badge: { x: 330, y: 111, width: 420, height: 98 },
     names: { x: 145, y: 265, width: 790, height: 110 },
     score: { x: 300, y: 414, width: 480, height: 106 },
     summary: { x: 158, y: 546, width: 764, height: 140 },
