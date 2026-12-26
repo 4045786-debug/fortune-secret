@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "npm run test:saju",
-    "build:saju": "esbuild src/app.js --bundle --format=iife --global-name=ManseryeokApp --outfile=outputs/saju-engine.js && node scripts/sync-saju-page-scripts.mjs",
-    "build:i18n": "esbuild src/i18n/browser.js --bundle --format=iife --global-name=UnseI18n --charset=utf8 --outfile=outputs/i18n.js && node scripts/prerender-en-html.mjs && node scripts/sync-page-meta.mjs && node scripts/build-content-pages.mjs",
+    "build:saju": "esbuild src/app.js --bundle --format=iife --global-name=ManseryeokApp --outfile=outputs/saju-engine.js && node scripts/sync-saju-page-scripts.mjs && node scripts/sync-home-cards.mjs",
+    "build:i18n": "esbuild src/i18n/browser.js --bundle --format=iife --global-name=UnseI18n --charset=utf8 --outfile=outputs/i18n.js && node scripts/prerender-en-html.mjs && node scripts/sync-page-meta.mjs && node scripts/build-content-pages.mjs && node scripts/sync-home-cards.mjs",
     "test:saju": "node --test tests/saju.test.js"
   },
   "keywords": [],
