@@ -11,7 +11,7 @@ export default {
   language: { ko: '한국어', en: '영어' },
   sidebar: {
     brand: '운세비결', menu: 'MENU', myPage: 'MY PAGE', home: '홈', today: '오늘의 운세',
-    saju: '전통 사주', compatibility: '전통 궁합', tarot: '오늘의 타로',
+    saju: '인생총운', compatibility: '전통 궁합', tarot: '오늘의 타로',
     dream: '꿈풀이', zodiac: '오늘의 띠별운세', tojeong: '토정비결', newYear: '신년운세', guide: '사주·타로 사전',
     profile: '내 정보 관리', profileNameDefault: '나의 운세', profileDateDefault: '정보를 등록해 주세요', saved: '저장한 운세',
     footer1: '오늘의 작은 힌트가', footer2: '좋은 하루의 시작이 되기를.',
@@ -37,7 +37,7 @@ export default {
       name: '이름', birthPlace:'출생 도시', customPlace:'직접 입력', customPlaceName:'도시 이름', timezone:'시간대', timezoneHint:'IANA 시간대 이름 (예: Asia/Seoul)', timezoneInvalid:'유효한 IANA 시간대를 입력해 주세요.', longitude:'경도', longitudeHint:'동경은 +, 서경은 −입니다.', gender: '성별', noSelection: '선택 안 함', male: '남자', female: '여자', birthDate: '생년월일',
       birthTime: '태어난 시간', timeUnknown: '시간 모름', timeCorrection:'입력 {input} → 보정 {solar} ({period})', timeCorrectionChanged:'진태양시 보정으로 적용 시진이 달라졌습니다.', calendar: '달력 기준', solar: '양력', lunar: '음력', leapMonth: '윤달',
       periodNames:{jasi:'자시',chuksi:'축시',inshi:'인시',myosi:'묘시',jinshi:'진시',sashi:'사시',oshi:'오시',mishi:'미시',shinshi:'신시',yushi:'유시',sulshi:'술시',haeshi:'해시'},
-      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '전통 사주, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
+      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '인생총운, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
       periods: { jasi:'자시 (23~01시)', chuksi:'축시 (01~03시)', inshi:'인시 (03~05시)', myosi:'묘시 (05~07시)', jinshi:'진시 (07~09시)', sashi:'사시 (09~11시)', oshi:'오시 (11~13시)', mishi:'미시 (13~15시)', shinshi:'신시 (15~17시)', yushi:'유시 (17~19시)', sulshi:'술시 (19~21시)', haeshi:'해시 (21~23시)' },
     },
     tarot:{
@@ -104,7 +104,7 @@ export default {
       disclaimer:'점수와 해석은 만세력으로 계산한 오늘의 일진과 입력한 명식의 간단한 오행 관계를 바탕으로 구성한 참고용 콘텐츠입니다.',
     },
     saju: {
-      title:'전통 사주', description:'태어난 정보를 입력하고 나의 타고난 기운을 살펴보세요.', resultTitle:'{name}님의 사주 명식', robWealthHelper:'함께 나누는 재물 기운',
+      title:'인생총운', description:'태어난 정보를 입력하고 나의 타고난 기운을 살펴보세요.', resultTitle:'{name}님의 사주 명식', robWealthHelper:'함께 나누는 재물 기운',
       yearPillar:'연주', monthPillar:'월주', dayPillar:'일주', hourPillar:'시주', dayMaster:'일간(일원)', elementsLabel:'오행 개수',
       converted:'음력 날짜를 양력 {date}로 변환했습니다.', elementDistribution:'오행 분포', core:'핵심 성향 · {pillar}', detailed:'분야별 상세 풀이',
       personality:'성격 및 대인관계', career:'직업 및 재물운', romance:'연애 및 궁합 성향', health:'건강 및 컨디션 관리',
@@ -147,7 +147,7 @@ export default {
     quickMindset: '성격·스트레스 분석', quickMindsetDesc: '사주 × 성격·방어기제로 보는 내 마음',
     quickTarot: '오늘의 타로', quickTarotDesc: '마음이 끌리는 카드 한 장',
     quickCompatibility: '사주 궁합', quickCompatibilityDesc: '친구 · 연인 · 부부',
-    quickSaju: '전통 사주', quickSajuDesc: '나의 타고난 기운과 성향',
+    quickSaju: '인생총운', quickSajuDesc: '나의 타고난 기운과 성향',
     dailyTitle: '오늘의 운세 한눈에', dailyPillar: '일진 {pillar} · 오늘의 기운',
     summary: {
       same: '익숙한 리듬을 살리면 성과가 나는 하루예요.',
@@ -179,7 +179,7 @@ export default {
   },
   exploreLauncher: {
     title: '운세 둘러보기', subtitle: '원하는 운세를 선택해 바로 확인해 보세요.',
-    items: { today:'오늘의 운세', saju:'전통 사주', compat:'전통 궁합', tarot:'오늘의 타로', dream:'꿈풀이', weekly:'주간 로또운', tojeong:'2027년 토정비결', year:'2027년 신년운세', bio:'오늘의 바이오리듬', zodiac:'오늘의 띠별운세', reading:'오늘은', calendar:'오늘의 길일' },
+    items: { today:'오늘의 운세', saju:'인생총운', compat:'전통 궁합', tarot:'오늘의 타로', dream:'꿈풀이', weekly:'주간 로또운', tojeong:'2027년 토정비결', year:'2027년 신년운세', bio:'오늘의 바이오리듬', zodiac:'오늘의 띠별운세', reading:'오늘은', calendar:'오늘의 길일' },
   },
   shareCard: { save:'이미지로 저장', share:'공유하기', compatibility:'궁합 카드', today:'오늘의 운세', zodiac:'띠별 오늘의 운세', score:'궁합', points:'점', luckyColor:'행운의 색', luckyNumber:'행운의 숫자', todayEnergy:'오늘의 기운', watermark:'운세비결 | ifortuneguide.com', shareText:'운세비결 결과 카드', saved:'카드를 저장했어요.', fallback:'카드를 저장하고 링크를 복사했어요.', failed:'카드를 만들지 못했어요. 다시 시도해 주세요.' },
   install: {

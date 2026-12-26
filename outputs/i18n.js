@@ -150,7 +150,7 @@ var UnseI18n = (() => {
       myPage: "MY PAGE",
       home: "홈",
       today: "오늘의 운세",
-      saju: "전통 사주",
+      saju: "인생총운",
       compatibility: "전통 궁합",
       tarot: "오늘의 타로",
       dream: "꿈풀이",
@@ -213,7 +213,7 @@ var UnseI18n = (() => {
         share: "공유하기",
         shareApp: "앱 공유",
         appShareTitle: "운세비결 — 오늘의 흐름을 읽다",
-        appShareText: "전통 사주, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.",
+        appShareText: "인생총운, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.",
         appCopied: "앱 링크가 복사되었습니다",
         copied: "링크가 복사되었습니다.",
         copyFailed: "복사에 실패했습니다.",
@@ -361,7 +361,7 @@ var UnseI18n = (() => {
         disclaimer: "점수와 해석은 만세력으로 계산한 오늘의 일진과 입력한 명식의 간단한 오행 관계를 바탕으로 구성한 참고용 콘텐츠입니다."
       },
       saju: {
-        title: "전통 사주",
+        title: "인생총운",
         description: "태어난 정보를 입력하고 나의 타고난 기운을 살펴보세요.",
         resultTitle: "{name}님의 사주 명식",
         robWealthHelper: "함께 나누는 재물 기운",
@@ -496,7 +496,7 @@ var UnseI18n = (() => {
       quickTarotDesc: "마음이 끌리는 카드 한 장",
       quickCompatibility: "사주 궁합",
       quickCompatibilityDesc: "친구 · 연인 · 부부",
-      quickSaju: "전통 사주",
+      quickSaju: "인생총운",
       quickSajuDesc: "나의 타고난 기운과 성향",
       dailyTitle: "오늘의 운세 한눈에",
       dailyPillar: "일진 {pillar} · 오늘의 기운",
@@ -548,7 +548,7 @@ var UnseI18n = (() => {
     exploreLauncher: {
       title: "운세 둘러보기",
       subtitle: "원하는 운세를 선택해 바로 확인해 보세요.",
-      items: { today: "오늘의 운세", saju: "전통 사주", compat: "전통 궁합", tarot: "오늘의 타로", dream: "꿈풀이", weekly: "주간 로또운", tojeong: "2027년 토정비결", year: "2027년 신년운세", bio: "오늘의 바이오리듬", zodiac: "오늘의 띠별운세", reading: "오늘은", calendar: "오늘의 길일" }
+      items: { today: "오늘의 운세", saju: "인생총운", compat: "전통 궁합", tarot: "오늘의 타로", dream: "꿈풀이", weekly: "주간 로또운", tojeong: "2027년 토정비결", year: "2027년 신년운세", bio: "오늘의 바이오리듬", zodiac: "오늘의 띠별운세", reading: "오늘은", calendar: "오늘의 길일" }
     },
     shareCard: { save: "이미지로 저장", share: "공유하기", compatibility: "궁합 카드", today: "오늘의 운세", zodiac: "띠별 오늘의 운세", score: "궁합", points: "점", luckyColor: "행운의 색", luckyNumber: "행운의 숫자", todayEnergy: "오늘의 기운", watermark: "운세비결 | ifortuneguide.com", shareText: "운세비결 결과 카드", saved: "카드를 저장했어요.", fallback: "카드를 저장하고 링크를 복사했어요.", failed: "카드를 만들지 못했어요. 다시 시도해 주세요." },
     install: {
@@ -685,7 +685,7 @@ var UnseI18n = (() => {
       myPage: "MY PAGE",
       home: "Home",
       today: "Today's Fortune",
-      saju: "Traditional Saju",
+      saju: "Lifetime Fortune",
       compatibility: "Compatibility",
       tarot: "Daily Tarot",
       dream: "Dream Reading",
@@ -748,7 +748,7 @@ var UnseI18n = (() => {
         share: "Share app",
         shareApp: "Share",
         appShareTitle: "Fortune Secret",
-        appShareText: "Check your daily fortune, traditional Saju, compatibility, and tarot for free.",
+        appShareText: "Check your Lifetime Fortune, daily fortune, compatibility, and tarot for free.",
         appCopied: "App link copied",
         copied: "Link copied.",
         copyFailed: "Could not copy the link.",
@@ -890,7 +890,7 @@ var UnseI18n = (() => {
         disclaimer: "This light reading is based on today’s calculated day pillar and a simplified comparison with your chart."
       },
       saju: {
-        title: "Traditional Saju",
+        title: "Lifetime Fortune",
         titleHelper: "Saju reads your birth year, month, day and hour as four pillars — a map of your nature and life flow.",
         dayPillarHelper: "This pillar is you.",
         elementsHelper: "Five energies. Balance is harmony.",
@@ -1015,7 +1015,7 @@ var UnseI18n = (() => {
       quickTarotDesc: "Choose the card that draws you in",
       quickCompatibility: "Compatibility",
       quickCompatibilityDesc: "Friends · Dating · Couples",
-      quickSaju: "Traditional Saju",
+      quickSaju: "Lifetime Fortune",
       quickSajuDesc: "Your natural energy and traits",
       dailyTitle: "Your Day at a Glance",
       dailyPillar: "Day pillar {pillar} · Today’s energy",
@@ -1067,7 +1067,7 @@ var UnseI18n = (() => {
     exploreLauncher: {
       title: "Explore Readings",
       subtitle: "Choose a reading to get started.",
-      items: { today: "Today's Fortune", saju: "Traditional Saju", compat: "Traditional Compatibility", tarot: "Today's Tarot", dream: "Dream Meaning", weekly: "Weekly Lucky Numbers", tojeong: "2027 Tojeong Reading", year: "2027 New Year Reading", bio: "Biorhythm", zodiac: "Daily Zodiac", reading: "Today's Reflection", calendar: "Auspicious Days" }
+      items: { today: "Today's Fortune", saju: "Lifetime Fortune", compat: "Traditional Compatibility", tarot: "Today's Tarot", dream: "Dream Meaning", weekly: "Weekly Lucky Numbers", tojeong: "2027 Tojeong Reading", year: "2027 New Year Reading", bio: "Biorhythm", zodiac: "Daily Zodiac", reading: "Today's Reflection", calendar: "Auspicious Days" }
     },
     shareCard: { save: "Save image", share: "Share", compatibility: "Compatibility Card", today: "Today's Fortune", zodiac: "Daily Zodiac Fortune", score: "Compatibility", points: "pts", luckyColor: "Lucky color", luckyNumber: "Lucky number", todayEnergy: "Today's score", watermark: "Fortune Secret | ifortuneguide.com", shareText: "Fortune Secret result card", saved: "The card was saved.", fallback: "The card was saved and the link was copied.", failed: "Could not create the card. Please try again." },
     install: {

@@ -11,7 +11,7 @@ export default {
   language: { ko: 'Korean', en: 'English' },
   sidebar: {
     brand: 'Fortune Secret', menu: 'MENU', myPage: 'MY PAGE', home: 'Home', today: "Today's Fortune",
-    saju: 'Traditional Saju', compatibility: 'Compatibility', tarot: 'Daily Tarot',
+    saju: 'Lifetime Fortune', compatibility: 'Compatibility', tarot: 'Daily Tarot',
     dream: 'Dream Reading', zodiac: 'Daily Zodiac', tojeong: 'Tojeong Reading', newYear: 'New Year Reading', guide: 'Saju & Tarot Guide',
     profile: 'My Profile', profileNameDefault: 'My Fortune', profileDateDefault: 'Add your details', saved: 'Saved Readings',
     footer1: 'A small hint for today', footer2: 'to help you begin a brighter day.',
@@ -37,7 +37,7 @@ export default {
       name: 'Name', birthPlace:'Birth city', customPlace:'Enter manually', customPlaceName:'City name', timezone:'Time zone', timezoneHint:'IANA format, for example Asia/Seoul', timezoneInvalid:'Enter a valid IANA time zone.', longitude:'Longitude', longitudeHint:'East is positive; west is negative.', gender: 'Gender', noSelection: 'Prefer not to say', male: 'Male', female: 'Female', birthDate: 'Date of birth',
       birthTime: 'Birth time', timeUnknown: 'Unknown', timeCorrection:'Input {input} → Solar {solar} ({period})', timeCorrectionChanged:'Solar-time correction shifted the traditional hour.', calendar: 'Calendar', solar: 'Solar', lunar: 'Lunar', leapMonth: 'Leap month',
       periodNames:{jasi:'Jasi',chuksi:'Chuksi',inshi:'Insi',myosi:'Myosi',jinshi:'Jinsi',sashi:'Sasi',oshi:'Osi',mishi:'Misi',shinshi:'Sinsi',yushi:'Yusi',sulshi:'Sulsi',haeshi:'Haesi'},
-      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share app', shareApp: 'Share', appShareTitle: 'Fortune Secret', appShareText: 'Check your daily fortune, traditional Saju, compatibility, and tarot for free.', appCopied: 'App link copied', copied: 'Link copied.', copyFailed: 'Could not copy the link.', partner: 'Partner', done: 'Done', close: 'Close',
+      savedHint: 'Your information is saved on this device and used for your readings.', saveAndRead: 'Save and read my fortune', share: 'Share app', shareApp: 'Share', appShareTitle: 'Fortune Secret', appShareText: 'Check your Lifetime Fortune, daily fortune, compatibility, and tarot for free.', appCopied: 'App link copied', copied: 'Link copied.', copyFailed: 'Could not copy the link.', partner: 'Partner', done: 'Done', close: 'Close',
       periods: { jasi:'Rat hour (23:00–01:00)', chuksi:'Ox hour (01:00–03:00)', inshi:'Tiger hour (03:00–05:00)', myosi:'Rabbit hour (05:00–07:00)', jinshi:'Dragon hour (07:00–09:00)', sashi:'Snake hour (09:00–11:00)', oshi:'Horse hour (11:00–13:00)', mishi:'Goat hour (13:00–15:00)', shinshi:'Monkey hour (15:00–17:00)', yushi:'Rooster hour (17:00–19:00)', sulshi:'Dog hour (19:00–21:00)', haeshi:'Pig hour (21:00–23:00)' },
     },
     tarot:{
@@ -100,7 +100,7 @@ export default {
       disclaimer:'This light reading is based on today’s calculated day pillar and a simplified comparison with your chart.',
     },
     saju: {
-      title:'Traditional Saju', titleHelper:'Saju reads your birth year, month, day and hour as four pillars — a map of your nature and life flow.',dayPillarHelper:'This pillar is you.',elementsHelper:'Five energies. Balance is harmony.',robWealthHelper:'Shared money, not theft.', description:'Enter your birth details to explore your natural energy and tendencies.', resultTitle:"{name}'s Saju Chart",
+      title:'Lifetime Fortune', titleHelper:'Saju reads your birth year, month, day and hour as four pillars — a map of your nature and life flow.',dayPillarHelper:'This pillar is you.',elementsHelper:'Five energies. Balance is harmony.',robWealthHelper:'Shared money, not theft.', description:'Enter your birth details to explore your natural energy and tendencies.', resultTitle:"{name}'s Saju Chart",
       yearPillar:'Year', monthPillar:'Month', dayPillar:'Day', hourPillar:'Hour', dayMaster:'Day master', elementsLabel:'Five elements',
       converted:'Lunar date converted to solar date: {date}.', elementDistribution:'Element Balance', core:'Key Traits · {pillar}', detailed:'Detailed Readings by Area',
       personality:'Personality and Relationships', career:'Career and Finances', romance:'Love and Compatibility', health:'Health and Well-being',
@@ -144,7 +144,7 @@ export default {
     quickMindset: 'Mindset & Triggers', quickMindsetDesc: 'Saju × personality & stress habits',
     quickTarot: 'Daily Tarot', quickTarotDesc: 'Choose the card that draws you in',
     quickCompatibility: 'Compatibility', quickCompatibilityDesc: 'Friends · Dating · Couples',
-    quickSaju: 'Traditional Saju', quickSajuDesc: 'Your natural energy and traits',
+    quickSaju: 'Lifetime Fortune', quickSajuDesc: 'Your natural energy and traits',
     dailyTitle: 'Your Day at a Glance', dailyPillar: 'Day pillar {pillar} · Today’s energy',
     summary: {
       same: 'A familiar rhythm can help you make steady progress today.',
@@ -176,7 +176,7 @@ export default {
   },
   exploreLauncher: {
     title: 'Explore Readings', subtitle: 'Choose a reading to get started.',
-    items: { today:"Today's Fortune", saju:'Traditional Saju', compat:'Traditional Compatibility', tarot:"Today's Tarot", dream:'Dream Meaning', weekly:'Weekly Lucky Numbers', tojeong:'2027 Tojeong Reading', year:'2027 New Year Reading', bio:'Biorhythm', zodiac:'Daily Zodiac', reading:"Today's Reflection", calendar:'Auspicious Days' },
+    items: { today:"Today's Fortune", saju:'Lifetime Fortune', compat:'Traditional Compatibility', tarot:"Today's Tarot", dream:'Dream Meaning', weekly:'Weekly Lucky Numbers', tojeong:'2027 Tojeong Reading', year:'2027 New Year Reading', bio:'Biorhythm', zodiac:'Daily Zodiac', reading:"Today's Reflection", calendar:'Auspicious Days' },
   },
   shareCard: { save:'Save image', share:'Share', compatibility:'Compatibility Card', today:"Today's Fortune", zodiac:'Daily Zodiac Fortune', score:'Compatibility', points:'pts', luckyColor:'Lucky color', luckyNumber:'Lucky number', todayEnergy:"Today's score", watermark:'Fortune Secret | ifortuneguide.com', shareText:'Fortune Secret result card', saved:'The card was saved.', fallback:'The card was saved and the link was copied.', failed:'Could not create the card. Please try again.' },
   install: {
