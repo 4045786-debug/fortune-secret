@@ -1,7 +1,10 @@
 import { calculateSaju } from './saju.js';
 import { correctedBirthTimeLabel } from './compatibility.js';
+import { getTenGod } from 'manseryeok';
 
 const ELEMENTS=['목','화','토','금','수'];
+const STEM_HANGUL={甲:'갑',乙:'을',丙:'병',丁:'정',戊:'무',己:'기',庚:'경',辛:'신',壬:'임',癸:'계'};
+const TEN_GOD_COPY_KEY={'비견':'companion'};
 const ELEMENT_THEME={
   목:{keywords:['새로운균형','기회포착','꾸준한성장'],color:'초록색 계열',direction:'동쪽',season:'봄',habit:'매주 할 일을 세 가지로 정리하기',asset:'계획한 예산과 저축 목표를 정해 꾸준히 확인해 보세요.',career:'배움과 작은 시도가 다음 기회로 이어질 수 있어요. 일을 단계별로 나눠 진행하면 흐름을 살리기 좋습니다.',relationship:'새로운 만남과 협업의 폭이 넓어질 수 있습니다. 먼저 관심을 표현하되 상대의 속도도 살펴보세요.',health:'활동량을 조금씩 늘리고 충분한 수면을 함께 챙겨 보세요.'},
   화:{keywords:['관계의온도','활력회복','속도조절'],color:'따뜻한 주황색 계열',direction:'남쪽',season:'여름',habit:'하루 중 잠깐 휴대전화를 내려두고 쉬기',asset:'기분에 따른 지출은 한 번 더 살펴보세요. 작은 목표를 정하면 활기를 실속으로 연결할 수 있습니다.',career:'표현력과 추진력을 발휘하기 좋지만, 진행 속도와 마감 일정을 함께 관리하면 안정감이 생깁니다.',relationship:'따뜻한 대화가 관계에 활기를 더할 수 있어요. 감정이 앞설 때는 잠시 생각을 정리한 뒤 말해 보세요.',health:'일정이 몰리지 않도록 휴식 시간을 미리 정해 두는 편이 좋습니다.'},
@@ -21,6 +24,8 @@ export function buildNewYear(profile=null,year=2027){
   const theme=ELEMENT_THEME[element];
   const identity=chart?`${profile.birthISO}|${chart.pillars.year}|${chart.pillars.month}|${chart.pillars.day}|${chart.pillars.hour||''}|${chart.dayMaster.hanja}`:'guest';
   const yearPillar=year===2027?'丁未':year===2026?'丙午':'연운';
+  const yearTenGod=chart&&STEM_HANGUL[yearPillar[0]]?getTenGod(chart.dayMaster.hangul,STEM_HANGUL[yearPillar[0]]):null;
+  const yearTenGodKey=TEN_GOD_COPY_KEY[yearTenGod]||null;
   const seed=hash(`${identity}|${year}|${yearPillar}`);
   const score=66+seed%26;
   const overall=score>=84?'차근히 쌓아 온 노력이 새 기회로 이어질 수 있는 한 해예요.':score>=74?'생활의 균형을 지키며 실속 있는 변화를 시도하기 좋아요.':'속도를 조절하고 중요한 기반을 살피면 안정감이 커지는 한 해예요.';
@@ -37,5 +42,5 @@ export function buildNewYear(profile=null,year=2027){
   const points=[{title:'행운의 색상',value:theme.color},{title:'행운의 방향',value:theme.direction},{title:'행운의 계절',value:theme.season},{title:'추천 습관',value:theme.habit}];
   const resolution=chart?`${chart.dayMaster.hanja} 일간과 ${element} 오행의 강점을 살려, 올해는 꾸준히 이어갈 수 있는 목표 하나를 정해 보세요.`:'올해는 실천 가능한 목표 하나를 정하고, 매달 작은 진전을 확인해 보세요.';
   const timeLabel=chart?correctedBirthTimeLabel(chart,profile):'시간 정보 없음';
-  return {year,yearPillar,score,overall,summary,keywords:theme.keywords,categories,quarters,points,resolution,element,dayMaster:chart?.dayMaster||null,pillars:chart?.pillars||null,birthISO:chart?profile.birthISO:null,timeLabel,timePeriodId:chart?.timeCorrection?.periodId||null,hasChart:Boolean(chart)};
+  return {year,yearPillar,yearTenGod,yearTenGodKey,score,overall,summary,keywords:theme.keywords,categories,quarters,points,resolution,element,dayMaster:chart?.dayMaster||null,pillars:chart?.pillars||null,birthISO:chart?profile.birthISO:null,timeLabel,timePeriodId:chart?.timeCorrection?.periodId||null,hasChart:Boolean(chart)};
 }

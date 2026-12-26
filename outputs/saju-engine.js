@@ -1662,13 +1662,13 @@ var ManseryeokApp = (() => {
     "node_modules/manseryeok/dist/features/ten-gods.js"(exports) {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
-      exports.getTenGod = getTenGod2;
+      exports.getTenGod = getTenGod3;
       exports.getBranchTenGod = getBranchTenGod2;
       exports.getTenGodChart = getTenGodChart;
       var constants_1 = require_constants();
       var elements_1 = require_elements();
       var validation_1 = require_validation();
-      function getTenGod2(dayMaster, target) {
+      function getTenGod3(dayMaster, target) {
         const dayEl = (0, elements_1.getHeavenlyStemElement)(dayMaster);
         const targetEl = (0, elements_1.getHeavenlyStemElement)(target);
         const sameYinYang = (0, elements_1.getHeavenlyStemYinYang)(dayMaster) === (0, elements_1.getHeavenlyStemYinYang)(target);
@@ -1688,17 +1688,17 @@ var ManseryeokApp = (() => {
       }
       function getBranchTenGod2(dayMaster, branch) {
         (0, validation_1.assertEarthlyBranch)(branch);
-        return getTenGod2(dayMaster, constants_1.BRANCH_MAIN_STEM[branch]);
+        return getTenGod3(dayMaster, constants_1.BRANCH_MAIN_STEM[branch]);
       }
       function getTenGodChart(pillars) {
         const dayMaster = pillars.day.heavenlyStem;
         return {
           year: {
-            stem: getTenGod2(dayMaster, pillars.year.heavenlyStem),
+            stem: getTenGod3(dayMaster, pillars.year.heavenlyStem),
             branch: getBranchTenGod2(dayMaster, pillars.year.earthlyBranch)
           },
           month: {
-            stem: getTenGod2(dayMaster, pillars.month.heavenlyStem),
+            stem: getTenGod3(dayMaster, pillars.month.heavenlyStem),
             branch: getBranchTenGod2(dayMaster, pillars.month.earthlyBranch)
           },
           day: {
@@ -1706,7 +1706,7 @@ var ManseryeokApp = (() => {
             branch: getBranchTenGod2(dayMaster, pillars.day.earthlyBranch)
           },
           hour: {
-            stem: getTenGod2(dayMaster, pillars.hour.heavenlyStem),
+            stem: getTenGod3(dayMaster, pillars.hour.heavenlyStem),
             branch: getBranchTenGod2(dayMaster, pillars.hour.earthlyBranch)
           }
         };
@@ -2836,7 +2836,10 @@ var ManseryeokApp = (() => {
   }
 
   // src/new-year.js
+  var import_manseryeok3 = __toESM(require_dist(), 1);
   var ELEMENTS5 = ["\uBAA9", "\uD654", "\uD1A0", "\uAE08", "\uC218"];
+  var STEM_HANGUL = { \u7532: "\uAC11", \u4E59: "\uC744", \u4E19: "\uBCD1", \u4E01: "\uC815", \u620A: "\uBB34", \u5DF1: "\uAE30", \u5E9A: "\uACBD", \u8F9B: "\uC2E0", \u58EC: "\uC784", \u7678: "\uACC4" };
+  var TEN_GOD_COPY_KEY = { "\uBE44\uACAC": "companion" };
   var ELEMENT_THEME = {
     \uBAA9: { keywords: ["\uC0C8\uB85C\uC6B4\uADE0\uD615", "\uAE30\uD68C\uD3EC\uCC29", "\uAFB8\uC900\uD55C\uC131\uC7A5"], color: "\uCD08\uB85D\uC0C9 \uACC4\uC5F4", direction: "\uB3D9\uCABD", season: "\uBD04", habit: "\uB9E4\uC8FC \uD560 \uC77C\uC744 \uC138 \uAC00\uC9C0\uB85C \uC815\uB9AC\uD558\uAE30", asset: "\uACC4\uD68D\uD55C \uC608\uC0B0\uACFC \uC800\uCD95 \uBAA9\uD45C\uB97C \uC815\uD574 \uAFB8\uC900\uD788 \uD655\uC778\uD574 \uBCF4\uC138\uC694.", career: "\uBC30\uC6C0\uACFC \uC791\uC740 \uC2DC\uB3C4\uAC00 \uB2E4\uC74C \uAE30\uD68C\uB85C \uC774\uC5B4\uC9C8 \uC218 \uC788\uC5B4\uC694. \uC77C\uC744 \uB2E8\uACC4\uBCC4\uB85C \uB098\uB220 \uC9C4\uD589\uD558\uBA74 \uD750\uB984\uC744 \uC0B4\uB9AC\uAE30 \uC88B\uC2B5\uB2C8\uB2E4.", relationship: "\uC0C8\uB85C\uC6B4 \uB9CC\uB0A8\uACFC \uD611\uC5C5\uC758 \uD3ED\uC774 \uB113\uC5B4\uC9C8 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uBA3C\uC800 \uAD00\uC2EC\uC744 \uD45C\uD604\uD558\uB418 \uC0C1\uB300\uC758 \uC18D\uB3C4\uB3C4 \uC0B4\uD3B4\uBCF4\uC138\uC694.", health: "\uD65C\uB3D9\uB7C9\uC744 \uC870\uAE08\uC529 \uB298\uB9AC\uACE0 \uCDA9\uBD84\uD55C \uC218\uBA74\uC744 \uD568\uAED8 \uCC59\uACA8 \uBCF4\uC138\uC694." },
     \uD654: { keywords: ["\uAD00\uACC4\uC758\uC628\uB3C4", "\uD65C\uB825\uD68C\uBCF5", "\uC18D\uB3C4\uC870\uC808"], color: "\uB530\uB73B\uD55C \uC8FC\uD669\uC0C9 \uACC4\uC5F4", direction: "\uB0A8\uCABD", season: "\uC5EC\uB984", habit: "\uD558\uB8E8 \uC911 \uC7A0\uAE50 \uD734\uB300\uC804\uD654\uB97C \uB0B4\uB824\uB450\uACE0 \uC26C\uAE30", asset: "\uAE30\uBD84\uC5D0 \uB530\uB978 \uC9C0\uCD9C\uC740 \uD55C \uBC88 \uB354 \uC0B4\uD3B4\uBCF4\uC138\uC694. \uC791\uC740 \uBAA9\uD45C\uB97C \uC815\uD558\uBA74 \uD65C\uAE30\uB97C \uC2E4\uC18D\uC73C\uB85C \uC5F0\uACB0\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.", career: "\uD45C\uD604\uB825\uACFC \uCD94\uC9C4\uB825\uC744 \uBC1C\uD718\uD558\uAE30 \uC88B\uC9C0\uB9CC, \uC9C4\uD589 \uC18D\uB3C4\uC640 \uB9C8\uAC10 \uC77C\uC815\uC744 \uD568\uAED8 \uAD00\uB9AC\uD558\uBA74 \uC548\uC815\uAC10\uC774 \uC0DD\uAE41\uB2C8\uB2E4.", relationship: "\uB530\uB73B\uD55C \uB300\uD654\uAC00 \uAD00\uACC4\uC5D0 \uD65C\uAE30\uB97C \uB354\uD560 \uC218 \uC788\uC5B4\uC694. \uAC10\uC815\uC774 \uC55E\uC124 \uB54C\uB294 \uC7A0\uC2DC \uC0DD\uAC01\uC744 \uC815\uB9AC\uD55C \uB4A4 \uB9D0\uD574 \uBCF4\uC138\uC694.", health: "\uC77C\uC815\uC774 \uBAB0\uB9AC\uC9C0 \uC54A\uB3C4\uB85D \uD734\uC2DD \uC2DC\uAC04\uC744 \uBBF8\uB9AC \uC815\uD574 \uB450\uB294 \uD3B8\uC774 \uC88B\uC2B5\uB2C8\uB2E4." },
@@ -2868,6 +2871,8 @@ var ManseryeokApp = (() => {
     const theme = ELEMENT_THEME[element];
     const identity = chart ? `${profile.birthISO}|${chart.pillars.year}|${chart.pillars.month}|${chart.pillars.day}|${chart.pillars.hour || ""}|${chart.dayMaster.hanja}` : "guest";
     const yearPillar = year === 2027 ? "\u4E01\u672A" : year === 2026 ? "\u4E19\u5348" : "\uC5F0\uC6B4";
+    const yearTenGod = chart && STEM_HANGUL[yearPillar[0]] ? (0, import_manseryeok3.getTenGod)(chart.dayMaster.hangul, STEM_HANGUL[yearPillar[0]]) : null;
+    const yearTenGodKey = TEN_GOD_COPY_KEY[yearTenGod] || null;
     const seed = hash3(`${identity}|${year}|${yearPillar}`);
     const score = 66 + seed % 26;
     const overall = score >= 84 ? "\uCC28\uADFC\uD788 \uC313\uC544 \uC628 \uB178\uB825\uC774 \uC0C8 \uAE30\uD68C\uB85C \uC774\uC5B4\uC9C8 \uC218 \uC788\uB294 \uD55C \uD574\uC608\uC694." : score >= 74 ? "\uC0DD\uD65C\uC758 \uADE0\uD615\uC744 \uC9C0\uD0A4\uBA70 \uC2E4\uC18D \uC788\uB294 \uBCC0\uD654\uB97C \uC2DC\uB3C4\uD558\uAE30 \uC88B\uC544\uC694." : "\uC18D\uB3C4\uB97C \uC870\uC808\uD558\uACE0 \uC911\uC694\uD55C \uAE30\uBC18\uC744 \uC0B4\uD53C\uBA74 \uC548\uC815\uAC10\uC774 \uCEE4\uC9C0\uB294 \uD55C \uD574\uC608\uC694.";
@@ -2884,7 +2889,7 @@ var ManseryeokApp = (() => {
     const points = [{ title: "\uD589\uC6B4\uC758 \uC0C9\uC0C1", value: theme.color }, { title: "\uD589\uC6B4\uC758 \uBC29\uD5A5", value: theme.direction }, { title: "\uD589\uC6B4\uC758 \uACC4\uC808", value: theme.season }, { title: "\uCD94\uCC9C \uC2B5\uAD00", value: theme.habit }];
     const resolution = chart ? `${chart.dayMaster.hanja} \uC77C\uAC04\uACFC ${element} \uC624\uD589\uC758 \uAC15\uC810\uC744 \uC0B4\uB824, \uC62C\uD574\uB294 \uAFB8\uC900\uD788 \uC774\uC5B4\uAC08 \uC218 \uC788\uB294 \uBAA9\uD45C \uD558\uB098\uB97C \uC815\uD574 \uBCF4\uC138\uC694.` : "\uC62C\uD574\uB294 \uC2E4\uCC9C \uAC00\uB2A5\uD55C \uBAA9\uD45C \uD558\uB098\uB97C \uC815\uD558\uACE0, \uB9E4\uB2EC \uC791\uC740 \uC9C4\uC804\uC744 \uD655\uC778\uD574 \uBCF4\uC138\uC694.";
     const timeLabel = chart ? correctedBirthTimeLabel(chart, profile) : "\uC2DC\uAC04 \uC815\uBCF4 \uC5C6\uC74C";
-    return { year, yearPillar, score, overall, summary, keywords: theme.keywords, categories, quarters, points, resolution, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, birthISO: chart ? profile.birthISO : null, timeLabel, timePeriodId: chart?.timeCorrection?.periodId || null, hasChart: Boolean(chart) };
+    return { year, yearPillar, yearTenGod, yearTenGodKey, score, overall, summary, keywords: theme.keywords, categories, quarters, points, resolution, element, dayMaster: chart?.dayMaster || null, pillars: chart?.pillars || null, birthISO: chart ? profile.birthISO : null, timeLabel, timePeriodId: chart?.timeCorrection?.periodId || null, hasChart: Boolean(chart) };
   }
 
   // src/biorhythm.js
@@ -3043,7 +3048,7 @@ var ManseryeokApp = (() => {
   }
 
   // src/almanac.js
-  var import_manseryeok3 = __toESM(require_dist(), 1);
+  var import_manseryeok4 = __toESM(require_dist(), 1);
   var STEMS2 = ["\u7532", "\u4E59", "\u4E19", "\u4E01", "\u620A", "\u5DF1", "\u5E9A", "\u8F9B", "\u58EC", "\u7678"];
   var BRANCHES2 = ["\u5B50", "\u4E11", "\u5BC5", "\u536F", "\u8FB0", "\u5DF3", "\u5348", "\u672A", "\u7533", "\u9149", "\u620C", "\u4EA5"];
   var STEM_KO = ["\uAC11", "\uC744", "\uBCD1", "\uC815", "\uBB34", "\uAE30", "\uACBD", "\uC2E0", "\uC784", "\uACC4"];
@@ -3076,7 +3081,7 @@ var ManseryeokApp = (() => {
     const chart = calculateSaju({ birthISO: dateISO, calendar: "\uC591\uB825", timeKnown: false });
     const dayPillar = chart.pillars.day;
     const dayHangul = `${STEM_KO[STEMS2.indexOf(dayPillar[0])]}${BRANCH_KO[BRANCHES2.indexOf(dayPillar[1])]}`;
-    const lunar = (0, import_manseryeok3.solarToLunar)(year, month, day);
+    const lunar = (0, import_manseryeok4.solarToLunar)(year, month, day);
     const lunarText = `${lunar.isLeapMonth ? "\uC724" : ""}\uC74C\uB825 ${lunar.year}\uB144 ${lunar.month}\uC6D4 ${lunar.day}\uC77C`;
     const noHands = [9, 10, 19, 20, 29, 30].includes(lunar.day);
     const seed = hash6(`${dateISO}|${dayPillar}|${lunar.month}-${lunar.day}`);
