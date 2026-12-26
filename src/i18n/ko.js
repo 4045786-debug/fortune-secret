@@ -24,6 +24,13 @@ export default {
     keyword1: '차분한 집중', keyword2: '지금은 한 번 더 생각', keyword3: '따뜻한 대화',
     action: '오늘의 운세 자세히 보기　→',
   },
+  newYearBanner: {
+    kicker: '2027 정미년 · 붉은 양의 해',
+    title: '2027년, 나의 한 해 운세는?',
+    description: '신년운세와 토정비결을 무료로 미리 살펴보세요.',
+    newYear: '신년운세 보기',
+    tojeong: '토정비결 보기',
+  },
   navigation: { home: '오늘', notification: '알림', noNotifications: '새로운 알림이 없습니다', mobileToday: '오늘운세', mobileSaju: '사주', mobileCompatibility: '궁합', mobileProfile: 'MY' },
   elements: { 목: '목', 화: '화', 토: '토', 금: '금', 수: '수' },
   ganji: {

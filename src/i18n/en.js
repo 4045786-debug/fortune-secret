@@ -24,6 +24,13 @@ export default {
     keyword1: 'Calm focus', keyword2: 'Pause and consider', keyword3: 'Warm conversations',
     action: "Explore today's fortune　→",
   },
+  newYearBanner: {
+    kicker: '2027 · Year of the Fire Goat',
+    title: 'What does 2027 hold for you?',
+    description: 'Explore your free Korean New Year reading and Tojeong Bigyeol.',
+    newYear: 'New Year Reading',
+    tojeong: 'Tojeong Reading',
+  },
   navigation: { home: 'Today', notification: 'Notifications', noNotifications: 'No new notifications', mobileToday: 'Fortune', mobileSaju: 'Saju', mobileCompatibility: 'Match', mobileProfile: 'MY' },
   elements: { 목: 'Wood', 화: 'Fire', 토: 'Earth', 금: 'Metal', 수: 'Water' },
   ganji: {

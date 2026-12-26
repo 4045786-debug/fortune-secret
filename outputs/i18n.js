@@ -176,6 +176,13 @@ var UnseI18n = (() => {
       keyword3: "따뜻한 대화",
       action: "오늘의 운세 자세히 보기　→"
     },
+    newYearBanner: {
+      kicker: "2027 정미년 · 붉은 양의 해",
+      title: "2027년, 나의 한 해 운세는?",
+      description: "신년운세와 토정비결을 무료로 미리 살펴보세요.",
+      newYear: "신년운세 보기",
+      tojeong: "토정비결 보기"
+    },
     navigation: { home: "오늘", notification: "알림", noNotifications: "새로운 알림이 없습니다", mobileToday: "오늘운세", mobileSaju: "사주", mobileCompatibility: "궁합", mobileProfile: "MY" },
     elements: { 목: "목", 화: "화", 토: "토", 금: "금", 수: "수" },
     ganji: {
@@ -714,6 +721,13 @@ var UnseI18n = (() => {
       keyword2: "Pause and consider",
       keyword3: "Warm conversations",
       action: "Explore today's fortune　→"
+    },
+    newYearBanner: {
+      kicker: "2027 · Year of the Fire Goat",
+      title: "What does 2027 hold for you?",
+      description: "Explore your free Korean New Year reading and Tojeong Bigyeol.",
+      newYear: "New Year Reading",
+      tojeong: "Tojeong Reading"
     },
     navigation: { home: "Today", notification: "Notifications", noNotifications: "No new notifications", mobileToday: "Fortune", mobileSaju: "Saju", mobileCompatibility: "Match", mobileProfile: "MY" },
     elements: { 목: "Wood", 화: "Fire", 토: "Earth", 금: "Metal", 수: "Water" },
