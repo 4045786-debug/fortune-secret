@@ -483,7 +483,7 @@ async function drawCard(ctx, type, data, labels) {
 export async function createShareCard(type, data, labels) {
   if (type === 'compatibility') return createCompatibilityHtmlCard(data, labels);
   if (type === 'zodiac') return createZodiacHtmlCard(data, labels);
-  if (['newYear', 'tojeong', 'saju'].includes(type)) return createReadingHtmlCard(data, labels);
+  if (['newYear', 'tojeong', 'saju'].includes(type)) return createReadingHtmlCard(type, data, labels);
   const canvas = document.createElement('canvas');
   canvas.width = CARD_SIZE.width; canvas.height = CARD_SIZE.height;
   const ctx = canvas.getContext('2d');
@@ -508,6 +508,7 @@ const READING_CARD_CSS = `
 .unse-reading-card .r-score strong{font-family:NotoSerifKRLocal,NotoSansKRLocal,serif;font-size:164px;font-weight:900;line-height:1}
 .unse-reading-card .r-score span{font-size:48px;font-weight:700}
 .unse-reading-card .r-summary{margin:0;padding:26px 28px;border-left:8px solid #b88a42;border-radius:18px;background:rgba(255,252,245,.88);color:#34352f;font-size:42px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;word-break:keep-all}
+.unse-reading-card[data-card-type="saju"] .r-summary{margin-top:48px}
 .unse-reading-card .r-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .unse-reading-card .r-tags span{padding:14px 20px;border:2px solid #ded1b7;border-radius:999px;background:#fffaf2;color:#4c634f;font-size:32px;font-weight:700}
 .unse-reading-card .r-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -529,11 +530,11 @@ function cleanReadingValue(value) {
   return text;
 }
 
-function createReadingHtmlCard(data, labels) {
+function createReadingHtmlCard(type, data, labels) {
   const root = document.createElement('div');
   root.className = 'unse-reading-capture';
   root.style.cssText = 'position:fixed;left:-12000px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none';
-  root.innerHTML = `<style>${READING_CARD_CSS}</style><article class="unse-reading-card"><div class="r-brand"></div><h1 class="r-title"></h1><div class="r-name" hidden></div><div class="r-score" hidden><strong></strong><span></span></div><p class="r-summary" hidden></p><div class="r-tags" hidden></div><div class="r-fields" hidden></div><div class="r-elements" hidden></div><footer class="r-watermark"></footer></article>`;
+  root.innerHTML = `<style>${READING_CARD_CSS}</style><article class="unse-reading-card" data-card-type="${type}"><div class="r-brand"></div><h1 class="r-title"></h1><div class="r-name" hidden></div><div class="r-score" hidden><strong></strong><span></span></div><p class="r-summary" hidden></p><div class="r-tags" hidden></div><div class="r-fields" hidden></div><div class="r-elements" hidden></div><footer class="r-watermark"></footer></article>`;
   const card = root.querySelector('.unse-reading-card');
   const setText = (selector, value) => { card.querySelector(selector).textContent = cleanReadingValue(value); };
   setText('.r-brand', labels.badge);
@@ -558,7 +559,7 @@ function createReadingHtmlCard(data, labels) {
   if (fields.length) {
     const list = card.querySelector('.r-fields');
     fields.forEach(item => {
-      const field = document.createElement('div'); field.className = `r-field${/^(?:4대 분야|Four areas|괘|Hexagram|월별 흐름|Monthly outlook)$/i.test(cleanReadingValue(item.label)) ? ' r-field-wide' : ''}`;
+      const field = document.createElement('div'); field.className = `r-field${/^(?:4대 분야|Four areas|괘|Hexagram|격국|Gyeokguk|월별 흐름|Monthly outlook)$/i.test(cleanReadingValue(item.label)) ? ' r-field-wide' : ''}`;
       const label = document.createElement('small'); label.textContent = cleanReadingValue(item.label);
       const value = document.createElement('strong'); value.textContent = cleanReadingValue(item.value);
       if (label.textContent) field.append(label);
