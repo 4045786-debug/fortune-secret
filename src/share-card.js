@@ -1,6 +1,7 @@
 import { toPng } from 'html-to-image';
 
 const CARD_SIZE = { width: 1080, height: 1920 };
+const COMPATIBILITY_CARD_SIZE = { width: 1080, height: 1440 };
 const FONT_SANS = '"NotoSansKRLocal", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
 const FONT_STACK = FONT_SANS;
 const ELEMENT_COLORS = { 목: '#4f8b66', 화: '#d66b55', 토: '#bd9851', 금: '#8c9ba6', 수: '#577da2' };
@@ -194,10 +195,11 @@ export const COMPATIBILITY_CARD_LAYOUT = Object.freeze({
       토: { x: 800, y: 971, width: 120, height: 120 },
     },
   },
-  watermark: { x: 0, y: 1790, width: 1080, height: 62 },
+  watermark: { x: 0, y: 1340, width: 1080, height: 52 },
 });
 
 const COMPATIBILITY_ELEMENT_ORDER = ['목', '수', '화', '금', '토'];
+let compatibilityFontEmbedCssPromise;
 const COMPATIBILITY_CARD_CSS = `
 @font-face{font-family:DoHyeonLocal;src:url("/fonts/DoHyeon-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Korean-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
@@ -205,18 +207,18 @@ const COMPATIBILITY_CARD_CSS = `
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Korean-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Latin-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 .compatibility-capture,.compatibility-capture *{box-sizing:border-box}
-.compatibility-card{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-card{position:relative;width:1080px;height:1440px;overflow:hidden;background:#FFF8F3;color:#35191E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-bg{position:absolute;object-fit:contain;object-position:top left}
 .compatibility-card .c-text{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center}
-.compatibility-card .c-badge{color:#FFF9F3;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
-.compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 66px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-card .c-badge{color:#FFF9F3;font:400 56px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
+.compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .compatibility-card .c-name{display:block;width:340px;overflow:hidden;text-overflow:clip}
-.compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 64px/1 "Noto Sans KR",sans-serif}
-.compatibility-card .c-score{gap:8px;color:#FFF9F3;font:400 56px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.compatibility-card .c-score-number{color:#FFE600;font:900 78px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
-.compatibility-card .c-summary{padding:10px 22px;color:#35191E;font:400 38px/1.35 DoHyeonLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal}
-.compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#33261E;font:700 28px/1.12 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85)}
-.compatibility-card .c-element-count{font:700 34px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 76px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.compatibility-card .c-score{gap:16px;color:#FFF9F3;font:400 64px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-card .c-score-number{margin:0 4px;color:#F5D033;font:900 84px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
+.compatibility-card .c-summary{padding:8px 22px;color:#251713;font:400 40px/1.34 DoHyeonLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal}
+.compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:400 36px/1.08 DoHyeonLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85)}
+.compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 `;
 
@@ -229,11 +231,43 @@ function compatibilityElementCount(elements, key) {
   return Number(elements?.[key] ?? elements?.[aliases[key]] ?? 0);
 }
 
+async function fontDataUrl(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load share-card font: ${path}`);
+  const blob = await response.blob();
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(reader.error || new Error(`Could not embed share-card font: ${path}`));
+    reader.readAsDataURL(blob);
+  });
+}
+
+function getCompatibilityFontEmbedCSS() {
+  if (!compatibilityFontEmbedCssPromise) compatibilityFontEmbedCssPromise = (async () => {
+    const [doHyeon, sansKorean, sansLatin, serifKorean, serifLatin] = await Promise.all([
+      fontDataUrl('/fonts/DoHyeon-Regular.ttf'),
+      fontDataUrl('/fonts/NotoSansKR-Korean-Variable.woff2'),
+      fontDataUrl('/fonts/NotoSansKR-Latin-Variable.woff2'),
+      fontDataUrl('/fonts/NotoSerifKR-Korean-Variable.woff2'),
+      fontDataUrl('/fonts/NotoSerifKR-Latin-Variable.woff2'),
+    ]);
+    return `
+@font-face{font-family:DoHyeonLocal;src:url("${doHyeon}") format("truetype");font-weight:400;font-style:normal}
+@font-face{font-family:NotoSansKRLocal;src:url("${sansKorean}") format("woff2");font-weight:500 700;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:NotoSansKRLocal;src:url("${sansLatin}") format("woff2");font-weight:500 700;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:NotoSerifKRLocal;src:url("${serifKorean}") format("woff2");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:NotoSerifKRLocal;src:url("${serifLatin}") format("woff2");font-weight:700 900;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+`;
+  })();
+  return compatibilityFontEmbedCssPromise;
+}
+
 async function createCompatibilityHtmlCard(data, labels) {
   await ensureZodiacFonts();
   const root = document.createElement('div');
   root.className = 'compatibility-capture';
-  root.style.cssText = 'position:fixed;left:-12000px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none';
+  root.style.cssText = `position:fixed;left:-12000px;top:0;width:${COMPATIBILITY_CARD_SIZE.width}px;height:${COMPATIBILITY_CARD_SIZE.height}px;z-index:-1;pointer-events:none`;
   root.innerHTML = `<style>${COMPATIBILITY_CARD_CSS}</style><article class="compatibility-card">
     <img class="c-bg" alt="" src="/images/compatibility-card-bg.png">
     <div class="c-text c-badge" data-compat-badge></div>
@@ -283,7 +317,7 @@ async function createCompatibilityHtmlCard(data, labels) {
   try {
     await document.fonts.ready;
     for (const name of [firstName, secondName]) {
-      let fontSize = 66;
+      let fontSize = 76;
       name.style.fontSize = `${fontSize}px`;
       while (name.scrollWidth > name.clientWidth && fontSize > 36) {
         fontSize -= 2;
@@ -293,7 +327,9 @@ async function createCompatibilityHtmlCard(data, labels) {
     const background = card.querySelector('.c-bg');
     if (background.decode) await background.decode();
     else await new Promise((resolve, reject) => { background.onload = resolve; background.onerror = reject; });
-    const dataUrl = await toPng(card, { width: CARD_SIZE.width, height: CARD_SIZE.height, pixelRatio: 1, cacheBust: false });
+    await document.fonts.ready;
+    const fontEmbedCSS = await getCompatibilityFontEmbedCSS();
+    const dataUrl = await toPng(card, { width: COMPATIBILITY_CARD_SIZE.width, height: COMPATIBILITY_CARD_SIZE.height, pixelRatio: 1, cacheBust: false, fontEmbedCSS });
     return await (await fetch(dataUrl)).blob();
   } finally {
     root.remove();
