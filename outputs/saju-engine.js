@@ -16550,7 +16550,7 @@ ${mirrored.join("\n")}`);
     badge: { x: 330, y: 118, width: 420, height: 98 },
     names: { x: 145, y: 265, width: 790, height: 110 },
     score: { x: 300, y: 414, width: 480, height: 106 },
-    summary: { x: 158, y: 552, width: 764, height: 140 },
+    summary: { x: 158, y: 536, width: 764, height: 140 },
     elements: {
       first: {
         \uBAA9: { x: 247, y: 738, width: 120, height: 120 },
@@ -16584,11 +16584,13 @@ ${mirrored.join("\n")}`);
 .compatibility-card .c-badge{color:#FFF9F3;font:400 56px/1 JuaLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
 .compatibility-card .c-names{justify-content:space-between;color:#35191E;font:400 76px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .compatibility-card .c-name{display:block;width:340px;overflow:hidden;text-overflow:clip}
+.compatibility-card .c-name:first-child{transform:translateX(30px)}
+.compatibility-card .c-name:last-child{transform:translateX(-30px)}
 .compatibility-card .c-heart{flex:0 0 70px;color:#E53935;font:700 76px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-score{gap:16px;color:#FFF9F3;font:400 64px/1 JuaLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .compatibility-card .c-score-number{margin:0 4px;color:#F5D033;font:900 84px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
 .compatibility-card .c-summary{padding:8px 22px;color:#251713;font:700 40px/1.34 NotoSansKRLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal}
-.compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85)}
+.compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85);transform:translateY(6px)}
 .compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 `;
