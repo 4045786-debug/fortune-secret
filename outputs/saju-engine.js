@@ -3497,7 +3497,7 @@ var ManseryeokApp = (() => {
       ctx.fillStyle = "#1E140E";
       ctx.font = `400 132px ${FONT_DO_HYEON}`;
       ctx.textAlign = "center";
-      ctx.fillText(data.title, 540, 365);
+      ctx.fillText(data.title, 540, 390);
       ctx.fillStyle = "#0F4C3A";
       ctx.font = `400 96px ${FONT_DO_HYEON}`;
       drawCloudFlourish(ctx, 150, 485, 1);
