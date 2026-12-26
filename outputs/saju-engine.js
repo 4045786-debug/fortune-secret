@@ -16443,6 +16443,24 @@ ${mirrored.join("\n")}`);
     lines.forEach((item, index) => ctx.fillText(item, x, y + index * lineHeight));
     return lines.length;
   }
+  var ZODIAC_CARD_LAYOUT = Object.freeze({
+    badge: { x: 250, y: 127, width: 580, height: 100 },
+    date: { x: 80, y: 278, width: 920, height: 150 },
+    sign: { x: 350, y: 449, width: 380, height: 115 },
+    score: { x: 82, y: 770, width: 330, height: 130 },
+    summary: { x: 475, y: 675, width: 500, height: 120 },
+    detail: { x: 475, y: 835, width: 500, height: 130 },
+    keywords: [
+      { x: 100, y: 1072, width: 300, height: 88 },
+      { x: 390, y: 1072, width: 300, height: 88 },
+      { x: 680, y: 1072, width: 300, height: 88 }
+    ],
+    portrait: { x: 282, y: 1218, width: 516, height: 516 },
+    watermark: { x: 0, y: 1800, width: 1080, height: 60 }
+  });
+  function zodiacPosition({ x, y, width, height }) {
+    return `--x:${x}px;--y:${y}px;--w:${width}px;--h:${height}px`;
+  }
   var ZODIAC_CARD_CSS = `
 @font-face{font-family:DoHyeonLocal;src:url("/fonts/DoHyeon-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
 @font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Korean-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
@@ -16450,30 +16468,21 @@ ${mirrored.join("\n")}`);
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Korean-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
 @font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Latin-Variable.woff2") format("woff2-variations");font-weight:500 700;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 .unse-zodiac-card,.unse-zodiac-card *{box-sizing:border-box}
-.unse-zodiac-card{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FBF7EF url("/images/card-bg/saju-zodiac-bg.png") center/100% 100% no-repeat;color:#1E140E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.unse-zodiac-card .z-badge{position:absolute;left:280px;top:155px;width:520px;height:96px;background:#D4AF37;clip-path:polygon(6% 0,94% 0,100% 50%,94% 100%,6% 100%,0 50%);filter:drop-shadow(0 5px 8px rgba(54,43,25,.2));display:grid;place-items:center}
-.unse-zodiac-card .z-badge-inner{position:absolute;inset:6px;background:#0F4C3A;clip-path:polygon(6% 0,94% 0,100% 50%,94% 100%,6% 100%,0 50%);display:grid;place-items:center;color:#fff;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
-.unse-zodiac-card .z-diamond{position:absolute;top:43px;width:12px;height:12px;background:#F2B830;transform:rotate(45deg)}
-.unse-zodiac-card .z-diamond.left{left:25px}.unse-zodiac-card .z-diamond.right{right:25px}
-.unse-zodiac-card .z-date{position:absolute;left:0;top:260px;width:1080px;height:160px;display:flex;align-items:center;justify-content:center;color:#1E140E;font:400 132px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-sign{position:absolute;left:0;top:450px;width:1080px;height:120px;display:flex;align-items:center;justify-content:center;color:#0F4C3A;font:400 96px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-cloud{position:absolute;top:470px;width:150px;height:80px;fill:none;stroke:#D4A644;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.unse-zodiac-card .z-cloud.left{left:150px}.unse-zodiac-card .z-cloud.right{right:150px;transform:scaleX(-1)}
-.unse-zodiac-card .z-panel{position:absolute;left:68px;top:585px;width:944px;height:430px;border:3px solid #D4AF37;border-radius:40px;background:rgba(255,250,240,.92);box-shadow:0 5px 16px rgba(54,43,25,.14)}
-.unse-zodiac-card .z-gauge{position:absolute;left:97px;top:635px;width:330px;height:330px}
-.unse-zodiac-card .z-score{position:absolute;left:97px;top:727px;width:330px;height:146px;display:flex;align-items:center;justify-content:center;gap:2px;color:#4A230D;font-family:NotoSerifKRLocal,"Noto Serif KR",serif;font-size:118px;font-weight:900;line-height:1}
+.unse-zodiac-card{position:relative;width:1080px;height:1920px;overflow:hidden;background:#FBF7EF url("/images/zodiac-today-bg.png") center/100% 100% no-repeat;color:#1E140E;font-family:NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-overlay{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:flex;align-items:center;justify-content:center;text-align:center}
+.unse-zodiac-card .z-badge{color:#fff;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
+.unse-zodiac-card .z-date{color:#1E140E;font:400 132px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.unse-zodiac-card .z-sign{color:#0F4C3A;font:400 96px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.unse-zodiac-card .z-score{gap:2px;color:#4A230D;font-family:NotoSerifKRLocal,"Noto Serif KR",serif;font-size:118px;font-weight:900;line-height:1}
 .unse-zodiac-card .z-score-unit{align-self:center;margin-top:35px;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif}
-.unse-zodiac-card .z-leaves{position:absolute;left:184px;top:866px;width:156px;height:42px;fill:#E4B746;stroke:#C89B32;stroke-width:3;stroke-linecap:round}
-.unse-zodiac-card .z-divider{position:absolute;left:445px;top:645px;height:310px;border-left:2px solid #E0C47E}
-.unse-zodiac-card .z-summary{position:absolute;left:485px;top:660px;width:490px;color:#1A120E;font:400 42px/1.32 DoHyeonLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal;white-space:normal}
-.unse-zodiac-card .z-detail{position:absolute;left:485px;top:812px;width:490px;color:#2B2118;font:500 30px/1.42 NotoSansKRLocal,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:normal;white-space:normal}
-.unse-zodiac-card .z-pill{position:absolute;top:1065px;width:296px;height:84px;display:grid;place-items:center;border:2px solid #C89B2B;border-radius:42px;background:linear-gradient(135deg,#FDE7B2,#F5CB70);box-shadow:0 4px 10px rgba(88,57,20,.16);color:#1E140E;font:700 36px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-pill.p1{left:68px}.unse-zodiac-card .z-pill.p2{left:392px}.unse-zodiac-card .z-pill.p3{left:716px}
-.unse-zodiac-card .z-portrait-halo{position:absolute;left:270px;top:1195px;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle,rgba(255,218,112,.58) 0,rgba(255,218,112,.36) 72%,rgba(255,218,112,0) 100%)}
-.unse-zodiac-card .z-portrait{position:absolute;left:302px;top:1227px;width:476px;height:476px;border:6px solid #D4AF37;border-radius:50%;overflow:hidden;background:#5268B8;box-shadow:0 10px 24px rgba(54,43,25,.25)}
+.unse-zodiac-card .z-summary,.unse-zodiac-card .z-detail{word-break:keep-all;overflow-wrap:normal;white-space:normal;text-align:left;align-items:center;justify-content:flex-start}
+.unse-zodiac-card .z-summary{color:#1A120E;font:400 42px/1.32 DoHyeonLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-detail{color:#2B2118;font:500 30px/1.42 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-pill{color:#1E140E;font:700 36px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.unse-zodiac-card .z-portrait{overflow:hidden;border-radius:50%;z-index:1}
 .unse-zodiac-card .z-portrait img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center}
 .unse-zodiac-card .z-portrait-fallback{width:100%;height:100%;display:grid;place-items:center;color:#332e28;font:300px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
-.unse-zodiac-card .z-watermark{position:absolute;left:0;top:1798px;width:1080px;height:54px;display:flex;align-items:center;justify-content:center;color:#1E140E;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.unse-zodiac-card .z-watermark{color:#1E140E;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 `;
   async function createZodiacHtmlCard(data, labels) {
     await ensureZodiacFonts();
@@ -16484,24 +16493,29 @@ ${mirrored.join("\n")}`);
     root.style.cssText = "position:fixed;left:-12000px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none";
     root.innerHTML = `<style>${ZODIAC_CARD_CSS}</style>
     <article class="unse-zodiac-card">
-      <div class="z-badge"><div class="z-badge-inner"><span data-card-badge></span><i class="z-diamond left"></i><i class="z-diamond right"></i></div></div>
-      <div class="z-date" data-card-date></div>
-      <svg class="z-cloud left" viewBox="0 0 150 80" aria-hidden="true"><path d="M4 39C42 13 64 17 82 39C95 57 122 54 146 33C128 60 101 71 78 55C55 40 31 40 4 39ZM35 22C47-3 73-5 86 16C96 30 84 42 71 35C63 30 66 19 76 16"/></svg>
-      <svg class="z-cloud right" viewBox="0 0 150 80" aria-hidden="true"><path d="M4 39C42 13 64 17 82 39C95 57 122 54 146 33C128 60 101 71 78 55C55 40 31 40 4 39ZM35 22C47-3 73-5 86 16C96 30 84 42 71 35C63 30 66 19 76 16"/></svg>
-      <div class="z-sign" data-card-sign></div>
-      <div class="z-panel"></div>
-      <svg class="z-gauge" viewBox="0 0 330 330" aria-hidden="true"><circle cx="165" cy="165" r="142" fill="none" stroke="#F2B830" stroke-width="28"/><circle cx="165" cy="165" r="142" fill="none" stroke="#0F4C3A" stroke-width="28" stroke-linecap="round" transform="rotate(-90 165 165)" data-card-score-ring/></svg>
-      <div class="z-score"><span data-card-score></span><span class="z-score-unit" data-card-points></span></div>
-      <svg class="z-leaves" viewBox="0 0 156 42" aria-hidden="true"><path d="M78 36C58 22 38 19 6 22M78 36c20-14 40-17 72-14" fill="none"/><ellipse cx="22" cy="22" rx="10" ry="5" transform="rotate(24 22 22)"/><ellipse cx="40" cy="24" rx="10" ry="5" transform="rotate(18 40 24)"/><ellipse cx="58" cy="29" rx="10" ry="5" transform="rotate(14 58 29)"/><ellipse cx="134" cy="22" rx="10" ry="5" transform="rotate(-24 134 22)"/><ellipse cx="116" cy="24" rx="10" ry="5" transform="rotate(-18 116 24)"/><ellipse cx="98" cy="29" rx="10" ry="5" transform="rotate(-14 98 29)"/></svg>
-      <div class="z-divider"></div>
-      <div class="z-summary" data-card-summary></div>
-      <div class="z-detail" data-card-detail></div>
-      <div class="z-pill p1" data-card-keyword="0"></div><div class="z-pill p2" data-card-keyword="1"></div><div class="z-pill p3" data-card-keyword="2"></div>
-      <div class="z-portrait-halo"></div>
-      <div class="z-portrait" data-card-portrait></div>
-      <div class="z-watermark" data-card-watermark></div>
+      <div class="z-overlay z-badge" data-card-badge></div>
+      <div class="z-overlay z-date" data-card-date></div>
+      <div class="z-overlay z-sign" data-card-sign></div>
+      <div class="z-overlay z-score" data-card-score-area><span data-card-score></span><span class="z-score-unit" data-card-points></span></div>
+      <div class="z-overlay z-summary" data-card-summary></div>
+      <div class="z-overlay z-detail" data-card-detail></div>
+      <div class="z-overlay z-pill" data-card-keyword="0"></div><div class="z-overlay z-pill" data-card-keyword="1"></div><div class="z-overlay z-pill" data-card-keyword="2"></div>
+      <div class="z-overlay z-portrait" data-card-portrait></div>
+      <div class="z-overlay z-watermark" data-card-watermark></div>
     </article>`;
     const card = root.querySelector(".unse-zodiac-card");
+    const position = (selector3, layout) => {
+      card.querySelector(selector3).style.cssText = zodiacPosition(layout);
+    };
+    position("[data-card-badge]", ZODIAC_CARD_LAYOUT.badge);
+    position("[data-card-date]", ZODIAC_CARD_LAYOUT.date);
+    position("[data-card-sign]", ZODIAC_CARD_LAYOUT.sign);
+    position("[data-card-score-area]", ZODIAC_CARD_LAYOUT.score);
+    position("[data-card-summary]", ZODIAC_CARD_LAYOUT.summary);
+    position("[data-card-detail]", ZODIAC_CARD_LAYOUT.detail);
+    position("[data-card-watermark]", ZODIAC_CARD_LAYOUT.watermark);
+    ZODIAC_CARD_LAYOUT.keywords.forEach((layout, index) => position(`[data-card-keyword="${index}"]`, layout));
+    position("[data-card-portrait]", ZODIAC_CARD_LAYOUT.portrait);
     const setText = (selector3, value2) => {
       card.querySelector(selector3).textContent = String(value2 ?? "");
     };
@@ -16513,9 +16527,6 @@ ${mirrored.join("\n")}`);
     setText("[data-card-summary]", data.summary || "");
     setText("[data-card-detail]", data.detail || "");
     setText("[data-card-watermark]", labels.watermark);
-    const circumference = 2 * Math.PI * 142;
-    const ring = card.querySelector("[data-card-score-ring]");
-    ring.setAttribute("stroke-dasharray", `${circumference * score / 100} ${circumference}`);
     (data.keywords || []).slice(0, 3).forEach((keyword, index) => {
       const text = String(keyword).trim();
       setText(`[data-card-keyword="${index}"]`, text.startsWith("#") ? text : `#${text}`);
