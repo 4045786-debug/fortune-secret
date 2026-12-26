@@ -3500,9 +3500,9 @@ var ManseryeokApp = (() => {
       ctx.fillText(data.title, 540, 390);
       ctx.fillStyle = "#0F4C3A";
       ctx.font = `400 96px ${FONT_DO_HYEON}`;
-      drawCloudFlourish(ctx, 150, 485, 1);
-      drawCloudFlourish(ctx, 930, 485, -1);
-      ctx.fillText(data.subtitle || "", 540, 485);
+      drawCloudFlourish(ctx, 150, 510, 1);
+      drawCloudFlourish(ctx, 930, 510, -1);
+      ctx.fillText(data.subtitle || "", 540, 510);
       roundedRect(ctx, 68, 585, 944, 430, 40);
       ctx.save();
       ctx.shadowColor = "rgba(54,43,25,.14)";
