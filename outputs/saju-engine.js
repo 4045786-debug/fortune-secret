@@ -16588,6 +16588,7 @@ ${mirrored.join("\n")}`);
     watermark: { x: 0, y: 1340, width: 1080, height: 52 }
   });
   var COMPATIBILITY_ELEMENT_ORDER = ["\uBAA9", "\uC218", "\uD654", "\uAE08", "\uD1A0"];
+  var COMPATIBILITY_ELEMENT_LABELS_EN = Object.freeze({ \uBAA9: "Wood", \uC218: "Water", \uD654: "Fire", \uAE08: "Metal", \uD1A0: "Earth" });
   var compatibilityFontEmbedCssPromise;
   var COMPATIBILITY_CARD_CSS = `
 @font-face{font-family:JuaLocal;src:url("/fonts/Jua-Regular.ttf") format("truetype");font-weight:400;font-style:normal}
@@ -16611,6 +16612,12 @@ ${mirrored.join("\n")}`);
 .compatibility-capture .compatibility-card .c-element{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;color:#261B14;font:700 36px/1.08 NotoSansKRLocal,"Noto Sans KR",sans-serif;text-shadow:0 1px 1px rgba(255,255,255,.85);transform:translateY(6px)}
 .compatibility-capture .compatibility-card .c-element-count{font:700 40px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .compatibility-capture .compatibility-card .c-watermark{color:#0F4C3A;font:700 30px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
+.compatibility-capture--en .compatibility-card .c-badge{font-size:38px;letter-spacing:0}
+.compatibility-capture--en .compatibility-card .c-score{gap:10px;font-size:36px}
+.compatibility-capture--en .compatibility-card .c-score-number{margin:0 2px;font-size:60px}
+.compatibility-capture--en .compatibility-card .c-summary{padding:0 30px;font-size:27px;line-height:1.2;word-break:normal;overflow-wrap:normal}
+.compatibility-capture--en .compatibility-card .c-element-label{font-size:19px;line-height:1.05;white-space:nowrap}
+.compatibility-capture--en .compatibility-card .c-element-count{font-size:32px}
 `;
   function layoutStyle(layout) {
     return `left:${layout.x}px;top:${layout.y}px;width:${layout.width}px;height:${layout.height}px`;
@@ -16655,8 +16662,9 @@ ${mirrored.join("\n")}`);
   }
   async function createCompatibilityHtmlCard(data, labels) {
     await ensureZodiacFonts();
+    const isEnglish = labels.points === "pts";
     const root = document.createElement("div");
-    root.className = "compatibility-capture";
+    root.className = isEnglish ? "compatibility-capture compatibility-capture--en" : "compatibility-capture";
     root.style.cssText = `position:fixed;left:-99999px;top:0;width:${COMPATIBILITY_CARD_SIZE.width}px;height:${COMPATIBILITY_CARD_SIZE.height}px;z-index:-1;pointer-events:none`;
     root.innerHTML = `<style>${COMPATIBILITY_CARD_CSS}</style><article class="compatibility-card">
     <img class="c-bg" alt="" src="/images/compatibility-card-bg.png">
@@ -16697,8 +16705,8 @@ ${mirrored.join("\n")}`);
         const item = document.createElement("div");
         item.className = "c-element";
         item.style.cssText = layoutStyle(position);
-        item.innerHTML = `<span></span><span class="c-element-count"></span>`;
-        item.children[0].textContent = key;
+        item.innerHTML = `<span class="c-element-label"></span><span class="c-element-count"></span>`;
+        item.children[0].textContent = isEnglish ? COMPATIBILITY_ELEMENT_LABELS_EN[key] : key;
         item.children[1].textContent = String(compatibilityElementCount(data[`${side}Elements`], key));
         elements2.append(item);
       }
