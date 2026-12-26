@@ -483,6 +483,7 @@ async function drawCard(ctx, type, data, labels) {
 export async function createShareCard(type, data, labels) {
   if (type === 'compatibility') return createCompatibilityHtmlCard(data, labels);
   if (type === 'zodiac') return createZodiacHtmlCard(data, labels);
+  if (['newYear', 'tojeong', 'saju'].includes(type)) return createReadingHtmlCard(data, labels);
   const canvas = document.createElement('canvas');
   canvas.width = CARD_SIZE.width; canvas.height = CARD_SIZE.height;
   const ctx = canvas.getContext('2d');
@@ -491,12 +492,110 @@ export async function createShareCard(type, data, labels) {
   return new Promise((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG creation failed')), 'image/png'));
 }
 
+const READING_CARD_CSS = `
+@font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Korean-Variable.woff2") format("woff2-variations");font-weight:500 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:NotoSansKRLocal;src:url("/fonts/NotoSansKR-Latin-Variable.woff2") format("woff2-variations");font-weight:500 900;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Korean-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:NotoSerifKRLocal;src:url("/fonts/NotoSerifKR-Latin-Variable.woff2") format("woff2-variations");font-weight:700 900;font-style:normal;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+.unse-reading-card,.unse-reading-card *{box-sizing:border-box}
+.unse-reading-card{position:relative;display:flex;flex-direction:column;gap:28px;width:1080px;height:1920px;overflow:hidden;padding:82px 78px 72px;background:radial-gradient(ellipse at 95% 5%,#e5d8b9 0,transparent 27%),linear-gradient(145deg,#fbf7ef,#f1eadc);color:#282c25;font-family:NotoSansKRLocal,"Noto Sans KR","Malgun Gothic",sans-serif}
+.unse-reading-card:before{position:absolute;inset:28px;border:2px solid #d8c7a0;border-radius:34px;content:"";pointer-events:none}
+.unse-reading-card .r-brand{position:relative;align-self:center;padding:18px 38px;border:2px solid #d7c295;border-radius:999px;background:#fffaf1;color:#365b48;font-size:30px;font-weight:800;letter-spacing:.04em}
+.unse-reading-card .r-title{position:relative;margin:18px 0 0;color:#26372d;font-size:62px;font-weight:800;line-height:1.24;text-align:center;overflow-wrap:anywhere}
+.unse-reading-card .r-name{margin:-10px 0 0;color:#79633c;font-size:40px;font-weight:700;text-align:center}
+.unse-reading-card .r-score{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:8px 0 0;padding:22px 28px;border:2px solid #e2d4b8;border-radius:28px;background:#fffaf2;color:#365b48}
+.unse-reading-card .r-score strong{font-family:NotoSerifKRLocal,NotoSansKRLocal,serif;font-size:142px;font-weight:900;line-height:1}
+.unse-reading-card .r-score span{font-size:42px;font-weight:700}
+.unse-reading-card .r-summary{margin:0;padding:30px 34px;border-left:8px solid #b88a42;border-radius:18px;background:#fffaf2;color:#34352f;font-size:38px;font-weight:600;line-height:1.55;overflow-wrap:anywhere}
+.unse-reading-card .r-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.unse-reading-card .r-tags span{padding:14px 20px;border:2px solid #ded1b7;border-radius:999px;background:#fffaf2;color:#4c634f;font-size:28px;font-weight:700}
+.unse-reading-card .r-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.unse-reading-card .r-field{min-height:112px;padding:20px 24px;border:2px solid #e1d5bf;border-radius:22px;background:#fffaf2}
+.unse-reading-card .r-field small{display:block;margin-bottom:8px;color:#8a6d3d;font-size:25px;font-weight:700}
+.unse-reading-card .r-field strong{display:block;color:#2e3f32;font-size:32px;font-weight:800;line-height:1.35;overflow-wrap:anywhere}
+.unse-reading-card .r-elements{display:grid;gap:18px;padding:24px 28px;border:2px solid #e1d5bf;border-radius:24px;background:#fffaf2}
+.unse-reading-card .r-element{display:grid;grid-template-columns:90px 1fr 62px;align-items:center;gap:18px;color:#3b463b;font-size:27px;font-weight:700}
+.unse-reading-card .r-track{height:19px;overflow:hidden;border-radius:999px;background:#e7e2d8}
+.unse-reading-card .r-track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#8eaa83,#365b48)}
+.unse-reading-card .r-element b{text-align:right}
+.unse-reading-card .r-watermark{position:absolute;right:0;bottom:50px;left:0;color:#365b48;font-size:28px;font-weight:700;text-align:center}
+`;
+
+function cleanReadingValue(value) {
+  const text = String(value ?? '').trim();
+  if (!text || /^(?:undefined|null|nan)$/i.test(text) || /^(?:modal|explore|shareCard|tojeongCopy|newYearCopy)\./i.test(text)) return '';
+  return text;
+}
+
+function createReadingHtmlCard(data, labels) {
+  const root = document.createElement('div');
+  root.className = 'unse-reading-capture';
+  root.style.cssText = 'position:fixed;left:-12000px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none';
+  root.innerHTML = `<style>${READING_CARD_CSS}</style><article class="unse-reading-card"><div class="r-brand"></div><h1 class="r-title"></h1><div class="r-name" hidden></div><div class="r-score" hidden><strong></strong><span></span></div><p class="r-summary" hidden></p><div class="r-tags" hidden></div><div class="r-fields" hidden></div><div class="r-elements" hidden></div><footer class="r-watermark"></footer></article>`;
+  const card = root.querySelector('.unse-reading-card');
+  const setText = (selector, value) => { card.querySelector(selector).textContent = cleanReadingValue(value); };
+  setText('.r-brand', labels.badge);
+  setText('.r-title', data.title);
+  setText('.r-watermark', labels.watermark);
+  const name = cleanReadingValue(data.name);
+  if (name) { setText('.r-name', name); card.querySelector('.r-name').hidden = false; }
+  if (Number.isFinite(Number(data.score))) {
+    setText('.r-score strong', Number(data.score));
+    setText('.r-score span', data.scoreSuffix ?? labels.points ?? '');
+    card.querySelector('.r-score').hidden = false;
+  }
+  const summary = cleanReadingValue(data.headline);
+  if (summary) { setText('.r-summary', summary); card.querySelector('.r-summary').hidden = false; }
+  const tags = (data.keywords || []).map(cleanReadingValue).filter(Boolean).slice(0, 3);
+  if (tags.length) {
+    const list = card.querySelector('.r-tags');
+    tags.forEach(value => { const chip = document.createElement('span'); chip.textContent = value.startsWith('#') ? value : `#${value}`; list.append(chip); });
+    list.hidden = false;
+  }
+  const fields = (data.fields || []).filter(item => cleanReadingValue(item?.value));
+  if (fields.length) {
+    const list = card.querySelector('.r-fields');
+    fields.forEach(item => {
+      const field = document.createElement('div'); field.className = 'r-field';
+      const label = document.createElement('small'); label.textContent = cleanReadingValue(item.label);
+      const value = document.createElement('strong'); value.textContent = cleanReadingValue(item.value);
+      if (label.textContent) field.append(label);
+      field.append(value); list.append(field);
+    });
+    list.hidden = false;
+  }
+  const elements = (data.elements || []).filter(item => cleanReadingValue(item?.label));
+  if (elements.length) {
+    const list = card.querySelector('.r-elements');
+    elements.forEach(item => {
+      const row = document.createElement('div'); row.className = 'r-element';
+      const label = document.createElement('span'); label.textContent = cleanReadingValue(item.label);
+      const track = document.createElement('div'); track.className = 'r-track';
+      const fill = document.createElement('i'); fill.style.width = `${Math.max(0, Math.min(100, Number(item.percent) || 0))}%`; track.append(fill);
+      const count = document.createElement('b'); count.textContent = String(Number(item.count) || 0);
+      row.append(label, track, count); list.append(row);
+    });
+    list.hidden = false;
+  }
+  document.body.append(root);
+  return (async () => {
+    try {
+      await document.fonts.ready;
+      const dataUrl = await toPng(card, { width: CARD_SIZE.width, height: CARD_SIZE.height, pixelRatio: 1, cacheBust: false });
+      return await (await fetch(dataUrl)).blob();
+    } finally { root.remove(); }
+  })();
+}
+
 export function mountShareCardActions(container, type, data, labels, onNotice) {
   const cardData = type === 'zodiac' ? {
     ...data,
     score: Number(container.querySelector('.today-score b')?.textContent || data.score || 0),
     detail: container.querySelector('.today-overview p')?.textContent || data.detail || '',
     keywords: Array.from(container.querySelectorAll('.dream-keywords .dream-keyword')).slice(0, 3).map(item => item.textContent.trim()),
+  } : type === 'today' ? {
+    ...data,
+    title: /(?:^|[\s·])(?:undefined|null)(?:$|[\s·]|님)/i.test(String(data?.title || '')) ? labels.today : (String(data?.title || '').trim() || labels.today),
   } : data;
   const actions = document.createElement('div');
   actions.className = 'share-card-actions';
@@ -507,6 +606,9 @@ export function mountShareCardActions(container, type, data, labels, onNotice) {
   saveButton.type = shareButton.type = 'button'; saveButton.textContent = labels.save; shareButton.textContent = labels.share;
   saveButton.style.cssText = shareButton.style.cssText = buttonStyle;
   const filename = `fortune-secret-${type}-${data.date || new Date().toISOString().slice(0, 10)}.png`;
+  const languagePrefix = document.location.pathname === '/en' || document.location.pathname.startsWith('/en/') ? '/en' : '';
+  const defaultRoute = { today: '/today', zodiac: '/ddi', newYear: '/sinnyeon', tojeong: '/tojeong', saju: '/saju' }[type] || '/';
+  const readingUrl = type === 'compatibility' ? 'https://www.ifortuneguide.com' : new URL(data.shareUrl || `${languagePrefix}${defaultRoute}`, document.location.origin).href;
   const notify = message => onNotice ? onNotice(message) : window.alert(message);
   let isSaving = false;
   const download = blob => {
@@ -546,13 +648,13 @@ export function mountShareCardActions(container, type, data, labels, onNotice) {
     try {
       const file = await makeFile();
       if (navigator.canShare?.({ files: [file] }) && navigator.share) {
-        await navigator.share({ files: [file], title: labels.badge, text: labels.shareText, url: 'https://www.ifortuneguide.com' });
+        await navigator.share({ files: [file], title: labels.badge, text: labels.shareText, url: readingUrl });
         return;
       }
       download(file);
-      try { await navigator.clipboard.writeText('https://www.ifortuneguide.com'); }
+      try { await navigator.clipboard.writeText(readingUrl); }
       catch {
-        const area = document.createElement('textarea'); area.value = 'https://www.ifortuneguide.com';
+        const area = document.createElement('textarea'); area.value = readingUrl;
         area.style.cssText = 'position:fixed;opacity:0'; document.body.append(area); area.select(); document.execCommand('copy'); area.remove();
       }
       notify(labels.fallback);
@@ -561,6 +663,7 @@ export function mountShareCardActions(container, type, data, labels, onNotice) {
     }
   });
   actions.append(saveButton, shareButton);
-  container.append(actions);
+  const doneButton = type === 'compatibility' ? null : container.querySelector('#newYearDone,#tojeongDone,#readingDone,#zodiacDone');
+  if (doneButton) doneButton.before(actions); else container.append(actions);
   return actions;
 }
