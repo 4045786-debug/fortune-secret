@@ -178,7 +178,7 @@ export const COMPATIBILITY_CARD_LAYOUT = Object.freeze({
   badge: { x: 330, y: 118, width: 420, height: 98 },
   names: { x: 145, y: 265, width: 790, height: 110 },
   score: { x: 300, y: 414, width: 480, height: 106 },
-  summary: { x: 158, y: 544, width: 764, height: 140 },
+  summary: { x: 158, y: 558, width: 764, height: 140 },
   elements: {
     first: {
       목: { x: 247, y: 738, width: 120, height: 120 },
