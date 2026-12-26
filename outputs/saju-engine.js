@@ -16493,7 +16493,7 @@ ${mirrored.join("\n")}`);
     const score = Math.max(0, Math.min(100, Number(data.score) || 0));
     const root = document.createElement("div");
     root.className = "unse-zodiac-capture";
-    root.style.cssText = "position:fixed;left:-12000px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none";
+    root.style.cssText = "position:fixed;left:-99999px;top:0;width:1080px;height:1920px;z-index:-1;pointer-events:none";
     root.innerHTML = `<style>${ZODIAC_CARD_CSS}</style>
     <article class="unse-zodiac-card">
       <div class="z-overlay z-badge" data-card-badge></div>
@@ -16657,7 +16657,7 @@ ${mirrored.join("\n")}`);
     await ensureZodiacFonts();
     const root = document.createElement("div");
     root.className = "compatibility-capture";
-    root.style.cssText = `position:fixed;left:-12000px;top:0;width:${COMPATIBILITY_CARD_SIZE.width}px;height:${COMPATIBILITY_CARD_SIZE.height}px;z-index:-1;pointer-events:none`;
+    root.style.cssText = `position:fixed;left:-99999px;top:0;width:${COMPATIBILITY_CARD_SIZE.width}px;height:${COMPATIBILITY_CARD_SIZE.height}px;z-index:-1;pointer-events:none`;
     root.innerHTML = `<style>${COMPATIBILITY_CARD_CSS}</style><article class="compatibility-card">
     <img class="c-bg" alt="" src="/images/compatibility-card-bg.png">
     <div class="c-text c-badge" data-compat-badge></div>
@@ -16932,6 +16932,7 @@ ${mirrored.join("\n")}`);
     saveButton.style.cssText = shareButton.style.cssText = buttonStyle;
     const filename = `fortune-secret-${type}-${data.date || (/* @__PURE__ */ new Date()).toISOString().slice(0, 10)}.png`;
     const notify = (message) => onNotice ? onNotice(message) : window.alert(message);
+    let isSaving = false;
     const download = (blob) => {
       const link = document.createElement("a");
       link.href = URL.createObjectURL(blob);
@@ -16940,13 +16941,33 @@ ${mirrored.join("\n")}`);
       setTimeout(() => URL.revokeObjectURL(link.href), 1e3);
     };
     const makeFile = async () => new File([await createShareCard(type, cardData, labels)], filename, { type: "image/png" });
-    saveButton.addEventListener("click", async () => {
+    saveButton.addEventListener("click", async (event) => {
+      event.preventDefault();
+      if (isSaving) return;
+      isSaving = true;
+      const originalLabel = labels.save;
+      const pageX = window.scrollX;
+      const pageY = window.scrollY;
+      const modal = container.closest(".modal");
+      const modalX = modal?.scrollLeft ?? 0;
+      const modalY = modal?.scrollTop ?? 0;
+      let notice;
+      saveButton.textContent = labels.saving || "\uC800\uC7A5 \uC911...";
       try {
         download(await createShareCard(type, cardData, labels));
-        notify(labels.saved);
+        notice = labels.saved;
       } catch {
-        notify(labels.failed);
+        notice = labels.failed;
+      } finally {
+        saveButton.textContent = originalLabel;
+        isSaving = false;
+        if (modal && (modal.scrollLeft !== modalX || modal.scrollTop !== modalY)) {
+          modal.scrollLeft = modalX;
+          modal.scrollTop = modalY;
+        }
+        if (window.scrollX !== pageX || window.scrollY !== pageY) window.scrollTo(pageX, pageY);
       }
+      notify(notice);
     });
     shareButton.addEventListener("click", async () => {
       try {
