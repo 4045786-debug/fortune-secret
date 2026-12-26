@@ -22,9 +22,9 @@ function ensureZodiacFonts() {
       document.fonts.add(await face.load());
     }));
     await Promise.all([
-      document.fonts.load('400 48px "DoHyeonLocal"'),
-      document.fonts.load('900 118px "NotoSerifKRLocal"'),
-      document.fonts.load('500 30px "NotoSansKRLocal"'),
+      document.fonts.load('400 54px "DoHyeonLocal"'),
+      document.fonts.load('900 128px "NotoSerifKRLocal"'),
+      document.fonts.load('500 38px "NotoSansKRLocal"'),
       document.fonts.load('700 36px "NotoSansKRLocal"'),
     ]);
     await document.fonts.ready;
@@ -78,8 +78,8 @@ export const ZODIAC_CARD_LAYOUT = Object.freeze({
   date: { x: 80, y: 278, width: 920, height: 150 },
   sign: { x: 350, y: 449, width: 380, height: 115 },
   score: { x: 82, y: 770, width: 330, height: 130 },
-  summary: { x: 475, y: 675, width: 500, height: 120 },
-  detail: { x: 475, y: 835, width: 500, height: 130 },
+  summary: { x: 475, y: 645, width: 500, height: 185 },
+  detail: { x: 475, y: 845, width: 500, height: 150 },
   keywords: [
     { x: 100, y: 1072, width: 300, height: 88 },
     { x: 390, y: 1072, width: 300, height: 88 },
@@ -105,11 +105,10 @@ const ZODIAC_CARD_CSS = `
 .unse-zodiac-card .z-badge{color:#fff;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;letter-spacing:1px;white-space:nowrap}
 .unse-zodiac-card .z-date{color:#1E140E;font:400 132px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .unse-zodiac-card .z-sign{color:#0F4C3A;font:400 96px/1 DoHyeonLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
-.unse-zodiac-card .z-score{gap:2px;color:#4A230D;font-family:NotoSerifKRLocal,"Noto Serif KR",serif;font-size:118px;font-weight:900;line-height:1}
-.unse-zodiac-card .z-score-unit{align-self:center;margin-top:35px;font:400 52px/1 DoHyeonLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-score{color:#4A230D;font:900 128px/1 NotoSerifKRLocal,"Noto Serif KR",serif}
 .unse-zodiac-card .z-summary,.unse-zodiac-card .z-detail{word-break:keep-all;overflow-wrap:normal;white-space:normal;text-align:left;align-items:center;justify-content:flex-start}
-.unse-zodiac-card .z-summary{color:#1A120E;font:400 42px/1.32 DoHyeonLocal,"Noto Sans KR",sans-serif}
-.unse-zodiac-card .z-detail{color:#2B2118;font:500 30px/1.42 NotoSansKRLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-summary{color:#1A120E;font:400 54px/1.08 DoHyeonLocal,"Noto Sans KR",sans-serif}
+.unse-zodiac-card .z-detail{color:#2B2118;font:500 38px/1.2 NotoSansKRLocal,"Noto Sans KR",sans-serif}
 .unse-zodiac-card .z-pill{color:#1E140E;font:700 36px/1 NotoSansKRLocal,"Noto Sans KR",sans-serif;white-space:nowrap}
 .unse-zodiac-card .z-portrait{overflow:hidden;border-radius:50%;z-index:1}
 .unse-zodiac-card .z-portrait img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center}
@@ -129,7 +128,7 @@ async function createZodiacHtmlCard(data, labels) {
       <div class="z-overlay z-badge" data-card-badge></div>
       <div class="z-overlay z-date" data-card-date></div>
       <div class="z-overlay z-sign" data-card-sign></div>
-      <div class="z-overlay z-score" data-card-score-area><span data-card-score></span><span class="z-score-unit" data-card-points></span></div>
+      <div class="z-overlay z-score" data-card-score-area><span data-card-score></span></div>
       <div class="z-overlay z-summary" data-card-summary></div>
       <div class="z-overlay z-detail" data-card-detail></div>
       <div class="z-overlay z-pill" data-card-keyword="0"></div><div class="z-overlay z-pill" data-card-keyword="1"></div><div class="z-overlay z-pill" data-card-keyword="2"></div>
@@ -152,7 +151,6 @@ async function createZodiacHtmlCard(data, labels) {
   setText('[data-card-date]', data.title);
   setText('[data-card-sign]', data.subtitle || '');
   setText('[data-card-score]', score);
-  setText('[data-card-points]', labels.points || '점');
   setText('[data-card-summary]', data.summary || '');
   setText('[data-card-detail]', data.detail || '');
   setText('[data-card-watermark]', labels.watermark);
