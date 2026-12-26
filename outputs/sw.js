@@ -1,6 +1,6 @@
-const CACHE_NAME='fortune-secret-static-v98';
+const CACHE_NAME='fortune-secret-static-v99';
 const PRECACHE=[
-  './','./index.html','./manifest.json','./saju-engine.js','./i18n.js','./images/card-bg/saju-zodiac-bg.png','./images/card-bg/gunghap-bg.png',
+  './','./index.html','./manifest.json','./saju-engine.js','./i18n.js','./images/card-bg/saju-zodiac-bg.png','./images/card-bg/gunghap-bg.png','./images/compatibility-card-bg.png',
   './fonts/DoHyeon-Regular.ttf','./fonts/NotoSansKR-Korean-Variable.woff2','./fonts/NotoSansKR-Latin-Variable.woff2','./fonts/NotoSerifKR-Korean-Variable.woff2','./fonts/NotoSerifKR-Latin-Variable.woff2',
   './icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',
   ...['rat','ox','tiger','rabbit','dragon','snake','horse','sheep','monkey','rooster','dog','pig'].map(sign=>`./images/zodiac/${sign}.png`),
