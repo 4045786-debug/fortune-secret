@@ -17093,7 +17093,7 @@ ${mirrored.join("\n")}`);
       const modalX = modal?.scrollLeft ?? 0;
       const modalY = modal?.scrollTop ?? 0;
       let notice;
-      saveButton.textContent = labels.saving || "\uC800\uC7A5 \uC911...";
+      saveButton.textContent = type === "compatibility" ? "\uC800\uC7A5 \uC911..." : labels.saving || labels.save;
       try {
         download(await createShareCard(type, cardData, labels));
         notice = labels.saved;
@@ -17111,6 +17111,12 @@ ${mirrored.join("\n")}`);
       notify(notice);
     });
     shareButton.addEventListener("click", async () => {
+      if (type !== "compatibility" && shareButton.disabled) return;
+      const originalLabel = labels.share;
+      if (type !== "compatibility") {
+        shareButton.disabled = true;
+        shareButton.textContent = labels.sharing || originalLabel;
+      }
       try {
         const file = await makeFile();
         if (navigator.canShare?.({ files: [file] }) && navigator.share) {
@@ -17132,6 +17138,11 @@ ${mirrored.join("\n")}`);
         notify(labels.fallback);
       } catch (error) {
         if (error?.name !== "AbortError") notify(labels.failed);
+      } finally {
+        if (type !== "compatibility") {
+          shareButton.textContent = originalLabel;
+          shareButton.disabled = false;
+        }
       }
     });
     actions.append(saveButton, shareButton);

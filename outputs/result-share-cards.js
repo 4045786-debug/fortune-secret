@@ -22,7 +22,7 @@ const firstSentence = value => {
   return result.match(/^.*?[.!?](?:\s|$)/)?.[0].trim() || result;
 };
 const captureLabels = type => {
-  const labels = Object.fromEntries(['save','share','compatibility','today','zodiac','newYear','tojeong','saju','score','points','luckyColor','luckyNumber','todayEnergy','watermark','shareText','saved','fallback','failed'].map(key => [key, text(`shareCard.${key}`)]));
+  const labels = Object.fromEntries(['save','share','saving','sharing','compatibility','today','zodiac','newYear','tojeong','saju','score','points','luckyColor','luckyNumber','todayEnergy','watermark','shareText','saved','fallback','failed'].map(key => [key, text(`shareCard.${key}`)]));
   return { ...labels, badge: labels[type] };
 };
 const readKeywords = container => [...container.querySelectorAll('.dream-keywords .dream-keyword')].slice(0, 3).map(item => item.textContent.trim()).filter(Boolean);
