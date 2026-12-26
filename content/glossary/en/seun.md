@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/seun
 alternate: /glossary/seun
-title: "Annual Luck (Seun) in Saju Explained | Fortune Secret"
+title: "Annual Luck (Seun) in Saju Explained | Saju to the Minute"
 description: "Seun is the energy each new year brings to your saju chart. See how 2026's Byeong-o or 2027's Jeong-mi is read against your day stem to frame the year."
 h1: "Annual Luck (Seun): The Energy Each Year Brings"
 hanja: 歲運

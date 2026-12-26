@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/flower
 alternate: /en/dream/dict/flower
-title: "꽃 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "꽃 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "꽃밭을 걷거나 꽃다발을 받는 꿈, 시든 꽃 꿈은 무엇을 뜻할까요? 결실과 인연을 상징하는 꽃 꿈의 의미와 꽃향기·꽃다발 등 상황별 해몽을 정리했습니다."
 h1: "꽃 꿈 해몽"
 symbol_ko: 꽃

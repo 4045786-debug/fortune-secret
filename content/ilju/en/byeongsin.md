@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongsin
 alternate: /ilju/byeongsin
-title: "Byeong-sin Day Pillar (Fire Monkey): Wealth | Fortune Secret"
+title: "Byeong-sin Day Pillar (Fire Monkey): Wealth | Saju to the Minute"
 description: "Byeong-sin, the Fire Monkey day pillar, flashes like sunlight on metal: witty, adaptable and quick to spot a deal. Read its money flow, love and matches."
 h1: "Byeong-sin (丙申) Day Pillar: Sunlight on Metal"
 hanja: 丙申

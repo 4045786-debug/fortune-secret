@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/five-of-swords
 alternate: /en/tarot/cards/five-of-swords
-title: "타로 소드 5 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 5 카드 정방향·역방향 의미 | 분초사주"
 description: "이겨도 남는 것이 없는 다툼을 그린 소드 5 카드의 정방향·역방향 의미를 살펴봅니다. 갈등과 자존심의 문제를 연애, 일, 금전에서 어떻게 읽는지 정리했습니다."
 h1: "소드 5(Five of Swords) 카드 의미"
 card_name_en: Five of Swords

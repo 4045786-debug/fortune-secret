@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/flying
 alternate: /dream/dict/flying
-title: "Flying Dream Meaning: Success and Freedom | Fortune Secret"
+title: "Flying Dream Meaning: Success and Freedom | Saju to the Minute"
 description: "Soaring through the sky is a classic lucky dream in Korean lore, tied to promotion and achievement. See what flying high, low or with others may mean."
 h1: "Flying Dream Meaning"
 symbol_ko: 하늘을 나는 꿈

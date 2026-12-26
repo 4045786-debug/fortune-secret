@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/pig
 alternate: /en/dream/dict/pig
-title: "돼지꿈 해몽: 재물운과 상황별 풀이 | 운세비결"
+title: "돼지꿈 해몽: 재물운과 상황별 풀이 | 분초사주"
 description: "돼지꿈은 왜 복권을 떠올리게 하는 재물운의 상징이 되었을까요? 돼지가 집에 들어오는 꿈, 안는 꿈, 나가는 꿈 등 상황별 해몽과 길몽 여부를 알아보세요."
 h1: "돼지꿈 해몽"
 symbol_ko: 돼지

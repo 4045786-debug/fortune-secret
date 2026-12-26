@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/water
 alternate: /dream/dict/water
-title: "Water Dream Meaning: Clear vs. Muddy Water | Fortune Secret"
+title: "Water Dream Meaning: Clear vs. Muddy Water | Saju to the Minute"
 description: "Water dreams change with every detail. Learn what drinking clean water, a flooded home, muddy water, or drying water may mean in Korean dream lore."
 h1: "Water Dream Meaning"
 symbol_ko: 물

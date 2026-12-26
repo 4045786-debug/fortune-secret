@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/sun
 alternate: /en/dream/dict/sun
-title: "해 꿈 해몽: 해 뜨는 꿈·해를 품는 꿈 | 운세비결"
+title: "해 꿈 해몽: 해 뜨는 꿈·해를 품는 꿈 | 분초사주"
 description: "해 꿈은 손꼽히는 길몽입니다. 해가 떠오르는 꿈, 해를 품에 안는 태몽, 구름에 가린 해와 지는 해 꿈의 의미를 상황별로 알기 쉽게 풀었습니다."
 h1: "해 꿈 해몽"
 symbol_ko: 해

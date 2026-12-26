@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongsin
 alternate: /en/ilju/byeongsin
-title: "병신일주(丙申) 성격·재물·연애 특징 정리 | 운세비결"
+title: "병신일주(丙申) 성격·재물·연애 특징 정리 | 분초사주"
 description: "병신일주(丙申)는 쇠붙이에 부딪혀 반짝이는 한낮의 햇빛처럼 재빠르고 눈에 띕니다. 편재 일지가 주는 기회 감각과 재물 흐름, 연애 성향, 잘 맞는 일주를 알아봅니다."
 h1: "병신일주(丙申日柱) 성향 풀이"
 hanja: 丙申

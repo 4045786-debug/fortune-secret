@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/cat
 alternate: /dream/dict/cat
-title: "Cat Dream Meaning: Scratches, Kittens & More | Fortune Secret"
+title: "Cat Dream Meaning: Scratches, Kittens & More | Saju to the Minute"
 description: "Cat dreams can hint at hidden feelings and tricky relationships. See how Korean tradition and modern readings interpret friendly cats, scratches, and kittens."
 h1: "Cat Dream Meaning"
 symbol_ko: 고양이

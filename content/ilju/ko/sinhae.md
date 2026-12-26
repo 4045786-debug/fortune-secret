@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinhae
 alternate: /en/ilju/sinhae
-title: "신해일주(辛亥) 성향·연애·재물 특징 | 운세비결"
+title: "신해일주(辛亥) 성향·연애·재물 특징 | 분초사주"
 description: "신해일주(辛亥)는 맑은 물에 씻겨 빛을 되찾은 보석 같은 일주입니다. 상관이 주는 감수성과 표현력, 장단점과 일·재물·연애 경향, 잘 맞는 일주를 풀었습니다."
 h1: "신해일주(辛亥日柱) 성향 풀이"
 hanja: 辛亥

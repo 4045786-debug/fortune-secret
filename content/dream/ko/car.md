@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/car
 alternate: /en/dream/dict/car
-title: "자동차 꿈 해몽: 운전하는 꿈·사고 나는 꿈의 의미 | 운세비결"
+title: "자동차 꿈 해몽: 운전하는 꿈·사고 나는 꿈의 의미 | 분초사주"
 description: "직접 운전대를 잡은 꿈, 브레이크가 듣지 않는 꿈, 새 차를 사는 꿈은 각각 다른 이야기를 합니다. 자동차 꿈을 상황별로 나눠 길흉과 함께 풀이했습니다."
 h1: "자동차 꿈 해몽"
 symbol_ko: 자동차

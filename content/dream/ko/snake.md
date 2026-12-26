@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/snake
 alternate: /en/dream/dict/snake
-title: "뱀 꿈 해몽: 물리는 꿈·황금뱀 등 상황별 의미 | 운세비결"
+title: "뱀 꿈 해몽: 물리는 꿈·황금뱀 등 상황별 의미 | 분초사주"
 description: "무서운 생김새와 달리 뱀 꿈은 재물과 태몽으로 자주 풀이되는 꿈입니다. 뱀에게 물리는 꿈, 황금빛 뱀, 뱀을 잡는 꿈 등 상황별 해몽과 길몽 여부를 정리했습니다."
 h1: "뱀 꿈 해몽"
 symbol_ko: 뱀

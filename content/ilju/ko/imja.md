@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imja
 alternate: /en/ilju/imja
-title: "임자일주(壬子) 성격·재물·연애 한눈에 보기 | 운세비결"
+title: "임자일주(壬子) 성격·재물·연애 한눈에 보기 | 분초사주"
 description: "임자일주(壬子)는 천간과 지지가 모두 물인 간여지동 일주입니다. 겁재가 만드는 강한 주관과 의리, 일·재물 관리법, 연애 팁과 잘 맞는 일주를 정리했습니다."
 h1: "임자일주(壬子日柱) 성향 풀이"
 hanja: 壬子

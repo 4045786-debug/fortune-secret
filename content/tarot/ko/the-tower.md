@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-tower
 alternate: /en/tarot/cards/the-tower
-title: "타로 탑 카드(16번) 정방향·역방향 의미 | 운세비결"
+title: "타로 탑 카드(16번) 정방향·역방향 의미 | 분초사주"
 description: "타로 탑 카드(16번)의 정방향·역방향 의미를 정리했습니다. 갑작스러운 변화가 낡은 틀을 깨고 다시 세울 기회가 되는 흐름을 연애·일·금전별로 살펴보세요."
 h1: "탑(The Tower) 카드 의미"
 card_name_en: The Tower

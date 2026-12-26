@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/geopjae
 alternate: /glossary/geopjae
-title: "Rob Wealth (Geopjae) Meaning in Saju | Fortune Secret"
+title: "Rob Wealth (Geopjae) Meaning in Saju | Saju to the Minute"
 description: "Rob Wealth (Geopjae) shares your day stem's element with the opposite polarity. See how this shared wealth energy works, with an example from a sample chart."
 h1: "Rob Wealth (Geopjae) in Saju: Meaning and Example"
 hanja: 劫財

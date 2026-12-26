@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongjin
 alternate: /en/ilju/gyeongjin
-title: "경진일주(庚辰) 성향과 연애·재물운 | 운세비결"
+title: "경진일주(庚辰) 성향과 연애·재물운 | 분초사주"
 description: "경진일주(庚辰)는 넓은 땅이 단단한 쇠를 품은 일주입니다. 결단력과 포용력이 어우러진 성격, 일·재물·연애 경향과 궁합 좋은 일주를 정리했습니다."
 h1: "경진일주(庚辰日柱) 성향 풀이"
 hanja: 庚辰

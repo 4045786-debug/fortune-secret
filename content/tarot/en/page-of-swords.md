@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/page-of-swords
 alternate: /tarot/cards/page-of-swords
-title: "Page of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Page of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Page of Swords meaning upright and reversed: a curious, quick-witted messenger. Learn how this card of learning and news reads in love, work and money."
 h1: "Page of Swords Tarot Card Meaning"
 card_name_en: Page of Swords

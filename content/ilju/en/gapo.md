@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapo
 alternate: /ilju/gapo
-title: "Gap-o Day Pillar (Wood Horse): Traits & Love | Fortune Secret"
+title: "Gap-o Day Pillar (Wood Horse): Traits & Love | Saju to the Minute"
 description: "Gap-o, the Wood Horse, is a summer tree feeding a bright fire: expressive and fast-moving. See its Hurting Officer talents, work, money, love and best matches."
 h1: "Gap-o (Wood Horse) Day Pillar"
 hanja: 甲午

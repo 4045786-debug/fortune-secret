@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/mountain
 alternate: /en/dream/dict/mountain
-title: "산 꿈 해몽: 산 정상에 오르는 꿈 의미 | 운세비결"
+title: "산 꿈 해몽: 산 정상에 오르는 꿈 의미 | 분초사주"
 description: "산 꿈이 목표와 든든한 기반을 상징하는 이유와 정상에 오르는 꿈, 푸른 산을 바라보는 꿈, 오르다 지치는 꿈, 내려오는 꿈의 의미를 풀었습니다."
 h1: "산 꿈 해몽"
 symbol_ko: 산

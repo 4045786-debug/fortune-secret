@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/shoes
 alternate: /en/dream/dict/shoes
-title: "신발 꿈 해몽: 신발을 잃어버리는 꿈·새 신발 꿈 | 운세비결"
+title: "신발 꿈 해몽: 신발을 잃어버리는 꿈·새 신발 꿈 | 분초사주"
 description: "꿈에서 신발 한 짝을 잃어버렸거나 꼭 맞는 새 신을 신었다면 어떤 의미일까요? 신발 꿈을 직장, 인연, 이동의 상징으로 나눠 상황별로 풀었습니다."
 h1: "신발 꿈 해몽"
 symbol_ko: 신발

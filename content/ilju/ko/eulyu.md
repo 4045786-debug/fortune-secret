@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulyu
 alternate: /en/ilju/eulyu
-title: "을유일주(乙酉) 성격·직업 성향·연애운 | 운세비결"
+title: "을유일주(乙酉) 성격·직업 성향·연애운 | 분초사주"
 description: "을유일주(乙酉)는 바위틈에 핀 가을꽃처럼 섬세하면서도 원칙이 분명합니다. 편관 일지가 주는 긴장감과 단정함, 일·재물·연애 특징, 잘 맞는 일주와 대화 팁을 정리했습니다."
 h1: "을유일주(乙酉日柱) 성향 풀이"
 hanja: 乙酉

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gichuk
 alternate: /ilju/gichuk
-title: "Gi-chuk Day Pillar (Earth Ox): Patience & Love | Fortune Secret"
+title: "Gi-chuk Day Pillar (Earth Ox): Patience & Love | Saju to the Minute"
 description: "Gi-chuk (己丑), the Earth Ox day pillar, builds slowly and lasts. Explore its patience, stubborn streak, saving habits, love style and compatible pillars."
 h1: "Gi-chuk (Earth Ox) Day Pillar"
 hanja: 己丑

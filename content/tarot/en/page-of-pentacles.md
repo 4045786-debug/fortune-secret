@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/page-of-pentacles
 alternate: /tarot/cards/page-of-pentacles
-title: "Page of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "Page of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "Page of Pentacles meaning: curiosity, new studies, and practical goals. Explore the imagery, upright and reversed meanings, and love, work and money notes."
 h1: "Page of Pentacles Tarot Card Meaning"
 card_name_en: Page of Pentacles

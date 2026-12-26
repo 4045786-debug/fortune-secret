@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/temperance
 alternate: /tarot/cards/temperance
-title: "Temperance Tarot Card (XIV) Meaning | Fortune Secret"
+title: "Temperance Tarot Card (XIV) Meaning | Saju to the Minute"
 description: "Temperance tarot card (XIV) meaning: harmony, moderation and steady healing upright, excess or imbalance reversed, plus love, work and money insights."
 h1: "Temperance Card Meaning"
 card_name_en: Temperance

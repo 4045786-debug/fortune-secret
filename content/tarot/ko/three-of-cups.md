@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/three-of-cups
 alternate: /en/tarot/cards/three-of-cups
-title: "타로 컵 3 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 3 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 3 카드는 축하와 우정, 사람들과 함께 나누는 기쁨을 뜻합니다. 춤추는 세 여인의 상징, 정방향·역방향 의미, 연애·일·금전 흐름을 자세히 알아보세요."
 h1: "컵 3(Three of Cups) 카드 의미"
 card_name_en: Three of Cups

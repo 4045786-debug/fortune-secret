@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinmi
 alternate: /en/ilju/sinmi
-title: "신미일주(辛未) 성격·연애·재물 특징 | 운세비결"
+title: "신미일주(辛未) 성격·연애·재물 특징 | 분초사주"
 description: "신미일주(辛未)는 따뜻한 모래 속 작은 보석 같은 일주입니다. 편인이 주는 섬세한 감수성과 안목, 장단점과 일·재물·연애 경향, 잘 맞는 일주를 정리했습니다."
 h1: "신미일주(辛未日柱) 성향 풀이"
 hanja: 辛未

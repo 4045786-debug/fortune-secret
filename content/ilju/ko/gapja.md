@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapja
 alternate: /en/ilju/gapja
-title: "갑자일주(甲子) 성격·연애·재물 특징 | 운세비결"
+title: "갑자일주(甲子) 성격·연애·재물 특징 | 분초사주"
 description: "갑자일주(甲子)는 겨울 물을 머금은 큰 나무처럼 배움과 지원을 양분 삼아 자랍니다. 정인 일지가 만드는 성격, 일·재물·연애 경향, 잘 맞는 일주를 정리했습니다."
 h1: "갑자일주(甲子日柱) 성향 풀이"
 hanja: 甲子

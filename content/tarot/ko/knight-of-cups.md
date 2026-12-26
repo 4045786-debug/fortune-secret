@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/knight-of-cups
 alternate: /en/tarot/cards/knight-of-cups
-title: "타로 컵 기사 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 기사 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 기사 카드는 낭만적인 제안과 진심을 담아 마음을 전하러 오는 사람을 상징합니다. 흰 말 탄 기사의 의미와 정방향·역방향, 연애·일·금전 해석을 소개합니다."
 h1: "컵 기사(Knight of Cups) 카드 의미"
 card_name_en: Knight of Cups

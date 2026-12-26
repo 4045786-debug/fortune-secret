@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongo
 alternate: /en/ilju/gyeongo
-title: "경오일주(庚午) 성격·연애·재물 특징 | 운세비결"
+title: "경오일주(庚午) 성격·연애·재물 특징 | 분초사주"
 description: "경오일주(庚午)는 불 위에서 단련되는 쇠의 기운입니다. 정관을 깔고 앉은 책임감과 명예심, 일과 재물·연애 경향, 잘 맞는 일주를 쉽게 풀었습니다."
 h1: "경오일주(庚午日柱) 성향 풀이"
 hanja: 庚午

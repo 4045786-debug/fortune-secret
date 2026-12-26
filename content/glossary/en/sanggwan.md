@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/sanggwan
 alternate: /glossary/sanggwan
-title: "Hurting Officer (Sanggwan) Meaning in Saju | Fortune Secret"
+title: "Hurting Officer (Sanggwan) Meaning in Saju | Saju to the Minute"
 description: "Hurting Officer (Sanggwan) is the outspoken, creative Ten God in saju. Learn how it is defined, why it challenges Direct Officer, and how to read it in balance."
 h1: "Hurting Officer (Sanggwan) in Saju: Meaning and Example"
 hanja: 傷官

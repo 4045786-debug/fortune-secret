@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/jeongjae
 alternate: /en/glossary/jeongjae
-title: "십신 중 정재(正財)란? 뜻과 예시 | 운세비결"
+title: "십신 중 정재(正財)란? 뜻과 예시 | 분초사주"
 description: "정재(正財)는 일간이 극하는 오행 중 음양이 반대인 글자입니다. 성실하게 쌓는 안정적 재물과 꼼꼼함의 뜻을 辛 일간 예시, 장점과 흔한 오해로 정리했습니다."
 h1: "정재(正財) 뜻과 쉬운 예시"
 hanja: 正財

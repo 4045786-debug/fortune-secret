@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/sea
 alternate: /dream/dict/sea
-title: "Sea Dream Meaning: Calm Water and Big Waves | Fortune Secret"
+title: "Sea Dream Meaning: Calm Water and Big Waves | Saju to the Minute"
 description: "What does the sea mean in a dream? Explore Korean readings of calm seas, swimming, a sunrise over the water, and being swept away by powerful waves."
 h1: "Sea Dream Meaning"
 symbol_ko: 바다

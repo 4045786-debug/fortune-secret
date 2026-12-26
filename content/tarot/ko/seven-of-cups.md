@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/seven-of-cups
 alternate: /en/tarot/cards/seven-of-cups
-title: "타로 컵 7 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 7 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 7 카드는 화려한 환상과 혼란스러운 여러 선택지를 뜻합니다. 구름 속 일곱 잔의 상징, 정방향·역방향 의미와 연애·일·금전 해석을 한눈에 정리했습니다."
 h1: "컵 7(Seven of Cups) 카드 의미"
 card_name_en: Seven of Cups

@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/moon
 alternate: /dream/dict/moon
-title: "Moon Dream Meaning: Full Moon and Crescent | Fortune Secret"
+title: "Moon Dream Meaning: Full Moon and Crescent | Saju to the Minute"
 description: "Dreamed of the moon? See why Korean dream lore links it to wishes, harmony, and growth, with readings for full, crescent, reflected, and hidden moons."
 h1: "Moon Dream Meaning"
 symbol_ko: 달

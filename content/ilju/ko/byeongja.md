@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongja
 alternate: /en/ilju/byeongja
-title: "병자일주(丙子) 성향과 연애·일·재물 풀이 | 운세비결"
+title: "병자일주(丙子) 성향과 연애·일·재물 풀이 | 분초사주"
 description: "병자일주(丙子)는 겨울 호수를 비추는 햇살처럼 겉은 밝고 속은 신중합니다. 정관 일지가 만드는 책임감, 장단점, 연애 스타일과 궁합 좋은 일주를 정리했습니다."
 h1: "병자일주(丙子日柱) 성향 풀이"
 hanja: 丙子

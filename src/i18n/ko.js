@@ -5,12 +5,12 @@ export default {
   tojeongCopy,
   newYearCopy,
   compatibilityCopy,
-  seo: { title:'2027 신년운세 무료 · 토정비결·사주 | 운세비결', description:'2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요.' },
-  about: { button:'운세비결 소개', title:'운세비결 소개', subtitle:'계산 기준과 콘텐츠 안내', intro:'운세비결은 전통 명리와 달력 정보를 바탕으로 오늘과 한 해의 흐름을 살펴보는 참고용 서비스입니다.', featuresTitle:'주요 기능', engine:'검증된 만세력 엔진 manseryeok 2.0.0으로 사주 네 기둥을 계산합니다. 선택한 출생지의 시간대·경도(진태양시)·균시차·역사적 서머타임과 야자시(splitJasi) 보정을 적용하며, 주요 검증 명식 5개 테스트가 모두 일치했습니다.', terms:'24절기와 입춘 절입 기준을 반영하고, 음력·윤달 날짜 변환을 지원합니다.', hours:'출생 시각을 12시진 이름과 시간 범위로 안내합니다.', yearly:'매년 토정비결과 신년운세 콘텐츠를 제공합니다.', verified:'주요 명식 결과를 다섯 가지 기준 사례와 대조해 확인했습니다.', note:'운세와 해석은 재미와 참고를 위한 콘텐츠입니다.' },
+  seo: { title:'2027 신년운세 무료 · 토정비결·사주 | 분초사주', description:'2027년 정미년 무료 신년운세, 토정비결, 전통 사주(만세력 2.0.0), 궁합, 오늘의 운세를 가입 없이 바로 확인하세요.' },
+  about: { button:'분초사주 소개', title:'분초사주 소개', subtitle:'계산 기준과 콘텐츠 안내', intro:'분초사주는 전통 명리와 달력 정보를 바탕으로 오늘과 한 해의 흐름을 살펴보는 참고용 서비스입니다.', featuresTitle:'주요 기능', engine:'검증된 만세력 엔진 manseryeok 2.0.0으로 사주 네 기둥을 계산합니다. 선택한 출생지의 시간대·경도(진태양시)·균시차·역사적 서머타임과 야자시(splitJasi) 보정을 적용하며, 주요 검증 명식 5개 테스트가 모두 일치했습니다.', terms:'24절기와 입춘 절입 기준을 반영하고, 음력·윤달 날짜 변환을 지원합니다.', hours:'출생 시각을 12시진 이름과 시간 범위로 안내합니다.', yearly:'매년 토정비결과 신년운세 콘텐츠를 제공합니다.', verified:'주요 명식 결과를 다섯 가지 기준 사례와 대조해 확인했습니다.', note:'운세와 해석은 재미와 참고를 위한 콘텐츠입니다.' },
 
   language: { ko: '한국어', en: '영어' },
   sidebar: {
-    brand: '운세비결', menu: 'MENU', myPage: 'MY PAGE', home: '홈', today: '오늘의 운세',
+    brand: '분초사주', menu: 'MENU', myPage: 'MY PAGE', home: '홈', today: '오늘의 운세',
     saju: '인생총운', compatibility: '전통 궁합', tarot: '오늘의 타로',
     dream: '꿈풀이', zodiac: '오늘의 띠별운세', tojeong: '토정비결', newYear: '신년운세', guide: '사주·타로 사전',
     profile: '내 정보 관리', profileNameDefault: '나의 운세', profileDateDefault: '정보를 등록해 주세요', saved: '저장한 운세',
@@ -44,7 +44,7 @@ export default {
       name: '이름', birthPlace:'출생 도시', customPlace:'직접 입력', customPlaceName:'도시 이름', timezone:'시간대', timezoneHint:'IANA 시간대 이름 (예: Asia/Seoul)', timezoneInvalid:'유효한 IANA 시간대를 입력해 주세요.', longitude:'경도', longitudeHint:'동경은 +, 서경은 −입니다.', gender: '성별', noSelection: '선택 안 함', male: '남자', female: '여자', birthDate: '생년월일',
       birthTime: '태어난 시간', timeUnknown: '시간 모름', timeCorrection:'입력 {input} → 보정 {solar} ({period})', timeCorrectionChanged:'진태양시 보정으로 적용 시진이 달라졌습니다.', calendar: '달력 기준', solar: '양력', lunar: '음력', leapMonth: '윤달',
       periodNames:{jasi:'자시',chuksi:'축시',inshi:'인시',myosi:'묘시',jinshi:'진시',sashi:'사시',oshi:'오시',mishi:'미시',shinshi:'신시',yushi:'유시',sulshi:'술시',haeshi:'해시'},
-      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '운세비결 — 오늘의 흐름을 읽다', appShareText: '인생총운, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
+      savedHint: '입력한 정보는 이 기기에 저장되어 풀이 화면에 사용됩니다.', saveAndRead: '저장하고 운세 보기', share: '공유하기', shareApp: '앱 공유', appShareTitle: '분초사주 — 오늘의 흐름을 읽다', appShareText: '인생총운, 오늘의 운세, 궁합, 타로를 무료로 확인해 보세요.', appCopied: '앱 링크가 복사되었습니다', copied: '링크가 복사되었습니다.', copyFailed: '복사에 실패했습니다.', partner: '상대방', done: '확인', close: '닫기',
       periods: { jasi:'자시 (23~01시)', chuksi:'축시 (01~03시)', inshi:'인시 (03~05시)', myosi:'묘시 (05~07시)', jinshi:'진시 (07~09시)', sashi:'사시 (09~11시)', oshi:'오시 (11~13시)', mishi:'미시 (13~15시)', shinshi:'신시 (15~17시)', yushi:'유시 (17~19시)', sulshi:'술시 (19~21시)', haeshi:'해시 (21~23시)' },
     },
     tarot:{
@@ -182,15 +182,15 @@ export default {
     tojeong: '토정비결', tojeongDesc: '한 해의 흐름 살펴보기', newYear: '신년운세', newYearDesc: '새해를 여는 운세',
     bio: '바이오리듬', bioDesc: '오늘의 컨디션 흐름', zodiac: '오늘의 띠별운세', zodiacDesc: '띠로 알아보는 오늘',
     reading: '오늘은', readingDesc: '좋은 글과 작은 배움', calendar: '오늘은 어떤 날일까?', calendarDesc: '좋은 날을 살펴보기',
-    footerTitle: '운세비결 · 오늘의 작은 길잡이', footerNote: '운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.',
+    footerTitle: '분초사주 · 오늘의 작은 길잡이', footerNote: '운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.',
   },
   exploreLauncher: {
     title: '운세 둘러보기', subtitle: '원하는 운세를 선택해 바로 확인해 보세요.',
     items: { today:'오늘의 운세', saju:'인생총운', compat:'전통 궁합', tarot:'오늘의 타로', dream:'꿈풀이', weekly:'주간 로또운', tojeong:'2027년 토정비결', year:'2027년 신년운세', bio:'오늘의 바이오리듬', zodiac:'오늘의 띠별운세', reading:'오늘은', calendar:'오늘의 길일' },
   },
-  shareCard: { save:'이미지로 저장', share:'공유하기', saving:'저장 중...', sharing:'공유 중...', compatibility:'궁합 카드', today:'오늘의 운세', zodiac:'띠별 오늘의 운세', newYear:'신년운세 카드', tojeong:'토정비결 카드', saju:'일주 카드', score:'궁합', points:'점', luckyColor:'행운의 색', luckyNumber:'행운의 숫자', todayEnergy:'오늘의 기운', watermark:'운세비결 | ifortuneguide.com', shareText:'운세비결 결과 카드', saved:'카드를 저장했어요.', fallback:'카드를 저장하고 링크를 복사했어요.', failed:'카드를 만들지 못했어요. 다시 시도해 주세요.' },
+  shareCard: { save:'이미지로 저장', share:'공유하기', saving:'저장 중...', sharing:'공유 중...', compatibility:'궁합 카드', today:'오늘의 운세', zodiac:'띠별 오늘의 운세', newYear:'신년운세 카드', tojeong:'토정비결 카드', saju:'일주 카드', score:'궁합', points:'점', luckyColor:'행운의 색', luckyNumber:'행운의 숫자', todayEnergy:'오늘의 기운', watermark:'분초사주 | ifortuneguide.com', shareText:'분초사주 결과 카드', saved:'카드를 저장했어요.', fallback:'카드를 저장하고 링크를 복사했어요.', failed:'카드를 만들지 못했어요. 다시 시도해 주세요.' },
   install: {
-    button:'앱 설치하기', title:'운세비결 앱 설치', subtitle:'홈 화면에 추가해 앱처럼 이용해 보세요.',
+    button:'앱 설치하기', title:'분초사주 앱 설치', subtitle:'홈 화면에 추가해 앱처럼 이용해 보세요.',
     ios:'Safari 하단의 공유 버튼(□↑)을 누른 뒤 \'홈 화면에 추가\'를 선택하면 앱처럼 사용할 수 있습니다.',
     other:'브라우저 메뉴(⋮)에서 \'앱 설치\' 또는 \'홈 화면에 추가\'를 선택해 주세요.',
     done:'확인',

@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/jeonggwan
 alternate: /glossary/jeonggwan
-title: "Direct Officer (Jeonggwan) Meaning in Saju | Fortune Secret"
+title: "Direct Officer (Jeonggwan) Meaning in Saju | Saju to the Minute"
 description: "Direct Officer (Jeonggwan) is the Ten God of clear standards and earned trust. Learn how it is defined and see it at work in the app's own sample birth chart."
 h1: "Direct Officer (Jeonggwan) in Saju: Meaning and Example"
 hanja: 正官

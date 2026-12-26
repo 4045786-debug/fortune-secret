@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/hair
 alternate: /en/dream/dict/hair
-title: "머리카락 꿈 해몽: 자르는 꿈·빠지는 꿈 의미 | 운세비결"
+title: "머리카락 꿈 해몽: 자르는 꿈·빠지는 꿈 의미 | 분초사주"
 description: "머리카락이 길게 자라는 꿈, 싹둑 자르는 꿈, 한 움큼 빠지는 꿈은 각각 무엇을 뜻할까요? 머리카락 꿈의 상징과 상황별 해몽, 길몽·흉몽 여부를 정리했습니다."
 h1: "머리카락 꿈 해몽"
 symbol_ko: 머리카락

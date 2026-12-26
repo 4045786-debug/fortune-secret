@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/daeun
 alternate: /glossary/daeun
-title: "10-Year Luck Phase (Daeun) Explained | Fortune Secret"
+title: "10-Year Luck Phase (Daeun) Explained | Saju to the Minute"
 description: "Daeun are the ten-year luck phases that unfold from your month pillar. Learn how the starting age is set and why some charts move forward and others back."
 h1: "10-Year Luck Phase (Daeun): The Seasons of a Life"
 hanja: 大運
@@ -24,7 +24,7 @@ Your birth chart is the seed, and daeun (大運) are the changing weather it gro
 
 ## What It Means
 
-Luck phases begin from the month pillar and step one position at a time through the sixty-pair cycle. A man born in a yang year or a woman born in a yin year moves forward; the reverse pairing moves backward. The age when the first phase starts, called the daeun number, depends on how far the birthday falls from the nearest solar term. Fortune Secret labels each phase with its Ten God.
+Luck phases begin from the month pillar and step one position at a time through the sixty-pair cycle. A man born in a yang year or a woman born in a yin year moves forward; the reverse pairing moves backward. The age when the first phase starts, called the daeun number, depends on how far the birthday falls from the nearest solar term. Saju to the Minute labels each phase with its Ten God.
 
 ## A Simple Example
 

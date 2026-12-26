@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/page-of-pentacles
 alternate: /en/tarot/cards/page-of-pentacles
-title: "타로 펜타클 시종(페이지) 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 시종(페이지) 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 시종(페이지) 카드는 배움의 시작과 현실적인 목표 세우기를 뜻합니다. 정방향·역방향 의미와 카드 그림, 연애·일·금전 상황별 해석을 정리했습니다."
 h1: "펜타클 시종(페이지)(Page of Pentacles) 카드 의미"
 card_name_en: Page of Pentacles

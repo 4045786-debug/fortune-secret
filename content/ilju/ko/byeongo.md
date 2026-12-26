@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongo
 alternate: /en/ilju/byeongo
-title: "병오일주(丙午) 성격과 연애, 일·재물 경향 | 운세비결"
+title: "병오일주(丙午) 성격과 연애, 일·재물 경향 | 분초사주"
 description: "병오일주(丙午)는 한여름 정오의 태양처럼 불의 기운이 가장 뜨겁게 모인 간여지동 일주입니다. 겁재 일지의 추진력과 주의점, 연애와 재물 흐름을 살펴봅니다."
 h1: "병오일주(丙午日柱) 성향 풀이"
 hanja: 丙午

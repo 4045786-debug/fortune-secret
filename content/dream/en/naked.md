@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/naked
 alternate: /dream/dict/naked
-title: "Naked Dream Meaning: Embarrassment or Freedom? | Fortune Secret"
+title: "Naked Dream Meaning: Embarrassment or Freedom? | Saju to the Minute"
 description: "Dreaming you are naked in public is common. Korean dream reading looks at how you felt in the dream, embarrassed or free, to decide what the image is saying."
 h1: "Being Naked Dream Meaning"
 symbol_ko: 옷을 벗고 있는 꿈

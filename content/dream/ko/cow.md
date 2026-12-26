@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/cow
 alternate: /en/dream/dict/cow
-title: "소 꿈 해몽: 소가 들어오는 꿈 등 상황별 의미 | 운세비결"
+title: "소 꿈 해몽: 소가 들어오는 꿈 등 상황별 의미 | 분초사주"
 description: "소 꿈은 땀 흘린 성실함이 넉넉한 결실을 맺는 길몽으로 풀이됩니다. 소가 집에 들어오는 꿈, 들이받는 꿈, 소를 얻는 꿈 등 상황별 의미를 알아보세요."
 h1: "소 꿈 해몽"
 symbol_ko: 소

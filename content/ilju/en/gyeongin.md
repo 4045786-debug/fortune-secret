@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongin
 alternate: /ilju/gyeongin
-title: "Gyeong-in Day Pillar (Metal Tiger) Explained | Fortune Secret"
+title: "Gyeong-in Day Pillar (Metal Tiger) Explained | Saju to the Minute"
 description: "Gyeong-in (Metal Tiger) is the axe that clears a path through the forest—bold, generous and opportunity-driven. Read about its traits, work, money and love."
 h1: "Gyeong-in (Metal Tiger) Day Pillar"
 hanja: 庚寅

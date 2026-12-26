@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeongyu
 alternate: /en/ilju/jeongyu
-title: "정유일주(丁酉) 성격·재물운·잘 맞는 일주 | 운세비결"
+title: "정유일주(丁酉) 성격·재물운·잘 맞는 일주 | 분초사주"
 description: "정유일주(丁酉)는 보석을 비추는 촛불처럼 섬세한 안목으로 가치를 찾아냅니다. 편재 일지의 재물 감각과 꼼꼼함, 장단점, 연애 스타일과 궁합 좋은 일주를 알아봅니다."
 h1: "정유일주(丁酉日柱) 성향 풀이"
 hanja: 丁酉

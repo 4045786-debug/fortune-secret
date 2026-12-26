@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-world
 alternate: /en/tarot/cards/the-world
-title: "타로 세계 카드(21번) 정방향·역방향 의미 | 운세비결"
+title: "타로 세계 카드(21번) 정방향·역방향 의미 | 분초사주"
 description: "타로 세계 카드(21번)의 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다. 한 주기를 완성하는 성취와 마지막 한 걸음의 메시지를 확인해 보세요."
 h1: "세계(The World) 카드 의미"
 card_name_en: The World

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinyu
 alternate: /en/ilju/sinyu
-title: "신유일주(辛酉) 성격·연애·재물 경향 | 운세비결"
+title: "신유일주(辛酉) 성격·연애·재물 경향 | 분초사주"
 description: "신유일주(辛酉)는 천간과 지지가 모두 음금인 간여지동 일주입니다. 비견이 주는 정밀함과 자기 기준, 장단점과 일·재물·연애 경향, 잘 맞는 일주를 살펴봅니다."
 h1: "신유일주(辛酉日柱) 성향 풀이"
 hanja: 辛酉

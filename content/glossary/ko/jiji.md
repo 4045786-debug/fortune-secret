@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/jiji
 alternate: /en/glossary/jiji
-title: "지지(地支)란? 열두 글자와 지장간 쉽게 이해하기 | 운세비결"
+title: "지지(地支)란? 열두 글자와 지장간 쉽게 이해하기 | 분초사주"
 description: "지지(地支)는 子부터 亥까지 열두 글자로 띠·달·시간을 함께 담습니다. 각 지지에 숨은 지장간과 본기 개념을 실제 원국 예시로 차근차근 풀었습니다."
 h1: "지지(地支)란? 땅의 열두 글자와 숨은 기운"
 hanja: 地支

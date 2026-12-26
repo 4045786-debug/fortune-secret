@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongo
 alternate: /ilju/byeongo
-title: "Byeong-o Day Pillar (Fire Horse): Key Traits | Fortune Secret"
+title: "Byeong-o Day Pillar (Fire Horse): Key Traits | Saju to the Minute"
 description: "Byeong-o, the Fire Horse day pillar, is the noon sun of the sixty pillars: bold, direct and competitive. See its strengths, money, love style and matches."
 h1: "Byeong-o (丙午) Day Pillar: The Noon Sun"
 hanja: 丙午

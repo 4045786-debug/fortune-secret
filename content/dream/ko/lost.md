@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/lost
 alternate: /en/dream/dict/lost
-title: "길을 잃는 꿈 해몽: 헤매는 꿈이 주는 신호 | 운세비결"
+title: "길을 잃는 꿈 해몽: 헤매는 꿈이 주는 신호 | 분초사주"
 description: "낯선 골목에서 길을 잃고 헤매거나 집을 찾지 못하는 꿈은 무엇을 뜻할까요? 다시 길을 찾는 꿈, 길을 안내받는 꿈까지 길을 잃는 꿈의 상황별 해몽을 정리했습니다."
 h1: "길을 잃는 꿈 해몽"
 symbol_ko: 길을 잃는 꿈

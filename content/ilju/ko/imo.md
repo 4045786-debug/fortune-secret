@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imo
 alternate: /en/ilju/imo
-title: "임오일주(壬午) 성격과 재물운·연애 성향 | 운세비결"
+title: "임오일주(壬午) 성격과 재물운·연애 성향 | 분초사주"
 description: "임오일주(壬午)는 물과 불이 한자리에 있어 차분함과 열정이 함께 흐르는 일주입니다. 정재의 꼼꼼한 재물 감각, 연애 방식, 잘 맞는 일주를 풀어 봅니다."
 h1: "임오일주(壬午日柱) 성향 풀이"
 hanja: 壬午

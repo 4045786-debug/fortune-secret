@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gisa
 alternate: /en/ilju/gisa
-title: "기사일주(己巳) 성격·재물·궁합 풀이 | 운세비결"
+title: "기사일주(己巳) 성격·재물·궁합 풀이 | 분초사주"
 description: "기사일주(己巳)는 햇살 드는 텃밭과 뱀의 통찰을 함께 지닌 일주입니다. 정인이 주는 배움과 배려, 일·재물·연애 경향, 잘 맞는 일주를 풀었습니다."
 h1: "기사일주(己巳日柱) 성향 풀이"
 hanja: 己巳

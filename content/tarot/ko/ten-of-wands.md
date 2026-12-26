@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ten-of-wands
 alternate: /en/tarot/cards/ten-of-wands
-title: "타로 완드 10 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 10 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 10 카드는 감당하기 벅찰 만큼 늘어난 책임과 부담을 그립니다. 짐을 나누는 법을 담은 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다."
 h1: "완드 10(Ten of Wands) 카드 의미"
 card_name_en: Ten of Wands

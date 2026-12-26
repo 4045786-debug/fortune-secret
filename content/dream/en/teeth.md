@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/teeth
 alternate: /dream/dict/teeth
-title: "Teeth Falling Out Dream Meaning in Korean Lore | Fortune Secret"
+title: "Teeth Falling Out Dream Meaning in Korean Lore | Saju to the Minute"
 description: "Dreamed your teeth fell out? See what upper, lower, decayed and new teeth mean in traditional Korean dream reading, and whether it is a good sign."
 h1: "Teeth Falling Out Dream Meaning"
 symbol_ko: 이빨

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/fish
 alternate: /en/dream/dict/fish
-title: "물고기 꿈 해몽: 낚는 꿈·놓치는 꿈 의미 | 운세비결"
+title: "물고기 꿈 해몽: 낚는 꿈·놓치는 꿈 의미 | 분초사주"
 description: "물고기 꿈이 재물과 기회를 뜻하는 이유, 큰 물고기를 낚거나 놓치는 꿈, 죽은 물고기 꿈의 의미를 상황별로 풀고 길몽인지 아닌지 함께 정리했습니다."
 h1: "물고기 꿈 해몽"
 symbol_ko: 물고기

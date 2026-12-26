@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/eight-of-pentacles
 alternate: /en/tarot/cards/eight-of-pentacles
-title: "타로 펜타클 8 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 8 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 8 카드는 반복과 연습으로 실력을 다듬는 장인의 시간을 그립니다. 정방향·역방향 의미, 카드 그림의 상징, 연애·일·금전 해석을 정리했습니다."
 h1: "펜타클 8(Eight of Pentacles) 카드 의미"
 card_name_en: Eight of Pentacles

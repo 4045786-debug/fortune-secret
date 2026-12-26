@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/muin
 alternate: /en/ilju/muin
-title: "무인일주(戊寅) 성격과 일·연애 성향 | 운세비결"
+title: "무인일주(戊寅) 성격과 일·연애 성향 | 분초사주"
 description: "무인일주(戊寅)는 산 위의 호랑이처럼 책임 앞에서 강해지는 일주입니다. 편관이 주는 추진력과 긴장, 일·재물·연애 경향과 잘 맞는 일주를 정리했습니다."
 h1: "무인일주(戊寅日柱) 성향 풀이"
 hanja: 戊寅

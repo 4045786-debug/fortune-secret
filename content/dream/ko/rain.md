@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/rain
 alternate: /en/dream/dict/rain
-title: "비 꿈 해몽: 비 맞는 꿈과 폭우 꿈 의미 | 운세비결"
+title: "비 꿈 해몽: 비 맞는 꿈과 폭우 꿈 의미 | 분초사주"
 description: "비 꿈은 하늘의 혜택일까요, 지연의 신호일까요? 비를 맞는 꿈, 비가 그치는 꿈, 폭우에 길이 막히는 꿈, 빗물이 새는 꿈을 상황별로 풀었습니다."
 h1: "비 꿈 해몽"
 symbol_ko: 비

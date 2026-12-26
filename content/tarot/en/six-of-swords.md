@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/six-of-swords
 alternate: /tarot/cards/six-of-swords
-title: "Six of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Six of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Six of Swords meaning upright and reversed: leaving rough waters for calmer ones. See how this card of transition and recovery reads in love, work and money."
 h1: "Six of Swords Tarot Card Meaning"
 card_name_en: Six of Swords

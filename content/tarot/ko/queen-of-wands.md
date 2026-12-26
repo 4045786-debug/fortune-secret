@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/queen-of-wands
 alternate: /en/tarot/cards/queen-of-wands
-title: "타로 완드 여왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 여왕 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 여왕 카드는 따뜻함과 자신감으로 사람을 끌어당기는 기운을 뜻합니다. 해바라기와 검은 고양이의 상징, 정·역방향 연애·일·금전 의미를 알아보세요."
 h1: "완드 여왕(Queen of Wands) 카드 의미"
 card_name_en: Queen of Wands

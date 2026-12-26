@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/knight-of-pentacles
 alternate: /en/tarot/cards/knight-of-pentacles
-title: "타로 펜타클 기사 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 기사 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 기사 카드는 서두르지 않고 맡은 일을 끝까지 해내는 꾸준함을 상징합니다. 정방향·역방향 의미, 카드 그림, 연애·일·금전에서의 해석을 알아보세요."
 h1: "펜타클 기사(Knight of Pentacles) 카드 의미"
 card_name_en: Knight of Pentacles

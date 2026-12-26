@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/samjae
 alternate: /en/glossary/samjae
-title: "삼재(三災)란? 띠별 삼재 해와 준비하는 법 | 운세비결"
+title: "삼재(三災)란? 띠별 삼재 해와 준비하는 법 | 분초사주"
 description: "삼재(三災)는 띠를 기준으로 3년 동안 이어지는 조심의 시기입니다. 띠별 삼재가 드는 해, 들삼재·눌삼재·날삼재의 의미를 겁주지 않고 차분하게 정리했습니다."
 h1: "삼재(三災)란? 3년간 조심하며 준비하는 시기"
 hanja: 三災

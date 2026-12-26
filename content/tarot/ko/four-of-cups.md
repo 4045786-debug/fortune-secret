@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/four-of-cups
 alternate: /en/tarot/cards/four-of-cups
-title: "타로 컵 4 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 4 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 4 카드는 권태와 무관심, 눈앞에 있어도 놓치기 쉬운 기회를 말합니다. 구름에서 내민 잔의 의미와 정방향·역방향, 연애·일·금전 해석을 알기 쉽게 담았습니다."
 h1: "컵 4(Four of Cups) 카드 의미"
 card_name_en: Four of Cups

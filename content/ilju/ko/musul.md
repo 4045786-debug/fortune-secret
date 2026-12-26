@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/musul
 alternate: /en/ilju/musul
-title: "무술일주(戊戌) 성격·장단점·잘 맞는 일주 | 운세비결"
+title: "무술일주(戊戌) 성격·장단점·잘 맞는 일주 | 분초사주"
 description: "무술일주(戊戌)는 불씨를 품은 가을 바위산 같은 일주입니다. 의리와 신념, 투박한 표현, 일·재물·연애 경향과 잘 맞는 일주를 차근차근 풀었습니다."
 h1: "무술일주(戊戌日柱) 성향 풀이"
 hanja: 戊戌

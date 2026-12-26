@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/crying
 alternate: /en/dream/dict/crying
-title: "우는 꿈 해몽: 소리 내어 우는 꿈의 의미와 길몽·흉몽 | 운세비결"
+title: "우는 꿈 해몽: 소리 내어 우는 꿈의 의미와 길몽·흉몽 | 분초사주"
 description: "꿈속에서 펑펑 울었다면 걱정부터 앞서기 쉽지만, 전통 해몽에서는 막힌 일이 풀리는 신호로 보는 경우가 많습니다. 상황별 우는 꿈의 의미를 정리했습니다."
 h1: "우는 꿈 해몽"
 symbol_ko: 우는 꿈

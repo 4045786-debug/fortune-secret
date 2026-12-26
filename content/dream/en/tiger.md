@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/tiger
 alternate: /dream/dict/tiger
-title: "Tiger Dream Meaning: Power and Protection | Fortune Secret"
+title: "Tiger Dream Meaning: Power and Protection | Saju to the Minute"
 description: "A tiger dream in Korean lore often points to power, courage, and protection. Find out what riding, fleeing, or defeating a tiger in a dream tends to suggest."
 h1: "Tiger Dream Meaning"
 symbol_ko: 호랑이

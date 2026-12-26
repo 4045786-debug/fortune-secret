@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapjin
 alternate: /en/ilju/gapjin
-title: "갑진일주(甲辰) 성격, 재물과 연애 경향 | 운세비결"
+title: "갑진일주(甲辰) 성격, 재물과 연애 경향 | 분초사주"
 description: "갑진일주(甲辰)는 봄비에 젖은 기름진 땅에 뿌리내린 나무처럼 스케일이 크고 실속도 챙깁니다. 편재 일지의 성격, 일·재물·연애 흐름과 궁합 좋은 일주를 정리했습니다."
 h1: "갑진일주(甲辰日柱) 성향 풀이"
 hanja: 甲辰

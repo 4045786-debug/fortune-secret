@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ace-of-pentacles
 alternate: /en/tarot/cards/ace-of-pentacles
-title: "타로 펜타클 에이스 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 에이스 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 에이스는 손에 잡히는 새 기회와 탄탄한 출발을 뜻하는 카드입니다. 정방향·역방향 의미, 카드 그림의 상징, 연애·일·금전 해석을 정리했습니다."
 h1: "펜타클 에이스(Ace of Pentacles) 카드 의미"
 card_name_en: Ace of Pentacles

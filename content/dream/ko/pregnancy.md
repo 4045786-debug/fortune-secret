@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/pregnancy
 alternate: /en/dream/dict/pregnancy
-title: "임신 꿈 해몽: 태몽 전통과 상황별 의미 | 운세비결"
+title: "임신 꿈 해몽: 태몽 전통과 상황별 의미 | 분초사주"
 description: "내가 임신하는 꿈, 배가 불러 오는 꿈은 무엇을 뜻할까요? 태몽 전통과 함께 마음속 계획이 자라는 상징으로 읽는 임신 꿈 해몽을 상황별로 소개합니다."
 h1: "임신 꿈 해몽"
 symbol_ko: 임신

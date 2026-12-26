@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-lovers
 alternate: /en/tarot/cards/the-lovers
-title: "타로 연인 카드(6번) 정방향·역방향 의미 | 운세비결"
+title: "타로 연인 카드(6번) 정방향·역방향 의미 | 분초사주"
 description: "연인 카드는 사랑만이 아니라 마음이 이끄는 선택을 뜻합니다. 정방향·역방향 의미와 천사와 두 사람이 그려진 그림 해설, 연애·일·금전 해석을 확인하세요."
 h1: "연인(The Lovers) 카드 의미"
 card_name_en: The Lovers

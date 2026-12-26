@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/jeongin
 alternate: /glossary/jeongin
-title: "Direct Resource (Jeongin) Meaning in Saju | Fortune Secret"
+title: "Direct Resource (Jeongin) Meaning in Saju | Saju to the Minute"
 description: "Direct Resource (Jeongin) is the saju Ten God of support, care and patient study. Learn how it is defined, see a Fire day stem example, and avoid common myths."
 h1: "Direct Resource (Jeongin) in Saju: Meaning and Example"
 hanja: 正印

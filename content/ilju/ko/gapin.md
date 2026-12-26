@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapin
 alternate: /en/ilju/gapin
-title: "갑인일주(甲寅) 성격·일·연애 특징 총정리 | 운세비결"
+title: "갑인일주(甲寅) 성격·일·연애 특징 총정리 | 분초사주"
 description: "갑인일주(甲寅)는 천간과 지지가 모두 목인 간여지동으로, 울창한 숲의 거목처럼 독립심과 추진력이 강합니다. 비견 일지의 성향과 일·재물·연애, 궁합을 풀었습니다."
 h1: "갑인일주(甲寅日柱) 성향 풀이"
 hanja: 甲寅

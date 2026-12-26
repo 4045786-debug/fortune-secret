@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-star
 alternate: /en/tarot/cards/the-star
-title: "타로 별 카드(17번) 정방향·역방향 의미 | 운세비결"
+title: "타로 별 카드(17번) 정방향·역방향 의미 | 분초사주"
 description: "타로 별 카드(17번)의 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다. 힘든 시기 뒤에 다시 차오르는 희망과 회복의 메시지를 확인해 보세요."
 h1: "별(The Star) 카드 의미"
 card_name_en: The Star

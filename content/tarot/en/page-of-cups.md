@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/page-of-cups
 alternate: /tarot/cards/page-of-cups
-title: "Page of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Page of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Page of Cups tarot meaning: sweet news, intuition, and youthful sensitivity. Learn the upright and reversed meanings and what it says about love and money."
 h1: "Page of Cups Tarot Card Meaning"
 card_name_en: Page of Cups

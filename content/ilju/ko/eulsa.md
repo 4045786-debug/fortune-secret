@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulsa
 alternate: /en/ilju/eulsa
-title: "을사일주(乙巳) 성격·재능·연애 특징 | 운세비결"
+title: "을사일주(乙巳) 성격·재능·연애 특징 | 분초사주"
 description: "을사일주(乙巳)는 초여름 햇살을 받아 피어나는 꽃처럼 재치와 감각이 빛납니다. 상관 일지가 주는 표현력과 예민함, 일·재물·연애 경향, 잘 맞는 일주를 한눈에 정리했습니다."
 h1: "을사일주(乙巳日柱) 성향 풀이"
 hanja: 乙巳

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongsul
 alternate: /ilju/byeongsul
-title: "Byeong-sul (Fire Dog) Day Pillar: Personality | Fortune Secret"
+title: "Byeong-sul (Fire Dog) Day Pillar: Personality | Saju to the Minute"
 description: "Byeong-sul, the Fire Dog day pillar, glows like a sunset over autumn hills: loyal, warm and creative. Learn its strengths, money style, love and matches."
 h1: "Byeong-sul (丙戌) Day Pillar: Sunset Over Autumn Hills"
 hanja: 丙戌

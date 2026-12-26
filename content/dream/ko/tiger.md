@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/tiger
 alternate: /en/dream/dict/tiger
-title: "호랑이 꿈 해몽: 쫓기는 꿈·타는 꿈의 의미 | 운세비결"
+title: "호랑이 꿈 해몽: 쫓기는 꿈·타는 꿈의 의미 | 분초사주"
 description: "호랑이 꿈은 권력과 용기, 든든한 보호의 기운을 담은 꿈으로 풀이됩니다. 호랑이를 타는 꿈, 쫓기는 꿈, 물리치는 꿈 등 상황별 의미를 정리했습니다."
 h1: "호랑이 꿈 해몽"
 symbol_ko: 호랑이

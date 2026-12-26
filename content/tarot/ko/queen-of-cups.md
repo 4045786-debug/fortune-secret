@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/queen-of-cups
 alternate: /en/tarot/cards/queen-of-cups
-title: "타로 컵 여왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 여왕 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 여왕 카드는 깊은 공감과 따뜻한 직관을 지닌 성숙한 인물을 뜻합니다. 닫힌 잔의 상징, 정방향·역방향 의미, 연애·일·금전 해석을 한눈에 정리했습니다."
 h1: "컵 여왕(Queen of Cups) 카드 의미"
 card_name_en: Queen of Cups

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ace-of-swords
 alternate: /en/tarot/cards/ace-of-swords
-title: "타로 소드 에이스 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 에이스 카드 정방향·역방향 의미 | 분초사주"
 description: "소드 에이스 카드의 정방향·역방향 의미를 정리했습니다. 명료한 통찰과 결단을 뜻하는 이 카드를 연애, 일, 금전 상황별로 어떻게 읽는지 알아보세요."
 h1: "소드 에이스(Ace of Swords) 카드 의미"
 card_name_en: Ace of Swords

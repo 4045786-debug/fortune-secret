@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/page-of-wands
 alternate: /tarot/cards/page-of-wands
-title: "Page of Wands Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "Page of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "Curious and eager, the Page of Wands embodies the thrill of trying something new. Learn its upright and reversed meanings for love, work and money."
 h1: "Page of Wands Card Meaning"
 card_name_en: Page of Wands

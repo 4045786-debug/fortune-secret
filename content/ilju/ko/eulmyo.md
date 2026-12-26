@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulmyo
 alternate: /en/ilju/eulmyo
-title: "을묘일주(乙卯) 성격·장단점·궁합 풀이 | 운세비결"
+title: "을묘일주(乙卯) 성격·장단점·궁합 풀이 | 분초사주"
 description: "을묘일주(乙卯)는 천간과 지지가 모두 음목인 간여지동으로, 봄 들판의 풀밭처럼 부드럽지만 자기 세계가 확고합니다. 비견 일지의 성향, 일·재물·연애와 궁합을 알아보세요."
 h1: "을묘일주(乙卯日柱) 성향 풀이"
 hanja: 乙卯

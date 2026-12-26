@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-hierophant
 alternate: /en/tarot/cards/the-hierophant
-title: "타로 교황 카드(5번) 정방향·역방향 의미 | 운세비결"
+title: "타로 교황 카드(5번) 정방향·역방향 의미 | 분초사주"
 description: "교황 카드가 전하는 전통과 배움, 스승의 조언, 역방향의 틀 깨기와 반발을 정리했습니다. 두 개의 열쇠 상징과 연애·일·금전 해석도 함께 읽어 보세요."
 h1: "교황(The Hierophant) 카드 의미"
 card_name_en: The Hierophant

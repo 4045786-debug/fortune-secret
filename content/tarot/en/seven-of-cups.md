@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/seven-of-cups
 alternate: /tarot/cards/seven-of-cups
-title: "Seven of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Seven of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Seven of Cups tarot meaning: daydreams, illusion, and too many choices. Learn the upright and reversed meanings and how it reads for love, work, and money."
 h1: "Seven of Cups Tarot Card Meaning"
 card_name_en: Seven of Cups

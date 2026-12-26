@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/ghost
 alternate: /en/dream/dict/ghost
-title: "귀신 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "귀신 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "귀신에게 쫓기거나 귀신을 물리치는 꿈은 정말 흉몽일까요? 마음속에 쌓인 걱정과 스트레스를 비추는 귀신 꿈의 의미와 상황별 해몽을 알기 쉽게 풀었습니다."
 h1: "귀신 꿈 해몽"
 symbol_ko: 귀신

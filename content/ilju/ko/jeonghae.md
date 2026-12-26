@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeonghae
 alternate: /en/ilju/jeonghae
-title: "정해일주(丁亥) 성격과 장단점, 연애·재물 | 운세비결"
+title: "정해일주(丁亥) 성격과 장단점, 연애·재물 | 분초사주"
 description: "정해일주(丁亥)는 밤 강물 위를 비추는 등불처럼 고요하지만 방향을 잃지 않습니다. 정관 일지의 원칙과 배려심, 일·재물·연애 경향과 잘 맞는 일주를 정리했습니다."
 h1: "정해일주(丁亥日柱) 성향 풀이"
 hanja: 丁亥

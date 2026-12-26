@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/house
 alternate: /dream/dict/house
-title: "House Dream Meaning: New Home, Moving, Collapse | Fortune Secret"
+title: "House Dream Meaning: New Home, Moving, Collapse | Saju to the Minute"
 description: "A house in a dream often mirrors your own state and your family life. See Korean readings of building a new home, moving, or watching a house fall apart."
 h1: "House Dream Meaning"
 symbol_ko: 집

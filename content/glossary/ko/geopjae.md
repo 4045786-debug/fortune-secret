@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/geopjae
 alternate: /en/glossary/geopjae
-title: "십신 중 겁재(劫財)란? 뜻과 예시 | 운세비결"
+title: "십신 중 겁재(劫財)란? 뜻과 예시 | 분초사주"
 description: "겁재(劫財)는 일간과 오행은 같고 음양이 다른 글자로, 함께 나누는 재물 기운을 뜻합니다. 앱 샘플 원국의 辛 예시와 장점, 지나칠 때 주의점을 정리했습니다."
 h1: "겁재(劫財) 뜻과 쉬운 예시"
 hanja: 劫財

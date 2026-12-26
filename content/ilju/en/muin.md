@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/muin
 alternate: /ilju/muin
-title: "Mu-in Day Pillar (Earth Tiger): Drive & Love | Fortune Secret"
+title: "Mu-in Day Pillar (Earth Tiger): Drive & Love | Saju to the Minute"
 description: "Mu-in (戊寅), the Earth Tiger day pillar, thrives under responsibility. Learn its Seven Killings drive, stress habits, work style, love life and best matches."
 h1: "Mu-in (Earth Tiger) Day Pillar"
 hanja: 戊寅

@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/gyeokguk
 alternate: /glossary/gyeokguk
-title: "Chart Pattern (Gyeokguk) Explained | Fortune Secret"
+title: "Chart Pattern (Gyeokguk) Explained | Saju to the Minute"
 description: "Gyeokguk is the overall pattern of a saju chart, read mainly from the month branch. See how hidden stems and the main-stem rule set the pattern's name."
 h1: "Chart Pattern (Gyeokguk): The Frame of Your Saju"
 hanja: 格局
@@ -24,7 +24,7 @@ Think of gyeokguk (格局) as the floor plan of a house: one name that sums up w
 
 ## What It Means
 
-The pattern usually starts from the month branch, since the season of birth colors the entire chart. Fortune Secret checks which hidden stems of that branch also appear among the visible stems and gives priority to the branch's main stem. The Ten God that stem represents for you supplies the name, as in a Direct Officer pattern or an Eating God pattern.
+The pattern usually starts from the month branch, since the season of birth colors the entire chart. Saju to the Minute checks which hidden stems of that branch also appear among the visible stems and gives priority to the branch's main stem. The Ten God that stem represents for you supplies the name, as in a Direct Officer pattern or an Eating God pattern.
 
 ## A Simple Example
 

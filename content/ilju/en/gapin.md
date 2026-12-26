@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapin
 alternate: /ilju/gapin
-title: "Gap-in Day Pillar (Wood Tiger): Traits & Love | Fortune Secret"
+title: "Gap-in Day Pillar (Wood Tiger): Traits & Love | Saju to the Minute"
 description: "Gap-in, the Wood Tiger, stacks Wood on Wood like the tallest tree in a spring forest. Read its Peer independence, work drive, money cautions, love and matches."
 h1: "Gap-in (Wood Tiger) Day Pillar"
 hanja: 甲寅

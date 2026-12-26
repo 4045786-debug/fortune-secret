@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/death
 alternate: /tarot/cards/death
-title: "Death Tarot Card (XIII) Meaning | Fortune Secret"
+title: "Death Tarot Card (XIII) Meaning | Saju to the Minute"
 description: "Death tarot card (XIII) meaning: not literal death but endings, transition and renewal. See upright and reversed readings for love, work and money."
 h1: "Death Card Meaning"
 card_name_en: Death

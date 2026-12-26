@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeyu
 alternate: /en/ilju/gyeyu
-title: "계유일주(癸酉) 성격·직업 성향·연애 | 운세비결"
+title: "계유일주(癸酉) 성격·직업 성향·연애 | 분초사주"
 description: "계유일주(癸酉)는 바위틈에서 맑게 걸러진 샘물 같은 일주입니다. 편인의 섬세한 직관과 완벽주의, 일과 재물 흐름, 연애 성향, 잘 맞는 일주를 풀었습니다."
 h1: "계유일주(癸酉日柱) 성향 풀이"
 hanja: 癸酉

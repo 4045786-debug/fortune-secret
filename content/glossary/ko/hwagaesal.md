@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/hwagaesal
 alternate: /en/glossary/hwagaesal
-title: "화개살(華蓋煞)이란? 배움과 사색의 기운 | 운세비결"
+title: "화개살(華蓋煞)이란? 배움과 사색의 기운 | 분초사주"
 description: "화개살(華蓋煞)은 배움과 사색, 예술적 관심을 나타내는 신살입니다. 辰戌丑未로 화개를 찾는 기준과, 집중력이라는 장점으로 읽는 방법을 예시로 풀었습니다."
 h1: "화개살(華蓋煞)이란? 깊이 파고드는 배움과 사색"
 hanja: 華蓋煞

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/flying
 alternate: /en/dream/dict/flying
-title: "하늘을 나는 꿈 해몽: 성취와 자유의 길몽 | 운세비결"
+title: "하늘을 나는 꿈 해몽: 성취와 자유의 길몽 | 분초사주"
 description: "하늘을 자유롭게 나는 꿈은 승진과 성취를 뜻하는 길몽으로 알려져 있습니다. 높이 나는 꿈, 낮게 겨우 나는 꿈, 날다가 떨어지는 꿈의 상황별 해몽을 정리했습니다."
 h1: "하늘을 나는 꿈 해몽"
 symbol_ko: 하늘을 나는 꿈

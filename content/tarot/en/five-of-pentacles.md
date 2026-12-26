@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/five-of-pentacles
 alternate: /tarot/cards/five-of-pentacles
-title: "Five of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "Five of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "Five of Pentacles meaning: hardship, feeling left out, and accepting help. See the imagery, upright and reversed meanings, and love, work and money readings."
 h1: "Five of Pentacles Tarot Card Meaning"
 card_name_en: Five of Pentacles

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/judgement
 alternate: /en/tarot/cards/judgement
-title: "타로 심판 카드(20번) 정방향·역방향 의미 | 운세비결"
+title: "타로 심판 카드(20번) 정방향·역방향 의미 | 분초사주"
 description: "타로 심판 카드(20번)의 정방향·역방향 의미를 정리했습니다. 지난 일을 돌아보고 새롭게 일어서는 깨달음의 흐름을 연애·일·금전 해석과 함께 살펴보세요."
 h1: "심판(Judgement) 카드 의미"
 card_name_en: Judgement

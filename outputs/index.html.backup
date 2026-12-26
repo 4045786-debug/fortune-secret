@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f8f5ef" />
-  <title>운세비결 — 오늘의 흐름을 읽다</title>
+  <title>분초사주 — 오늘의 흐름을 읽다</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
     :root{--ink:#242724;--muted:#85877e;--paper:#f8f6f0;--card:#fffefa;--line:#eae7de;--green:#365b48;--green2:#e8eee6;--orange:#ca7049;--gold:#b78a49;--shadow:0 18px 48px #373b3010}
@@ -37,7 +37,7 @@
 <body>
   <div class="shell">
     <aside>
-      <div class="brand"><div class="brand-mark">福</div><div><b>운세비결</b><small>YOUR DAILY GUIDE</small></div></div>
+      <div class="brand"><div class="brand-mark">福</div><div><b>분초사주</b><small>YOUR DAILY GUIDE</small></div></div>
       <div class="profile"><div class="avatar">🌿</div><div><strong id="profileName">나의 운세</strong><span id="profileDate">정보를 등록해 주세요</span></div></div>
       <div class="nav-label">MENU</div>
       <nav class="nav" id="sideNav">
@@ -47,7 +47,7 @@
       <div class="aside-foot">오늘의 작은 힌트가<br>좋은 하루의 시작이 되기를.</div>
     </aside>
     <main>
-      <div class="topbar"><div class="crumb">운세비결 <span style="color:#c2c0b7"> / </span> 오늘</div><div class="top-actions"><span class="today-pill" id="datePill"></span><button class="icon-btn" aria-label="알림" onclick="toast('새로운 알림이 없습니다')">♧</button></div></div>
+      <div class="topbar"><div class="crumb">분초사주 <span style="color:#c2c0b7"> / </span> 오늘</div><div class="top-actions"><span class="today-pill" id="datePill"></span><button class="icon-btn" aria-label="알림" onclick="toast('새로운 알림이 없습니다')">♧</button></div></div>
       <section class="hero">
         <div class="eyebrow">TODAY'S FORTUNE · <span id="heroDate"></span></div>
         <h1>오늘의 흐름을 읽고,<br><em>좋은 기운을 만나보세요.</em></h1>
@@ -76,7 +76,7 @@
         <article class="menu-card" data-open="reading"><span class="g">☁️</span><div><b>오늘은</b><small>좋은 글과 작은 배움</small></div></article>
         <article class="menu-card" data-open="calendar"><span class="g">🗓️</span><div><b>오늘의 길일</b><small>좋은 날을 살펴보기</small></div></article>
       </section>
-      <footer><span>운세비결 · 오늘의 작은 길잡이</span><span>운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span></footer>
+      <footer><span>분초사주 · 오늘의 작은 길잡이</span><span>운세 콘텐츠는 가벼운 참고와 재미를 위한 안내입니다.</span></footer>
     </main>
   </div>
   <nav class="mobile-nav"><button class="active" data-section="home"><i>⌂</i>홈</button><button data-open="today"><i>☼</i>오늘운세</button><button data-open="saju"><i>☯</i>사주</button><button data-open="compat"><i>♡</i>궁합</button><button data-open="profile"><i>♙</i>MY</button></nav>

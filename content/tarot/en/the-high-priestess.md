@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-high-priestess
 alternate: /tarot/cards/the-high-priestess
-title: "The High Priestess Tarot: Upright & Reversed | Fortune Secret"
+title: "The High Priestess Tarot: Upright & Reversed | Saju to the Minute"
 description: "The High Priestess tarot card in plain words: intuition and hidden knowledge upright, secrets and disconnection reversed, with love, work and money tips."
 h1: "The High Priestess Tarot Card Meaning"
 card_name_en: The High Priestess

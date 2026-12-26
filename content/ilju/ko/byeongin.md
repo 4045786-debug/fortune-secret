@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongin
 alternate: /en/ilju/byeongin
-title: "병인일주(丙寅) 성격·연애·재물 특징 | 운세비결"
+title: "병인일주(丙寅) 성격·연애·재물 특징 | 분초사주"
 description: "병인일주(丙寅)는 봄 숲 위로 떠오르는 아침 해에 비유됩니다. 편인 일지가 주는 직관과 추진력, 일·재물·연애 경향과 잘 맞는 일주를 쉽게 풀었습니다."
 h1: "병인일주(丙寅日柱) 성향 풀이"
 hanja: 丙寅

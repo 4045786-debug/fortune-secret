@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-moon
 alternate: /en/tarot/cards/the-moon
-title: "타로 달 카드(18번) 정방향·역방향 의미 | 운세비결"
+title: "타로 달 카드(18번) 정방향·역방향 의미 | 분초사주"
 description: "타로 달 카드(18번)의 정방향·역방향 의미를 정리했습니다. 불확실한 시기의 불안과 직감을 다루는 법, 연애·일·금전 해석과 카드 그림의 상징을 알아보세요."
 h1: "달(The Moon) 카드 의미"
 card_name_en: The Moon

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-emperor
 alternate: /en/tarot/cards/the-emperor
-title: "타로 황제 카드(4번) 정방향·역방향 의미 | 운세비결"
+title: "타로 황제 카드(4번) 정방향·역방향 의미 | 분초사주"
 description: "황제 카드가 상징하는 질서와 책임, 역방향에서 나타나는 고집과 통제를 해설합니다. 돌 왕좌와 숫양 장식의 의미, 연애·일·금전 해석을 확인해 보세요."
 h1: "황제(The Emperor) 카드 의미"
 card_name_en: The Emperor

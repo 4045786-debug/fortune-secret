@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/house
 alternate: /en/dream/dict/house
-title: "집 꿈 해몽: 새집·이사·무너지는 집 꿈의 의미 | 운세비결"
+title: "집 꿈 해몽: 새집·이사·무너지는 집 꿈의 의미 | 분초사주"
 description: "꿈에 나온 집은 나 자신과 가정의 상태를 비추는 거울이라고 합니다. 새집을 짓는 꿈, 이사하는 꿈, 집이 무너지는 꿈까지 상황별로 풀이했습니다."
 h1: "집 꿈 해몽"
 symbol_ko: 집

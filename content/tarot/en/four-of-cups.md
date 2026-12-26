@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/four-of-cups
 alternate: /tarot/cards/four-of-cups
-title: "Four of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Four of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Four of Cups tarot meaning: apathy, boredom, and an overlooked offer. See what the card's imagery says, upright and reversed, for love, work, and money."
 h1: "Four of Cups Tarot Card Meaning"
 card_name_en: Four of Cups

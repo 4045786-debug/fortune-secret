@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/strength
 alternate: /en/tarot/cards/strength
-title: "타로 힘 카드(8번) 정방향·역방향 의미 | 운세비결"
+title: "타로 힘 카드(8번) 정방향·역방향 의미 | 분초사주"
 description: "힘 카드는 억누르는 힘이 아닌 부드러운 용기와 인내를 뜻합니다. 사자를 쓰다듬는 여인의 그림 상징과 정·역방향 의미, 연애·일·금전 해석을 정리했습니다."
 h1: "힘(Strength) 카드 의미"
 card_name_en: Strength

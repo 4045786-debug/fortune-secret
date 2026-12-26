@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/justice
 alternate: /en/tarot/cards/justice
-title: "타로 정의 카드(11번) 정방향·역방향 의미 | 운세비결"
+title: "타로 정의 카드(11번) 정방향·역방향 의미 | 분초사주"
 description: "타로 정의 카드(11번)의 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다. 저울과 검이 상징하는 공정한 판단과 책임의 메시지를 알아보세요."
 h1: "정의(Justice) 카드 의미"
 card_name_en: Justice

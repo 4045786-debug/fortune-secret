@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/fight
 alternate: /dream/dict/fight
-title: "Fighting Dream Meaning: Winning vs. Losing | Fortune Secret"
+title: "Fighting Dream Meaning: Winning vs. Losing | Saju to the Minute"
 description: "In Korean dream reading, a fight dream depends on who you fought and how it ended. Learn what winning, losing, or arguing with loved ones in a dream suggests."
 h1: "Fighting Dream Meaning"
 symbol_ko: 싸우는 꿈

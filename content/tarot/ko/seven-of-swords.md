@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/seven-of-swords
 alternate: /en/tarot/cards/seven-of-swords
-title: "타로 소드 7 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 7 카드 정방향·역방향 의미 | 분초사주"
 description: "전략과 은밀함을 상징하는 소드 7 카드의 정방향·역방향 의미를 정리했습니다. 꾀와 정직 사이에서 균형을 찾는 법을 연애, 일, 금전 해석과 함께 알아보세요."
 h1: "소드 7(Seven of Swords) 카드 의미"
 card_name_en: Seven of Swords

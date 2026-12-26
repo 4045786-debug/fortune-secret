@@ -16703,7 +16703,7 @@ ${mirrored.join("\n")}`);
     setText("[data-compat-score]", Math.max(0, Math.min(100, Number(data.score) || 0)));
     setText("[data-compat-points]", labels.points || "\uC810");
     setText("[data-compat-summary]", data.summary || "");
-    setText("[data-compat-watermark]", labels.watermark || "\uC6B4\uC138\uBE44\uACB0 | ifortuneguide.com");
+    setText("[data-compat-watermark]", labels.watermark || "\uBD84\uCD08\uC0AC\uC8FC | ifortuneguide.com");
     const elements2 = card.querySelector(".c-elements");
     for (const side of ["first", "second"]) {
       for (const key of COMPATIBILITY_ELEMENT_ORDER) {

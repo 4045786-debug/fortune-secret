@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/king-of-wands
 alternate: /en/tarot/cards/king-of-wands
-title: "타로 완드 왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 왕 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 왕 카드는 비전을 현실로 옮기는 노련한 지도자의 기운을 지닙니다. 정방향·역방향 의미와 연애·일·금전 해석, 왕좌에 담긴 상징을 정리했습니다."
 h1: "완드 왕(King of Wands) 카드 의미"
 card_name_en: King of Wands

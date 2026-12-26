@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/siksin
 alternate: /en/glossary/siksin
-title: "십신 중 식신(食神)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 식신(食神)이란? 뜻과 예시 | 분초사주"
 description: "식신(食神)은 일간이 생하는 오행 중 음양이 같은 글자입니다. 여유와 표현력, 꾸준한 결과물로 이어지는 힘의 뜻을 丙 일간 예시와 함께 쉽게 풀었습니다."
 h1: "식신(食神) 뜻과 쉬운 예시"
 hanja: 食神

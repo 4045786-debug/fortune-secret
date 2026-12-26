@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ten-of-cups
 alternate: /en/tarot/cards/ten-of-cups
-title: "타로 컵 10 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 10 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 10 카드는 무지개 아래 모인 가족처럼 함께 누리는 행복을 상징합니다. 정방향·역방향 의미와 연애·일·금전 해석, 그림 속 상징을 쉽게 풀었습니다."
 h1: "컵 10(Ten of Cups) 카드 의미"
 card_name_en: Ten of Cups

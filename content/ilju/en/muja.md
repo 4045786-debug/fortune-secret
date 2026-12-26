@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/muja
 alternate: /ilju/muja
-title: "Mu-ja Day Pillar (Earth Rat): Money & Love | Fortune Secret"
+title: "Mu-ja Day Pillar (Earth Rat): Money & Love | Saju to the Minute"
 description: "Mu-ja (戊子), the Earth Rat day pillar, guards resources like a mountain over a lake. See its money sense, worries, love style and most compatible pillars."
 h1: "Mu-ja (Earth Rat) Day Pillar"
 hanja: 戊子

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/key
 alternate: /en/dream/dict/key
-title: "열쇠 꿈 해몽: 열쇠를 받는 꿈·잃는 꿈의 의미 | 운세비결"
+title: "열쇠 꿈 해몽: 열쇠를 받는 꿈·잃는 꿈의 의미 | 분초사주"
 description: "열쇠는 닫힌 문을 여는 물건이라 해몽에서도 해결과 기회를 상징합니다. 열쇠를 받는 꿈, 줍는 꿈, 잃어버리는 꿈, 문이 열리지 않는 꿈을 풀이했습니다."
 h1: "열쇠 꿈 해몽"
 symbol_ko: 열쇠

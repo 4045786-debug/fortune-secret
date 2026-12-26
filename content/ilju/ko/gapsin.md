@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapsin
 alternate: /en/ilju/gapsin
-title: "갑신일주(甲申) 성향, 일·돈·연애 해석 | 운세비결"
+title: "갑신일주(甲申) 성향, 일·돈·연애 해석 | 분초사주"
 description: "갑신일주(甲申)는 바위 절벽에서 자라는 나무처럼 압박 속에서 단단해지는 일주입니다. 편관 일지의 책임감과 긴장, 일과 재물, 연애 경향, 잘 맞는 일주를 풀었습니다."
 h1: "갑신일주(甲申日柱) 성향 풀이"
 hanja: 甲申

@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/pyeonin
 alternate: /en/glossary/pyeonin
-title: "십신 중 편인(偏印)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 편인(偏印)이란? 뜻과 예시 | 분초사주"
 description: "편인(偏印)은 나를 생하는 오행 중 음양이 같은 글자입니다. 독창적 사고와 직관의 뜻을 庚辰 일주의 일지 辰 예시와 함께 풀고, 지나칠 때 주의점도 정리했습니다."
 h1: "편인(偏印) 뜻과 쉬운 예시"
 hanja: 偏印

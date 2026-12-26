@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-emperor
 alternate: /tarot/cards/the-emperor
-title: "The Emperor Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "The Emperor Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Emperor tarot card meaning: structure, responsibility and leadership upright, rigidity and control reversed, with his imagery and love, work and money tips."
 h1: "The Emperor Tarot Card Meaning"
 card_name_en: The Emperor

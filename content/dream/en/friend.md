@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/friend
 alternate: /dream/dict/friend
-title: "Friend Dream Meaning: Reunions and Quarrels | Fortune Secret"
+title: "Friend Dream Meaning: Reunions and Quarrels | Saju to the Minute"
 description: "Dreamed of an old school friend or a fight with a close pal? See how Korean dream interpretation reads friends as mirrors of your relationships and needs."
 h1: "Friend Dream Meaning"
 symbol_ko: 친구

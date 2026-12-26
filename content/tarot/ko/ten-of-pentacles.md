@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ten-of-pentacles
 alternate: /en/tarot/cards/ten-of-pentacles
-title: "타로 펜타클 10 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 10 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 10 카드는 세대를 넘어 이어지는 풍요와 가족의 안정을 상징합니다. 정방향·역방향 의미, 생명의 나무가 담긴 카드 그림, 연애·일·금전 해석을 살펴보세요."
 h1: "펜타클 10(Ten of Pentacles) 카드 의미"
 card_name_en: Ten of Pentacles

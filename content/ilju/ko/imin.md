@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imin
 alternate: /en/ilju/imin
-title: "임인일주(壬寅) 성향과 일·연애 특징 | 운세비결"
+title: "임인일주(壬寅) 성향과 일·연애 특징 | 분초사주"
 description: "임인일주(壬寅)는 봄 강물이 숲을 적셔 키우는 일주입니다. 식신의 표현력과 너그러움, 일과 재물 흐름, 연애 방식, 궁합이 좋은 일주를 알아봅니다."
 h1: "임인일주(壬寅日柱) 성향 풀이"
 hanja: 壬寅

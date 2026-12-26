@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongsul
 alternate: /ilju/gyeongsul
-title: "Gyeong-sul (Metal Dog) Day Pillar Guide | Fortune Secret"
+title: "Gyeong-sul (Metal Dog) Day Pillar Guide | Saju to the Minute"
 description: "Gyeong-sul (Metal Dog) is the iron bolt on a fortress gate: loyal, principled and deep-thinking. See its strengths, work and money style, love life and matches."
 h1: "Gyeong-sul (Metal Dog) Day Pillar"
 hanja: 庚戌

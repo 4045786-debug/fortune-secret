@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/knight-of-swords
 alternate: /tarot/cards/knight-of-swords
-title: "Knight of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Knight of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Knight of Swords meaning upright and reversed: fast, bold and blunt. See how to balance drive and haste when this card appears for love, work and money."
 h1: "Knight of Swords Tarot Card Meaning"
 card_name_en: Knight of Swords

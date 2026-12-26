@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/snow
 alternate: /dream/dict/snow
-title: "Snow Dream Meaning: Snowfall, Blizzards & Melt | Fortune Secret"
+title: "Snow Dream Meaning: Snowfall, Blizzards & Melt | Saju to the Minute"
 description: "Snow in a dream often means a clean slate. See Korean readings for heavy snowfall, walking a fresh snowy path, a blizzard, and snow that melts away."
 h1: "Snow Dream Meaning"
 symbol_ko: 눈

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/rice
 alternate: /en/dream/dict/rice
-title: "쌀·밥 꿈 해몽: 쌀가마니·밥 먹는 꿈의 의미 | 운세비결"
+title: "쌀·밥 꿈 해몽: 쌀가마니·밥 먹는 꿈의 의미 | 분초사주"
 description: "곳간에 쌀이 가득하거나 따끈한 밥을 배불리 먹는 꿈은 전통적으로 넉넉함의 상징입니다. 쌀을 쏟는 꿈, 밥을 짓는 꿈까지 상황별 의미를 정리했습니다."
 h1: "쌀·밥 꿈 해몽"
 symbol_ko: 쌀·밥

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/nine-of-swords
 alternate: /en/tarot/cards/nine-of-swords
-title: "타로 소드 9 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 9 카드 정방향·역방향 의미 | 분초사주"
 description: "잠 못 드는 밤의 걱정을 그린 소드 9 카드의 정방향·역방향 의미입니다. 불안을 다루는 현실적인 방법과 함께 연애, 일, 금전에서의 해석을 정리했습니다."
 h1: "소드 9(Nine of Swords) 카드 의미"
 card_name_en: Nine of Swords

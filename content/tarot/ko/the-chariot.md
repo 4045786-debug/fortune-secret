@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-chariot
 alternate: /en/tarot/cards/the-chariot
-title: "타로 전차 카드(7번) 정방향·역방향 의미 | 운세비결"
+title: "타로 전차 카드(7번) 정방향·역방향 의미 | 분초사주"
 description: "전차 카드의 의지와 전진, 승리의 의미와 역방향의 방향 상실을 해설합니다. 흑백 스핑크스가 끄는 전차 그림, 연애·일·금전 해석도 함께 정리했습니다."
 h1: "전차(The Chariot) 카드 의미"
 card_name_en: The Chariot

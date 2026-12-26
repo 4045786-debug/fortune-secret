@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/bird
 alternate: /dream/dict/bird
-title: "Bird Dream Meaning: Magpies, Cages & More | Fortune Secret"
+title: "Bird Dream Meaning: Magpies, Cages & More | Saju to the Minute"
 description: "Bird dreams often carry news, hope, and a longing for freedom. Learn what a bird flying indoors, a magpie, or a caged bird tends to mean in Korean dream lore."
 h1: "Bird Dream Meaning"
 symbol_ko: 새

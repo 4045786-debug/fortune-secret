@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-fool
 alternate: /tarot/cards/the-fool
-title: "The Fool Tarot Card Meaning: Upright & Reversed | Fortune Secret"
+title: "The Fool Tarot Card Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Fool tarot card explained: upright and reversed meanings, the symbolism of the cliff-edge traveler, and what card 0 suggests for love, work and money."
 h1: "The Fool Tarot Card Meaning"
 card_name_en: The Fool

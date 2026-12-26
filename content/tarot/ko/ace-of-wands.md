@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ace-of-wands
 alternate: /en/tarot/cards/ace-of-wands
-title: "타로 완드 에이스 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 에이스 카드 정방향·역방향 의미 | 분초사주"
 description: "타로 완드 에이스 카드의 정방향·역방향 의미를 정리했습니다. 새 아이디어와 의욕이 솟는 시기의 연애·일·금전 해석과 카드 그림의 상징을 알아보세요."
 h1: "완드 에이스(Ace of Wands) 카드 의미"
 card_name_en: Ace of Wands

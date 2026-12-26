@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/eight-of-cups
 alternate: /en/tarot/cards/eight-of-cups
-title: "타로 컵 8 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 8 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 8 카드는 쌓아 온 것을 두고 더 깊은 의미를 찾아 홀로 길을 나서는 결심을 말합니다. 정방향·역방향 의미와 연애·일·금전 해석을 자세히 알아보세요."
 h1: "컵 8(Eight of Cups) 카드 의미"
 card_name_en: Eight of Cups

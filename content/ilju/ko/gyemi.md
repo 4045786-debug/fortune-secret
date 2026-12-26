@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyemi
 alternate: /en/ilju/gyemi
-title: "계미일주(癸未) 성향·재물운·연애 특징 | 운세비결"
+title: "계미일주(癸未) 성향·재물운·연애 특징 | 분초사주"
 description: "계미일주(癸未)는 메마른 여름 땅을 적시는 단비 같은 일주입니다. 편관이 만드는 인내와 배려, 일과 재물 경향, 연애 스타일, 잘 맞는 일주를 살펴봅니다."
 h1: "계미일주(癸未日柱) 성향 풀이"
 hanja: 癸未

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinmi
 alternate: /ilju/sinmi
-title: "Sin-mi (Metal Goat) Day Pillar: Traits & Love | Fortune Secret"
+title: "Sin-mi (Metal Goat) Day Pillar: Traits & Love | Saju to the Minute"
 description: "Sin-mi (Metal Goat) is a small gem in warm sand—sensitive, artistic and quietly persistent. Read its makeup, strengths, work and money habits, love and matches."
 h1: "Sin-mi (Metal Goat) Day Pillar"
 hanja: 辛未

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/falling
 alternate: /en/dream/dict/falling
-title: "떨어지는 꿈 해몽: 높은 곳에서 추락하는 꿈 | 운세비결"
+title: "떨어지는 꿈 해몽: 높은 곳에서 추락하는 꿈 | 분초사주"
 description: "높은 곳에서 떨어지다 몸이 움찔하며 깨는 꿈은 무엇을 말할까요? 안전하게 내려앉는 꿈, 아이가 꾸는 떨어지는 꿈까지 상황별 해몽과 길몽·흉몽 여부를 정리했습니다."
 h1: "떨어지는 꿈 해몽"
 symbol_ko: 떨어지는 꿈

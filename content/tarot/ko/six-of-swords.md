@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/six-of-swords
 alternate: /en/tarot/cards/six-of-swords
-title: "타로 소드 6 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 6 카드 정방향·역방향 의미 | 분초사주"
 description: "거친 물결을 떠나 잔잔한 곳으로 건너가는 소드 6 카드의 정방향·역방향 의미입니다. 전환과 이동의 시기를 연애, 일, 금전 측면에서 어떻게 해석하는지 소개합니다."
 h1: "소드 6(Six of Swords) 카드 의미"
 card_name_en: Six of Swords

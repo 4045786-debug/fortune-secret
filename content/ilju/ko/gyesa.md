@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyesa
 alternate: /en/ilju/gyesa
-title: "계사일주(癸巳) 성격·연애·재물운 풀이 | 운세비결"
+title: "계사일주(癸巳) 성격·연애·재물운 풀이 | 분초사주"
 description: "계사일주(癸巳)는 아침 햇살 아래 피어오르는 물안개 같은 일주입니다. 정재·정관·정인이 모인 일지의 안정감, 일과 재물, 연애 방식과 궁합을 정리했습니다."
 h1: "계사일주(癸巳日柱) 성향 풀이"
 hanja: 癸巳

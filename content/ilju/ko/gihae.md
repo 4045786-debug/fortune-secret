@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gihae
 alternate: /en/ilju/gihae
-title: "기해일주(己亥) 성격·재물운·잘 맞는 일주 | 운세비결"
+title: "기해일주(己亥) 성격·재물운·잘 맞는 일주 | 분초사주"
 description: "기해일주(己亥)는 물가의 기름진 밭처럼 인심이 넉넉한 일주입니다. 정재가 주는 살림 감각과 거절 못 하는 면, 일·연애 경향과 궁합을 알아봅니다."
 h1: "기해일주(己亥日柱) 성향 풀이"
 hanja: 己亥

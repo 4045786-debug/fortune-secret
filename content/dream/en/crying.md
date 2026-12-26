@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/crying
 alternate: /dream/dict/crying
-title: "Crying Dream Meaning in Korean Dream Lore | Fortune Secret"
+title: "Crying Dream Meaning in Korean Dream Lore | Saju to the Minute"
 description: "Woke up after sobbing in a dream? Korean dream reading often treats tears as relief rather than sorrow. See what crying dreams can mean in different scenes."
 h1: "Crying Dream Meaning"
 symbol_ko: 우는 꿈

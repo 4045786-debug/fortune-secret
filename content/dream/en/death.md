@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/death
 alternate: /dream/dict/death
-title: "Dreaming of Death: A Sign of New Beginnings | Fortune Secret"
+title: "Dreaming of Death: A Sign of New Beginnings | Saju to the Minute"
 description: "Dreaming that you or a loved one died is not a bad omen in Korean dream lore. It usually signals change, closure and a fresh start. See common scenarios."
 h1: "Dream About Death Meaning"
 symbol_ko: 죽음

@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/cheongan
 alternate: /en/glossary/cheongan
-title: "천간(天干)이란? 열 글자의 뜻과 쉬운 예시 | 운세비결"
+title: "천간(天干)이란? 열 글자의 뜻과 쉬운 예시 | 분초사주"
 description: "천간(天干)은 甲부터 癸까지 열 글자로 사주 각 기둥의 윗자리를 채웁니다. 오행과 음양으로 나뉘는 원리, 일간을 찾는 법을 초보자 눈높이로 정리했습니다."
 h1: "천간(天干)이란? 사주 윗줄을 채우는 열 글자"
 hanja: 天干

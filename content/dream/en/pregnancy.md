@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/pregnancy
 alternate: /dream/dict/pregnancy
-title: "Pregnancy Dream Meaning: Growth and Taemong | Fortune Secret"
+title: "Pregnancy Dream Meaning: Growth and Taemong | Saju to the Minute"
 description: "Why dream of being pregnant? Explore the Korean taemong tradition and how pregnancy dreams symbolize plans and hopes quietly growing, read just for fun."
 h1: "Pregnancy Dream Meaning"
 symbol_ko: 임신

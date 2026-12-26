@@ -331,7 +331,7 @@ async function createCompatibilityHtmlCard(data, labels) {
   setText('[data-compat-score]', Math.max(0, Math.min(100, Number(data.score) || 0)));
   setText('[data-compat-points]', labels.points || '점');
   setText('[data-compat-summary]', data.summary || '');
-  setText('[data-compat-watermark]', labels.watermark || '운세비결 | ifortuneguide.com');
+  setText('[data-compat-watermark]', labels.watermark || '분초사주 | ifortuneguide.com');
 
   const elements = card.querySelector('.c-elements');
   for (const side of ['first', 'second']) {

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/nine-of-wands
 alternate: /tarot/cards/nine-of-wands
-title: "Nine of Wands Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "Nine of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "Bandaged but unbeaten, the Nine of Wands stands guard near the finish line. See its upright and reversed meanings and how it reads for love, work and money."
 h1: "Nine of Wands Card Meaning"
 card_name_en: Nine of Wands

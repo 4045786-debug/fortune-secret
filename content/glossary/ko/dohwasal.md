@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/dohwasal
 alternate: /en/glossary/dohwasal
-title: "도화살(桃花煞)이란? 매력과 사교성의 표지 | 운세비결"
+title: "도화살(桃花煞)이란? 매력과 사교성의 표지 | 분초사주"
 description: "도화살(桃花煞)은 사람을 끄는 매력과 사교성을 나타내는 신살입니다. 子午卯酉로 도화를 찾는 삼합 기준과, 오해 없이 장점으로 읽는 방법을 정리했습니다."
 h1: "도화살(桃花煞)이란? 사람을 끄는 매력과 사교성"
 hanja: 桃花煞

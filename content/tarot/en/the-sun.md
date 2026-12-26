@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-sun
 alternate: /tarot/cards/the-sun
-title: "The Sun Tarot Card (XIX) Meaning | Fortune Secret"
+title: "The Sun Tarot Card (XIX) Meaning | Saju to the Minute"
 description: "The Sun tarot card (XIX) meaning: success, vitality and confidence upright, joy delayed behind clouds when reversed, with love, work and money readings."
 h1: "The Sun Card Meaning"
 card_name_en: The Sun

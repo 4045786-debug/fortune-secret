@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/three-of-pentacles
 alternate: /tarot/cards/three-of-pentacles
-title: "Three of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "Three of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "Three of Pentacles meaning: teamwork and craft that earn recognition. Explore the imagery, upright and reversed meanings, and love, work and money."
 h1: "Three of Pentacles Tarot Card Meaning"
 card_name_en: Three of Pentacles

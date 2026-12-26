@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/seven-of-swords
 alternate: /tarot/cards/seven-of-swords
-title: "Seven of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Seven of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Seven of Swords meaning upright and reversed: strategy, secrecy and shortcuts. Learn how to read this clever, tricky card for love, work and money."
 h1: "Seven of Swords Tarot Card Meaning"
 card_name_en: Seven of Swords

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyehae
 alternate: /en/ilju/gyehae
-title: "계해일주(癸亥) 성격·연애·재물 성향 | 운세비결"
+title: "계해일주(癸亥) 성격·연애·재물 성향 | 분초사주"
 description: "계해일주(癸亥)는 60갑자의 마지막, 바다로 떨어지는 빗물 같은 간여지동 일주입니다. 겁재의 넓은 포용력과 상상력, 일과 재물, 연애 팁과 궁합을 담았습니다."
 h1: "계해일주(癸亥日柱) 성향 풀이"
 hanja: 癸亥

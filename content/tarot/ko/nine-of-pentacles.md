@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/nine-of-pentacles
 alternate: /en/tarot/cards/nine-of-pentacles
-title: "타로 펜타클 9 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 9 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 9 카드는 스스로 일군 풍요를 여유롭게 누리는 자립의 모습을 보여 줍니다. 매와 정원이 담긴 카드 그림, 정방향·역방향 의미, 연애·일·금전 해석을 확인하세요."
 h1: "펜타클 9(Nine of Pentacles) 카드 의미"
 card_name_en: Nine of Pentacles

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeongsa
 alternate: /en/ilju/jeongsa
-title: "정사일주(丁巳) 성격, 장단점, 연애와 재물 | 운세비결"
+title: "정사일주(丁巳) 성격, 장단점, 연애와 재물 | 분초사주"
 description: "정사일주(丁巳)는 화로 속 불꽃처럼 겉은 차분해도 속은 뜨거운 간여지동 일주입니다. 겁재 일지의 집중력과 승부욕, 재물 흐름과 연애 성향, 잘 맞는 일주를 담았습니다."
 h1: "정사일주(丁巳日柱) 성향 풀이"
 hanja: 丁巳

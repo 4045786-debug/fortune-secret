@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/five-of-wands
 alternate: /en/tarot/cards/five-of-wands
-title: "타로 완드 5 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 5 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 5 카드는 여러 목소리가 부딪치는 경쟁과 의견 충돌을 보여 줍니다. 갈등을 성장의 계기로 바꾸는 정방향·역방향 해석과 연애·일·금전 의미를 알아보세요."
 h1: "완드 5(Five of Wands) 카드 의미"
 card_name_en: Five of Wands

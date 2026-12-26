@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/yeongmasal
 alternate: /en/glossary/yeongmasal
-title: "역마살(驛馬煞)이란? 이동과 변화의 흐름 | 운세비결"
+title: "역마살(驛馬煞)이란? 이동과 변화의 흐름 | 분초사주"
 description: "역마살(驛馬煞)은 이동과 변화의 흐름을 나타내는 신살입니다. 寅申巳亥로 역마를 찾는 기준과, 이사·출장·해외 활동과 연결해 읽는 요즘 해석을 소개합니다."
 h1: "역마살(驛馬煞)이란? 움직일수록 열리는 기운"
 hanja: 驛馬煞

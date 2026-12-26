@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/musin
 alternate: /en/ilju/musin
-title: "무신일주(戊申) 성격과 재능, 연애 스타일 | 운세비결"
+title: "무신일주(戊申) 성격과 재능, 연애 스타일 | 분초사주"
 description: "무신일주(戊申)는 광석을 품은 산처럼 재주가 많은 일주입니다. 식신이 만드는 손재주와 여유, 에너지 관리법, 일·연애 경향과 궁합을 소개합니다."
 h1: "무신일주(戊申日柱) 성향 풀이"
 hanja: 戊申

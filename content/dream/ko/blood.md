@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/blood
 alternate: /en/dream/dict/blood
-title: "피 꿈 해몽: 피가 나는 꿈은 길몽일까 | 운세비결"
+title: "피 꿈 해몽: 피가 나는 꿈은 길몽일까 | 분초사주"
 description: "피를 흘리거나 옷에 피가 묻는 꿈은 무섭게 느껴지지만 전통 해몽에서는 재물과 활력의 상징으로 보기도 합니다. 피 꿈의 의미와 상황별 해몽을 정리했습니다."
 h1: "피 꿈 해몽"
 symbol_ko: 피

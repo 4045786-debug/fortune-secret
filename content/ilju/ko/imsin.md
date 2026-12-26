@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imsin
 alternate: /en/ilju/imsin
-title: "임신일주(壬申) 성격·연애·재물 특징 | 운세비결"
+title: "임신일주(壬申) 성격·연애·재물 특징 | 분초사주"
 description: "임신일주(壬申)는 바위에서 솟는 물줄기처럼 생각이 마르지 않는 일주입니다. 편인의 직관, 일과 재물 흐름, 연애 스타일과 잘 맞는 일주를 정리했습니다."
 h1: "임신일주(壬申日柱) 성향 풀이"
 hanja: 壬申

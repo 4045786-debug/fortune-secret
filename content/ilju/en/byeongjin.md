@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongjin
 alternate: /ilju/byeongjin
-title: "Byeong-jin Day Pillar (Fire Dragon) Guide | Fortune Secret"
+title: "Byeong-jin Day Pillar (Fire Dragon) Guide | Saju to the Minute"
 description: "Byeong-jin, the Fire Dragon day pillar, is morning sun over misty fields: generous, imaginative and a born explainer. Explore its work, love and matches."
 h1: "Byeong-jin (丙辰) Day Pillar: Morning Sun Over Misty Fields"
 hanja: 丙辰

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/seven-of-wands
 alternate: /en/tarot/cards/seven-of-wands
-title: "타로 완드 7 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 7 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 7 카드는 높은 곳에서 밀려오는 도전을 막아 내며 자기 자리를 지키는 용기를 보여 줍니다. 정·역방향 의미와 연애·일·금전 해석을 알아보세요."
 h1: "완드 7(Seven of Wands) 카드 의미"
 card_name_en: Seven of Wands

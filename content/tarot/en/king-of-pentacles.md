@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/king-of-pentacles
 alternate: /tarot/cards/king-of-pentacles
-title: "King of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "King of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "King of Pentacles meaning: mature stability, practical leadership, and sound stewardship. Read upright and reversed meanings and love, work and money."
 h1: "King of Pentacles Tarot Card Meaning"
 card_name_en: King of Pentacles

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/temperance
 alternate: /en/tarot/cards/temperance
-title: "타로 절제 카드(14번) 정방향·역방향 의미 | 운세비결"
+title: "타로 절제 카드(14번) 정방향·역방향 의미 | 분초사주"
 description: "타로 절제 카드(14번)의 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다. 두 잔의 물을 섞는 천사가 전하는 조화와 균형의 메시지를 살펴보세요."
 h1: "절제(Temperance) 카드 의미"
 card_name_en: Temperance

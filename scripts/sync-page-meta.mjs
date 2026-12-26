@@ -62,7 +62,7 @@ function setFooterNav(html, className, navMarkup) {
 
 function pageDescription(html, relativePath) {
   if (relativePath === 'index.html') return '전통 사주와 오늘의 운세, 궁합·타로·꿈풀이를 한곳에서 확인하세요. 입력 정보는 기기에 저장됩니다.';
-  if (relativePath === path.join('en', 'index.html')) return 'Explore daily fortune, traditional Saju, compatibility, tarot, and dream readings with Fortune Secret.';
+  if (relativePath === path.join('en', 'index.html')) return 'Explore daily fortune, traditional Saju, compatibility, tarot, and dream readings with Saju to the Minute.';
   const intro = html.match(/<section\s+class="seo-content"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/i)?.[1];
   if (intro) return firstSentence(plainText(intro));
   return html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1] || '';

@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/sinsal
 alternate: /glossary/sinsal
-title: "Special Signs (Sinsal) in Saju Explained | Fortune Secret"
+title: "Special Signs (Sinsal) in Saju Explained | Saju to the Minute"
 description: "Sinsal are symbolic markers tied to certain character pairings in a saju chart. Learn how they are found and why the scary names mean less than they seem."
 h1: "Special Signs (Sinsal): Markers in Your Chart"
 hanja: 神煞
@@ -25,7 +25,7 @@ Like icons on a map that flag a lookout point or a rest stop, sinsal (神煞) ar
 
 ## What It Means
 
-The word joins "spirit" (sin) with "harsh force" (sal), but today both halves are read as signs of temperament rather than omens. Most are found by picking a reference character, such as the day stem or the year or day branch, and checking whether its partner appears elsewhere in the chart. Dozens exist, and Fortune Secret focuses on four: Helpful People, Social Spark, Movement & Change Energy and Deep Focus Mode, showing which pillar each sits in.
+The word joins "spirit" (sin) with "harsh force" (sal), but today both halves are read as signs of temperament rather than omens. Most are found by picking a reference character, such as the day stem or the year or day branch, and checking whether its partner appears elsewhere in the chart. Dozens exist, and Saju to the Minute focuses on four: Helpful People, Social Spark, Movement & Change Energy and Deep Focus Mode, showing which pillar each sits in.
 
 ## A Simple Example
 

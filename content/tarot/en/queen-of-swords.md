@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/queen-of-swords
 alternate: /tarot/cards/queen-of-swords
-title: "Queen of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Queen of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Queen of Swords meaning upright and reversed: clear judgment and candor shaped by experience. Find out what she suggests for your love life, work and money."
 h1: "Queen of Swords Tarot Card Meaning"
 card_name_en: Queen of Swords

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-hermit
 alternate: /tarot/cards/the-hermit
-title: "The Hermit Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "The Hermit Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Hermit tarot card meaning: reflection and inner search upright, isolation and avoidance reversed, with lantern symbolism and love, work and money tips."
 h1: "The Hermit Tarot Card Meaning"
 card_name_en: The Hermit

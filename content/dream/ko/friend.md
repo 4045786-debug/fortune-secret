@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/friend
 alternate: /en/dream/dict/friend
-title: "친구 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "친구 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "친구와 웃으며 노는 꿈, 연락 끊긴 친구를 만나는 꿈, 친구와 다투는 꿈의 의미는? 인간관계의 흐름을 비추는 친구 꿈 해몽을 상황별로 알아보세요."
 h1: "친구 꿈 해몽"
 symbol_ko: 친구

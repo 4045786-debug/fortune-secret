@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/two-of-cups
 alternate: /tarot/cards/two-of-cups
-title: "Two of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Two of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Two of Cups tarot meaning: mutual attraction, partnership, and balanced connection. Learn the upright and reversed meanings and love, work, and money."
 h1: "Two of Cups Tarot Card Meaning"
 card_name_en: Two of Cups

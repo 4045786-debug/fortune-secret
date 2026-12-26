@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/cheoneul-gwiin
 alternate: /glossary/cheoneul-gwiin
-title: "Helpful People (Cheoneul Gwiin) in Saju | Fortune Secret"
+title: "Helpful People (Cheoneul Gwiin) in Saju | Saju to the Minute"
 description: "Cheoneul Gwiin, or Helpful People, is the saju sign of timely support and opportunity. See the table used to find it from your day stem, with an example."
 h1: "Helpful People (Cheoneul Gwiin): Support When It Counts"
 hanja: 天乙貴人

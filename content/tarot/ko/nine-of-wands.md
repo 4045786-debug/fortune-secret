@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/nine-of-wands
 alternate: /en/tarot/cards/nine-of-wands
-title: "타로 완드 9 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 9 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 9 카드는 지쳤지만 포기하지 않는 마지막 끈기를 상징합니다. 붕대를 감은 인물의 그림 상징과 정방향·역방향 의미, 연애·일·금전 해석을 알아보세요."
 h1: "완드 9(Nine of Wands) 카드 의미"
 card_name_en: Nine of Wands

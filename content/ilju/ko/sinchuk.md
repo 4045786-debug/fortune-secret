@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinchuk
 alternate: /en/ilju/sinchuk
-title: "신축일주(辛丑) 성격과 일·재물·궁합 풀이 | 운세비결"
+title: "신축일주(辛丑) 성격과 일·재물·궁합 풀이 | 분초사주"
 description: "신축일주(辛丑)는 언 땅 속에서 때를 기다리는 은빛 광석 같은 일주입니다. 편인이 주는 끈기와 깊이, 장단점과 일·재물·연애 경향, 잘 맞는 일주를 알아봅니다."
 h1: "신축일주(辛丑日柱) 성향 풀이"
 hanja: 辛丑

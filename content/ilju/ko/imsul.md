@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imsul
 alternate: /en/ilju/imsul
-title: "임술일주(壬戌) 성격 특징과 궁합 | 운세비결"
+title: "임술일주(壬戌) 성격 특징과 궁합 | 분초사주"
 description: "임술일주(壬戌)는 가을 들판을 지키는 둑과 강물이 만난 일주입니다. 편관의 책임감, 속 깊은 따뜻함, 일과 재물 경향, 연애 방식과 잘 맞는 일주를 소개합니다."
 h1: "임술일주(壬戌日柱) 성향 풀이"
 hanja: 壬戌

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/four-of-wands
 alternate: /tarot/cards/four-of-wands
-title: "Four of Wands Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "Four of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "Garlands and a safe home base: the Four of Wands celebrates milestones. See its upright and reversed meanings and how it reads for love, work and money."
 h1: "Four of Wands Card Meaning"
 card_name_en: Four of Wands

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinchuk
 alternate: /ilju/sinchuk
-title: "Sin-chuk (Metal Ox) Day Pillar Traits | Fortune Secret"
+title: "Sin-chuk (Metal Ox) Day Pillar Traits | Saju to the Minute"
 description: "Sin-chuk (Metal Ox) is silver ore resting in frozen ground—patient, meticulous and deeply skilled. Read about its strengths, career, money, love and matches."
 h1: "Sin-chuk (Metal Ox) Day Pillar"
 hanja: 辛丑

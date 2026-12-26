@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/muja
 alternate: /en/ilju/muja
-title: "무자일주(戊子) 성향, 재물운, 궁합 정리 | 운세비결"
+title: "무자일주(戊子) 성향, 재물운, 궁합 정리 | 분초사주"
 description: "무자일주(戊子)는 겨울 호수를 지키는 산의 기운입니다. 정재가 주는 살림 감각과 걱정 많은 면, 재물·연애 스타일, 궁합이 좋은 일주를 알아보세요."
 h1: "무자일주(戊子日柱) 성향 풀이"
 hanja: 戊子

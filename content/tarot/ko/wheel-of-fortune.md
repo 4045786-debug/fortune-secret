@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/wheel-of-fortune
 alternate: /en/tarot/cards/wheel-of-fortune
-title: "타로 운명의 수레바퀴(10번) 정방향·역방향 의미 | 운세비결"
+title: "타로 운명의 수레바퀴(10번) 정방향·역방향 의미 | 분초사주"
 description: "운명의 수레바퀴 카드가 뜻하는 전환점과 행운, 역방향의 지연과 반복되는 흐름을 정리했습니다. 수레바퀴 그림의 상징과 연애·일·금전 해석을 확인하세요."
 h1: "운명의 수레바퀴(Wheel of Fortune) 카드 의미"
 card_name_en: Wheel of Fortune

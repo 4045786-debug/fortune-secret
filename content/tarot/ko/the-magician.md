@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-magician
 alternate: /en/tarot/cards/the-magician
-title: "타로 마법사 카드(1번) 정방향·역방향 의미 | 운세비결"
+title: "타로 마법사 카드(1번) 정방향·역방향 의미 | 분초사주"
 description: "마법사 카드가 말하는 실행력과 재능, 역방향에서 드러나는 속임수와 산만함을 풀었습니다. 카드 그림 상징과 연애·일·금전 해석까지 한 번에 확인하세요."
 h1: "마법사(The Magician) 카드 의미"
 card_name_en: The Magician

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulhae
 alternate: /ilju/eulhae
-title: "Eul-hae Day Pillar (Wood Pig): Traits & Love | Fortune Secret"
+title: "Eul-hae Day Pillar (Wood Pig): Traits & Love | Saju to the Minute"
 description: "Eul-hae, the Wood Pig, is a water plant on a calm lake: gentle, curious, well cared for. Discover its Direct Resource warmth, work, money, love and matches."
 h1: "Eul-hae (Wood Pig) Day Pillar"
 hanja: 乙亥

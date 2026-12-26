@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/hwagaesal
 alternate: /glossary/hwagaesal
-title: "Deep Focus Mode (Hwagaesal) in Saju | Fortune Secret"
+title: "Deep Focus Mode (Hwagaesal) in Saju | Saju to the Minute"
 description: "Hwagaesal, or Deep Focus Mode, marks study, reflection and artistic interest in a saju chart. See how it is found and why it signals depth, not loneliness."
 h1: "Deep Focus Mode (Hwagaesal): Study and Reflection"
 hanja: 華蓋煞

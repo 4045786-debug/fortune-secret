@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/celebrity
 alternate: /en/dream/dict/celebrity
-title: "연예인 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "연예인 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "좋아하는 연예인과 친해지거나 사인을 받는 꿈은 길몽일까요? 주목과 인정의 기운으로 읽는 연예인 꿈의 의미와 상황별 해몽을 알기 쉽게 정리했습니다."
 h1: "연예인 꿈 해몽"
 symbol_ko: 연예인

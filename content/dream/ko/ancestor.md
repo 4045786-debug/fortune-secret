@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/ancestor
 alternate: /en/dream/dict/ancestor
-title: "돌아가신 조상·부모 꿈 해몽: 상황별 의미 | 운세비결"
+title: "돌아가신 조상·부모 꿈 해몽: 상황별 의미 | 분초사주"
 description: "돌아가신 부모님이나 조상이 웃으며 나타나거나 무언가를 건네는 꿈은 어떤 의미일까요? 전통 해몽으로 보는 조상 꿈의 상황별 풀이와 길흉을 담았습니다."
 h1: "돌아가신 조상·부모 꿈 해몽"
 symbol_ko: 돌아가신 조상·부모

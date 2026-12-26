@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/horse
 alternate: /en/dream/dict/horse
-title: "말 꿈 해몽: 말 타는 꿈·흰 말 꿈의 의미 | 운세비결"
+title: "말 꿈 해몽: 말 타는 꿈·흰 말 꿈의 의미 | 분초사주"
 description: "말 꿈은 활력과 전진, 앞날을 여는 추진력을 뜻하는 꿈입니다. 말을 타고 달리는 꿈, 흰 말을 보는 꿈, 말에서 떨어지는 꿈 등 상황별 해몽을 정리했습니다."
 h1: "말 꿈 해몽"
 symbol_ko: 말

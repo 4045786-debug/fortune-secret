@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/cheoneul-gwiin
 alternate: /en/glossary/cheoneul-gwiin
-title: "천을귀인(天乙貴人)이란? 돕는 인연의 표지 | 운세비결"
+title: "천을귀인(天乙貴人)이란? 돕는 인연의 표지 | 분초사주"
 description: "천을귀인(天乙貴人)은 도움을 주는 인연과 기회를 상징하는 대표 길신입니다. 일간별로 천을귀인 글자를 찾는 기준표와 해석할 때 기억할 점을 정리했습니다."
 h1: "천을귀인(天乙貴人)이란? 도움을 주는 인연과 기회"
 hanja: 天乙貴人

@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/horse
 alternate: /dream/dict/horse
-title: "Horse Dream Meaning: Riding, Falling & More | Fortune Secret"
+title: "Horse Dream Meaning: Riding, Falling & More | Saju to the Minute"
 description: "Horse dreams often reflect energy, ambition, and change. Learn what galloping, white horses, or falling from the saddle tend to mean in Korean dream reading."
 h1: "Horse Dream Meaning"
 symbol_ko: 말

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ten-of-pentacles
 alternate: /tarot/cards/ten-of-pentacles
-title: "Ten of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "Ten of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "Ten of Pentacles meaning: family, legacy, and stability that lasts for generations. Read upright and reversed meanings and love, work and money readings."
 h1: "Ten of Pentacles Tarot Card Meaning"
 card_name_en: Ten of Pentacles

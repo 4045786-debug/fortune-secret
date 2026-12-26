@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulhae
 alternate: /en/ilju/eulhae
-title: "을해일주(乙亥) 성향, 장단점과 연애·재물 | 운세비결"
+title: "을해일주(乙亥) 성향, 장단점과 연애·재물 | 분초사주"
 description: "을해일주(乙亥)는 맑은 물 위에 떠 있는 수초처럼 감수성이 풍부하고 배움을 즐깁니다. 정인 일지가 주는 따뜻함과 약점, 일·재물·연애 흐름, 잘 맞는 일주를 살펴보세요."
 h1: "을해일주(乙亥日柱) 성향 풀이"
 hanja: 乙亥

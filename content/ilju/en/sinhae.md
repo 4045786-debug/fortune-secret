@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinhae
 alternate: /ilju/sinhae
-title: "Sin-hae (Metal Pig) Day Pillar Explained | Fortune Secret"
+title: "Sin-hae (Metal Pig) Day Pillar Explained | Saju to the Minute"
 description: "Sin-hae (Metal Pig) is a gem rinsed in clear water—expressive, empathetic and idealistic. Explore its strengths, work and money habits, love life and matches."
 h1: "Sin-hae (Metal Pig) Day Pillar"
 hanja: 辛亥

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongjin
 alternate: /ilju/gyeongjin
-title: "Gyeong-jin (Metal Dragon) Day Pillar Meaning | Fortune Secret"
+title: "Gyeong-jin (Metal Dragon) Day Pillar Meaning | Saju to the Minute"
 description: "Gyeong-jin (Metal Dragon) pairs firm judgment with a wide, adaptable reach. Explore its personality, strengths, career and money habits, love life and matches."
 h1: "Gyeong-jin (Metal Dragon) Day Pillar"
 hanja: 庚辰

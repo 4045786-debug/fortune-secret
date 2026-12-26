@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/two-of-pentacles
 alternate: /en/tarot/cards/two-of-pentacles
-title: "타로 펜타클 2 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 2 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 2 카드는 변화 속에서 여러 일을 조율하는 균형 감각을 상징합니다. 정방향·역방향 의미와 연애·일·금전에서 이 카드를 읽는 방법을 알아보세요."
 h1: "펜타클 2(Two of Pentacles) 카드 의미"
 card_name_en: Two of Pentacles

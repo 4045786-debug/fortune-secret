@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinsa
 alternate: /en/ilju/sinsa
-title: "신사일주(辛巳) 성향과 연애·재물 풀이 | 운세비결"
+title: "신사일주(辛巳) 성향과 연애·재물 풀이 | 분초사주"
 description: "신사일주(辛巳)는 햇빛을 받아 빛나는 보석 같은 일주입니다. 정관이 주는 품위와 신중함, 장단점, 일·재물·연애 경향과 잘 맞는 일주를 소개합니다."
 h1: "신사일주(辛巳日柱) 성향 풀이"
 hanja: 辛巳

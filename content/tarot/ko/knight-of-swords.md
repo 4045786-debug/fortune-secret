@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/knight-of-swords
 alternate: /en/tarot/cards/knight-of-swords
-title: "타로 소드 기사 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 기사 카드 정방향·역방향 의미 | 분초사주"
 description: "바람처럼 돌진하는 소드 기사 카드의 정방향·역방향 의미를 알아봅니다. 빠른 실행력과 성급함 사이의 균형을 연애, 일, 금전 해석으로 정리했습니다."
 h1: "소드 기사(Knight of Swords) 카드 의미"
 card_name_en: Knight of Swords

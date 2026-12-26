@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/rat
 alternate: /en/dream/dict/rat
-title: "쥐 꿈 해몽: 쥐 떼·쥐 잡는 꿈 상황별 의미 | 운세비결"
+title: "쥐 꿈 해몽: 쥐 떼·쥐 잡는 꿈 상황별 의미 | 분초사주"
 description: "십이지의 첫 동물인 쥐가 나오는 꿈은 재물의 들고 남을 보여 주는 꿈입니다. 쥐 떼가 몰려드는 꿈, 물건을 갉는 꿈, 쥐를 잡는 꿈 등 상황별 의미를 알아보세요."
 h1: "쥐 꿈 해몽"
 symbol_ko: 쥐

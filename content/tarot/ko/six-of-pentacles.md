@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/six-of-pentacles
 alternate: /en/tarot/cards/six-of-pentacles
-title: "타로 펜타클 6 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 6 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 6 카드는 주고받음의 균형과 공정한 나눔을 이야기합니다. 정방향·역방향 의미, 저울이 담긴 카드 그림, 연애·일·금전 해석을 한눈에 정리했습니다."
 h1: "펜타클 6(Six of Pentacles) 카드 의미"
 card_name_en: Six of Pentacles

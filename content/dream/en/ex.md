@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/ex
 alternate: /dream/dict/ex
-title: "Dreaming About an Ex: What It Really Means | Fortune Secret"
+title: "Dreaming About an Ex: What It Really Means | Saju to the Minute"
 description: "Why does your ex keep appearing in dreams? See how Korean dream interpretation reads reunions, arguments, and new partners as signs of closure and growth."
 h1: "Dreaming About an Ex"
 symbol_ko: 헤어진 연인

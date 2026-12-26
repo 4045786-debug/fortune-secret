@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/queen-of-swords
 alternate: /en/tarot/cards/queen-of-swords
-title: "타로 소드 여왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 여왕 카드 정방향·역방향 의미 | 분초사주"
 description: "명확한 판단과 솔직함을 지닌 소드 여왕 카드의 정방향·역방향 의미입니다. 경험에서 나온 지혜와 냉정함의 균형을 연애, 일, 금전 해석과 함께 소개합니다."
 h1: "소드 여왕(Queen of Swords) 카드 의미"
 card_name_en: Queen of Swords

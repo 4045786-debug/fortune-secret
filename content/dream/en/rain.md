@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/rain
 alternate: /dream/dict/rain
-title: "Rain Dream Meaning: Showers, Storms & Leaks | Fortune Secret"
+title: "Rain Dream Meaning: Showers, Storms & Leaks | Saju to the Minute"
 description: "Is rain in a dream a blessing or a delay? Learn Korean readings for a refreshing shower, clearing skies, a blocking storm, and rain leaking indoors."
 h1: "Rain Dream Meaning"
 symbol_ko: 비

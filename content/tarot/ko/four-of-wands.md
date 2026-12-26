@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/four-of-wands
 alternate: /en/tarot/cards/four-of-wands
-title: "타로 완드 4 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 4 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 4 카드는 한 고비를 넘긴 뒤의 축하와 안도를 상징합니다. 화환과 성이 담긴 그림의 뜻, 정방향·역방향 의미, 연애·일·금전 해석을 정리했습니다."
 h1: "완드 4(Four of Wands) 카드 의미"
 card_name_en: Four of Wands

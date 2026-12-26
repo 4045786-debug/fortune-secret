@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongsin
 alternate: /en/ilju/gyeongsin
-title: "경신일주(庚申) 성향·연애·재물 한눈에 보기 | 운세비결"
+title: "경신일주(庚申) 성향·연애·재물 한눈에 보기 | 분초사주"
 description: "경신일주(庚申)는 천간과 지지가 모두 쇠인 간여지동 일주입니다. 비견이 주는 독립심과 실행력, 일·재물·연애 경향과 잘 맞는 일주를 살펴보세요."
 h1: "경신일주(庚申日柱) 성향 풀이"
 hanja: 庚申

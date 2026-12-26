@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ace-of-cups
 alternate: /en/tarot/cards/ace-of-cups
-title: "타로 컵 에이스 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 에이스 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 에이스 카드는 사랑과 위로가 마음속에 새로 차오르는 시작을 뜻합니다. 정방향·역방향 의미와 연애·일·금전 해석, 넘치는 잔의 상징을 쉽게 쉽게 풀었습니다."
 h1: "컵 에이스(Ace of Cups) 카드 의미"
 card_name_en: Ace of Cups

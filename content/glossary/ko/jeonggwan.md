@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/jeonggwan
 alternate: /en/glossary/jeonggwan
-title: "십신 중 정관(正官)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 정관(正官)이란? 뜻과 예시 | 분초사주"
 description: "정관(正官)은 나를 극하는 오행 중 음양이 다른 글자입니다. 분명한 기준과 신뢰로 질서 있게 일을 이루는 힘의 뜻을 앱 샘플 원국의 午 예시와 함께 정리했습니다."
 h1: "정관(正官) 뜻과 쉬운 예시"
 hanja: 正官

@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/chased
 alternate: /dream/dict/chased
-title: "Dream of Being Chased: Meaning and Scenarios | Fortune Secret"
+title: "Dream of Being Chased: Meaning and Scenarios | Saju to the Minute"
 description: "Running from someone in a dream often mirrors pressure you would rather avoid. See what escaping, hiding or getting caught means in Korean dream lore."
 h1: "Dream of Being Chased Meaning"
 symbol_ko: 쫓기는 꿈

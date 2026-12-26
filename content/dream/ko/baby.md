@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/baby
 alternate: /en/dream/dict/baby
-title: "아기 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "아기 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "아기를 안거나 웃는 아기, 우는 아기를 보는 꿈의 의미가 궁금하다면 확인해 보세요. 새로운 시작과 가능성을 뜻하는 아기 꿈을 상황별로 풀었습니다. 길몽인지도 확인하세요."
 h1: "아기 꿈 해몽"
 symbol_ko: 아기

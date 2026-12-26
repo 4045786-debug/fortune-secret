@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/rice
 alternate: /dream/dict/rice
-title: "Rice Dream Meaning: Sacks of Rice, Eating Rice | Fortune Secret"
+title: "Rice Dream Meaning: Sacks of Rice, Eating Rice | Saju to the Minute"
 description: "In Korea, rice once measured a household's fortune. Learn why dreams of rice sacks or warm bowls of rice are read as abundance, and what spilled rice hints at."
 h1: "Rice Dream Meaning"
 symbol_ko: 쌀·밥

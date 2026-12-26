@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/mujin
 alternate: /ilju/mujin
-title: "Mu-jin Day Pillar (Earth Dragon): Traits & Love | Fortune Secret"
+title: "Mu-jin Day Pillar (Earth Dragon): Traits & Love | Saju to the Minute"
 description: "Mu-jin (戊辰), the Earth Dragon day pillar: a mountain holding a hidden reservoir. Explore its steady personality, money habits, love style and best matches."
 h1: "Mu-jin (Earth Dragon) Day Pillar"
 hanja: 戊辰

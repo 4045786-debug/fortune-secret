@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/earthquake
 alternate: /en/dream/dict/earthquake
-title: "지진 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "지진 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "땅이 흔들리거나 건물이 무너지는 지진 꿈은 정말 나쁜 꿈일까요? 생활의 변화와 마음의 동요로 읽는 지진 꿈의 상황별 해몽과 길흉을 차근차근 알아보세요."
 h1: "지진 꿈 해몽"
 symbol_ko: 지진

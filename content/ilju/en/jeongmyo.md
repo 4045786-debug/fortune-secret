@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeongmyo
 alternate: /ilju/jeongmyo
-title: "Jeong-myo Day Pillar (Fire Rabbit): Personality | Fortune Secret"
+title: "Jeong-myo Day Pillar (Fire Rabbit): Personality | Saju to the Minute"
 description: "Jeong-myo, the Fire Rabbit day pillar, is a lantern in a spring garden: sensitive, intuitive and artistic. Read its strengths, work, money, love and matches."
 h1: "Jeong-myo (丁卯) Day Pillar: A Lantern in a Spring Garden"
 hanja: 丁卯

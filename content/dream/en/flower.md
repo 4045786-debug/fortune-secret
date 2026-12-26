@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/flower
 alternate: /dream/dict/flower
-title: "Flower Dream Meaning: Blooms, Bouquets and Signs | Fortune Secret"
+title: "Flower Dream Meaning: Blooms, Bouquets and Signs | Saju to the Minute"
 description: "What does it mean to dream of flowers? Learn how Korean dream lore reads blooming gardens, bouquets, and wilted petals as signs of reward and connection."
 h1: "Flower Dream Meaning"
 symbol_ko: 꽃

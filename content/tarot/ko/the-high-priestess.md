@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-high-priestess
 alternate: /en/tarot/cards/the-high-priestess
-title: "타로 여사제 카드(2번) 정방향·역방향 의미 | 운세비결"
+title: "타로 여사제 카드(2번) 정방향·역방향 의미 | 분초사주"
 description: "여사제 카드의 직관과 숨은 지식, 역방향의 비밀과 단절을 풀어 썼습니다. 그림 속 기둥과 두루마리의 뜻, 연애·일·금전 해석을 함께 살펴보세요."
 h1: "여사제(The High Priestess) 카드 의미"
 card_name_en: The High Priestess

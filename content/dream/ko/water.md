@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/water
 alternate: /en/dream/dict/water
-title: "물 꿈 해몽: 맑은 물과 흙탕물의 차이 | 운세비결"
+title: "물 꿈 해몽: 맑은 물과 흙탕물의 차이 | 분초사주"
 description: "물 꿈은 맑기와 흐름에 따라 뜻이 달라집니다. 맑은 물을 마시는 꿈, 집에 물이 차는 꿈, 흙탕물에 빠지는 꿈의 의미와 길흉을 차근차근 정리했습니다."
 h1: "물 꿈 해몽"
 symbol_ko: 물

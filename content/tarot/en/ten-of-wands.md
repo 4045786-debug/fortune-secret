@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ten-of-wands
 alternate: /tarot/cards/ten-of-wands
-title: "Ten of Wands Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "Ten of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Ten of Wands shows someone hunched under a heavy bundle of staffs. Explore its upright and reversed meanings and what it means for love, work and money."
 h1: "Ten of Wands Card Meaning"
 card_name_en: Ten of Wands

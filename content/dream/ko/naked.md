@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/naked
 alternate: /en/dream/dict/naked
-title: "옷을 벗고 있는 꿈 해몽: 알몸 꿈의 의미 | 운세비결"
+title: "옷을 벗고 있는 꿈 해몽: 알몸 꿈의 의미 | 분초사주"
 description: "사람들 앞에서 옷을 벗고 있어 당황한 꿈, 혹은 홀가분하게 벗은 꿈은 무엇을 뜻할까요? 알몸 꿈을 느낌과 장소에 따라 나눠 상황별로 풀이했습니다."
 h1: "옷을 벗고 있는 꿈 해몽"
 symbol_ko: 옷을 벗고 있는 꿈

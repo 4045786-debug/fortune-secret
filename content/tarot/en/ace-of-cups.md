@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ace-of-cups
 alternate: /tarot/cards/ace-of-cups
-title: "Ace of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Ace of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Ace of Cups tarot meaning: a fresh flow of love, compassion, and emotional renewal. Upright and reversed meanings plus love, work, and money readings."
 h1: "Ace of Cups Tarot Card Meaning"
 card_name_en: Ace of Cups

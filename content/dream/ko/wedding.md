@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/wedding
 alternate: /en/dream/dict/wedding
-title: "결혼 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "결혼 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "내가 결혼하는 꿈, 모르는 사람과 식을 올리는 꿈, 남의 결혼식 꿈은 어떤 뜻일까요? 새 출발과 약속을 상징하는 결혼 꿈을 상황별로 자세히 풀어 봅니다."
 h1: "결혼 꿈 해몽"
 symbol_ko: 결혼

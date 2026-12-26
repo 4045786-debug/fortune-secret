@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/bird
 alternate: /en/dream/dict/bird
-title: "새 꿈 해몽: 까치·새장 속 새 등 상황별 의미 | 운세비결"
+title: "새 꿈 해몽: 까치·새장 속 새 등 상황별 의미 | 분초사주"
 description: "새 꿈은 멀리서 날아오는 소식과 희망, 자유를 담은 꿈입니다. 새가 집에 날아드는 꿈, 까치가 우는 꿈, 새장에 갇힌 새 등 상황별 해몽과 길흉을 정리했습니다."
 h1: "새 꿈 해몽"
 symbol_ko: 새

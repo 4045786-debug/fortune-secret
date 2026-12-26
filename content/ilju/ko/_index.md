@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju
 alternate: /en/ilju
-title: "60갑자 일주별 성향 풀이 전체 목록 | 운세비결"
+title: "60갑자 일주별 성향 풀이 전체 목록 | 분초사주"
 description: "갑자일주부터 계해일주까지 60갑자 일주의 구성과 성격, 일·재물·연애 경향, 잘 맞는 일주를 한곳에 모았습니다. 내 일주를 찾아 읽어 보세요."
 h1: "60갑자 일주별 성향"
 feature_link: {path: /saju, label: "내 사주에서 일주 확인하기"}

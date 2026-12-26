@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/turtle
 alternate: /en/dream/dict/turtle
-title: "거북이 꿈 해몽: 장수와 복을 부르는 꿈 | 운세비결"
+title: "거북이 꿈 해몽: 장수와 복을 부르는 꿈 | 분초사주"
 description: "거북이 꿈이 장수와 안정, 재물을 상징하는 이유와 집에 들어오는 거북이, 등에 타는 꿈 등 상황별 해몽과 길몽 여부를 알기 쉽게 하나씩 정리했습니다."
 h1: "거북이 꿈 해몽"
 symbol_ko: 거북이

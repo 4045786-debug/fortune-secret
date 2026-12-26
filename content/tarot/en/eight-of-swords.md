@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/eight-of-swords
 alternate: /tarot/cards/eight-of-swords
-title: "Eight of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Eight of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Eight of Swords meaning upright and reversed: feeling trapped by your own thinking. Discover how to read this card of restriction for love, work and money."
 h1: "Eight of Swords Tarot Card Meaning"
 card_name_en: Eight of Swords

@@ -1,6 +1,6 @@
 {
-  "name": "운세비결 — Fortune Secret",
-  "short_name": "운세비결",
+  "name": "분초사주 — Saju to the Minute",
+  "short_name": "분초사주",
   "description": "전통 명리와 달력 기준을 바탕으로 오늘의 운세, 사주, 토정비결, 신년운세, 궁합을 제공하는 웹 앱",
   "start_url": "./index.html",
   "scope": "./",

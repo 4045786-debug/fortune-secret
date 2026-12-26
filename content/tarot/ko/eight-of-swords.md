@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/eight-of-swords
 alternate: /en/tarot/cards/eight-of-swords
-title: "타로 소드 8 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 8 카드 정방향·역방향 의미 | 분초사주"
 description: "스스로 만든 틀에 갇힌 듯한 소드 8 카드의 정방향·역방향 의미를 알아봅니다. 생각의 감옥에서 벗어나는 법을 연애, 일, 금전 해석과 함께 정리했습니다."
 h1: "소드 8(Eight of Swords) 카드 의미"
 card_name_en: Eight of Swords

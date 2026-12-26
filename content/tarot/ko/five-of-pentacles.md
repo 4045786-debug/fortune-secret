@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/five-of-pentacles
 alternate: /en/tarot/cards/five-of-pentacles
-title: "타로 펜타클 5 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 5 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 5 카드는 힘든 시기의 결핍감과 도움을 받아들이는 용기를 다룹니다. 카드 그림의 의미, 정방향·역방향 해석, 연애·일·금전 흐름을 살펴보세요."
 h1: "펜타클 5(Five of Pentacles) 카드 의미"
 card_name_en: Five of Pentacles

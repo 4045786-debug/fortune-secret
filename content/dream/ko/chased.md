@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/chased
 alternate: /en/dream/dict/chased
-title: "쫓기는 꿈 해몽: 도망치는 꿈이 말하는 것 | 운세비결"
+title: "쫓기는 꿈 해몽: 도망치는 꿈이 말하는 것 | 분초사주"
 description: "누군가에게 쫓기거나 짐승에게 쫓겨 도망치는 꿈은 어떤 마음을 비출까요? 잡히는 꿈, 숨는 꿈, 끝까지 도망치는 꿈까지 쫓기는 꿈의 상황별 해몽을 정리했습니다."
 h1: "쫓기는 꿈 해몽"
 symbol_ko: 쫓기는 꿈

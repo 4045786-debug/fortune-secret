@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/fight
 alternate: /en/dream/dict/fight
-title: "싸우는 꿈 해몽: 이기는 꿈·지는 꿈의 의미 | 운세비결"
+title: "싸우는 꿈 해몽: 이기는 꿈·지는 꿈의 의미 | 분초사주"
 description: "싸우는 꿈은 누구와 싸웠는지, 이겼는지 졌는지에 따라 풀이가 달라집니다. 말다툼부터 몸싸움까지 상황별 싸우는 꿈의 의미와 길흉을 차근차근 살펴보세요."
 h1: "싸우는 꿈 해몽"
 symbol_ko: 싸우는 꿈

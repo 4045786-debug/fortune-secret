@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/hair
 alternate: /dream/dict/hair
-title: "Hair Dream Meaning: Cutting, Growing, Losing | Fortune Secret"
+title: "Hair Dream Meaning: Cutting, Growing, Losing | Saju to the Minute"
 description: "What does it mean to dream of long hair, a sudden haircut, or hair falling out? Explore Korean dream lore on hair, vitality and fresh starts."
 h1: "Hair Dream Meaning"
 symbol_ko: 머리카락

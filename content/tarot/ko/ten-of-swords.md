@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/ten-of-swords
 alternate: /en/tarot/cards/ten-of-swords
-title: "타로 소드 10 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 10 카드 정방향·역방향 의미 | 분초사주"
 description: "소드 10 카드는 한 국면의 끝과 새벽을 함께 담고 있습니다. 바닥을 찍은 뒤 다시 일어서는 의미를 정방향·역방향, 연애·일·금전 해석으로 차분히 풀었습니다."
 h1: "소드 10(Ten of Swords) 카드 의미"
 card_name_en: Ten of Swords

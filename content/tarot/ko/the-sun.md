@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-sun
 alternate: /en/tarot/cards/the-sun
-title: "타로 태양 카드(19번) 정방향·역방향 의미 | 운세비결"
+title: "타로 태양 카드(19번) 정방향·역방향 의미 | 분초사주"
 description: "타로 태양 카드(19번)의 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다. 가장 밝은 메이저 카드가 전하는 성공과 자신감의 메시지를 확인하세요."
 h1: "태양(The Sun) 카드 의미"
 card_name_en: The Sun

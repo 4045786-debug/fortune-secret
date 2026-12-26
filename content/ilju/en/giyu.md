@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/giyu
 alternate: /ilju/giyu
-title: "Gi-yu Day Pillar (Earth Rooster): Craft & Love | Fortune Secret"
+title: "Gi-yu Day Pillar (Earth Rooster): Craft & Love | Saju to the Minute"
 description: "Gi-yu (己酉), the Earth Rooster day pillar, is a natural artisan. Discover its precision, perfectionism, work and money patterns, love style and matches."
 h1: "Gi-yu (Earth Rooster) Day Pillar"
 hanja: 己酉

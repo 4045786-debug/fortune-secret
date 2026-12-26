@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyemyo
 alternate: /en/ilju/gyemyo
-title: "계묘일주(癸卯) 성격과 연애·일 특징 | 운세비결"
+title: "계묘일주(癸卯) 성격과 연애·일 특징 | 분초사주"
 description: "계묘일주(癸卯)는 새싹을 적시는 봄비 같은 일주입니다. 식신의 다정한 표현력과 섬세한 감수성, 일과 재물 흐름, 연애 스타일, 잘 맞는 일주를 알아봅니다."
 h1: "계묘일주(癸卯日柱) 성향 풀이"
 hanja: 癸卯

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/three-of-wands
 alternate: /en/tarot/cards/three-of-wands
-title: "타로 완드 3 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 3 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 3 카드는 준비한 일이 바깥으로 뻗어 나가며 결과를 기다리는 흐름을 담고 있습니다. 카드 그림의 상징과 정·역방향 연애·일·금전 의미를 알아보세요."
 h1: "완드 3(Three of Wands) 카드 의미"
 card_name_en: Three of Wands

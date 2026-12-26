@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/pyeongwan
 alternate: /glossary/pyeongwan
-title: "Seven Killings (Pyeongwan) Meaning in Saju | Fortune Secret"
+title: "Seven Killings (Pyeongwan) Meaning in Saju | Saju to the Minute"
 description: "Seven Killings (Pyeongwan) sounds scary, but in saju it is about growing under pressure. Learn how this Ten God is defined and how to read it, with an example."
 h1: "Seven Killings (Pyeongwan) in Saju: Meaning and Example"
 hanja: 偏官

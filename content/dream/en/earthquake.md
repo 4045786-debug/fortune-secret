@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/earthquake
 alternate: /dream/dict/earthquake
-title: "Earthquake Dream Meaning: Change and Unrest | Fortune Secret"
+title: "Earthquake Dream Meaning: Change and Unrest | Saju to the Minute"
 description: "Dreamed the ground was shaking? See how Korean dream interpretation reads earthquakes, collapsing buildings, and safe escapes as signs of major life change."
 h1: "Earthquake Dream Meaning"
 symbol_ko: 지진

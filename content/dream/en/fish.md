@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/fish
 alternate: /dream/dict/fish
-title: "Fish Dream Meaning: Catching, Losing & More | Fortune Secret"
+title: "Fish Dream Meaning: Catching, Losing & More | Saju to the Minute"
 description: "What does dreaming of fish mean? See how Korean dream lore links fish to income and luck, with readings for catching, losing, or finding a dead fish."
 h1: "Fish Dream Meaning"
 symbol_ko: 물고기

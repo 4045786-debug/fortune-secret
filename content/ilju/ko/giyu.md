@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/giyu
 alternate: /en/ilju/giyu
-title: "기유일주(己酉) 성격과 재능·연애 풀이 | 운세비결"
+title: "기유일주(己酉) 성격과 재능·연애 풀이 | 분초사주"
 description: "기유일주(己酉)는 보석을 품은 가을 들녘 같은 장인형 일주입니다. 식신이 주는 정교함과 완벽주의, 일·재물·연애 경향, 잘 맞는 일주를 풀었습니다."
 h1: "기유일주(己酉日柱) 성향 풀이"
 hanja: 己酉

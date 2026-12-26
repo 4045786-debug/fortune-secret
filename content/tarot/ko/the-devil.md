@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-devil
 alternate: /en/tarot/cards/the-devil
-title: "타로 악마 카드(15번) 정방향·역방향 의미 | 운세비결"
+title: "타로 악마 카드(15번) 정방향·역방향 의미 | 분초사주"
 description: "타로 악마 카드(15번)가 비추는 집착과 습관, 그리고 거기서 벗어나는 길을 정리했습니다. 정방향·역방향 의미와 연애·일·금전 해석을 함께 확인하세요."
 h1: "악마(The Devil) 카드 의미"
 card_name_en: The Devil

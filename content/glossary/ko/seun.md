@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/seun
 alternate: /en/glossary/seun
-title: "세운(歲運)이란? 올해의 운을 읽는 법 | 운세비결"
+title: "세운(歲運)이란? 올해의 운을 읽는 법 | 분초사주"
 description: "세운(歲運)은 해마다 새로 들어오는 간지의 기운입니다. 2026년 丙午, 2027년 丁未처럼 그해의 천간을 일간과 비교해 한 해 흐름을 읽는 방법을 소개합니다."
 h1: "세운(歲運)이란? 해마다 찾아오는 한 해의 기운"
 hanja: 歲運

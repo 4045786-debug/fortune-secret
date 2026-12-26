@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongjin
 alternate: /en/ilju/byeongjin
-title: "병진일주(丙辰) 특징: 성격·연애·궁합 일주 | 운세비결"
+title: "병진일주(丙辰) 특징: 성격·연애·궁합 일주 | 분초사주"
 description: "병진일주(丙辰)는 안개 걷힌 봄 들판 위로 떠오르는 해처럼 밝고 품이 넓습니다. 식신 일지의 표현력과 상상력, 일과 재물, 연애 성향, 잘 맞는 일주를 담았습니다."
 h1: "병진일주(丙辰日柱) 성향 풀이"
 hanja: 丙辰

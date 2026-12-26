@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/imjin
 alternate: /en/ilju/imjin
-title: "임진일주(壬辰) 성격·장단점·궁합 정리 | 운세비결"
+title: "임진일주(壬辰) 성격·장단점·궁합 정리 | 분초사주"
 description: "임진일주(壬辰)는 거대한 물을 품은 저수지 같은 일주입니다. 편관이 주는 책임감과 추진력, 일·재물 경향, 연애 스타일과 잘 맞는 일주를 살펴봅니다."
 h1: "임진일주(壬辰日柱) 성향 풀이"
 hanja: 壬辰

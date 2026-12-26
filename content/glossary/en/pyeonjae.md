@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/pyeonjae
 alternate: /glossary/pyeonjae
-title: "Indirect Wealth (Pyeonjae) Meaning in Saju | Fortune Secret"
+title: "Indirect Wealth (Pyeonjae) Meaning in Saju | Saju to the Minute"
 description: "Indirect Wealth (Pyeonjae) is the Ten God of broad, fast-moving money and opportunity. See how it is defined from your day stem, with an Earth-stem example."
 h1: "Indirect Wealth (Pyeonjae) in Saju: Meaning and Example"
 hanja: 偏財

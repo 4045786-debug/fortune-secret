@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/dragon
 alternate: /en/dream/dict/dragon
-title: "용 꿈 해몽: 승천하는 용·용 타는 꿈의 의미 | 운세비결"
+title: "용 꿈 해몽: 승천하는 용·용 타는 꿈의 의미 | 분초사주"
 description: "용 꿈은 명예와 성취, 출세를 상징하는 손꼽히는 대표 길몽입니다. 용이 승천하는 꿈, 용을 타는 꿈, 물속의 용 등 장면별 의미를 쉽게 풀어 드립니다."
 h1: "용 꿈 해몽"
 symbol_ko: 용

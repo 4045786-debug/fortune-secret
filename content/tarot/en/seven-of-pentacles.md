@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/seven-of-pentacles
 alternate: /tarot/cards/seven-of-pentacles
-title: "Seven of Pentacles Meaning: Upright & Reversed | Fortune Secret"
+title: "Seven of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
 description: "Seven of Pentacles meaning: patience, taking stock, and waiting for slow results to ripen. Explore upright and reversed meanings and love, work and money."
 h1: "Seven of Pentacles Tarot Card Meaning"
 card_name_en: Seven of Pentacles

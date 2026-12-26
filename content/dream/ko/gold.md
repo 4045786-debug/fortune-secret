@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/gold
 alternate: /en/dream/dict/gold
-title: "금·보석 꿈 해몽: 금반지·금덩이 꿈의 의미 | 운세비결"
+title: "금·보석 꿈 해몽: 금반지·금덩이 꿈의 의미 | 분초사주"
 description: "반짝이는 금덩이나 보석을 손에 쥐는 꿈은 오래전부터 귀한 일의 상징으로 여겨졌습니다. 금반지, 목걸이, 보석을 잃는 꿈까지 상황별 의미를 풀었습니다."
 h1: "금·보석 꿈 해몽"
 symbol_ko: 금·보석

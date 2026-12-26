@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/mountain
 alternate: /dream/dict/mountain
-title: "Mountain Dream Meaning: Climbing to the Top | Fortune Secret"
+title: "Mountain Dream Meaning: Climbing to the Top | Saju to the Minute"
 description: "A mountain dream often mirrors your goals. Learn Korean readings for reaching the summit, seeing a green peak, struggling uphill, or heading back down."
 h1: "Mountain Dream Meaning"
 symbol_ko: 산

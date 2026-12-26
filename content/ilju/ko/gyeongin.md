@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongin
 alternate: /en/ilju/gyeongin
-title: "경인일주(庚寅) 성격과 일·재물·연애 경향 | 운세비결"
+title: "경인일주(庚寅) 성격과 일·재물·연애 경향 | 분초사주"
 description: "경인일주(庚寅)는 도끼로 숲을 개척하는 기운입니다. 편재를 깔고 앉은 추진력과 재물 감각, 장단점과 연애 스타일, 잘 맞는 일주까지 함께 알아보세요."
 h1: "경인일주(庚寅日柱) 성향 풀이"
 hanja: 庚寅

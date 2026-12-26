@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/byeongsul
 alternate: /en/ilju/byeongsul
-title: "병술일주(丙戌) 성격, 재물운, 잘 맞는 일주 | 운세비결"
+title: "병술일주(丙戌) 성격, 재물운, 잘 맞는 일주 | 분초사주"
 description: "병술일주(丙戌)는 가을 산을 물들이는 노을처럼 깊고 오래가는 온기를 지녔습니다. 식신 일지의 의리와 정성, 일·재물·연애 경향과 잘 맞는 일주를 풀어 봅니다."
 h1: "병술일주(丙戌日柱) 성향 풀이"
 hanja: 丙戌

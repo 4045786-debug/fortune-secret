@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/five-of-cups
 alternate: /en/tarot/cards/five-of-cups
-title: "타로 컵 5 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 5 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 5 카드는 상실 뒤의 슬픔과 등 뒤에 아직 남은 희망을 함께 보여 줍니다. 쓰러진 잔의 상징과 정방향·역방향, 연애·일·금전 해석을 함께 확인하세요."
 h1: "컵 5(Five of Cups) 카드 의미"
 card_name_en: Five of Cups

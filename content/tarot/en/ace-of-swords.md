@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ace-of-swords
 alternate: /tarot/cards/ace-of-swords
-title: "Ace of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Ace of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Ace of Swords meaning upright and reversed: a card of clear insight, honest words and firm decisions, with readings for love, work and money."
 h1: "Ace of Swords Tarot Card Meaning"
 card_name_en: Ace of Swords

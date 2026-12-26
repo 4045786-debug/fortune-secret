@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/page-of-wands
 alternate: /en/tarot/cards/page-of-wands
-title: "타로 완드 시종(페이지) 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 시종(페이지) 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 시종(페이지) 카드는 무엇이든 배워 보고 싶은 호기심과 설렘을 대표합니다. 정방향·역방향 의미와 연애·일·금전 해석, 그림 속 상징을 알아보세요."
 h1: "완드 시종(페이지)(Page of Wands) 카드 의미"
 card_name_en: Page of Wands

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-hermit
 alternate: /en/tarot/cards/the-hermit
-title: "타로 은둔자 카드(9번) 정방향·역방향 의미 | 운세비결"
+title: "타로 은둔자 카드(9번) 정방향·역방향 의미 | 분초사주"
 description: "은둔자 카드의 성찰과 고독, 내면 탐구의 의미와 역방향의 고립·회피를 풀었습니다. 등불을 든 노인 그림의 상징과 연애·일·금전 해석을 살펴보세요."
 h1: "은둔자(The Hermit) 카드 의미"
 card_name_en: The Hermit

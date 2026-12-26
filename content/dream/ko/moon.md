@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/moon
 alternate: /en/dream/dict/moon
-title: "달 꿈 해몽: 보름달·초승달 꿈 의미 | 운세비결"
+title: "달 꿈 해몽: 보름달·초승달 꿈 의미 | 분초사주"
 description: "달 꿈이 성장과 화목, 소원 성취를 상징하는 이유와 보름달을 보는 꿈, 차오르는 초승달, 물에 비친 달, 구름에 가린 달의 의미를 정리했습니다."
 h1: "달 꿈 해몽"
 symbol_ko: 달

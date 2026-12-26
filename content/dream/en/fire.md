@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/fire
 alternate: /dream/dict/fire
-title: "Fire Dream Meaning: Why Flames Can Be Lucky | Fortune Secret"
+title: "Fire Dream Meaning: Why Flames Can Be Lucky | Saju to the Minute"
 description: "Fire dreams are often lucky in Korean dream lore. See what a burning house, putting out flames, smoke without fire, or being chased by fire may mean."
 h1: "Fire Dream Meaning"
 symbol_ko: 불

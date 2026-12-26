@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/knight-of-wands
 alternate: /tarot/cards/knight-of-wands
-title: "Knight of Wands Meaning: Upright & Reversed | Fortune Secret"
+title: "Knight of Wands Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Knight of Wands charges ahead on a rearing horse with bold, restless energy. Read its upright and reversed meanings for love, work and money."
 h1: "Knight of Wands Card Meaning"
 card_name_en: Knight of Wands

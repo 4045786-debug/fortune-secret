@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/snow
 alternate: /en/dream/dict/snow
-title: "눈 꿈 해몽: 함박눈과 눈보라 꿈 의미 | 운세비결"
+title: "눈 꿈 해몽: 함박눈과 눈보라 꿈 의미 | 분초사주"
 description: "눈 꿈이 정화와 새 출발, 쌓이는 재물을 뜻하는 이유와 함박눈이 내리는 꿈, 눈길을 걷는 꿈, 눈보라에 갇히는 꿈의 의미와 길흉을 정리했습니다."
 h1: "눈 꿈 해몽"
 symbol_ko: 눈

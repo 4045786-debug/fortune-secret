@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyesa
 alternate: /ilju/gyesa
-title: "Gye-sa Day Pillar (Water Snake): Love & Money | Fortune Secret"
+title: "Gye-sa Day Pillar (Water Snake): Love & Money | Saju to the Minute"
 description: "Gye-sa, the Water Snake day pillar, is morning mist over a sunlit lake. See how Direct Wealth shapes its strategic mind, money habits, love style and matches."
 h1: "Gye-sa (Water Snake) Day Pillar"
 hanja: 癸巳

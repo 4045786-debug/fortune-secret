@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/snake
 alternate: /dream/dict/snake
-title: "Snake Dream Meaning in Korean Dream Lore | Fortune Secret"
+title: "Snake Dream Meaning in Korean Dream Lore | Saju to the Minute"
 description: "What does a snake dream mean? In Korean tradition, snakes often signal wealth or a conception dream. See common scenarios, from bites to golden snakes."
 h1: "Snake Dream Meaning"
 symbol_ko: 뱀

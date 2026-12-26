@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/two-of-wands
 alternate: /en/tarot/cards/two-of-wands
-title: "타로 완드 2 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 2 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 2 카드는 지금의 안정과 새로운 가능성 사이에서 다음 행보를 고민하는 단계를 뜻합니다. 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다."
 h1: "완드 2(Two of Wands) 카드 의미"
 card_name_en: Two of Wands

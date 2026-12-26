@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/knight-of-wands
 alternate: /en/tarot/cards/knight-of-wands
-title: "타로 완드 기사 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 기사 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 기사 카드는 생각보다 몸이 먼저 움직이는 대담한 추진력을 보여 줍니다. 정방향·역방향 의미와 연애·일·금전 해석, 카드 그림의 상징을 정리했습니다."
 h1: "완드 기사(Knight of Wands) 카드 의미"
 card_name_en: Knight of Wands

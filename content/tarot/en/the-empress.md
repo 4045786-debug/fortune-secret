@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-empress
 alternate: /tarot/cards/the-empress
-title: "The Empress Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "The Empress Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "Explore the Empress tarot card: abundance, nurturing and creativity upright, smothering or stagnation reversed, plus her imagery and love, work and money tips."
 h1: "The Empress Tarot Card Meaning"
 card_name_en: The Empress

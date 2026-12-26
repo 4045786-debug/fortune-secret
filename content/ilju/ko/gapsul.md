@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapsul
 alternate: /en/ilju/gapsul
-title: "갑술일주(甲戌) 성격과 재물운, 연애 스타일 | 운세비결"
+title: "갑술일주(甲戌) 성격과 재물운, 연애 스타일 | 분초사주"
 description: "갑술일주(甲戌)는 늦가을 마른 언덕에 뿌리내린 나무처럼 개척심과 의리가 강합니다. 편재 일지가 만드는 성격, 일과 돈의 흐름, 연애 방식과 궁합을 알아봅니다."
 h1: "갑술일주(甲戌日柱) 성향 풀이"
 hanja: 甲戌

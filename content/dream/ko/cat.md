@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/cat
 alternate: /en/dream/dict/cat
-title: "고양이 꿈 해몽: 할퀴는 꿈·새끼 고양이 꿈 풀이 | 운세비결"
+title: "고양이 꿈 해몽: 할퀴는 꿈·새끼 고양이 꿈 풀이 | 분초사주"
 description: "고양이 꿈은 겉으로 드러나지 않은 숨은 마음과 관계를 보여 주는 꿈입니다. 고양이가 다가오는 꿈, 할퀴는 꿈, 새끼 고양이 꿈 등 상황별 풀이를 정리했습니다."
 h1: "고양이 꿈 해몽"
 symbol_ko: 고양이

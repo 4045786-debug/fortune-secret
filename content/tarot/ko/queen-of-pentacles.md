@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/queen-of-pentacles
 alternate: /en/tarot/cards/queen-of-pentacles
-title: "타로 펜타클 여왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 여왕 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 여왕 카드는 따뜻한 보살핌과 현실 감각을 함께 지닌 에너지를 뜻합니다. 정방향·역방향 의미와 카드 그림의 상징, 연애·일·금전 해석을 정리했습니다."
 h1: "펜타클 여왕(Queen of Pentacles) 카드 의미"
 card_name_en: Queen of Pentacles

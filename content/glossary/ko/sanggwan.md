@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/sanggwan
 alternate: /en/glossary/sanggwan
-title: "십신 중 상관(傷官)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 상관(傷官)이란? 뜻과 예시 | 분초사주"
 description: "상관(傷官)은 일간이 생하는 오행 중 음양이 다른 글자입니다. 재치와 비판적 시각, 창의력의 뜻과 壬 일간 예시, 정관과의 관계와 흔한 오해를 정리했습니다."
 h1: "상관(傷官) 뜻과 쉬운 예시"
 hanja: 傷官

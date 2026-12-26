@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/wheel-of-fortune
 alternate: /tarot/cards/wheel-of-fortune
-title: "Wheel of Fortune Tarot: Upright & Reversed | Fortune Secret"
+title: "Wheel of Fortune Tarot: Upright & Reversed | Saju to the Minute"
 description: "Wheel of Fortune tarot meaning: turning points and luck upright, delays and repeating cycles reversed, plus the wheel's symbols and love, work and money tips."
 h1: "Wheel of Fortune Tarot Card Meaning"
 card_name_en: Wheel of Fortune

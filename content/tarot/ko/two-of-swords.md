@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/two-of-swords
 alternate: /en/tarot/cards/two-of-swords
-title: "타로 소드 2 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 2 카드 정방향·역방향 의미 | 분초사주"
 description: "소드 2 카드의 정방향·역방향 의미를 알아봅니다. 눈을 가린 채 균형을 잡는 이 카드가 선택의 갈림길과 교착 상태를 연애·일·금전에서 어떻게 보여 주는지 정리했습니다."
 h1: "소드 2(Two of Swords) 카드 의미"
 card_name_en: Two of Swords

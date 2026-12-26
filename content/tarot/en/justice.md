@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/justice
 alternate: /tarot/cards/justice
-title: "Justice Tarot Card (XI) Meaning | Fortune Secret"
+title: "Justice Tarot Card (XI) Meaning | Saju to the Minute"
 description: "Justice tarot card (XI) meaning: upright fairness and accountability, reversed imbalance, plus love, work and money readings and the symbolism of the scales."
 h1: "Justice Card Meaning"
 card_name_en: Justice

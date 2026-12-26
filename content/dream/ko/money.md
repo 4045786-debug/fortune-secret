@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/money
 alternate: /en/dream/dict/money
-title: "돈 꿈 해몽: 돈을 줍는 꿈·받는 꿈·잃는 꿈의 의미 | 운세비결"
+title: "돈 꿈 해몽: 돈을 줍는 꿈·받는 꿈·잃는 꿈의 의미 | 분초사주"
 description: "돈다발을 받거나 길에서 돈을 줍는 꿈은 정말 재물운일까요? 지폐와 동전, 줍는 꿈과 잃는 꿈의 차이를 전통 해몽에 따라 상황별로 알기 쉽게 정리했습니다."
 h1: "돈 꿈 해몽"
 symbol_ko: 돈

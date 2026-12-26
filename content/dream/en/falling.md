@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/falling
 alternate: /dream/dict/falling
-title: "Falling Dream Meaning: Why You Jolt Awake | Fortune Secret"
+title: "Falling Dream Meaning: Why You Jolt Awake | Saju to the Minute"
 description: "Dreamed of falling and woke with a jolt? Learn what soft landings, falling from a mountain and kids' falling dreams mean in Korean dream lore."
 h1: "Falling Dream Meaning"
 symbol_ko: 떨어지는 꿈

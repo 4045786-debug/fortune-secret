@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/pyeongwan
 alternate: /en/glossary/pyeongwan
-title: "십신 중 편관(偏官)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 편관(偏官)이란? 뜻과 예시 | 분초사주"
 description: "편관(偏官)은 나를 극하는 오행 중 음양이 같은 글자로 칠살이라고도 합니다. 압박 속에서 단련되는 결단력의 뜻을 甲 일간 예시와 주의점으로 쉽게 풀었습니다."
 h1: "편관(偏官) 뜻과 쉬운 예시"
 hanja: 偏官

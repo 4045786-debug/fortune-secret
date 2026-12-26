@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/three-of-swords
 alternate: /en/tarot/cards/three-of-swords
-title: "타로 소드 3 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 3 카드 정방향·역방향 의미 | 분초사주"
 description: "소드 3 카드는 마음의 상처와 슬픔을 그리지만 회복의 출발점이기도 합니다. 정방향·역방향 의미와 연애, 일, 금전에서의 해석을 차분하게 정리했습니다."
 h1: "소드 3(Three of Swords) 카드 의미"
 card_name_en: Three of Swords

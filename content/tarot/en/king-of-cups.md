@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/king-of-cups
 alternate: /tarot/cards/king-of-cups
-title: "King of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "King of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "King of Cups tarot meaning: emotional balance and calm, generous leadership. Explore the upright and reversed meanings for love, work, and money readings."
 h1: "King of Cups Tarot Card Meaning"
 card_name_en: King of Cups

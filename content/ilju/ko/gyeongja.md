@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongja
 alternate: /en/ilju/gyeongja
-title: "경자일주(庚子) 성격 풀이와 연애·재물 특징 | 운세비결"
+title: "경자일주(庚子) 성격 풀이와 연애·재물 특징 | 분초사주"
 description: "경자일주(庚子)는 차가운 쇠에서 맑은 물이 흐르는 일주입니다. 상관이 주는 날카로운 통찰과 표현력, 일·재물·연애 경향과 잘 맞는 일주를 담았습니다."
 h1: "경자일주(庚子日柱) 성향 풀이"
 hanja: 庚子

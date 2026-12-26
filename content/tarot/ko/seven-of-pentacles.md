@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/seven-of-pentacles
 alternate: /en/tarot/cards/seven-of-pentacles
-title: "타로 펜타클 7 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 7 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 7 카드는 오래 들인 노력을 돌아보며 결실을 기다리는 인내를 상징합니다. 정방향·역방향 의미와 카드 그림, 연애·일·금전에서의 해석을 알아보세요."
 h1: "펜타클 7(Seven of Pentacles) 카드 의미"
 card_name_en: Seven of Pentacles

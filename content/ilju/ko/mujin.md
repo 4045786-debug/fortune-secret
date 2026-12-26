@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/mujin
 alternate: /en/ilju/mujin
-title: "무진일주(戊辰) 성격·재물·연애 특징 | 운세비결"
+title: "무진일주(戊辰) 성격·재물·연애 특징 | 분초사주"
 description: "무진일주(戊辰)는 물을 품은 큰 산의 기운입니다. 간여지동 비견 구조가 만드는 포용력과 고집, 일·재물·연애 경향, 잘 맞는 일주를 쉽게 풀었습니다."
 h1: "무진일주(戊辰日柱) 성향 풀이"
 hanja: 戊辰

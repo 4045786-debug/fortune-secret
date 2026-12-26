@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-fool
 alternate: /en/tarot/cards/the-fool
-title: "타로 바보 카드(0번) 정방향·역방향 의미 | 운세비결"
+title: "타로 바보 카드(0번) 정방향·역방향 의미 | 분초사주"
 description: "타로 메이저 0번 바보 카드의 정방향·역방향 의미와 그림 상징, 연애·일·금전 해석을 정리했습니다. 새 출발과 무모함 사이를 읽는 법을 알아보세요."
 h1: "바보(The Fool) 카드 의미"
 card_name_en: The Fool

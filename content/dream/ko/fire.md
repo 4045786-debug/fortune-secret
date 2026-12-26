@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/fire
 alternate: /en/dream/dict/fire
-title: "불 꿈 해몽: 집에 불나는 꿈이 길몽인 이유 | 운세비결"
+title: "불 꿈 해몽: 집에 불나는 꿈이 길몽인 이유 | 분초사주"
 description: "불 꿈은 왜 길몽으로 불릴까요? 집에 불이 나 활활 타는 꿈, 불을 끄는 꿈, 연기만 나는 꿈, 불에 쫓기는 꿈의 의미를 상황별로 자세히 풀었습니다."
 h1: "불 꿈 해몽"
 symbol_ko: 불

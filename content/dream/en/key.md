@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/key
 alternate: /dream/dict/key
-title: "Key Dream Meaning: Receiving or Losing a Key | Fortune Secret"
+title: "Key Dream Meaning: Receiving or Losing a Key | Saju to the Minute"
 description: "A key opens what was closed, and Korean dream reading treats it as a sign of solutions and new chances. See what receiving or losing a key may suggest."
 h1: "Key Dream Meaning"
 symbol_ko: 열쇠

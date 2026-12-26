@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/six-of-cups
 alternate: /en/tarot/cards/six-of-cups
-title: "타로 컵 6 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 6 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 6 카드는 어린 시절의 따뜻한 추억과 대가 없는 친절을 상징합니다. 꽃 잔을 건네는 아이들의 그림 의미와 정방향·역방향, 연애·일·금전 해석을 소개합니다."
 h1: "컵 6(Six of Cups) 카드 의미"
 card_name_en: Six of Cups

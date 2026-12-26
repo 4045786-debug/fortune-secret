@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/exam
 alternate: /dream/dict/exam
-title: "Exam Dream Meaning: Unprepared, Late or Passing | Fortune Secret"
+title: "Exam Dream Meaning: Unprepared, Late or Passing | Saju to the Minute"
 description: "Still dreaming about exams years after school? Learn what blanking on answers, arriving late or passing a test means in Korean dream lore."
 h1: "Exam Dream Meaning"
 symbol_ko: 시험

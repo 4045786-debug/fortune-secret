@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/poop
 alternate: /en/dream/dict/poop
-title: "똥 꿈 해몽: 재물운을 부르는 대표 길몽 | 운세비결"
+title: "똥 꿈 해몽: 재물운을 부르는 대표 길몽 | 분초사주"
 description: "똥을 밟거나 몸에 묻는 꿈은 왜 재물 길몽으로 불릴까요? 화장실이 넘치는 꿈, 똥을 치우는 꿈까지 똥 꿈의 상징과 상황별 해몽을 재미있게 정리했습니다."
 h1: "똥 꿈 해몽"
 symbol_ko: 똥

@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/pyeonjae
 alternate: /en/glossary/pyeonjae
-title: "십신 중 편재(偏財)란? 뜻과 예시 | 운세비결"
+title: "십신 중 편재(偏財)란? 뜻과 예시 | 분초사주"
 description: "편재(偏財)는 일간이 극하는 오행 중 음양이 같은 글자입니다. 넓게 움직이며 기회를 잡는 재물 감각의 뜻을 戊 일간 예시, 장점과 주의점으로 쉽게 풀었습니다."
 h1: "편재(偏財) 뜻과 쉬운 예시"
 hanja: 偏財

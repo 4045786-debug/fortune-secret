@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeongmyo
 alternate: /en/ilju/jeongmyo
-title: "정묘일주(丁卯) 성격·연애·재물 풀이 | 운세비결"
+title: "정묘일주(丁卯) 성격·연애·재물 풀이 | 분초사주"
 description: "정묘일주(丁卯)는 봄밤 정원을 비추는 등불처럼 섬세하고 다정합니다. 편인 일지가 주는 감수성과 직관, 장단점, 일·재물·연애 경향과 궁합 좋은 일주를 소개합니다."
 h1: "정묘일주(丁卯日柱) 성향 풀이"
 hanja: 丁卯

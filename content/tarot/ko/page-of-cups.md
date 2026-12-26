@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/page-of-cups
 alternate: /en/tarot/cards/page-of-cups
-title: "타로 컵 시종 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 시종 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 시종(페이지) 카드는 마음을 설레게 하는 소식과 풍부한 감수성을 뜻합니다. 잔 속 물고기의 상징과 정방향·역방향, 연애·일·금전 해석을 함께 확인하세요."
 h1: "컵 시종(Page of Cups) 카드 의미"
 card_name_en: Page of Cups

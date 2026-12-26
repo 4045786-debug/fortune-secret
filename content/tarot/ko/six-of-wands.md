@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/six-of-wands
 alternate: /en/tarot/cards/six-of-wands
-title: "타로 완드 6 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 6 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 6 카드는 월계관을 쓰고 환호받는 인물처럼 노력이 인정받는 순간을 뜻합니다. 정방향·역방향 의미와 연애·일·금전 해석, 그림의 상징을 정리했습니다."
 h1: "완드 6(Six of Wands) 카드 의미"
 card_name_en: Six of Wands

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gimi
 alternate: /en/ilju/gimi
-title: "기미일주(己未) 성향·일·연애·궁합 정리 | 운세비결"
+title: "기미일주(己未) 성향·일·연애·궁합 정리 | 분초사주"
 description: "기미일주(己未)는 한여름 열기를 품은 마른 밭의 기운입니다. 비견과 편인이 만드는 인내와 직관, 속앓이 줄이는 법, 일·연애 경향과 궁합을 정리했습니다."
 h1: "기미일주(己未日柱) 성향 풀이"
 hanja: 己未

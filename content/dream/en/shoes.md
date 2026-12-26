@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/shoes
 alternate: /dream/dict/shoes
-title: "Shoes Dream Meaning: Lost Shoes, New Shoes | Fortune Secret"
+title: "Shoes Dream Meaning: Lost Shoes, New Shoes | Saju to the Minute"
 description: "In Korean dream lore, shoes can stand for your job or your partner. Learn what losing a shoe, wearing a perfect new pair, or borrowing someone's shoes may mean."
 h1: "Shoes Dream Meaning"
 symbol_ko: 신발

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-world
 alternate: /tarot/cards/the-world
-title: "The World Tarot Card (XXI) Meaning | Fortune Secret"
+title: "The World Tarot Card (XXI) Meaning | Saju to the Minute"
 description: "The World tarot card (XXI) meaning: completion, integration and achievement upright, one last step remaining when reversed, with love, work and money readings."
 h1: "The World Card Meaning"
 card_name_en: The World

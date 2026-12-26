@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gapo
 alternate: /en/ilju/gapo
-title: "갑오일주(甲午) 성격·장단점·연애운 | 운세비결"
+title: "갑오일주(甲午) 성격·장단점·연애운 | 분초사주"
 description: "갑오일주(甲午)는 한여름 햇살 아래 활짝 뻗은 나무처럼 표현력과 열정이 넘칩니다. 상관 일지가 주는 기질, 일과 돈의 흐름, 연애 스타일과 잘 맞는 일주를 알아보세요."
 h1: "갑오일주(甲午日柱) 성향 풀이"
 hanja: 甲午

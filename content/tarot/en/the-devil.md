@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-devil
 alternate: /tarot/cards/the-devil
-title: "The Devil Tarot Card (XV) Meaning | Fortune Secret"
+title: "The Devil Tarot Card (XV) Meaning | Saju to the Minute"
 description: "The Devil tarot card (XV) meaning: attachment and temptation upright, breaking free when reversed, with loose-chain symbolism and love, work and money readings."
 h1: "The Devil Card Meaning"
 card_name_en: The Devil

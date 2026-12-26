@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/eight-of-cups
 alternate: /tarot/cards/eight-of-cups
-title: "Eight of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Eight of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Eight of Cups tarot meaning: walking away in search of something deeper. Upright and reversed interpretations plus guidance for love, work, and money."
 h1: "Eight of Cups Tarot Card Meaning"
 card_name_en: Eight of Cups

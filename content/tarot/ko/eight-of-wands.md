@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/eight-of-wands
 alternate: /en/tarot/cards/eight-of-wands
-title: "타로 완드 8 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 완드 8 카드 정방향·역방향 의미 | 분초사주"
 description: "완드 8 카드는 하늘을 가로지르는 여덟 막대처럼 일이 빠르게 진행되는 흐름을 뜻합니다. 정방향·역방향 의미와 연애·일·금전 해석을 정리했습니다."
 h1: "완드 8(Eight of Wands) 카드 의미"
 card_name_en: Eight of Wands

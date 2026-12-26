@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulchuk
 alternate: /en/ilju/eulchuk
-title: "을축일주(乙丑) 성격과 돈 관리, 연애 성향 | 운세비결"
+title: "을축일주(乙丑) 성격과 돈 관리, 연애 성향 | 분초사주"
 description: "을축일주(乙丑)는 언 땅 아래에서 봄을 준비하는 풀처럼 끈기 있고 실속을 챙깁니다. 편재 일지가 만드는 생활력과 고집, 일·재물·연애 경향, 잘 맞는 일주를 담았습니다."
 h1: "을축일주(乙丑日柱) 성향 풀이"
 hanja: 乙丑

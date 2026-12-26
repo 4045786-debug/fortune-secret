@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gimi
 alternate: /ilju/gimi
-title: "Gi-mi Day Pillar (Earth Goat): Inner Fire & Love | Fortune Secret"
+title: "Gi-mi Day Pillar (Earth Goat): Inner Fire & Love | Saju to the Minute"
 description: "Gi-mi (己未), the Earth Goat day pillar, hides deep heat beneath calm. Explore its patience, intuition, stubbornness, work style, love life and best matches."
 h1: "Gi-mi (Earth Goat) Day Pillar"
 hanja: 己未

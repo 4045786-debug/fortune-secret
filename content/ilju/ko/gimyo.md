@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gimyo
 alternate: /en/ilju/gimyo
-title: "기묘일주(己卯) 성격과 연애, 일 스타일 | 운세비결"
+title: "기묘일주(己卯) 성격과 연애, 일 스타일 | 분초사주"
 description: "기묘일주(己卯)는 새싹 돋은 봄 밭처럼 섬세한 일주입니다. 편관이 주는 책임감과 예민함, 스트레스 관리법, 일·재물·연애 경향과 궁합을 살펴봅니다."
 h1: "기묘일주(己卯日柱) 성향 풀이"
 hanja: 己卯

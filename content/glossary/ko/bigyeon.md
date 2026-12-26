@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/bigyeon
 alternate: /en/glossary/bigyeon
-title: "십신 중 비견(比肩)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 비견(比肩)이란? 뜻과 예시 | 분초사주"
 description: "비견(比肩)은 일간과 오행·음양이 모두 같은 글자입니다. 독립심과 자기 기준으로 꾸준히 협력하는 힘의 뜻, 癸 일간 예시, 지나칠 때 주의점을 쉽게 정리했습니다."
 h1: "비견(比肩) 뜻과 쉬운 예시"
 hanja: 比肩

@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/three-of-pentacles
 alternate: /en/tarot/cards/three-of-pentacles
-title: "타로 펜타클 3 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 3 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 3 카드는 협력과 전문성이 결실로 이어지는 장면을 담고 있습니다. 카드 그림의 상징, 정방향·역방향 의미, 연애·일·금전 해석을 확인해 보세요."
 h1: "펜타클 3(Three of Pentacles) 카드 의미"
 card_name_en: Three of Pentacles

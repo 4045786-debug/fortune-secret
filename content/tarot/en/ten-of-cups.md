@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ten-of-cups
 alternate: /tarot/cards/ten-of-cups
-title: "Ten of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Ten of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Ten of Cups tarot meaning: family harmony, lasting bonds, and shared happiness. Explore upright and reversed meanings for love, work, and money readings."
 h1: "Ten of Cups Tarot Card Meaning"
 card_name_en: Ten of Cups

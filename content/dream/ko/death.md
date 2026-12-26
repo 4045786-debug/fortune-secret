@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/death
 alternate: /en/dream/dict/death
-title: "죽는 꿈 해몽: 내가 죽는 꿈은 새출발의 신호 | 운세비결"
+title: "죽는 꿈 해몽: 내가 죽는 꿈은 새출발의 신호 | 분초사주"
 description: "내가 죽는 꿈, 가까운 사람이 세상을 떠나는 꿈은 불길한 예고가 아니라 변화와 새출발을 뜻하는 경우가 많습니다. 죽는 꿈의 전통적 의미와 상황별 해몽을 정리했습니다."
 h1: "죽는 꿈 해몽"
 symbol_ko: 죽음

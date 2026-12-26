@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyeongsul
 alternate: /en/ilju/gyeongsul
-title: "경술일주(庚戌) 성격·궁합·재물 경향 | 운세비결"
+title: "경술일주(庚戌) 성격·궁합·재물 경향 | 분초사주"
 description: "경술일주(庚戌)는 마른 흙 성벽을 지키는 무쇠 빗장 같은 일주입니다. 편인이 주는 신념과 의리, 일과 재물, 연애 경향과 잘 맞는 일주를 풀어 봅니다."
 h1: "경술일주(庚戌日柱) 성향 풀이"
 hanja: 庚戌

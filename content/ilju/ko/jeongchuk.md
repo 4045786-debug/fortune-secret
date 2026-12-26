@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeongchuk
 alternate: /en/ilju/jeongchuk
-title: "정축일주(丁丑) 성향, 일과 재물, 연애 특징 | 운세비결"
+title: "정축일주(丁丑) 성향, 일과 재물, 연애 특징 | 분초사주"
 description: "정축일주(丁丑)는 겨울밤 외양간을 지키는 등불처럼 묵묵하고 끈기 있습니다. 식신 일지가 만드는 장인 기질, 장단점, 재물 모으는 방식과 연애 성향을 풀었습니다."
 h1: "정축일주(丁丑日柱) 성향 풀이"
 hanja: 丁丑

@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/dog
 alternate: /en/dream/dict/dog
-title: "개 꿈 해몽: 물리는 꿈·짖는 꿈 상황별 의미 | 운세비결"
+title: "개 꿈 해몽: 물리는 꿈·짖는 꿈 상황별 의미 | 분초사주"
 description: "사람과 가장 가까운 동물인 만큼 개 꿈은 인간관계를 비추는 경우가 많습니다. 강아지가 안기는 꿈, 개가 짖는 꿈, 개에게 물리는 꿈 등 장면별 해몽을 살펴보세요."
 h1: "개 꿈 해몽"
 symbol_ko: 개

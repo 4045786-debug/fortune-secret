@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-hanged-man
 alternate: /tarot/cards/the-hanged-man
-title: "The Hanged Man Tarot Card (XII) Meaning | Fortune Secret"
+title: "The Hanged Man Tarot Card (XII) Meaning | Saju to the Minute"
 description: "The Hanged Man tarot card (XII) explained: a chosen pause and a new point of view upright, stalling when reversed, with love, work and money readings."
 h1: "The Hanged Man Card Meaning"
 card_name_en: The Hanged Man

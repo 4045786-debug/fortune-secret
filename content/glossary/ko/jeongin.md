@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/jeongin
 alternate: /en/glossary/jeongin
-title: "십신 중 정인(正印)이란? 뜻과 예시 | 운세비결"
+title: "십신 중 정인(正印)이란? 뜻과 예시 | 분초사주"
 description: "정인(正印)은 나를 생하는 오행 중 음양이 반대인 글자입니다. 보살핌과 배움, 문서와 연결되는 기운의 뜻을 丁 일간 예시와 장점, 흔한 오해로 쉽게 풀었습니다."
 h1: "정인(正印) 뜻과 쉬운 예시"
 hanja: 正印

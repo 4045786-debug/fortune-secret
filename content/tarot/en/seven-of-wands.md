@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/seven-of-wands
 alternate: /tarot/cards/seven-of-wands
-title: "Seven of Wands Tarot Meaning: Upright & Reversed | Fortune Secret"
+title: "Seven of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
 description: "The Seven of Wands shows a lone defender holding the high ground. Read what this card of courage means upright and reversed for love, work and money."
 h1: "Seven of Wands Card Meaning"
 card_name_en: Seven of Wands

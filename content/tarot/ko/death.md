@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/death
 alternate: /en/tarot/cards/death
-title: "타로 죽음 카드(13번) 정방향·역방향 의미 | 운세비결"
+title: "타로 죽음 카드(13번) 정방향·역방향 의미 | 분초사주"
 description: "타로 죽음 카드(13번)는 실제 죽음이 아니라 마무리와 전환을 뜻합니다. 정방향·역방향 의미, 연애·일·금전 해석, 카드 그림의 상징을 정리했습니다."
 h1: "죽음(Death) 카드 의미"
 card_name_en: Death

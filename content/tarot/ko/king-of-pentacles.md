@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/king-of-pentacles
 alternate: /en/tarot/cards/king-of-pentacles
-title: "타로 펜타클 왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 펜타클 왕 카드 정방향·역방향 의미 | 분초사주"
 description: "펜타클 왕 카드는 노련한 관리와 책임감으로 이룬 성숙한 안정을 상징합니다. 카드 그림의 의미, 정방향·역방향 해석, 연애·일·금전 흐름을 살펴보세요."
 h1: "펜타클 왕(King of Pentacles) 카드 의미"
 card_name_en: King of Pentacles

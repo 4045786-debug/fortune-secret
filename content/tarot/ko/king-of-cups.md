@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/king-of-cups
 alternate: /en/tarot/cards/king-of-cups
-title: "타로 컵 왕 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 왕 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 왕 카드는 감정을 다스리는 성숙함과 너그러운 리더십을 상징합니다. 파도 위 왕좌의 의미와 정방향·역방향, 연애·일·금전 해석을 알기 쉽게 담았습니다."
 h1: "컵 왕(King of Cups) 카드 의미"
 card_name_en: King of Cups

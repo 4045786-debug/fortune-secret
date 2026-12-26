@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/exam
 alternate: /en/dream/dict/exam
-title: "시험 꿈 해몽: 시험 보는 꿈·늦는 꿈 의미 | 운세비결"
+title: "시험 꿈 해몽: 시험 보는 꿈·늦는 꿈 의미 | 분초사주"
 description: "졸업한 지 오래인데도 시험을 보는 꿈을 꾼다면 어떤 의미일까요? 답을 모르는 꿈, 시험에 늦는 꿈, 합격하는 꿈까지 시험 꿈의 상황별 해몽을 정리했습니다."
 h1: "시험 꿈 해몽"
 symbol_ko: 시험

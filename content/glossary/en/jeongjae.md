@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/jeongjae
 alternate: /glossary/jeongjae
-title: "Direct Wealth (Jeongjae) Meaning in Saju | Fortune Secret"
+title: "Direct Wealth (Jeongjae) Meaning in Saju | Saju to the Minute"
 description: "Direct Wealth (Jeongjae) is the saju Ten God of steady, earned money and careful habits. Learn its definition, a Metal day stem example, and common misreadings."
 h1: "Direct Wealth (Jeongjae) in Saju: Meaning and Example"
 hanja: 正財

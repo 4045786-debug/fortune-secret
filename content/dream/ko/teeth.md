@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/teeth
 alternate: /en/dream/dict/teeth
-title: "이빨 빠지는 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "이빨 빠지는 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "이빨 빠지는 꿈은 정말 불길할까요? 윗니·아랫니, 썩은 이, 새 이가 나는 장면까지 상황별 해몽과 길몽·흉몽 여부를 재미로 보는 참고용으로 정리했습니다."
 h1: "이빨 빠지는 꿈 해몽"
 symbol_ko: 이빨

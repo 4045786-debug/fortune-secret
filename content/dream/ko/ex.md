@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/ex
 alternate: /en/dream/dict/ex
-title: "헤어진 연인 꿈 해몽: 상황별 의미와 길몽·흉몽 | 운세비결"
+title: "헤어진 연인 꿈 해몽: 상황별 의미와 길몽·흉몽 | 분초사주"
 description: "헤어진 연인이 꿈에 나와 다시 사귀거나 다투는 장면은 무슨 뜻일까요? 미련과 정리의 감정을 비추는 옛 연인 꿈의 상황별 해몽과 마음 정리법입니다."
 h1: "헤어진 연인 꿈 해몽"
 symbol_ko: 헤어진 연인

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gichuk
 alternate: /en/ilju/gichuk
-title: "기축일주(己丑) 성향·장단점·재물 특징 | 운세비결"
+title: "기축일주(己丑) 성향·장단점·재물 특징 | 분초사주"
 description: "기축일주(己丑)는 봄을 기다리는 겨울 들판의 기운입니다. 간여지동 비견이 만드는 끈기와 고집, 재물을 모으는 방식, 연애와 궁합을 정리했습니다."
 h1: "기축일주(己丑日柱) 성향 풀이"
 hanja: 己丑

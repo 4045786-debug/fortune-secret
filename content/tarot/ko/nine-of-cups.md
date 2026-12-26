@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/nine-of-cups
 alternate: /en/tarot/cards/nine-of-cups
-title: "타로 컵 9 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 9 카드 정방향·역방향 의미 | 분초사주"
 description: "소원 카드로 불리는 컵 9의 의미를 정리했습니다. 만족과 성취를 뜻하는 정방향, 자만과 공허함을 짚는 역방향, 연애·일·금전 해석까지 알기 쉽게 담았습니다."
 h1: "컵 9(Nine of Cups) 카드 의미"
 card_name_en: Nine of Cups

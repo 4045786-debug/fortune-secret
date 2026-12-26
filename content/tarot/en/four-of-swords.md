@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/four-of-swords
 alternate: /tarot/cards/four-of-swords
-title: "Four of Swords Tarot Card: Upright & Reversed | Fortune Secret"
+title: "Four of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
 description: "Four of Swords meaning upright and reversed: rest, recovery and quiet reflection. See what this pause card suggests for your love life, work and money."
 h1: "Four of Swords Tarot Card Meaning"
 card_name_en: Four of Swords

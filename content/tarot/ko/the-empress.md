@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/the-empress
 alternate: /en/tarot/cards/the-empress
-title: "타로 여황제 카드(3번) 정방향·역방향 의미 | 운세비결"
+title: "타로 여황제 카드(3번) 정방향·역방향 의미 | 분초사주"
 description: "풍요와 돌봄을 상징하는 여황제 카드의 정방향·역방향 의미를 정리했습니다. 밀밭과 금성 문양이 담긴 그림 해설, 연애·일·금전 풀이도 함께 담았습니다."
 h1: "여황제(The Empress) 카드 의미"
 card_name_en: The Empress

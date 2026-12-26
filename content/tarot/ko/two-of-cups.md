@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/two-of-cups
 alternate: /en/tarot/cards/two-of-cups
-title: "타로 컵 2 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 컵 2 카드 정방향·역방향 의미 | 분초사주"
 description: "컵 2 카드는 서로 마음이 통하는 대등하고 따뜻한 관계를 상징합니다. 두 잔을 맞댄 그림의 의미와 정방향·역방향, 연애·일·금전 해석을 한눈에 정리했습니다."
 h1: "컵 2(Two of Cups) 카드 의미"
 card_name_en: Two of Cups

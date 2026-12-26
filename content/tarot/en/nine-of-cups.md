@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/nine-of-cups
 alternate: /tarot/cards/nine-of-cups
-title: "Nine of Cups Tarot Meaning, Upright & Reversed | Fortune Secret"
+title: "Nine of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
 description: "Nine of Cups tarot meaning: the wish card of satisfaction and comfort. Discover its upright and reversed meanings and readings for love, work, and money."
 h1: "Nine of Cups Tarot Card Meaning"
 card_name_en: Nine of Cups

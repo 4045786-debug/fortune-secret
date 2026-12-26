@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/sinmyo
 alternate: /en/ilju/sinmyo
-title: "신묘일주(辛卯) 성격·재물·연애 경향 정리 | 운세비결"
+title: "신묘일주(辛卯) 성격·재물·연애 경향 정리 | 분초사주"
 description: "신묘일주(辛卯)는 정원 가지를 다듬는 가위 같은 일주입니다. 편재가 주는 실속과 기회 감각, 섬세한 장단점과 일·연애 경향, 잘 맞는 일주를 담았습니다."
 h1: "신묘일주(辛卯日柱) 성향 풀이"
 hanja: 辛卯

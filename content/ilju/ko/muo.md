@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/muo
 alternate: /en/ilju/muo
-title: "무오일주(戊午) 성향·일·연애 경향 풀이 | 운세비결"
+title: "무오일주(戊午) 성향·일·연애 경향 풀이 | 분초사주"
 description: "무오일주(戊午)는 한낮 햇볕에 달궈진 산의 기운입니다. 정인이 주는 자신감과 배움, 과열을 다스리는 법, 일·재물·연애 경향을 쉽게 정리했습니다."
 h1: "무오일주(戊午日柱) 성향 풀이"
 hanja: 戊午

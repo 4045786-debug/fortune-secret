@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeongsa
 alternate: /ilju/jeongsa
-title: "Jeong-sa (Fire Snake) Day Pillar: Traits & Love | Fortune Secret"
+title: "Jeong-sa (Fire Snake) Day Pillar: Traits & Love | Saju to the Minute"
 description: "Jeong-sa, the Fire Snake day pillar, is a forge fire: calm on the surface, intensely focused inside. Explore its strategic mind, money, love and matches."
 h1: "Jeong-sa (丁巳) Day Pillar: The Forge Fire"
 hanja: 丁巳

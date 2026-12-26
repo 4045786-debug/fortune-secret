@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/baby
 alternate: /dream/dict/baby
-title: "Baby Dream Meaning: New Beginnings and Potential | Fortune Secret"
+title: "Baby Dream Meaning: New Beginnings and Potential | Saju to the Minute"
 description: "Holding a baby, hearing one laugh, or soothing one that cries: find out how Korean dream lore reads baby dreams as fresh starts that are ready to grow."
 h1: "Baby Dream Meaning"
 symbol_ko: 아기

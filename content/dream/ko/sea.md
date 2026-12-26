@@ -4,7 +4,7 @@ lang: ko
 category: dream
 path: /dream/dict/sea
 alternate: /en/dream/dict/sea
-title: "바다 꿈 해몽: 잔잔한 바다와 거친 파도 | 운세비결"
+title: "바다 꿈 해몽: 잔잔한 바다와 거친 파도 | 분초사주"
 description: "바다 꿈이 넓은 세상과 큰 재물, 깊은 감정을 상징하는 이유와 바다에서 헤엄치는 꿈, 해돋이 꿈, 파도에 휩쓸리는 꿈의 의미를 함께 정리했습니다."
 h1: "바다 꿈 해몽"
 symbol_ko: 바다

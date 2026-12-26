@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gihae
 alternate: /ilju/gihae
-title: "Gi-hae Day Pillar (Earth Pig): Money & Love | Fortune Secret"
+title: "Gi-hae Day Pillar (Earth Pig): Money & Love | Saju to the Minute"
 description: "Gi-hae (己亥), the Earth Pig day pillar, is generous and practical. Read about its Direct Wealth money sense, trouble saying no, love life and best matches."
 h1: "Gi-hae (Earth Pig) Day Pillar"
 hanja: 己亥

@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/jeongmi
 alternate: /en/ilju/jeongmi
-title: "정미일주(丁未) 성향 풀이: 연애·일·재물 | 운세비결"
+title: "정미일주(丁未) 성향 풀이: 연애·일·재물 | 분초사주"
 description: "정미일주(丁未)는 여름밤 모닥불처럼 사람을 품는 온기를 지녔습니다. 식신 일지의 돌봄과 정성, 겉은 부드럽고 속은 단단한 기질, 재물과 연애 경향을 살펴봅니다."
 h1: "정미일주(丁未日柱) 성향 풀이"
 hanja: 丁未

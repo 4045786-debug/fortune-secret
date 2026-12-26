@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/eulmi
 alternate: /en/ilju/eulmi
-title: "을미일주(乙未) 성격, 생활력과 연애 스타일 | 운세비결"
+title: "을미일주(乙未) 성격, 생활력과 연애 스타일 | 분초사주"
 description: "을미일주(乙未)는 한여름 마른 들판에서도 살아남는 풀처럼 생활력과 끈질김이 돋보입니다. 편재 일지의 현실 감각, 일·재물·연애 경향과 잘 맞는 일주를 알기 쉽게 풀었습니다."
 h1: "을미일주(乙未日柱) 성향 풀이"
 hanja: 乙未

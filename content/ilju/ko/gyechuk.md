@@ -4,7 +4,7 @@ lang: ko
 category: ilju
 path: /ilju/gyechuk
 alternate: /en/ilju/gyechuk
-title: "계축일주(癸丑) 성격·장단점·잘 맞는 일주 | 운세비결"
+title: "계축일주(癸丑) 성격·장단점·잘 맞는 일주 | 분초사주"
 description: "계축일주(癸丑)는 한겨울 언 땅 아래 고인 물처럼 깊고 끈기 있는 일주입니다. 편관이 주는 인내와 단단함, 일·재물 경향, 연애 방식과 궁합을 풀어 봅니다."
 h1: "계축일주(癸丑日柱) 성향 풀이"
 hanja: 癸丑

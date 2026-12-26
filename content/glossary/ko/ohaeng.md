@@ -4,7 +4,7 @@ lang: ko
 category: glossary
 path: /glossary/ohaeng
 alternate: /en/glossary/ohaeng
-title: "오행(五行)이란? 상생·상극과 개수 세는 법 | 운세비결"
+title: "오행(五行)이란? 상생·상극과 개수 세는 법 | 분초사주"
 description: "오행(五行)은 목·화·토·금·수 다섯 기운이 서로 돕고 견제하는 원리입니다. 상생과 상극, 본기 기준으로 오행 개수를 세는 방법을 예시와 함께 설명합니다."
 h1: "오행(五行)이란? 다섯 기운이 돌고 견제하는 원리"
 hanja: 五行

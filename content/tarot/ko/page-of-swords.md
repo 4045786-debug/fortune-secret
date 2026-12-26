@@ -4,7 +4,7 @@ lang: ko
 category: tarot
 path: /tarot/cards/page-of-swords
 alternate: /en/tarot/cards/page-of-swords
-title: "타로 소드 시종(페이지) 카드 정방향·역방향 의미 | 운세비결"
+title: "타로 소드 시종(페이지) 카드 정방향·역방향 의미 | 분초사주"
 description: "호기심 많고 눈치 빠른 소드 시종(페이지) 카드의 정방향·역방향 의미를 정리했습니다. 배움과 소식의 카드를 연애, 일, 금전 상황에서 어떻게 읽는지 알아보세요."
 h1: "소드 시종(Page of Swords) 카드 의미"
 card_name_en: Page of Swords
