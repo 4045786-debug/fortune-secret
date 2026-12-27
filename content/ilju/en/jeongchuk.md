@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeongchuk
 alternate: /ilju/jeongchuk
-title: "Jeong-chuk (Fire Ox) Day Pillar: Work & Love | Saju to the Minute"
+title: "Jeong-chuk (Fire Ox) Day Pillar: Work & Love | Fortune Guide"
 description: "Jeong-chuk, the Fire Ox day pillar, is a lamp burning all night in a winter barn: patient, precise and loyal. Explore its work style, money habits and matches."
 h1: "Jeong-chuk (丁丑) Day Pillar: A Lamp in the Winter Barn"
 hanja: 丁丑

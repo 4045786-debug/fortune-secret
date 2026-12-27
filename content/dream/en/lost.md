@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/lost
 alternate: /dream/dict/lost
-title: "Getting Lost Dream Meaning: Finding Your Way | Saju to the Minute"
+title: "Getting Lost Dream Meaning: Finding Your Way | Fortune Guide"
 description: "Wandering strange streets or unable to find home in a dream often points to doubts about direction. See what Korean dream lore says about getting lost."
 h1: "Getting Lost Dream Meaning"
 symbol_ko: 길을 잃는 꿈

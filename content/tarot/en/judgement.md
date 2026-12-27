@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/judgement
 alternate: /tarot/cards/judgement
-title: "Judgement Tarot Card (XX) Meaning | Saju to the Minute"
+title: "Judgement Tarot Card (XX) Meaning | Fortune Guide"
 description: "Judgement tarot card (XX) meaning: awakening, honest review and a fresh start upright, self-criticism reversed, with love, work and money readings."
 h1: "Judgement Card Meaning"
 card_name_en: Judgement

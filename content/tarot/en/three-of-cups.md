@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/three-of-cups
 alternate: /tarot/cards/three-of-cups
-title: "Three of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
+title: "Three of Cups Tarot Meaning, Upright & Reversed | Fortune Guide"
 description: "Three of Cups tarot meaning: celebration, friendship, and shared joy. Explore the dancing trio's symbolism, upright and reversed meanings, and more."
 h1: "Three of Cups Tarot Card Meaning"
 card_name_en: Three of Cups

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-star
 alternate: /tarot/cards/the-star
-title: "The Star Tarot Card (XVII) Meaning | Saju to the Minute"
+title: "The Star Tarot Card (XVII) Meaning | Fortune Guide"
 description: "The Star tarot card (XVII) meaning: hope, renewal and inspiration upright, dimmed confidence reversed, plus the card imagery and love, work and money readings."
 h1: "The Star Card Meaning"
 card_name_en: The Star

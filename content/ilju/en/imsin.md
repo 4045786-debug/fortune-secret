@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imsin
 alternate: /ilju/imsin
-title: "Im-sin Day Pillar (Water Monkey): Traits & Love | Saju to the Minute"
+title: "Im-sin Day Pillar (Water Monkey): Traits & Love | Fortune Guide"
 description: "Im-sin, the Water Monkey day pillar, pairs a wide river with a metal spring that keeps refilling it. See its curious mind, work style, money habits and matches."
 h1: "Im-sin (Water Monkey) Day Pillar"
 hanja: 壬申

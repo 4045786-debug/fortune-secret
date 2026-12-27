@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyehae
 alternate: /ilju/gyehae
-title: "Gye-hae Day Pillar (Water Pig): Love & Money | Saju to the Minute"
+title: "Gye-hae Day Pillar (Water Pig): Love & Money | Fortune Guide"
 description: "Gye-hae, the Water Pig day pillar, closes the 60-day cycle like rain returning to the sea. Explore its empathy, imagination, money habits and matches."
 h1: "Gye-hae (Water Pig) Day Pillar"
 hanja: 癸亥

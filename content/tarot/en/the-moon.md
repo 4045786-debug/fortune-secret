@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-moon
 alternate: /tarot/cards/the-moon
-title: "The Moon Tarot Card (XVIII) Meaning | Saju to the Minute"
+title: "The Moon Tarot Card (XVIII) Meaning | Fortune Guide"
 description: "The Moon tarot card (XVIII) meaning: uncertainty and intuition upright, clarity returning when reversed, with its symbolism and love, work and money readings."
 h1: "The Moon Card Meaning"
 card_name_en: The Moon

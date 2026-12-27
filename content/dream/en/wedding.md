@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/wedding
 alternate: /dream/dict/wedding
-title: "Wedding Dream Meaning: New Commitments | Saju to the Minute"
+title: "Wedding Dream Meaning: New Commitments | Fortune Guide"
 description: "Getting married in a dream rarely predicts a real wedding. See how Korean dream interpretation reads ceremonies as new commitments, partnerships, and turns."
 h1: "Wedding Dream Meaning"
 symbol_ko: 결혼

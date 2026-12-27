@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gisa
 alternate: /ilju/gisa
-title: "Gi-sa Day Pillar (Earth Snake): Insight & Love | Saju to the Minute"
+title: "Gi-sa Day Pillar (Earth Snake): Insight & Love | Fortune Guide"
 description: "Gi-sa (己巳), the Earth Snake day pillar, pairs warm care with quiet insight. Learn its personality, strengths, work and money style, love life and matches."
 h1: "Gi-sa (Earth Snake) Day Pillar"
 hanja: 己巳

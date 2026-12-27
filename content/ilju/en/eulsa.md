@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulsa
 alternate: /ilju/eulsa
-title: "Eul-sa Day Pillar (Wood Snake): Traits & Love | Saju to the Minute"
+title: "Eul-sa Day Pillar (Wood Snake): Traits & Love | Fortune Guide"
 description: "Eul-sa, the Wood Snake, is a flower opening in early-summer sun: perceptive and witty. Explore its Hurting Officer flair, career fit, money, love and matches."
 h1: "Eul-sa (Wood Snake) Day Pillar"
 hanja: 乙巳

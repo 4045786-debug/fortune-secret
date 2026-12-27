@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/celebrity
 alternate: /dream/dict/celebrity
-title: "Celebrity Dream Meaning: Fame and Recognition | Saju to the Minute"
+title: "Celebrity Dream Meaning: Fame and Recognition | Fortune Guide"
 description: "Hanging out with a famous star in your dream? Learn how Korean dream lore links celebrities to recognition, helpful people, and growing confidence."
 h1: "Celebrity Dream Meaning"
 symbol_ko: 연예인

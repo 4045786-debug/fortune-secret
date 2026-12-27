@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongo
 alternate: /ilju/gyeongo
-title: "Gyeong-o Day Pillar (Metal Horse) Traits | Saju to the Minute"
+title: "Gyeong-o Day Pillar (Metal Horse) Traits | Fortune Guide"
 description: "Gyeong-o (Metal Horse) is iron shaped in the forge: dutiful, decisive and image-conscious. See its makeup, strengths, work, money, love and best matches."
 h1: "Gyeong-o (Metal Horse) Day Pillar"
 hanja: 庚午

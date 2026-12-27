@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/blood
 alternate: /dream/dict/blood
-title: "Blood Dream Meaning: Why It Can Be Lucky | Saju to the Minute"
+title: "Blood Dream Meaning: Why It Can Be Lucky | Fortune Guide"
 description: "Blood in a dream looks alarming, yet Korean tradition often reads it as a sign of wealth and vitality. Learn what bleeding and bloodstains may mean."
 h1: "Blood Dream Meaning"
 symbol_ko: 피

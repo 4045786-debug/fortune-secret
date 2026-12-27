@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/five-of-cups
 alternate: /tarot/cards/five-of-cups
-title: "Five of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
+title: "Five of Cups Tarot Meaning, Upright & Reversed | Fortune Guide"
 description: "Five of Cups tarot meaning: grief, regret, and the hope still standing behind you. Upright and reversed readings with love, work, and money guidance."
 h1: "Five of Cups Tarot Card Meaning"
 card_name_en: Five of Cups

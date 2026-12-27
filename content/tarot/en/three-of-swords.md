@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/three-of-swords
 alternate: /tarot/cards/three-of-swords
-title: "Three of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "Three of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "Three of Swords meaning upright and reversed: heartache, painful truths and the start of healing, with gentle readings for love, work and money."
 h1: "Three of Swords Tarot Card Meaning"
 card_name_en: Three of Swords

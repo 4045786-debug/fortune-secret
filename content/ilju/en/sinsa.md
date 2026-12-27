@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinsa
 alternate: /ilju/sinsa
-title: "Sin-sa (Metal Snake) Day Pillar Personality | Saju to the Minute"
+title: "Sin-sa (Metal Snake) Day Pillar Personality | Fortune Guide"
 description: "Sin-sa (Metal Snake) is a jewel that sparkles in the spotlight—poised, careful and trustworthy. Explore its traits, career style, money habits and best matches."
 h1: "Sin-sa (Metal Snake) Day Pillar"
 hanja: 辛巳

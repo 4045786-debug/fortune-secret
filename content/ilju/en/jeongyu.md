@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeongyu
 alternate: /ilju/jeongyu
-title: "Jeong-yu (Fire Rooster) Day Pillar: Money & Love | Saju to the Minute"
+title: "Jeong-yu (Fire Rooster) Day Pillar: Money & Love | Fortune Guide"
 description: "Jeong-yu, the Fire Rooster day pillar, is candlelight on jewels: detail-minded, stylish and sharp with money. See its watch-outs, love style and best matches."
 h1: "Jeong-yu (丁酉) Day Pillar: Candlelight on Jewels"
 hanja: 丁酉

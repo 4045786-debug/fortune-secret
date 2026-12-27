@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/king-of-wands
 alternate: /tarot/cards/king-of-wands
-title: "King of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "King of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The King of Wands is a seasoned leader who turns vision into reality. Learn his upright and reversed meanings and readings for love, work and money."
 h1: "King of Wands Card Meaning"
 card_name_en: King of Wands

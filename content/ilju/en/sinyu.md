@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinyu
 alternate: /ilju/sinyu
-title: "Sin-yu (Metal Rooster) Day Pillar Guide | Saju to the Minute"
+title: "Sin-yu (Metal Rooster) Day Pillar Guide | Fortune Guide"
 description: "Sin-yu (Metal Rooster) is pure yin metal top to bottom: precise, polished and self-directed. Learn its strengths, work and money style, love and matches."
 h1: "Sin-yu (Metal Rooster) Day Pillar"
 hanja: 辛酉

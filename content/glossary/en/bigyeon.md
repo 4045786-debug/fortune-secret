@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/bigyeon
 alternate: /glossary/bigyeon
-title: "Peer (Bigyeon) Meaning in Saju | Saju to the Minute"
+title: "Peer (Bigyeon) Meaning in Saju | Fortune Guide"
 description: "Peer (Bigyeon) is a saju Ten God that shares your day stem's element and yin-yang. Learn what it says about independence and teamwork, with a simple example."
 h1: "Peer (Bigyeon) in Saju: Meaning and Example"
 hanja: 比肩

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/three-of-wands
 alternate: /tarot/cards/three-of-wands
-title: "Three of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Three of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Three of Wands pictures someone watching ships return. Explore its upright and reversed meanings and what it says about love, work and money."
 h1: "Three of Wands Card Meaning"
 card_name_en: Three of Wands

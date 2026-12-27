@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapsul
 alternate: /ilju/gapsul
-title: "Gap-sul Day Pillar (Wood Dog): Love & Money | Saju to the Minute"
+title: "Gap-sul Day Pillar (Wood Dog): Love & Money | Fortune Guide"
 description: "Gap-sul, the Wood Dog, is a tree rooting into dry autumn hills: loyal, bold, practical. Read its Indirect Wealth traits, work, money habits and best matches."
 h1: "Gap-sul (Wood Dog) Day Pillar"
 hanja: 甲戌

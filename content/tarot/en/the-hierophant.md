@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-hierophant
 alternate: /tarot/cards/the-hierophant
-title: "The Hierophant Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "The Hierophant Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Hierophant tarot card explained: tradition, learning and wise guidance upright, breaking the mold reversed, plus its symbols and love, work and money notes."
 h1: "The Hierophant Tarot Card Meaning"
 card_name_en: The Hierophant

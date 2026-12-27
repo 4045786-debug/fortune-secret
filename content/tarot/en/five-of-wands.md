@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/five-of-wands
 alternate: /tarot/cards/five-of-wands
-title: "Five of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Five of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Five of Wands depicts a noisy clash of staffs. Learn how this card of rivalry reads upright and reversed, and what it means for love, work and money."
 h1: "Five of Wands Card Meaning"
 card_name_en: Five of Wands

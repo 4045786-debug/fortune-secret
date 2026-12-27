@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulmi
 alternate: /ilju/eulmi
-title: "Eul-mi Day Pillar (Wood Goat): Love & Money | Saju to the Minute"
+title: "Eul-mi Day Pillar (Wood Goat): Love & Money | Fortune Guide"
 description: "Eul-mi, the Wood Goat, is grass that stays green through a parched summer: resourceful and tenacious. See its Indirect Wealth traits, work, love and matches."
 h1: "Eul-mi (Wood Goat) Day Pillar"
 hanja: 乙未

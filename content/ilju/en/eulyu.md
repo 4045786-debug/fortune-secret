@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulyu
 alternate: /ilju/eulyu
-title: "Eul-yu Day Pillar (Wood Rooster): Traits & Love | Saju to the Minute"
+title: "Eul-yu Day Pillar (Wood Rooster): Traits & Love | Fortune Guide"
 description: "Eul-yu, the Wood Rooster, is an autumn flower blooming in a crack of rock: refined and alert. Learn its Seven Killings focus, work, money, love and matches."
 h1: "Eul-yu (Wood Rooster) Day Pillar"
 hanja: 乙酉

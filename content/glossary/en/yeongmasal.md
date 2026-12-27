@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/yeongmasal
 alternate: /glossary/yeongmasal
-title: "Movement & Change Energy (Yeongmasal) | Saju to the Minute"
+title: "Movement & Change Energy (Yeongmasal) | Fortune Guide"
 description: "Yeongmasal, or Movement & Change Energy, marks travel, relocation and fresh starts in a saju chart. Learn how it is found and how modern readers interpret it."
 h1: "Movement & Change Energy (Yeongmasal): Life on the Move"
 hanja: 驛馬煞

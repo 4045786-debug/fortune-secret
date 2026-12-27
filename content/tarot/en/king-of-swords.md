@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/king-of-swords
 alternate: /tarot/cards/king-of-swords
-title: "King of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "King of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "King of Swords meaning upright and reversed: reason, principle and fair authority. See how it reads for love, work and money, and when logic turns cold."
 h1: "King of Swords Tarot Card Meaning"
 card_name_en: King of Swords

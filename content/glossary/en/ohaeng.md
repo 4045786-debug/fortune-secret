@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/ohaeng
 alternate: /glossary/ohaeng
-title: "Five Elements (Ohaeng) in Saju Explained | Saju to the Minute"
+title: "Five Elements (Ohaeng) in Saju Explained | Fortune Guide"
 description: "Wood, Fire, Earth, Metal and Water feed and check one another in saju. Learn the generating and controlling cycles and how element counts are tallied."
 h1: "Five Elements (Ohaeng): How Five Energies Balance"
 hanja: 五行

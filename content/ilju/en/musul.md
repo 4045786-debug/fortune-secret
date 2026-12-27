@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/musul
 alternate: /ilju/musul
-title: "Mu-sul Day Pillar (Earth Dog): Loyalty & Love | Saju to the Minute"
+title: "Mu-sul Day Pillar (Earth Dog): Loyalty & Love | Fortune Guide"
 description: "Mu-sul (戊戌), the Earth Dog day pillar: loyal, principled and blunt. Discover its strengths, watch-outs, work and money patterns, love life and matches."
 h1: "Mu-sul (Earth Dog) Day Pillar"
 hanja: 戊戌

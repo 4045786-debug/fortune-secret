@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/strength
 alternate: /tarot/cards/strength
-title: "Strength Tarot Card Meaning: Upright & Reversed | Saju to the Minute"
+title: "Strength Tarot Card Meaning: Upright & Reversed | Fortune Guide"
 description: "Strength in tarot means gentle courage, not force. Read the upright and reversed meanings, the woman-and-lion imagery, and guidance for love, work and money."
 h1: "Strength Tarot Card Meaning"
 card_name_en: Strength

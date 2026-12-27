@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulmyo
 alternate: /ilju/eulmyo
-title: "Eul-myo Day Pillar (Wood Rabbit): Traits & Love | Saju to the Minute"
+title: "Eul-myo Day Pillar (Wood Rabbit): Traits & Love | Fortune Guide"
 description: "Eul-myo, the Wood Rabbit, is a spring meadow of Wood on Wood: soft outside, firm within. Read its Peer traits, work style, money cautions, love and matches."
 h1: "Eul-myo (Wood Rabbit) Day Pillar"
 hanja: 乙卯

@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/money
 alternate: /dream/dict/money
-title: "Money Dream Meaning: Finding, Receiving, Losing | Saju to the Minute"
+title: "Money Dream Meaning: Finding, Receiving, Losing | Fortune Guide"
 description: "Does dreaming of cash mean money is coming? Korean dream reading is more nuanced. See how receiving, finding, or losing money in a dream is traditionally read."
 h1: "Money Dream Meaning"
 symbol_ko: 돈

@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/cheongan
 alternate: /glossary/cheongan
-title: "Heavenly Stems (Cheongan) Explained | Saju to the Minute"
+title: "Heavenly Stems (Cheongan) Explained | Fortune Guide"
 description: "The ten Heavenly Stems sit on top of every saju pillar. Learn how each pairs an element with yin or yang, and how to spot your own day stem in a chart."
 h1: "Heavenly Stems (Cheongan): The Ten Top Characters"
 hanja: 天干

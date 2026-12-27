@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/ghost
 alternate: /dream/dict/ghost
-title: "Ghost Dream Meaning: Hidden Worries Made Visible | Saju to the Minute"
+title: "Ghost Dream Meaning: Hidden Worries Made Visible | Fortune Guide"
 description: "Chased by a ghost or fighting one off in a dream? Learn how Korean dream lore reads ghosts as hidden stress, and why facing them is considered a good sign."
 h1: "Ghost Dream Meaning"
 symbol_ko: 귀신

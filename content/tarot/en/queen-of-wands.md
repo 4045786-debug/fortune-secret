@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/queen-of-wands
 alternate: /tarot/cards/queen-of-wands
-title: "Queen of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Queen of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "With a sunflower and a black cat, the Queen of Wands radiates warmth and confidence. See her upright and reversed meanings for love, work and money."
 h1: "Queen of Wands Card Meaning"
 card_name_en: Queen of Wands

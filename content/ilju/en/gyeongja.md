@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongja
 alternate: /ilju/gyeongja
-title: "Gyeong-ja (Metal Rat) Day Pillar Personality | Saju to the Minute"
+title: "Gyeong-ja (Metal Rat) Day Pillar Personality | Fortune Guide"
 description: "Gyeong-ja (Metal Rat) has a cool, clear mind and a gift for spotting what could be better. Learn its makeup, strengths, career style, money habits and matches."
 h1: "Gyeong-ja (Metal Rat) Day Pillar"
 hanja: 庚子

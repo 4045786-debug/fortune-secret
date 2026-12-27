@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyemyo
 alternate: /ilju/gyemyo
-title: "Gye-myo Day Pillar (Water Rabbit): Love & Work | Saju to the Minute"
+title: "Gye-myo Day Pillar (Water Rabbit): Love & Work | Fortune Guide"
 description: "Gye-myo, the Water Rabbit day pillar, is spring rain on new sprouts. See how Eating God shapes its gentle expression, creative talent, money habits and love."
 h1: "Gye-myo (Water Rabbit) Day Pillar"
 hanja: 癸卯

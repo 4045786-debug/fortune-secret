@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imo
 alternate: /ilju/imo
-title: "Im-o Day Pillar (Water Horse): Love & Money | Saju to the Minute"
+title: "Im-o Day Pillar (Water Horse): Love & Money | Fortune Guide"
 description: "Im-o, the Water Horse day pillar, holds a calm river above a bright fire. See how its Direct Wealth energy shapes money sense, love style and best matches."
 h1: "Im-o (Water Horse) Day Pillar"
 hanja: 壬午

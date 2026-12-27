@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeyu
 alternate: /ilju/gyeyu
-title: "Gye-yu Day Pillar (Water Rooster): Traits & Love | Saju to the Minute"
+title: "Gye-yu Day Pillar (Water Rooster): Traits & Love | Fortune Guide"
 description: "Gye-yu, the Water Rooster day pillar, is spring water filtered through stone. Explore its sharp intuition, eye for detail, money habits, love and matches."
 h1: "Gye-yu (Water Rooster) Day Pillar"
 hanja: 癸酉

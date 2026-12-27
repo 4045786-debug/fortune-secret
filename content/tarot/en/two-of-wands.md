@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/two-of-wands
 alternate: /tarot/cards/two-of-wands
-title: "Two of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Two of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Two of Wands shows a figure with a globe weighing the next move. Read its upright and reversed meanings plus love, work and money interpretations."
 h1: "Two of Wands Card Meaning"
 card_name_en: Two of Wands

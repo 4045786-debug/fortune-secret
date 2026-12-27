@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/two-of-swords
 alternate: /tarot/cards/two-of-swords
-title: "Two of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "Two of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "Two of Swords meaning upright and reversed: a blindfolded standoff between two choices. Learn how it reads for stalled decisions in love, work and money."
 h1: "Two of Swords Tarot Card Meaning"
 card_name_en: Two of Swords

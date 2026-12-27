@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/eulchuk
 alternate: /ilju/eulchuk
-title: "Eul-chuk Day Pillar (Wood Ox): Love & Money | Saju to the Minute"
+title: "Eul-chuk Day Pillar (Wood Ox): Love & Money | Fortune Guide"
 description: "Eul-chuk, the Wood Ox, is grass waiting out winter under frozen soil: patient and thrifty. Explore its Indirect Wealth traits, work, money, love and matches."
 h1: "Eul-chuk (Wood Ox) Day Pillar"
 hanja: 乙丑

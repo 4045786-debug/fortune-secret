@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/eight-of-wands
 alternate: /tarot/cards/eight-of-wands
-title: "Eight of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Eight of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "Eight staffs flying through the sky make the Eight of Wands a card of speed. Learn its upright and reversed meanings for love, work and money."
 h1: "Eight of Wands Card Meaning"
 card_name_en: Eight of Wands

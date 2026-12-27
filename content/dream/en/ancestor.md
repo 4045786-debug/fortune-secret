@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/ancestor
 alternate: /dream/dict/ancestor
-title: "Dreams of Deceased Ancestors or Parents: Meaning | Saju to the Minute"
+title: "Dreams of Deceased Ancestors or Parents: Meaning | Fortune Guide"
 description: "A late parent or ancestor smiling, handing you a gift, or looking worried: learn what Korean tradition says these visits mean for family and fortune."
 h1: "Dreams of Deceased Ancestors or Parents"
 symbol_ko: 돌아가신 조상·부모

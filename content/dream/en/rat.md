@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/rat
 alternate: /dream/dict/rat
-title: "Rat Dream Meaning: Gain, Loss and Clues | Saju to the Minute"
+title: "Rat Dream Meaning: Gain, Loss and Clues | Fortune Guide"
 description: "Rat dreams in Korean tradition can point to money coming in or slipping away. See what swarming rats, gnawing rats, or catching a rat usually suggest."
 h1: "Rat Dream Meaning"
 symbol_ko: 쥐

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/four-of-pentacles
 alternate: /tarot/cards/four-of-pentacles
-title: "Four of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Four of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Four of Pentacles meaning: security, saving, and the risk of holding on too tightly. Learn upright and reversed meanings and love, work and money readings."
 h1: "Four of Pentacles Tarot Card Meaning"
 card_name_en: Four of Pentacles

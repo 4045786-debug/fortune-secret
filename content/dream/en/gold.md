@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/gold
 alternate: /dream/dict/gold
-title: "Gold and Jewels Dream Meaning in Korean Lore | Saju to the Minute"
+title: "Gold and Jewels Dream Meaning in Korean Lore | Fortune Guide"
 description: "Gold bars, rings, and gemstones in dreams have long been read as signs of honor and treasured bonds. Explore what finding, receiving, or losing gold may mean."
 h1: "Gold and Jewels Dream Meaning"
 symbol_ko: 금·보석

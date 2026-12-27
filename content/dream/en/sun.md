@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/sun
 alternate: /dream/dict/sun
-title: "Sun Dream Meaning: Sunrise, Sunset & Taemong | Saju to the Minute"
+title: "Sun Dream Meaning: Sunrise, Sunset & Taemong | Fortune Guide"
 description: "The sun is one of the luckiest dream symbols in Korea. Learn what a sunrise, embracing the sun, a clouded sun, or a sunset may mean for your future."
 h1: "Sun Dream Meaning"
 symbol_ko: 해

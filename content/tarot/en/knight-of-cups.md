@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/knight-of-cups
 alternate: /tarot/cards/knight-of-cups
-title: "Knight of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
+title: "Knight of Cups Tarot Meaning, Upright & Reversed | Fortune Guide"
 description: "Knight of Cups tarot meaning: romantic offers, charm, and idealism. See the upright and reversed meanings and how this knight reads for love, work, and money."
 h1: "Knight of Cups Tarot Card Meaning"
 card_name_en: Knight of Cups

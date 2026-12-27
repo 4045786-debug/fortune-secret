@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/six-of-cups
 alternate: /tarot/cards/six-of-cups
-title: "Six of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
+title: "Six of Cups Tarot Meaning, Upright & Reversed | Fortune Guide"
 description: "Six of Cups tarot meaning: nostalgia, innocence, and simple kindness. Read the upright and reversed meanings and what it suggests for love, work, and money."
 h1: "Six of Cups Tarot Card Meaning"
 card_name_en: Six of Cups

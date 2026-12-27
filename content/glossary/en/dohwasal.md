@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/dohwasal
 alternate: /glossary/dohwasal
-title: "Social Spark (Dohwasal) in Saju Explained | Saju to the Minute"
+title: "Social Spark (Dohwasal) in Saju Explained | Fortune Guide"
 description: "Dohwasal, or Social Spark, marks charm and social ease in a saju chart. Learn how the Rat, Horse, Rabbit and Rooster branches are used to find it and read it."
 h1: "Social Spark (Dohwasal): Charm That Draws People In"
 hanja: 桃花煞

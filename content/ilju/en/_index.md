@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju
 alternate: /ilju
-title: "All 60 Day Pillars in Korean Saju | Saju to the Minute"
+title: "All 60 Day Pillars in Korean Saju | Fortune Guide"
 description: "Browse all 60 day pillars of Korean saju, from Gap-ja to Gye-hae. Each guide covers the pillar's elements, personality, work, money, love and best matches."
 h1: "The 60 Day Pillars"
 feature_link: {path: /en/saju, label: "Find your day pillar"}

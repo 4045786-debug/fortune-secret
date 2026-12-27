@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imja
 alternate: /ilju/imja
-title: "Im-ja Day Pillar (Water Rat): Personality & Love | Saju to the Minute"
+title: "Im-ja Day Pillar (Water Rat): Personality & Love | Fortune Guide"
 description: "Im-ja, the Water Rat day pillar, stacks water on water for a deep, determined nature. See its Rob Wealth traits, loyalty, money cautions, love and matches."
 h1: "Im-ja (Water Rat) Day Pillar"
 hanja: 壬子

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-magician
 alternate: /tarot/cards/the-magician
-title: "The Magician Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "The Magician Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "What the Magician tarot card means upright and reversed: skill, focus and manifestation, plus the card's imagery and its message for love, work and money."
 h1: "The Magician Tarot Card Meaning"
 card_name_en: The Magician

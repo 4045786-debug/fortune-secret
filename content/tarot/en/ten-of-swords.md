@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ten-of-swords
 alternate: /tarot/cards/ten-of-swords
-title: "Ten of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "Ten of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "Ten of Swords meaning upright and reversed: a hard ending that clears the way for a new dawn. A calm look at what it means for love, work and money."
 h1: "Ten of Swords Tarot Card Meaning"
 card_name_en: Ten of Swords

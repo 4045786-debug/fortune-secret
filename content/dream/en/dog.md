@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/dog
 alternate: /dream/dict/dog
-title: "Dog Dream Meaning: Loyalty and Relationships | Saju to the Minute"
+title: "Dog Dream Meaning: Loyalty and Relationships | Fortune Guide"
 description: "Dog dreams often reflect the relationships around you. Learn what a friendly puppy, a barking dog, or a dog bite tends to mean in Korean dream interpretation."
 h1: "Dog Dream Meaning"
 symbol_ko: 개

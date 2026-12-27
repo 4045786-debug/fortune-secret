@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/nine-of-pentacles
 alternate: /tarot/cards/nine-of-pentacles
-title: "Nine of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Nine of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Nine of Pentacles meaning: independence and enjoying the fruits of steady work. See the imagery, upright and reversed meanings, and love, work and money."
 h1: "Nine of Pentacles Tarot Card Meaning"
 card_name_en: Nine of Pentacles

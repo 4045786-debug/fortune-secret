@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyechuk
 alternate: /ilju/gyechuk
-title: "Gye-chuk Day Pillar (Water Ox): Traits & Matches | Saju to the Minute"
+title: "Gye-chuk Day Pillar (Water Ox): Traits & Matches | Fortune Guide"
 description: "Gye-chuk, the Water Ox day pillar, is water waiting beneath frozen winter ground. Learn about its patience, quiet strength, slow-built wealth and matches."
 h1: "Gye-chuk (Water Ox) Day Pillar"
 hanja: 癸丑

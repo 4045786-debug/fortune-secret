@@ -156,7 +156,7 @@ function getListRoute(category, language) {
   return language === 'ko' ? pathKo : `/en${pathKo}`;
 }
 function pageBase({ lang, title, description, canonical, alternateKo, alternateEn, h1, body, related = [], featureLink = null, listCategory = null }) {
-  const texts = categoryNavText[lang]; const brand = lang === 'ko' ? '분초사주' : 'Saju to the Minute';
+  const texts = categoryNavText[lang]; const brand = lang === 'ko' ? '분초사주' : 'Fortune Guide';
   const alts = `<link rel="alternate" hreflang="ko" href="${origin}${escapeHtml(alternateKo)}"><link rel="alternate" hreflang="en" href="${origin}${escapeHtml(alternateEn)}"><link rel="alternate" hreflang="x-default" href="${origin}${escapeHtml(alternateKo)}">`;
   const links = categories.map(category => `<a href="${escapeHtml(getListRoute(category, lang))}"${category === listCategory ? ' aria-current="page"' : ''}>${escapeHtml(texts[category])}</a>`).join('');
   const relatedHtml = related.length ? `<section class="card related"><h2>${texts.related}</h2><ul>${related.map(item => `<li><a href="${escapeHtml(item.path)}">${escapeHtml(item.label)}</a></li>`).join('')}</ul></section>` : '';
@@ -251,7 +251,7 @@ for (const category of categories) for (const lang of languages) {
   const groups = listingGroups(category, docs, lang);
   const groupMarkup = groups.map(([label, items]) => `<section class="guide-group">${label ? `<h2>${escapeHtml(label)}</h2>` : ''}<ul class="guide-items">${items.map(item => `<li><a href="${escapeHtml(item.meta.path)}">${escapeHtml(item.meta.h1)}</a></li>`).join('')}</ul></section>`).join('\n');
   const body = `<div class="index-intro">${renderMarkdown(introMarkdown)}</div><div class="guide-groups">${groupMarkup}</div>`;
-  const title = indexDoc?.data.title || `${listTitles[lang][category]} | ${lang === 'ko' ? '분초사주' : 'Saju to the Minute'}`;
+  const title = indexDoc?.data.title || `${listTitles[lang][category]} | ${lang === 'ko' ? '분초사주' : 'Fortune Guide'}`;
   const description = indexDoc?.data.description || listDescriptions[lang][category];
   const h1 = indexDoc?.data.h1 || listTitles[lang][category];
   const html = pageBase({ lang, title, description, canonical, alternateKo: routes.ko, alternateEn: routes.en, h1, body, featureLink: indexDoc?.data.feature_link || null, listCategory: category });

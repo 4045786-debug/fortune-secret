@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ace-of-pentacles
 alternate: /tarot/cards/ace-of-pentacles
-title: "Ace of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Ace of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Ace of Pentacles meaning: a tangible new opportunity and a solid start. See upright and reversed meanings, imagery, and love, work and money readings."
 h1: "Ace of Pentacles Tarot Card Meaning"
 card_name_en: Ace of Pentacles

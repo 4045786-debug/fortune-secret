@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/samjae
 alternate: /glossary/samjae
-title: "Samjae: The Three-Year Caution Period | Saju to the Minute"
+title: "Samjae: The Three-Year Caution Period | Fortune Guide"
 description: "Samjae is a three-year stretch, set by your zodiac animal, when Korean tradition advises extra care. Find which years apply to your sign and how to use them."
 h1: "Samjae: The Three-Year Caution Period"
 hanja: 三災

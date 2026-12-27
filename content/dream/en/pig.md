@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/pig
 alternate: /dream/dict/pig
-title: "Pig Dream Meaning: Korea's Money Dream | Saju to the Minute"
+title: "Pig Dream Meaning: Korea's Money Dream | Fortune Guide"
 description: "Why do Koreans buy lottery tickets after a pig dream? Discover how pigs link to money and family luck, plus what common pig dream scenarios usually mean."
 h1: "Pig Dream Meaning"
 symbol_ko: 돼지

@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/pyeonin
 alternate: /glossary/pyeonin
-title: "Indirect Resource (Pyeonin) Meaning in Saju | Saju to the Minute"
+title: "Indirect Resource (Pyeonin) Meaning in Saju | Fortune Guide"
 description: "Indirect Resource (Pyeonin) is the intuitive, unconventional learning star in saju. See its definition and why the Jin branch of Gyeong-jin carries it."
 h1: "Indirect Resource (Pyeonin) in Saju: Meaning and Example"
 hanja: 偏印

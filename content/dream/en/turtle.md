@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/turtle
 alternate: /dream/dict/turtle
-title: "Turtle Dream Meaning: Longevity and Luck | Saju to the Minute"
+title: "Turtle Dream Meaning: Longevity and Luck | Fortune Guide"
 description: "Dreamed of a turtle? Learn why Korean tradition ties turtles to long life, stability, and wealth, plus readings for riding, releasing, or losing one."
 h1: "Turtle Dream Meaning"
 symbol_ko: 거북이

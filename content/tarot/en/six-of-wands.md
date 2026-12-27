@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/six-of-wands
 alternate: /tarot/cards/six-of-wands
-title: "Six of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Six of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "A laurel-crowned rider parades through a cheering crowd in the Six of Wands. Discover its upright and reversed meanings for love, work and money."
 h1: "Six of Wands Card Meaning"
 card_name_en: Six of Wands

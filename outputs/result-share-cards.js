@@ -1,6 +1,6 @@
 const app = window.ManseryeokApp;
 const i18n = window.UnseI18n;
-if (!app || !i18n || !document.querySelector('#modalBody')) throw new Error('Result sharing requires the Saju to the Minute app shell.');
+if (!app || !i18n || !document.querySelector('#modalBody')) throw new Error('Result sharing requires the Fortune Guide app shell.');
 
 const text = (key, params) => i18n.t(key, params);
 const english = () => i18n.getLanguage() === 'en';

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeonghae
 alternate: /ilju/jeonghae
-title: "Jeong-hae Day Pillar (Fire Pig): Traits & Love | Saju to the Minute"
+title: "Jeong-hae Day Pillar (Fire Pig): Traits & Love | Fortune Guide"
 description: "Jeong-hae, the Fire Pig day pillar, is a lantern drifting on a night river: principled, empathetic and calm. Learn its strengths, career, money and matches."
 h1: "Jeong-hae (丁亥) Day Pillar: A Lantern on a Night River"
 hanja: 丁亥

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/jeongmi
 alternate: /ilju/jeongmi
-title: "Jeong-mi Day Pillar (Fire Goat): Personality | Saju to the Minute"
+title: "Jeong-mi Day Pillar (Fire Goat): Personality | Fortune Guide"
 description: "Jeong-mi, the Fire Goat day pillar, is a summer campfire that gathers people: caring, gentle and quietly firm. Read its strengths, work, love and matches."
 h1: "Jeong-mi (丁未) Day Pillar: The Summer Campfire"
 hanja: 丁未

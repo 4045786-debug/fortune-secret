@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/cow
 alternate: /dream/dict/cow
-title: "Cow Dream Meaning: Hard Work, Steady Wealth | Saju to the Minute"
+title: "Cow Dream Meaning: Hard Work, Steady Wealth | Fortune Guide"
 description: "In Korean dream lore, a cow often means effort paying off and wealth built step by step. See what cows entering your home, grazing, or charging tend to mean."
 h1: "Cow Dream Meaning"
 symbol_ko: 소

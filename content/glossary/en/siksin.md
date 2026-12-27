@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/siksin
 alternate: /glossary/siksin
-title: "Eating God (Siksin) Meaning in Saju | Saju to the Minute"
+title: "Eating God (Siksin) Meaning in Saju | Fortune Guide"
 description: "Eating God (Siksin) is the Ten God your day stem produces with matching polarity. Learn how it links to ease, self-expression and steady output, with examples."
 h1: "Eating God (Siksin) in Saju: Meaning and Example"
 hanja: 食神

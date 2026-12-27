@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/sipsin
 alternate: /glossary/sipsin
-title: "Ten Gods (Sipsin) in Saju Explained | Saju to the Minute"
+title: "Ten Gods (Sipsin) in Saju Explained | Fortune Guide"
 description: "The Ten Gods name how every character in a saju chart relates to you. See how five element relationships and yin-yang split into ten roles, with an example."
 h1: "Ten Gods (Sipsin): Naming Your Relationships"
 hanja: 十神
@@ -33,7 +33,7 @@ Say your day stem is Gyeong (庚), yang Metal. Sin (辛), yin Metal, becomes Rob
 
 ## Good to Know
 
-Harsh-sounding names hide real strengths, such as decisiveness or bold expression. Saju to the Minute presents each one as a strength with a caution for when it runs too strong, so think in terms of balance rather than "good" and "bad" gods.
+Harsh-sounding names hide real strengths, such as decisiveness or bold expression. Fortune Guide presents each one as a strength with a caution for when it runs too strong, so think in terms of balance rather than "good" and "bad" gods.
 
 ## Related Terms
 

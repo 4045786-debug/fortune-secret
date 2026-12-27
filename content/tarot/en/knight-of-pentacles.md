@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/knight-of-pentacles
 alternate: /tarot/cards/knight-of-pentacles
-title: "Knight of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Knight of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Knight of Pentacles meaning: reliability, routine, and steady progress. Learn upright and reversed meanings, the imagery, and love, work and money readings."
 h1: "Knight of Pentacles Tarot Card Meaning"
 card_name_en: Knight of Pentacles

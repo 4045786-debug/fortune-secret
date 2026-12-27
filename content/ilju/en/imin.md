@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imin
 alternate: /ilju/imin
-title: "Im-in Day Pillar (Water Tiger): Traits & Work | Saju to the Minute"
+title: "Im-in Day Pillar (Water Tiger): Traits & Work | Fortune Guide"
 description: "Im-in, the Water Tiger day pillar, is a spring river soaking a young forest. See how Eating God energy fuels its creativity, money habits, love and matches."
 h1: "Im-in (Water Tiger) Day Pillar"
 hanja: 壬寅

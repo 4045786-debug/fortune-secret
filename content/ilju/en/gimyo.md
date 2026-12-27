@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gimyo
 alternate: /ilju/gimyo
-title: "Gi-myo Day Pillar (Earth Rabbit): Traits & Love | Saju to the Minute"
+title: "Gi-myo Day Pillar (Earth Rabbit): Traits & Love | Fortune Guide"
 description: "Gi-myo (己卯), the Earth Rabbit day pillar, is sensitive and meticulous. See how Seven Killings shapes its stress, work habits, relationships and best matches."
 h1: "Gi-myo (Earth Rabbit) Day Pillar"
 hanja: 己卯

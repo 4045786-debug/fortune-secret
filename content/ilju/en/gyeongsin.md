@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyeongsin
 alternate: /ilju/gyeongsin
-title: "Gyeong-sin (Metal Monkey) Day Pillar Traits | Saju to the Minute"
+title: "Gyeong-sin (Metal Monkey) Day Pillar Traits | Fortune Guide"
 description: "Gyeong-sin (Metal Monkey) is metal on metal: self-reliant, resilient and quick on its feet. See what drives this pillar at work, with money and in love."
 h1: "Gyeong-sin (Metal Monkey) Day Pillar"
 hanja: 庚申

@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/ace-of-wands
 alternate: /tarot/cards/ace-of-wands
-title: "Ace of Wands Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "Ace of Wands Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "Ace of Wands tarot meaning: upright and reversed, the symbolism of the sprouting staff, and what this spark of inspiration says about love, work and money."
 h1: "Ace of Wands Card Meaning"
 card_name_en: Ace of Wands

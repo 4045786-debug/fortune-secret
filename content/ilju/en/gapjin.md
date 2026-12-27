@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapjin
 alternate: /ilju/gapjin
-title: "Gap-jin Day Pillar (Wood Dragon): Love & Money | Saju to the Minute"
+title: "Gap-jin Day Pillar (Wood Dragon): Love & Money | Fortune Guide"
 description: "Gap-jin, the Wood Dragon, is a great tree in rich, rain-soaked spring soil: ambitious yet practical. See its Indirect Wealth traits, career, love and matches."
 h1: "Gap-jin (Wood Dragon) Day Pillar"
 hanja: 甲辰

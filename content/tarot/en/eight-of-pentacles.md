@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/eight-of-pentacles
 alternate: /tarot/cards/eight-of-pentacles
-title: "Eight of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Eight of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Eight of Pentacles meaning: diligent practice, craftsmanship, and growing mastery. Learn upright and reversed meanings plus love, work and money readings."
 h1: "Eight of Pentacles Tarot Card Meaning"
 card_name_en: Eight of Pentacles

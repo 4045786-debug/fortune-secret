@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/queen-of-cups
 alternate: /tarot/cards/queen-of-cups
-title: "Queen of Cups Tarot Meaning, Upright & Reversed | Saju to the Minute"
+title: "Queen of Cups Tarot Meaning, Upright & Reversed | Fortune Guide"
 description: "Queen of Cups tarot meaning: deep empathy, intuition, and nurturing care. Upright and reversed interpretations with love, work, and money insights."
 h1: "Queen of Cups Tarot Card Meaning"
 card_name_en: Queen of Cups

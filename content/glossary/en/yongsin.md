@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/yongsin
 alternate: /glossary/yongsin
-title: "Useful Element (Yongsin) Explained | Saju to the Minute"
+title: "Useful Element (Yongsin) Explained | Fortune Guide"
 description: "Yongsin is the element that brings a saju chart back into balance. Learn the main ways it is chosen and why your weakest element is not automatically it."
 h1: "Useful Element (Yongsin): What Balances Your Chart"
 hanja: 用神
@@ -32,7 +32,7 @@ Imagine a chart with Wood 0, Fire 3, Earth 1, Metal 3 and Water 1. It is temptin
 
 ## Good to Know
 
-Your weakest element is not automatically your Useful Element, which is why Saju to the Minute lists "an element worth boosting" and "your weakest element" separately. Treat related colors or numbers as light, everyday reminders.
+Your weakest element is not automatically your Useful Element, which is why Fortune Guide lists "an element worth boosting" and "your weakest element" separately. Treat related colors or numbers as light, everyday reminders.
 
 ## Related Terms
 

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/musin
 alternate: /ilju/musin
-title: "Mu-sin Day Pillar (Earth Monkey): Talent & Love | Saju to the Minute"
+title: "Mu-sin Day Pillar (Earth Monkey): Talent & Love | Fortune Guide"
 description: "Mu-sin (戊申), the Earth Monkey day pillar, turns talent into results. Read about its Eating God creativity, energy limits, career style, love and matches."
 h1: "Mu-sin (Earth Monkey) Day Pillar"
 hanja: 戊申

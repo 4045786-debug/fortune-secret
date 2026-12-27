@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-chariot
 alternate: /tarot/cards/the-chariot
-title: "The Chariot Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "The Chariot Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Chariot tarot card meaning: willpower and victory upright, lost direction reversed, with the twin sphinxes explained and love, work and money tips."
 h1: "The Chariot Tarot Card Meaning"
 card_name_en: The Chariot

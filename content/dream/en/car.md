@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/car
 alternate: /dream/dict/car
-title: "Car Dream Meaning: Driving, Crashes, New Cars | Saju to the Minute"
+title: "Car Dream Meaning: Driving, Crashes, New Cars | Fortune Guide"
 description: "Who is behind the wheel matters most in a car dream. See Korean-style readings of driving freely, losing your brakes, crashing, or buying a brand-new car."
 h1: "Car Dream Meaning"
 symbol_ko: 자동차

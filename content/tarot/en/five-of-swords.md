@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/five-of-swords
 alternate: /tarot/cards/five-of-swords
-title: "Five of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "Five of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "Five of Swords meaning upright and reversed: a win that costs too much. Explore what this card of conflict and pride says about love, work and money."
 h1: "Five of Swords Tarot Card Meaning"
 card_name_en: Five of Swords

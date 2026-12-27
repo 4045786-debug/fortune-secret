@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapsin
 alternate: /ilju/gapsin
-title: "Gap-sin Day Pillar (Wood Monkey): Traits & Love | Saju to the Minute"
+title: "Gap-sin Day Pillar (Wood Monkey): Traits & Love | Fortune Guide"
 description: "Gap-sin, the Wood Monkey, is a cliffside tree that grows tougher under pressure. Learn its Seven Killings drive, work style, money tips, love life and matches."
 h1: "Gap-sin (Wood Monkey) Day Pillar"
 hanja: 甲申

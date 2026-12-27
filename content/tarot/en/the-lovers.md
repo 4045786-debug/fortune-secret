@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-lovers
 alternate: /tarot/cards/the-lovers
-title: "The Lovers Tarot Meaning: Upright & Reversed | Saju to the Minute"
+title: "The Lovers Tarot Meaning: Upright & Reversed | Fortune Guide"
 description: "The Lovers tarot card is about more than romance. Learn its upright and reversed meanings, the angel in its imagery, and tips for love, work and money."
 h1: "The Lovers Tarot Card Meaning"
 card_name_en: The Lovers

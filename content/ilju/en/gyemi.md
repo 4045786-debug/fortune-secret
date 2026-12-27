@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gyemi
 alternate: /ilju/gyemi
-title: "Gye-mi Day Pillar (Water Goat): Personality | Saju to the Minute"
+title: "Gye-mi Day Pillar (Water Goat): Personality | Fortune Guide"
 description: "Gye-mi, the Water Goat day pillar, is soft rain on parched summer soil. See how Seven Killings shapes its patience, care, money habits, love and matches."
 h1: "Gye-mi (Water Goat) Day Pillar"
 hanja: 癸未

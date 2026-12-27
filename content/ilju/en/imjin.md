@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imjin
 alternate: /ilju/imjin
-title: "Im-jin Day Pillar (Water Dragon): Personality | Saju to the Minute"
+title: "Im-jin Day Pillar (Water Dragon): Personality | Fortune Guide"
 description: "Im-jin, the Water Dragon day pillar, is a vast reservoir held by strong banks. See its drive under pressure, leadership, money, love style and matches."
 h1: "Im-jin (Water Dragon) Day Pillar"
 hanja: 壬辰

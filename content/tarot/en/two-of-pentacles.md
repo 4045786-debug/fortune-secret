@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/two-of-pentacles
 alternate: /tarot/cards/two-of-pentacles
-title: "Two of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Two of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Two of Pentacles meaning: juggling priorities and staying flexible through change. Read upright and reversed meanings plus love, work and money notes."
 h1: "Two of Pentacles Tarot Card Meaning"
 card_name_en: Two of Pentacles

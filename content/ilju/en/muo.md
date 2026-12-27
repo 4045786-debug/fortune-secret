@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/muo
 alternate: /ilju/muo
-title: "Mu-o Day Pillar (Earth Horse): Fire, Work & Love | Saju to the Minute"
+title: "Mu-o Day Pillar (Earth Horse): Fire, Work & Love | Fortune Guide"
 description: "Mu-o (戊午), the Earth Horse day pillar, burns with confidence. Explore its Direct Resource gifts, quick temper, work and money habits, love and best matches."
 h1: "Mu-o (Earth Horse) Day Pillar"
 hanja: 戊午

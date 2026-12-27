@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongja
 alternate: /ilju/byeongja
-title: "Byeong-ja Day Pillar (Fire Rat) Explained | Saju to the Minute"
+title: "Byeong-ja Day Pillar (Fire Rat) Explained | Fortune Guide"
 description: "Byeong-ja, the Fire Rat day pillar, is sunlight on a winter lake: cheerful outside, careful inside. Explore its sense of duty, work, money and matches."
 h1: "Byeong-ja (丙子) Day Pillar: Sun on a Winter Lake"
 hanja: 丙子

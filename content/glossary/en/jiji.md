@@ -4,7 +4,7 @@ lang: en
 category: glossary
 path: /en/glossary/jiji
 alternate: /glossary/jiji
-title: "Earthly Branches (Jiji) Explained | Saju to the Minute"
+title: "Earthly Branches (Jiji) Explained | Fortune Guide"
 description: "The twelve Earthly Branches anchor each saju pillar and link to zodiac animals, months and hours. See how hidden stems inside each branch shape a reading."
 h1: "Earthly Branches (Jiji): Twelve Signs With Hidden Depth"
 hanja: 地支

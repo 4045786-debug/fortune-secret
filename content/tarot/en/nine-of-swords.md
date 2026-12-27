@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/nine-of-swords
 alternate: /tarot/cards/nine-of-swords
-title: "Nine of Swords Tarot Card: Upright & Reversed | Saju to the Minute"
+title: "Nine of Swords Tarot Card: Upright & Reversed | Fortune Guide"
 description: "Nine of Swords meaning upright and reversed: late-night worry and overthinking, plus practical ways to ease anxiety in love, work and money readings."
 h1: "Nine of Swords Tarot Card Meaning"
 card_name_en: Nine of Swords

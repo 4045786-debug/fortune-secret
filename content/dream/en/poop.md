@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/poop
 alternate: /dream/dict/poop
-title: "Poop Dream Meaning: A Classic Money Dream | Saju to the Minute"
+title: "Poop Dream Meaning: A Classic Money Dream | Fortune Guide"
 description: "In Korean dream lore, stepping in or being covered in poop is a famous sign of incoming money. See what overflowing toilets and cleanups may mean too."
 h1: "Poop Dream Meaning"
 symbol_ko: 똥

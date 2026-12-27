@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/six-of-pentacles
 alternate: /tarot/cards/six-of-pentacles
-title: "Six of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Six of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Six of Pentacles meaning: generosity and the balance of giving and receiving. Read upright and reversed meanings plus love, work and money interpretations."
 h1: "Six of Pentacles Tarot Card Meaning"
 card_name_en: Six of Pentacles

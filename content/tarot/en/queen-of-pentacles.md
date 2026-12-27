@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/queen-of-pentacles
 alternate: /tarot/cards/queen-of-pentacles
-title: "Queen of Pentacles Meaning: Upright & Reversed | Saju to the Minute"
+title: "Queen of Pentacles Meaning: Upright & Reversed | Fortune Guide"
 description: "Queen of Pentacles meaning: nurturing care and practical wisdom. See upright and reversed meanings, the imagery, and love, work and money interpretations."
 h1: "Queen of Pentacles Tarot Card Meaning"
 card_name_en: Queen of Pentacles

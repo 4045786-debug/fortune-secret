@@ -4,7 +4,7 @@ lang: en
 category: tarot
 path: /en/tarot/cards/the-tower
 alternate: /tarot/cards/the-tower
-title: "The Tower Tarot Card (XVI) Meaning | Saju to the Minute"
+title: "The Tower Tarot Card (XVI) Meaning | Fortune Guide"
 description: "The Tower tarot card (XVI) meaning: sudden change that clears away weak foundations, upright and reversed, with practical love, work and money readings."
 h1: "The Tower Card Meaning"
 card_name_en: The Tower

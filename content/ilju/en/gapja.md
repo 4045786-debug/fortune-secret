@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/gapja
 alternate: /ilju/gapja
-title: "Gap-ja Day Pillar (Wood Rat): Traits & Love | Saju to the Minute"
+title: "Gap-ja Day Pillar (Wood Rat): Traits & Love | Fortune Guide"
 description: "Gap-ja, the Wood Rat, opens the 60-pillar cycle as a tall tree fed by winter water. See its Direct Resource nature, work and money style, love life and matches."
 h1: "Gap-ja (Wood Rat) Day Pillar"
 hanja: 甲子

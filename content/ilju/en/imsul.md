@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/imsul
 alternate: /ilju/imsul
-title: "Im-sul Day Pillar (Water Dog): Traits & Matches | Saju to the Minute"
+title: "Im-sul Day Pillar (Water Dog): Traits & Matches | Fortune Guide"
 description: "Im-sul, the Water Dog day pillar, is an autumn river guarded by a firm dike. Read about its sense of duty, quiet warmth, money style, love and matches."
 h1: "Im-sul (Water Dog) Day Pillar"
 hanja: 壬戌

@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/byeongin
 alternate: /ilju/byeongin
-title: "Byeong-in Day Pillar (Fire Tiger): Traits & Love | Saju to the Minute"
+title: "Byeong-in Day Pillar (Fire Tiger): Traits & Love | Fortune Guide"
 description: "Byeong-in, the Fire Tiger day pillar, is a dawn sun over spring forest: a bold starter with sharp intuition. See its personality, work, money, love and matches."
 h1: "Byeong-in (丙寅) Day Pillar: The Fire Tiger"
 hanja: 丙寅

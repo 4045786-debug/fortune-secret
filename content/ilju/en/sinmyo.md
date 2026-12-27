@@ -4,7 +4,7 @@ lang: en
 category: ilju
 path: /en/ilju/sinmyo
 alternate: /ilju/sinmyo
-title: "Sin-myo Day Pillar (Metal Rabbit) Meaning | Saju to the Minute"
+title: "Sin-myo Day Pillar (Metal Rabbit) Meaning | Fortune Guide"
 description: "Sin-myo (Metal Rabbit) is a gardener's shears among spring flowers: detail-minded, practical and socially quick. Learn its strengths, work, money and love."
 h1: "Sin-myo (Metal Rabbit) Day Pillar"
 hanja: 辛卯

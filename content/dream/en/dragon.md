@@ -4,7 +4,7 @@ lang: en
 category: dream
 path: /en/dream/dict/dragon
 alternate: /dream/dict/dragon
-title: "Dragon Dream Meaning: Rising, Riding & More | Saju to the Minute"
+title: "Dragon Dream Meaning: Rising, Riding & More | Fortune Guide"
 description: "Dreaming of a dragon is one of the luckiest dreams in Korean tradition. Learn what rising, riding, resting, or falling dragons tend to mean for your plans."
 h1: "Dragon Dream Meaning"
 symbol_ko: 용
