@@ -73,7 +73,7 @@ export default {
       modeDatingDesc:'서로에게 끌리는 이유와 감정 표현 방식을 살펴보고, 오해나 답이 늦을 때 생기는 다툼을 줄이는 관계 팁을 확인해 보세요.',modeDatingTopics:'끌림 포인트|감정 표현|오해·읽씹 주의|관계 팁',
       modeMarriageDesc:'생활과 돈을 바라보는 기준, 현실적인 역할 분담을 살펴보고 오래 함께 지낼 때 안정감을 만드는 방법을 확인해 보세요.',modeMarriageTopics:'현실적인 합|경제·생활관|역할 분담|장기 안정성',
       modeCouplesDesc:'함께 사는 일상의 리듬과 스트레스를 푸는 방식을 살펴보고 서로의 기운을 북돋우는 태도와 실천 조언을 확인해 보세요.',modeCouplesTopics:'생활 리듬|스트레스 해소|서로를 살리는 태도|실천 조언',
-      resultTitle:'두 사람의 사주 궁합 비교',resultIntro:'각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.',personLabel:'성별 미선택',
+      resultTitle:'두 사람의 전통 궁합 비교',resultIntro:'각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.',personLabel:'성별 미선택',
       year:'연주',month:'월주',day:'일주',hour:'시주',dayMaster:'일간',elements:'오행',
       relationTitle:'일간 오행 관계',same:'두 사람이 공유하는 기준과 관심사를 바탕으로 편안한 공감대를 만들 수 있어요.',firstSupports:'{first}의 기운이 {second}에게 힘을 북돋워 함께 성장하기 좋은 조합이에요.',secondSupports:'{second}의 기운이 {first}에게 힘을 보태는 조합이에요.',firstControls:'{first} 쪽에서 방향을 빠르게 제안할 수 있어, {second}의 의견을 확인하면 조화가 좋아져요.',secondControls:'{second} 쪽에서 방향을 주도하기 쉬워, 서로의 선택권을 존중하는 것이 중요해요.',
       scoreTitle:'궁합 점수와 한줄 요약',complementTitle:'오행 보완 분석',cardsTitle:'분야별 궁합',adviceTitle:'관계를 위한 조언',communicationTitle:'성격·소통',affectionTitle:'연애·애정',friendshipTitle:'우정·신뢰',cooperationTitle:'현실·협업',

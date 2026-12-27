@@ -281,7 +281,7 @@ var UnseI18n = (() => {
         modeMarriageTopics: "현실적인 합|경제·생활관|역할 분담|장기 안정성",
         modeCouplesDesc: "함께 사는 일상의 리듬과 스트레스를 푸는 방식을 살펴보고 서로의 기운을 북돋우는 태도와 실천 조언을 확인해 보세요.",
         modeCouplesTopics: "생활 리듬|스트레스 해소|서로를 살리는 태도|실천 조언",
-        resultTitle: "두 사람의 사주 궁합 비교",
+        resultTitle: "두 사람의 전통 궁합 비교",
         resultIntro: "각자의 생년월일·달력·출생 시각으로 별도 명식을 계산했습니다.",
         personLabel: "성별 미선택",
         year: "연주",

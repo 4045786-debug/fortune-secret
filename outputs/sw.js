@@ -1,4 +1,4 @@
-const CACHE_NAME='fortune-secret-static-v142';
+const CACHE_NAME='fortune-secret-static-v143';
 const PRECACHE=[
   './','./index.html','./manifest.json','./saju-engine.js','./i18n.js','./result-share-cards.js','./assets/share-card-hanji-bg.png','./images/card-bg/saju-zodiac-bg.png','./images/zodiac-today-bg.png','./images/card-bg/gunghap-bg.png','./images/compatibility-card-bg.png',
   './fonts/DoHyeon-Regular.ttf','./fonts/Jua-Regular.ttf','./fonts/NotoSansKR-Korean-Variable.woff2','./fonts/NotoSansKR-Latin-Variable.woff2','./fonts/NotoSerifKR-Korean-Variable.woff2','./fonts/NotoSerifKR-Latin-Variable.woff2',
