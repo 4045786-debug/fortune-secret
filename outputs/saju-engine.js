@@ -3024,7 +3024,10 @@ var ManseryeokApp = (() => {
     const latestYear = baseYear + 12 * Math.floor((2004 - baseYear) / 12);
     const bornYears = Array.from({ length: 5 }, (_, i) => latestYear - 12 * i);
     const adviceOffset = hash4(`${date}|${sign.id}|year-advice`) % BIRTH_YEAR_ADVICE.length;
-    const birthYears = bornYears.map((year, index) => ({ year, score: scoreFor(`${date}|${sign.id}|${year}`), advice: BIRTH_YEAR_ADVICE_BY_YEAR[year] || BIRTH_YEAR_ADVICE[(index + adviceOffset) % BIRTH_YEAR_ADVICE.length] }));
+    const birthYears = bornYears.map((year, index) => {
+      const adviceIndex = (index + adviceOffset) % BIRTH_YEAR_ADVICE.length, advice2 = BIRTH_YEAR_ADVICE_BY_YEAR[year];
+      return { year, score: scoreFor(`${date}|${sign.id}|${year}`), advice: advice2 || BIRTH_YEAR_ADVICE[adviceIndex], adviceIndex: advice2 ? null : adviceIndex };
+    });
     const hour = TWELVE_HOURS[hash4(`${date}|${sign.id}|hour`) % TWELVE_HOURS.length];
     const fields2 = makeAdvice(sign, rawScore, day);
     const fieldAverage = Math.round(fields2.reduce((total, field) => total + field.score, 0) / fields2.length);

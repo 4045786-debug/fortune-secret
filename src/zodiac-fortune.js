@@ -61,7 +61,7 @@ export function buildZodiacFortune(zodiacId='rat',profile=null,now=new Date()){
   const latestYear=baseYear+12*Math.floor((2004-baseYear)/12);
   const bornYears=Array.from({length:5},(_,i)=>latestYear-12*i);
   const adviceOffset=hash(`${date}|${sign.id}|year-advice`)%BIRTH_YEAR_ADVICE.length;
-  const birthYears=bornYears.map((year,index)=>({year,score:scoreFor(`${date}|${sign.id}|${year}`),advice:BIRTH_YEAR_ADVICE_BY_YEAR[year]||BIRTH_YEAR_ADVICE[(index+adviceOffset)%BIRTH_YEAR_ADVICE.length]}));
+  const birthYears=bornYears.map((year,index)=>{const adviceIndex=(index+adviceOffset)%BIRTH_YEAR_ADVICE.length,advice=BIRTH_YEAR_ADVICE_BY_YEAR[year];return {year,score:scoreFor(`${date}|${sign.id}|${year}`),advice:advice||BIRTH_YEAR_ADVICE[adviceIndex],adviceIndex:advice?null:adviceIndex}});
   const hour=TWELVE_HOURS[hash(`${date}|${sign.id}|hour`)%TWELVE_HOURS.length];
   const fields=makeAdvice(sign,rawScore,day);
   const fieldAverage=Math.round(fields.reduce((total,field)=>total+field.score,0)/fields.length);
