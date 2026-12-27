@@ -17157,7 +17157,7 @@ ${mirrored.join("\n")}`);
       }
     });
     actions.append(saveButton, shareButton);
-    const doneButton = type === "compatibility" ? null : container.querySelector("#newYearDone,#tojeongDone,#readingDone,#zodiacDone");
+    const doneButton = container.querySelector("#newYearDone,#tojeongDone,#readingDone,#zodiacDone");
     if (doneButton) doneButton.before(actions);
     else container.append(actions);
     return actions;
