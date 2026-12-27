@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-empress, label: "The Empress"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Queen of Pentacles Tarot Card Meaning
 
-Warmth meets practicality in this figure, who tends home, people, and resources with equal care. Her energy is nurturing without losing sight of real-world needs.
+# Queen of Pentacles card meaning
 
-## The Imagery
+The face of this card is a person who cares for the house, people, and household matters with a warm hand. It is an energy that combines practical care and a generous heart.
 
-The queen sits on a throne carved with fruit and goat heads, cradling a pentacle in her lap. Roses and vines grow thick around her, and a rabbit darts in one corner. The scene speaks of fertile nature, vitality, and devotion to what is close at hand.
+## Card Picture
+
+The Queen sits on a throne decorated with fruit and goats, affectionately holding the Pentacle on her lap. There are roses and vines growing all around, and a rabbit is running around in one corner. It symbolizes the abundance of nature, vitality, and caring for what is close to you.
 
 ## Upright Meaning
-
-Upright, the card describes a grounded, caring approach. You can look after family and friends while keeping your own life steady and well run. It also favors healthy routines and making your living space comfortable.
+It refers to an attitude that combines a sense of reality and warmth. I tend to know how to lead a stable life while taking care of my family and people around me. It's also a good way to develop habits that take care of your body and mind and create a comfortable space. Their ability to enrich their lives by sharing what they have with those around them also stands out. Rather than making grand plans, taking care of the basics of life, such as eating, sleeping, and organizing, strengthens the overall flow.
 
 ## Reversed Meaning
-
-Reversed, caring for everyone else may leave you drained. Balance between home and outside duties may have slipped, or worry may come across as meddling. If daily life or health has been neglected, start by restoring basic routines.
+It shows that you are exhausted from taking care of others. There may be a loss of balance between household and outside work, or excessive worrying may be seen as interference. If you have neglected your household or health for a while, start by regaining your basic rhythm of life. Asking for help is also a wise choice to continue caring for a long time. The starting point for recovery is to give the same care to yourself as you do to others.
 
 ## Love, Work and Money
-
-- **Love:** Signals a comfortable, mutually supportive bond. Reversed, one partner may carry all the caregiving, so share the load.
-- **Work:** Practical skill and consideration both stand out. Reversed, redraw the line between work and personal time.
-- **Money:** Thrift balanced with generosity where it counts works well. Reversed, check whether spending on others has gone too far.
+- **Love:** It means a stable relationship where people are comfortable and take care of each other. If it's the other way around, it's easy for one person to take care of the care and get tired, so split up the roles.
+- **Work:** This is a time when practical sense and consideration shine together. In the reverse direction, we need to redefine the boundaries between work and life.
+- **Financial:** It is a good balance to manage living expenses frugally while spending generously where necessary. If the opposite is true, check whether you are spending too much on others.

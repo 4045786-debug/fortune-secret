@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-emperor, label: "The Emperor"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# King of Pentacles Tarot Card Meaning
 
-After years of steady building, a ruler surveys a well-fortified castle with quiet confidence. Here the journey of the Pentacles suit matures into lasting stability and responsibility.
+# King of Pentacles card meaning
 
-## The Imagery
+This is a card that shows the composure of a ruler who built a strong castle after a long period of hard work. This is a place where the flow drawn by the Pentacle suit is completed with mature stability and responsibility.
 
-The king sits on a throne decorated with bull heads, holding a scepter in one hand and a pentacle in the other. Grapes and vines are embroidered across his robe, and a solid castle rises behind him. The bull suggests endurance and earthy strength, while the grapes hint at a rich harvest.
+## Card Picture
+
+The king sits on a throne adorned with a bull's head, holding a scepter in one hand and a pentacle in the other. The hem of the dress is embroidered with grape clusters and vines, and behind it stands a strong castle. The bull represents persistence and the power of the earth, and the grapes represent a bountiful harvest.
 
 ## Upright Meaning
-
-Upright, the card points to financial security, practical leadership, and skill in managing resources. Decisions tend to rest on clear-eyed realism rather than mood.
+It means financial stability, pragmatic leadership, and skill in managing resources. Rather than being swayed by emotions, I tend to look at reality calmly and make responsible decisions. This is a time when it is easy to be a strong support for others. Rather than pursuing something new, it's closer to managing what has already been accomplished wisely. Because we make decisions from a long-term perspective based on accumulated experience, it is easy to gain the trust of those around us.
 
 ## Reversed Meaning
-
-Reversed, the drive for security may turn into stubbornness or a narrow focus on possessions. Watching only numbers and results can mean missing how people feel, and the urge to control may grow. Consider not just protecting what you have but what you want it to serve.
+It indicates a state in which the obsession with stability has changed into stubbornness or an excessively materialistic attitude. Because you only look at numbers and performance, you may lose sight of people's feelings, or your desire to control may become stronger. It's time to protect what you have and rethink what you want to do with it. With a little flexibility, the stability you have maintained can lead to broader relationships and opportunities.
 
 ## Love, Work and Money
-
-- **Love:** Suggests a stable, responsible bond with realistic shared plans. Reversed, avoid substituting gifts or status for emotional presence.
-- **Work:** Experience and judgment help you take the lead. Reversed, listen before deciding alone.
-- **Money:** Long-term management tends to bring a sense of security. Reversed, avoid risky moves driven by wanting more.
+- **Love:** This refers to a stable relationship in which you envision a realistic future together in a responsible manner. If it's the other way around, check to see if you're trying to replace your feelings with gifts or conditions.
+- **Work:** It is a flow where it is easy to take the initiative with experience and judgment. In the reverse direction, an attitude of listening to opinions is needed rather than making arbitrary decisions.
+- **Money:** Consistently managed finances tend to provide a sense of stability. If it's the other way around, be careful not to make risky decisions in the hopes of having more.

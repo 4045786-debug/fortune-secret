@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-emperor, label: "The Emperor"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Four of Pentacles Tarot Card Meaning
 
-Holding tight to what you have sits at the center of this card. It shows both the strength of protecting stability and the stiffness that comes when that grip goes too far.
+# Four of Pentacles card meaning
 
-## The Imagery
+The desire to hold on to what you have and not let go is at the center of this card. It shows both the power to maintain stability and the frustration when that power goes too far.
 
-A seated figure hugs one pentacle against their chest, balances another on their crown, and pins two more under their feet. A city stretches out behind, yet they keep their back to it, guarding their wealth with their whole body.
+## Card Picture
+
+A person sits on a chair and holds a pentacle tightly to his chest. One is placed on the crown above the head, and one more is placed under the two feet, as if protecting wealth with the whole body. The city stretches out behind him, but his back is turned toward it.
 
 ## Upright Meaning
-
-Upright, the card speaks of saving, budgeting, and setting boundaries around your resources. In uncertain times that caution often works like a shield. Clamp down on every change, though, and new chances find no room to enter.
+It refers to the attitude of protecting one's resources, such as saving, frugality, and setting boundaries. In times of uncertainty, this kind of caution tends to be a strong shield. However, if you only try to block change, it is easy to close the gap for new opportunities. Clenched hands keep us safe, but they also keep us from leaving our hands free to receive new things. It is helpful to distinguish whether what you are trying to keep is really valuable or just something you are used to and cannot let go of.
 
 ## Reversed Meaning
-
-Reversed, the grip begins to loosen. This can be healthy, a release of control and a willingness to share, or it can show spending that suddenly runs ahead of balance. Read the surrounding cards to see which applies.
+This is a trend where the clenched hands are gradually loosening. It could be a positive change where you let go of excessive control and learn to share, or on the contrary, it could be a sudden increase in spending that causes you to lose your balance. It is best to judge which one by looking at the surrounding cards and the situation. The anxiety that arises during the process of loosening your hands is a natural reaction, so you don't have to try to change everything at once.
 
 ## Love, Work and Money
-
-- **Love:** Commitment runs strong but may come across as possessive. Reversed, you may relax and give a partner more room.
-- **Work:** Good for holding a steady position. Reversed, try a new method instead of clinging to old habits.
-- **Money:** Favors trimming costs and building an emergency fund. Reversed, check for both sudden splurges and excessive tightness.
+- **Love:** Although you have a strong desire to protect the relationship, it can be seen as possessive or jealous. If it's the other way around, it's easy to open your mind a little more and give the other person some leeway.
+- **Work:** It is advantageous to keep your current position stable. In the reverse direction, it's time to experiment with new methods rather than sticking to familiar ones.
+- **Money:** This flow is suitable for reducing spending and building an emergency fund. If the opposite is true, check for both sudden large expenditures and excessive stinginess.

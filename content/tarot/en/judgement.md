@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Judgement Card Meaning
+# Judgment card meaning
 
-Something long asleep hears a call and rises, and that is the core image of card XX. Judgement invites you to review the past honestly and stand up again a little wiser.
+The scene where something that has been sleeping for a long time wakes up when it hears a call, that is the core of Judgment Card No. 20. It means to look back on past experiences, organize them, and then stand up again as a person who has grown to the next level.
 
-## The Imagery
-An angel on the clouds blows a trumpet hung with a banner. Below, people rise from open coffins, arms spread toward the sky. The trumpet stands for an inner voice or a new calling, and the rising figures for renewal after a long stillness.
+## Card Picture
+Above the clouds, angels blow trumpets with flags, and below, people rise from coffins with open arms and look up at the sky. The mountains and water in the distance form a cool and serene backdrop. The sound of the trumpet symbolizes an inner voice or a new calling, and people standing up symbolize rebirth from an old state. The cross drawn on the flag is also seen as symbolizing a balanced decision.
 
 ## Upright Meaning
-Upright, Judgement points to awakening, reckoning and a fresh start. Looking back objectively tends to make your lessons clear. It is a good moment to answer a question you have avoided or to reach out to someone again. Treat old mistakes as material for better choices, not as reasons for blame.
+The forward direction means enlightenment, settlement, and a new start. The judgment referred to here is not a judgment that punishes, but is closer to an opportunity to look at oneself in a new way. When you look back objectively at the past, it becomes clear what you have learned. It's a good time to make a decision you've been hesitant about for a long time or to reconnect with someone you've put off. Rather than blaming yourself for your past mistakes, use them as material for your next choice.
 
 ## Reversed Meaning
-Reversed, you may hear the call but hesitate to answer. Being too hard on yourself or leaving the past unresolved can keep you circling.
+The reverse is closer to the state of hearing a call but not being able to respond. It's easy to stay in the same place because you're too strict with yourself or because you can't sort out the past. It can also be read as a signal that you are not yet ready to make a decision. Listen to the direction you truly want rather than the opinions of those around you. Practicing forgiving yourself will help you move forward.
 
 ## Love, Work and Money
-- **Love:** Reflection reveals what you truly want. Reversed, check that old wounds are not clouding the present.
-- **Work:** Your efforts are reviewed and a next step opens. Reversed, strengthen your preparation before committing.
-- **Money:** This is a good time to overhaul how you manage money. Reversed, track repeated mistakes and correct them.
+- **Relationship:** It's easy to look back on past relationships and realize what you really want. If it's the other way around, check to see if past hurts are overshadowing the present.
+- **Work:** Your efforts will be evaluated and you will have the opportunity to take the next step. When the reverse is true, it is better to supplement your preparation rather than rushing to a conclusion.
+- **Money:** This is a good time to overhaul and redefine the way you manage your money. If it's the other way around, note the repeated mistakes and try to correct them.

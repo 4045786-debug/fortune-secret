@@ -2462,7 +2462,7 @@ var ManseryeokApp = (() => {
       dominant,
       low,
       distributionSummary,
-      corePersonality: `${dayStem} \uC77C\uAC04\uC740 ${stem.nature} ${stem.strength} ${stem.care} \uC77C\uC8FC ${pillars.day}\uC758 ${branchText}`,
+      corePersonality: `${dayStem} \uC77C\uAC04\uC740 ${stem.nature} ${stem.strength} ${stem.care} \uC77C\uC8FC ${pillars.day}\uC5D0\uC11C ${dayBranch}\uC758 ${branchText}`,
       cards,
       currentYear,
       currentYearPillar,
@@ -2968,6 +2968,15 @@ var ManseryeokApp = (() => {
     "\uC775\uC219\uD55C \uAC15\uC810\uC744 \uAFB8\uC900\uD788 \uD65C\uC6A9\uD558\uACE0, \uBB34\uB9AC\uD55C \uBCC0\uD654\uB294 \uC791\uC740 \uB2E8\uACC4\uB85C \uB098\uB220 \uBCF4\uC138\uC694.",
     "\uC57D\uC18D\uACFC \uC6B0\uC120\uC21C\uC704\uB97C \uBD84\uBA85\uD788 \uD558\uBA74 \uAD00\uACC4\uC640 \uC77C\uC758 \uADE0\uD615\uC744 \uC7A1\uAE30 \uC88B\uC2B5\uB2C8\uB2E4."
   ];
+  var BIRTH_YEAR_ADVICE_BY_YEAR = {
+    1956: "\uACBD\uD5D8\uC5D0\uC11C \uC5BB\uC740 \uAE30\uC900\uC744 \uC0B4\uB824 \uC775\uC219\uD55C \uC77C\uBD80\uD130 \uCC28\uBD84\uD788 \uC815\uB9AC\uD574 \uBCF4\uC138\uC694.",
+    1964: "\uC8FC\uBCC0\uC758 \uC870\uC5B8\uC744 \uCC38\uACE0\uD558\uB418 \uC911\uC694\uD55C \uC120\uD0DD\uC740 \uC790\uC2E0\uC758 \uC18D\uB3C4\uB85C \uC0B4\uD3B4\uBCF4\uC138\uC694.",
+    1976: "\uC0C8\uB85C\uC6B4 \uC81C\uC548\uC740 \uC870\uAC74\uACFC \uC77C\uC815\uC744 \uD655\uC778\uD55C \uB4A4 \uC2E4\uCC9C \uAC00\uB2A5\uD55C \uBC94\uC704\uBD80\uD130 \uC2DC\uC791\uD574 \uBCF4\uC138\uC694.",
+    1988: "\uC313\uC544 \uC628 \uC5ED\uB7C9\uC744 \uB4DC\uB7EC\uB0BC \uAE30\uD68C\uAC00 \uC788\uC2B5\uB2C8\uB2E4. \uC6B0\uC120\uC21C\uC704\uB97C \uC815\uD574 \uD558\uB098\uC529 \uC9C4\uD589\uD574 \uBCF4\uC138\uC694.",
+    2e3: "\uAD00\uC2EC \uBD84\uC57C\uB97C \uB113\uD788\uAE30 \uC88B\uC740 \uB54C\uC785\uB2C8\uB2E4. \uC791\uC740 \uC2DC\uB3C4\uB85C \uACBD\uD5D8\uC744 \uC313\uC544 \uBCF4\uC138\uC694.",
+    2012: "\uBC30\uC6C0\uACFC \uC0C8\uB85C\uC6B4 \uACBD\uD5D8\uC5D0 \uC5F4\uB9B0 \uD0DC\uB3C4\uAC00 \uB3C4\uC6C0\uC774 \uB429\uB2C8\uB2E4. \uBB34\uB9AC\uD558\uC9C0 \uB9D0\uACE0 \uD55C \uAC78\uC74C\uC529 \uAC00\uC138\uC694.",
+    2024: "\uC8FC\uBCC0\uC758 \uB530\uB73B\uD55C \uB3C4\uC6C0\uC744 \uBC1B\uC73C\uBA70 \uD3B8\uC548\uD55C \uC77C\uACFC\uB97C \uC774\uC5B4\uAC00 \uBCF4\uC138\uC694."
+  };
   function validBirthDate(value2) {
     if (typeof value2 !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value2)) return false;
     const date = /* @__PURE__ */ new Date(`${value2}T00:00:00Z`);
@@ -3009,16 +3018,18 @@ var ManseryeokApp = (() => {
     const date = todayLocal(now), hasBirth = validBirthDate(profile?.birthISO);
     const birthYear = hasBirth ? Number(profile.birthISO.slice(0, 4)) : null;
     const day = Math.floor(Date.UTC(...date.split("-").map(Number).map((v, i) => i === 1 ? v - 1 : v)) / DAY_MS2);
-    const score = scoreFor(`${date}|${sign.id}|${birthYear || "guest"}`);
-    const summary = score >= 84 ? "\uCC28\uBD84\uD788 \uC6C0\uC9C1\uC774\uBA74 \uC791\uC740 \uC131\uACFC\uB97C \uB9CC\uB4E4\uAE30 \uC88B\uC740 \uD558\uB8E8\uC608\uC694." : score >= 73 ? "\uC8FC\uBCC0\uACFC \uD638\uD761\uC744 \uB9DE\uCD94\uBA70 \uC2E4\uC18D\uC744 \uC0B4\uD53C\uAE30 \uC88B\uC740 \uB0A0\uC774\uC5D0\uC694." : "\uC18D\uB3C4\uB97C \uB0AE\uCD94\uACE0 \uC911\uC694\uD55C \uC77C\uBD80\uD130 \uC815\uB9AC\uD558\uBA74 \uD55C\uACB0 \uD3B8\uC548\uD574\uC694.";
+    const rawScore = scoreFor(`${date}|${sign.id}|${birthYear || "guest"}`);
     const zodiacIndex = ZODIACS.findIndex((item) => item.id === sign.id);
     const baseYear = 1956 + (zodiacIndex - 8 + 12) % 12;
     const latestYear = baseYear + 12 * Math.floor((2004 - baseYear) / 12);
     const bornYears = Array.from({ length: 5 }, (_, i) => latestYear - 12 * i);
     const adviceOffset = hash4(`${date}|${sign.id}|year-advice`) % BIRTH_YEAR_ADVICE.length;
-    const birthYears = bornYears.map((year, index) => ({ year, score: scoreFor(`${date}|${sign.id}|${year}`), advice: BIRTH_YEAR_ADVICE[(index + adviceOffset) % BIRTH_YEAR_ADVICE.length] }));
+    const birthYears = bornYears.map((year, index) => ({ year, score: scoreFor(`${date}|${sign.id}|${year}`), advice: BIRTH_YEAR_ADVICE_BY_YEAR[year] || BIRTH_YEAR_ADVICE[(index + adviceOffset) % BIRTH_YEAR_ADVICE.length] }));
     const hour = TWELVE_HOURS[hash4(`${date}|${sign.id}|hour`) % TWELVE_HOURS.length];
-    const fields2 = makeAdvice(sign, score, day);
+    const fields2 = makeAdvice(sign, rawScore, day);
+    const fieldAverage = Math.round(fields2.reduce((total, field) => total + field.score, 0) / fields2.length);
+    const score = Math.max(Math.min(...fields2.map((field) => field.score)), Math.min(Math.max(...fields2.map((field) => field.score)), fieldAverage + Math.max(-5, Math.min(5, rawScore - fieldAverage))));
+    const summary = score >= 84 ? "\uCC28\uBD84\uD788 \uC6C0\uC9C1\uC774\uBA74 \uC791\uC740 \uC131\uACFC\uB97C \uB9CC\uB4E4\uAE30 \uC88B\uC740 \uD558\uB8E8\uC608\uC694." : score >= 73 ? "\uC8FC\uBCC0\uACFC \uD638\uD761\uC744 \uB9DE\uCD94\uBA70 \uC2E4\uC18D\uC744 \uC0B4\uD53C\uAE30 \uC88B\uC740 \uB0A0\uC774\uC5D0\uC694." : "\uC18D\uB3C4\uB97C \uB0AE\uCD94\uACE0 \uC911\uC694\uD55C \uC77C\uBD80\uD130 \uC815\uB9AC\uD558\uBA74 \uD55C\uACB0 \uD3B8\uC548\uD574\uC694.";
     const ownSign = getUserZodiac(profile);
     return { date, dateText: new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now), sign, score, summary, keywords: sign.keywords, fields: fields2, birthYears, hour: `${hour.name} (${hour.range})`, color: sign.color, direction: sign.direction, activity: sign.activity, ownZodiac: ownSign?.id || null, birthYear, hasBirth };
   }

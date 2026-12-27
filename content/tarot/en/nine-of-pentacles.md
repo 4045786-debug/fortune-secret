@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-empress, label: "The Empress"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Nine of Pentacles Tarot Card Meaning
 
-A sense of calm comes from walking through a garden you planted yourself. This card celebrates independence, refinement, and enjoying the fruits of steady work.
+# Nine of Pentacles card meaning
 
-## The Imagery
+This card conveys the serenity of a person leisurely strolling through a garden he or she has cultivated. It refers to independence, dignity, and the joy of enjoying the fruits of one’s efforts.
 
-A finely dressed woman stands among heavy grapevines, a hooded falcon perched on her gloved hand. Nine pentacles surround her, and a small snail creeps near her feet. The trained bird hints at self-discipline, while the snail recalls slow, patient progress.
+## Card Picture
+
+A finely dressed woman stands in a garden full of grapes, and a hooded hawk sits on her gloved hands. Nine pentacles are placed around it, and a snail crawls at its feet. A tamed hawk reminds us of restraint, and a snail reminds us of a slow but steady pace.
 
 ## Upright Meaning
-
-Upright, the card points to standing on your own, financially and emotionally. You can enjoy what you have built without leaning on others, and time alone often feels satisfying. A modest treat or some real rest is well earned.
+It means the power to stand on your own financially and emotionally. It is easy to enjoy what you have accumulated without relying on others, and feel satisfied even when you are alone. This is a time when it’s okay to allow yourself a little luxury or a break. This card also recommends spending time improving your tastes and quality of life. It is the result of self-control and patience, so it is important to have an attitude of acknowledging yourself.
 
 ## Reversed Meaning
-
-Reversed, outward ease may not match inner reality. You might be stretching to impress others or depending heavily on someone else's support. It can also describe working so hard that you never pause to enjoy what you have achieved.
+It represents a state where the outward composure and inner feelings are at odds. You may be pushing yourself too hard to show off to others, or you may be overly dependent on others financially. It may be that you are so focused on work that you are unable to enjoy what you have achieved. If you reflect on what freedom you really want, you can take a step back from unnecessary competition.
 
 ## Love, Work and Money
-
-- **Love:** People who feel whole on their own tend to build healthy partnerships. Reversed, hidden loneliness or dependence may grow, so be honest.
-- **Work:** Independent effort is likely to be recognized. Reversed, focus on substance over image.
-- **Money:** Careful management may bring a sense of comfort. Reversed, cut spending driven by appearances.
+- **Love:** It is easier for a person who is fulfilled alone to form a healthy relationship. If the opposite is true, you may hide your loneliness or become more dependent on the other person, so be honest.
+- **Work:** This is a good flow to work independently and be recognized for your achievements. In the reverse direction, it is better to focus on substance rather than appearance.
+- **Money:** This is a time when it is easy to feel relaxed thanks to the management you have done so far. If it's the other way around, try reducing your expenses for saving face.

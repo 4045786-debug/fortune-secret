@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The World Card Meaning
+# The World card meaning
 
-The long journey of the Major Arcana closes its circle with card XXI. The World celebrates a goal reached and a cycle completed, while keeping the door open to whatever comes next.
+The long journey of the Major Arcana comes full circle in World Card 21. This card shows the sense of accomplishment of achieving a goal and ending a cycle, as well as an open mind toward the next journey.
 
-## The Imagery
-Inside a large oval wreath of laurel, a figure dances lightly, holding a wand in each hand. In the four corners appear an angel, an eagle, a lion and a bull. The wreath represents completion and the turning of cycles, and the four figures suggest the four elements in full balance.
+## Card Picture
+A figure dances lightly within a large oval wreath made of laurel leaves. Each hand holds a stick, and at the four corners are the faces of an angel, an eagle, a lion, and a bull. The wreath symbolizes completion and circulation, and the four shapes symbolize the state in which the four elements that make up the world are evenly prepared. The cloth wrapped around the figure represents free-flowing energy.
 
 ## Upright Meaning
-Upright, The World signals completion, integration and achievement. Work you have invested in for a long time tends to bear fruit and earn recognition. Having finished one stage well, you can widen your horizons.
+The forward direction means completion, integration, and achievement. It is a time when work that has been put in for a long time bears fruit and it is easy for one's efforts to be recognized. Scattered experiences and relationships become one and the big picture begins to appear. As you successfully complete one stage, it is good to expand your horizons to a wider stage or new experience. After you have fully celebrated what you have achieved, draw up your next goal.
 
 ## Reversed Meaning
-Reversed, one last step remains. You may be close to the finish yet keep delaying it, or an unfinished task may weigh on you. Perfectionism can be the real obstacle, so break what is left into smaller pieces.
+The reverse direction is closer to the last step remaining. You may be almost there, but you may be putting off finishing or feeling anxious about unfinished tasks. The burden of trying to finish it perfectly can actually hold you back. After looking at what's holding your mind, it's a good idea to break down the remaining tasks into small pieces and organize them one by one.
 
 ## Love, Work and Money
-- **Love:** The relationship tends to settle into deep understanding. Reversed, wrap up postponed promises or talks.
-- **Work:** This is a strong time to finish projects and get credit. Reversed, do not skip the final review.
-- **Money:** You may near a savings goal or reach new stability. Reversed, settle outstanding accounts first.
+- **Love:** It is easy to reach a stage where the relationship is stable and you understand each other deeply. If it's the other way around, try ending any promises or conversations you've put off.
+- **Work:** This is a good flow to complete a project and receive recognition for your achievements. When in reverse, it is important not to neglect the final inspection.
+- **Financial:** It is easy to reach your goal amount or stabilize your finances. In the reverse direction, it is better to process the unfinished settlement first.

@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Magician Tarot Card Meaning
+# The Magician card meaning
 
-If the Fool sets out on the road, the Magician rolls up their sleeves and starts building. This card is about turning ideas into something real.
+The power to bring thoughts to reality, the Wizard card is a card that says, “Now it’s your turn to try it yourself.” Once the Fool is out on the road, the Wizard begins to build something with the tools at hand.
 
-## The Imagery
+## Card Picture
 
-A figure stands with one arm raised toward the sky and the other pointing to the ground. On the table in front of them lie a wand, a cup, a sword and a pentacle, the four tools of the tarot suits. An infinity loop floats overhead, suggesting limitless possibility.
+A person stands with one hand stretched out to the sky and the other hand stretched out to the ground. It is a gesture intended to become a conduit that receives energy from above and moves it downward. There are wands, cups, swords, and pentacles on the table in front, indicating that the necessary materials are already prepared, and above the head is a figure-eight ring symbolizing infinity.
 
 ## Upright Meaning
-
-Upright, the Magician says you already have what you need. Communication, persuasion and practical skill tend to be sharp now, so pitch the idea or make the first move. The key is focus. Pour your energy into one clear goal instead of juggling every talent at once.
+This can be interpreted as meaning that the conditions are ripe to put plans into action. Your speaking skills, skills, and ability to persuade people are easily revived, making it good for making presentations, negotiations, or taking the first step in a new job. The key is focus. The more you focus your energy on one goal rather than trying multiple talents at once, the clearer the results will be. You already have what you need at your fingertips, so count what you have first rather than what you lack.
 
 ## Reversed Meaning
-
-Reversed, ability is present but scattered, so results stay thin. The card can also warn of smooth talk, yours or someone else's. Double-check promises, and ask whether you are underselling what you can actually do.
+It's easy to reflect on a situation where you have talent, but your direction is scattered and little tangible results are achieved. There is a possibility that you may inflate your skills by relying on superficially plausible words, or on the contrary, you may be swayed by someone's flashy speech. It is a good idea to check your promises and contracts one more time, and to see if you are underestimating your abilities.
 
 ## Love, Work and Money
-
-- **Love:** Upright, confidence makes it easy to take the lead. Reversed, see whether words and actions match.
-- **Work:** You excel at turning plans into results. Reversed, finish open tasks before starting new ones.
-- **Money:** Skills can become income. Reversed, be wary of offers that sound too good.
+- **Love:** If the direction is positive, it is a good time to actively express your charm and lead the relationship. In the reverse case, it is safer to calmly observe whether the other person's words and actions match.
+- **Work:** Stands out for its ability to turn ideas into actual results. In the reverse direction, it is a signal to take care of what needs to be completed rather than getting things done.
+- **Money:** It's easy to see a way to connect your skills or talents to income. When the reverse is true, be wary of overly sweet offers.

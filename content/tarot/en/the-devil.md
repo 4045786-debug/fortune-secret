@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Devil Card Meaning
+# The Devil card meaning
 
-The Devil is less about evil outside you than about the habits and cravings that quietly hold you in place. Card XV shows that naming what binds you is the first step to loosening it.
+Contrary to the scary picture, what the Devil card number 15 reflects is not the monster outside, but the habits and greed that bind us. From the moment you realize what you are being dragged into, you will also begin to see a way out.
 
-## The Imagery
-A horned figure with bat-like wings crouches on a pedestal. Below, a man and a woman stand with chains around their necks, yet the chains hang loosely enough to lift off. That detail is the heart of the card: much of what keeps us stuck is something we have agreed to.
+## Card Picture
+A being with bat wings and horns sits on a pedestal, while a man and a woman stand below him with chains around their necks. One thing to note is that the chain is loose enough that you can take it off yourself. The small horns and tails on the two people's heads represent an appearance accustomed to desire. This scene can be read to mean that much of the force that binds us is our self-sanctioned obsession.
 
 ## Upright Meaning
-Upright, the card points to attachment, temptation and dependence. You may be drawn to a hard-to-break habit or a relationship built mainly on gain. Pick one draining pattern and give it a name.
+The positive direction means a state in which the mind is caught up in desire, dependence, and temptation. This is a time when it is easy to be drawn into habits that are difficult to break or relationships that only pursue profit. On the other hand, it is also an opportunity to face your desires honestly without hiding them. Desire itself is not a bad thing, the problem is how we are swayed by it. Pick one pattern that is tiring you and name it.
 
 ## Reversed Meaning
-Reversed, the chains are often coming off. You are more likely to step back from an unhealthy pull and reclaim control. Stay mindful, though, since similar temptations can return.
+The reverse direction is often read as a flow that unwinds a chain. It's easy to distance yourself from long-standing relationships or habits and regain control. However, if you let your guard down, similar temptations may come back. If you need help, talking to someone you trust is a good first step. Even if it's a small change, it's good to make it consistently.
 
 ## Love, Work and Money
-- **Love:** Strong attraction is present, so keep it from turning possessive. Reversed, you can let go of unhealthy patterns.
-- **Work:** Chasing rewards too hard may wear you down. Reversed, find the courage to step away from unfair terms.
-- **Money:** Review impulse spending or debt cycles. Reversed, it is a good moment to reset your habits.
+- **Love:** There is a strong attraction, but you need to make sure it does not turn into obsession or possessiveness. The reverse gives you the power to let go of unhealthy relationship patterns.
+- **Work:** It is easy to burn yourself out if you are too tied to performance or rewards. When the situation is reversed, have the courage to take a step back from unreasonable conditions.
+- **Money:** It is time to check the patterns of being attracted to money, such as impulse purchases or debt. If it's reversed, it's a good trend to correct your spending habits.

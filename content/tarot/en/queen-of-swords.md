@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/queen-of-cups, label: "Queen of Cups"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Queen of Swords Tarot Card Meaning
 
-Some advice can only come from someone who has been through it. The Queen of Swords sees through situations with judgment sharpened by past hardship.
+# Queen of Swords card meaning
 
-## The Imagery
+There is simple advice that only someone who has been through it can give. The Queen of Swords is a person who sees through the situation with judgment refined through pain, and speaks what is necessary rather than what is pleasant to hear.
 
-Seated in profile on a throne above the clouds, the queen holds a sword upright in her right hand. Her left hand extends outward as if welcoming or requesting something. Butterflies carved on the throne and a lone bird overhead suggest free thinking, and her high seat reflects an objective view.
+## Card Picture
+
+The queen sits in profile on a throne towering above the clouds, holding a sword upright in her right hand. The left hand is extended forward as if asking for something or welcoming something. The butterfly carved on the throne and a bird flying in the sky symbolize free thinking, and the high position symbolizes an objective perspective that is not swayed by emotions.
 
 ## Upright Meaning
-
-Upright, she represents clear thinking, independence, and principled decisions. She gets to the heart of messy situations and draws firm boundaries when needed. Her honesty is fair, which tends to earn trust. She has turned old pain into wisdom rather than bitterness.
+It means clear thinking, independence, and principled judgment. You have the power to get to the bottom of complex situations and draw a firm line when necessary. Thanks to their honest but fair attitude, it is easy to gain the trust of those around them. It also contains the meaning of turning past experiences into wisdom rather than resentment, encouraging you to make your own judgments and decisions.
 
 ## Reversed Meaning
-
-Reversed, objectivity can tip into coldness, or criticism lands as cruelty. Closing off emotionally to avoid getting hurt may create distance. Even accurate words depend on delivery, and admitting your own hurt often clears your thinking.
+This is a condition in which coldness is expressed excessively, or criticism is expressed in a hurtful way. In order to avoid getting hurt, we keep our emotions closed, which creates distance from people. It is good to remember that even the right words can have different results depending on how they are delivered. Acknowledging the disappointment in your heart actually clears your judgment.
 
 ## Love, Work and Money
-
-- **Love:** Stating what you want builds a healthy relationship. Reversed, defensiveness may push people away.
-- **Work:** You shine in roles that call for analysis or advice. Reversed, ease up on perfectionism.
-- **Money:** Rules, not moods, guide your spending. Reversed, don't block necessary expenses through overcontrol.
+- **Love:** Build a healthy relationship by clearly stating what you want and what you don't want. Conversely, a defensive attitude can create distance.
+- **Job:** Easy to demonstrate skills in positions that require analysis, evaluation, and advice. When it's reversed, let go of some of your excessive perfectionism.
+- **Money:** It is stable by managing money based on standards rather than emotions. If it's the other way around, check to see if you're blocking essential spending through excessive control.

@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Queen of Wands Card Meaning
+# Queen of Wands card meaning
 
-Seated proudly with a sunflower in hand and a black cat at her feet, the Queen of Wands draws people in with warmth and self-assurance.
+The Queen of Wands, who sits proudly with a sunflower in her hand and a black cat at her feet, is a card that draws people in with its warmth and confidence. It is characterized by a bright energy that energizes those around it.
 
-## The Imagery
+## Card Picture
 
-The queen sits on a throne carved with lions, holding a staff in one hand and a sunflower in the other. The sunflower is often read as bright vitality, the lions as courage, and the black cat as intuition and a private, mysterious side.
+The queen sits on a lion-decorated throne, holding a staff in one hand and a sunflower in the other. The sunflower symbolizes bright vitality, the lion symbolizes courage, and the black cat at your feet symbolizes intuition and your own secret side. The posture of sitting with legs spread and looking straight ahead shows confidence without hesitation.
 
 ## Upright Meaning
-
-Confidence, sociability, and lively leadership are central. Your presence tends to brighten a room, and you can juggle many tasks without losing your ease. Opportunities often follow when you let your charm and opinions show, so say clearly what you want.
+It stands for confidence, sociability, and energetic leadership. It is a time when your presence that brightens those around you increases and you do not lose your composure while taking care of several things at the same time. Good opportunities are likely to follow when you don't hide your charms and opinions, so make sure you clearly say what you want to say. Thanks to the warmth of caring for those around you, people naturally gather together and it is easy to receive help.
 
 ## Reversed Meaning
-
-Reversed, confidence may waver, or the wish to be noticed can turn into jealousy or stubbornness. You might also be worn out from taking on too much. Refilling your own energy before caring for everyone else is the way back to balance.
+It is a state in which one's confidence is shaken or, conversely, the desire to be noticed is excessive, which manifests as jealousy or stubbornness. It's possible that you're exhausted from taking on too much. The way to regain balance is to take time to replenish your energy first before taking care of others. It is easy to regain confidence if you reflect on what you really want rather than what others think.
 
 ## Love, Work and Money
-
-- **Love:** Upright, your appeal shines and attraction comes easily. Reversed, check that jealousy or possessiveness is not stifling the relationship.
-- **Work:** You shine in roles that lead people and set the tone. Reversed, share tasks to lighten the load.
-- **Money:** Confident choices tend to lead to income. Reversed, rein in mood-driven spending.
+- **Love:** The positive direction is one where charm stands out and it is easy to win favor. On the reverse side, see if jealousy or possessiveness is frustrating your relationship.
+- **Work:** This is the time to shine in the role of leading people and creating an atmosphere. If it's the other way around, reduce the burden by dividing the work.
+- **Money:** Confident judgment can easily lead to income. In the reverse case, it is better to control consumption according to mood.

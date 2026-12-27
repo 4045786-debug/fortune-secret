@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Two of Wands Card Meaning
+# Two of Wands card meaning
 
-Having something in hand while gazing at a bigger horizon is the tension at the heart of the Two of Wands. It is time to study the map before choosing a route.
+You already have something in your hands, but the mind is looking forward to the wider world. The 2 of Wands shows the worries of that crossroads. Before departure, lay out the map and plan your next move.
 
-## The Imagery
+## Card Picture
 
-A figure stands on a castle wall holding a small globe and looking out across the sea. One staff is gripped in hand while another is fixed to the wall, as if weighing present security against what lies beyond.
+A figure standing on a castle wall holds a small globe in one hand and looks out over the sea. One stick is held in the hand and the other is fixed to the wall, which can be read as a balance between current stability and new possibilities. The fact that the character is wearing luxurious clothes shows that he or she already has some foundation.
 
 ## Upright Meaning
-
-This card speaks of long-term planning, choosing a direction, and the wish to expand your reach. Compare your options with the big picture in mind, but set a deadline so planning does not replace doing.
+It refers to long-term planning, career choice, and the will to expand the scope of activities. Since it is time to set the next goal after achieving the first result, it is good to compare options while looking at the big picture. However, it is helpful to set a date for your decision so that the planning does not take too long. This card's attitude is to listen to advice from those around you but make the final decision yourself.
 
 ## Reversed Meaning
-
-Reversed, fear of leaving familiar ground may be delaying a decision. The plan might feel too large, or you may lack the information to feel sure. Try one small step you can actually test.
+It can be seen as a state of postponing decisions due to fear of leaving a familiar place. You may feel overwhelmed because your plans are too big, or you may feel unsure due to lack of information. Rather than trying to do everything all at once, start by taking small, identifiable steps. Or, you may have made a plan, but hesitate because the direction doesn't match with the person you'll be with.
 
 ## Love, Work and Money
-
-- **Love:** Upright, you may be thinking seriously about where a relationship is headed. Reversed, you could feel torn between what you have and what might be, so honest talk helps.
-- **Work:** Good for weighing a move, an expansion, or work that crosses borders. Reversed, allow a little more preparation time.
-- **Money:** A fitting time for mid- to long-term financial plans. Reversed, test your hopes against real numbers.
+- **Love:** The forward direction is a flow that seriously envisions the future of the relationship. In the reverse direction, it's easy for your mind to waver between your current relationship and other possibilities, so an honest conversation is necessary.
+- **Work:** It's a good idea to consider options that broaden your scope, such as changing jobs, expanding, or working abroad. If it's the other way around, it's better to allow a little more preparation time.
+- **Money:** Now is the right time to make mid- to long-term plans. When in reverse, check your plan with specific numbers rather than vague expectations.

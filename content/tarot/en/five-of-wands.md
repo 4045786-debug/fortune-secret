@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Five of Wands Card Meaning
+# Five of Wands card meaning
 
-Five figures swinging staffs in every direction look less like a battle and more like a noisy scrimmage. The Five of Wands describes competition and clashing opinions that, handled well, sharpen your skills.
+The sight of five people tangled up swinging sticks was more like a commotion with their voices clashing rather than a fight. The 5 of Wands represents the process of refining your skills through competition and disagreement. This is a card where what you learn in the process is more important than winning or losing.
 
-## The Imagery
+## Card Picture
 
-Five young people each hold a staff and spar in different directions. No one appears hurt, so the scene reads more like practice or rough play than real combat.
+Five young people each hold a stick and compete in different directions. Since no one appears to be seriously injured, the tension is read as more like practice or play than a real battle. The fact that each person dresses differently means that different backgrounds and ideas come together.
 
 ## Upright Meaning
-
-Expect competition, debate, and minor friction. With so many voices it can be hard to reach agreement, yet the process often tests ideas and leads to better answers. Clear rules and a shared goal keep rivalry from turning personal and make it a chance to grow.
+It refers to a period of increased competition, debate, and petty conflict. There are so many opinions that it is difficult to organize them, but in the process, your thoughts can be strengthened and better answers can come out. If you make the rules and goals clear so that they do not turn into emotional fights, competition becomes an opportunity for growth. If it is a competition within a set framework, such as sports or contests, it becomes a good stage to show off your skills.
 
 ## Reversed Meaning
-
-Reversed, you may be avoiding conflict because it feels exhausting, or a draining dispute may finally be winding down. Problems that are only buried tend to return larger, so pick the single most important issue and talk it through calmly.
+You can either cover up the conflict because you are tired of clashing, or, on the contrary, see it as a way to escape from a wasteful fight. Avoiding problems can easily lead to them becoming bigger later, so pick just one key issue and talk about it calmly. There is room to find agreement. If you decide in advance where you can make concessions, the conversation will go much smoother.
 
 ## Love, Work and Money
-
-- **Love:** Upright suggests small arguments or a rival appearing. Reversed, tension eases, but do not let quiet resentment pile up.
-- **Work:** Competitive pitches or heated meetings are likely. Reversed, step back from pointless power struggles.
-- **Money:** A time to compare prices and negotiate. Reversed, put any disputed money matter in writing.
+- **Love:** The positive direction is one in which small arguments may become frequent or competitors may appear. In the reverse direction, the conflict subsides, but it is good to be careful not to let disappointment build up.
+- **Work:** Competitive presentations or intense meetings are expected. If it's the other way around, it's better to take a step back from the unnecessary war of nerves.
+- **Money:** This is the time to compare prices and negotiate. In the reverse case, document any disputed financial issues.

@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Sun Card Meaning
+# The Sun card meaning
 
-Bright, open and unguarded, card XIX carries the feeling of a cloudless noon. Often called the most cheerful card in the Major Arcana, it says things go well when you show up as yourself.
+Sun card number 19 contains an energy as bright and unconcealed as a cloudless day. It is considered the most cheerful card of the Major Arcana, and conveys the message that things will turn out well when you reveal yourself as you are.
 
-## The Imagery
-Beneath a large sun, a child rides a white horse in front of a wall lined with sunflowers, waving a red banner. The child is unclothed, arms spread wide, smiling. The child and horse stand for innocence and joy, while the sunflowers show life turning eagerly toward the light.
+## Card Picture
+In front of a wall full of sunflowers under the big sun, a child is riding a white horse and waving a red flag. The child spreads his arms and smiles brightly, without any clothes on. The child and white horse symbolize innocence and joy, and the sunflower symbolizes life force growing toward the light. The fence behind it represents a safe and protected environment, while the red flag represents vibrant energy.
 
 ## Upright Meaning
-Upright, The Sun brings success, vitality and confidence. Effort tends to produce visible results, and recognition often follows. Sharing an idea or talent you have kept to yourself is likely to be well received. Spreading good cheer around you lifts the mood for everyone.
+Upright signifies success, vitality, and confidence. It is a time when you can see the results of your efforts and receive recognition from those around you. If you reveal your hidden thoughts or talents, you may receive a positive response. Activities such as moving your body or getting some sunlight can also often help boost your mood. If you share your happy thoughts with those around you, your luck will also brighten.
 
 ## Reversed Meaning
-Reversed, the light is temporarily behind a cloud. You might not fully enjoy a good stretch, or overconfidence could make you miss details. Results may come later than hoped, but the direction is still sound.
+The reverse direction is closer to the state where the light is briefly obscured by clouds. Even in a good flow, it is easy to not feel enough joy or to be overly confident and miss the details. Even if the results come later than expected, it does not mean that the direction itself is wrong. Lower your expectations a little and take a look at what you have. Joy can be found not in grand achievements but in small, everyday things.
 
 ## Love, Work and Money
-- **Love:** Open affection warms the bond. Reversed, mention small hurts before they pile up.
-- **Work:** Achievements are noticed and praised. Reversed, double-check finishing details, especially on tasks you feel sure about.
-- **Money:** Income steadies and plans move smoothly. Reversed, trim spending driven by mood.
+- **Love:** Honest expressions make relationships warmer. If it's the other way around, don't store up small regrets in your heart and try to lightly share them.
+- **Work:** This is a good flow for achievements to be revealed and recognized. In the reverse direction, the more confident you are, the better it is to do a thorough final inspection.
+- **Money:** Your income will be stable and it will be easier for your plans to stay on track. If it's the other way around, try reducing your spending a little based on your mood.

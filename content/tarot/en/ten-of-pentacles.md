@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/ten-of-cups, label: "Ten of Cups"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Ten of Pentacles Tarot Card Meaning
 
-Wealth that outlasts one lifetime and is shared across generations is the scene painted here. Family, legacy, and enduring stability form the core of the card.
+# 10 of Pentacles card meaning
 
-## The Imagery
+This is a card depicting the prosperity enjoyed by multiple generations beyond the accomplishments of one person. Family, legacy, and lasting stability are key themes.
 
-Beneath a stone archway, a white-bearded elder strokes two dogs while a young couple and a child stand nearby. Ten pentacles are arranged in the pattern of the Tree of Life, framing the whole picture. What one generation builds becomes the foundation for the next.
+## Card Picture
+
+Under the gate, an old man with a white beard is petting two dogs, and a young couple and a child are standing next to him. The ten pentacles are arranged in the shape of the tree of life, wrapping around the entire scene. This can be interpreted as meaning that what is accumulated over generations becomes the foundation of a community.
 
 ## Upright Meaning
-
-Upright, the card signals long-built financial security, family support, tradition, and belonging. Decisions tend to go smoothly when you weigh lasting value over quick gain. Matters involving many people, such as a home or family events, look favorable.
+It means financial security, family support, tradition, and a sense of belonging built over time. Decisions tend to be smoother when you think about long-term value rather than immediate benefits. Good flow is expected in matters involving multiple people, such as at home or family events. As the final stage of the Pentacle number card, it can be seen as a material flow reaching completion. The perspective that what you build now can become a foundation to pass on to someone later adds depth to your choice.
 
 ## Reversed Meaning
-
-Reversed, tension may arise where money and family meet, such as inheritance or shared property. Inherited expectations can feel heavy, or you may want to step away from tradition and chart your own path. When stability wobbles, clear records and agreements help.
+It indicates a state in which tension is likely to arise due to issues involving money and family, such as inheritance or family property. You may feel like inherited expectations are a burden, or you may want to break away from familiar traditions and find your own path. When stability is shaken, it is better to keep records and agreements clear. Rather than choosing whether to keep or change a tradition, it is helpful to divide the perspective into what to keep and what to change.
 
 ## Love, Work and Money
-
-- **Love:** Often tied to long-term plans like marriage or starting a family. Reversed, sort out differing family expectations first.
-- **Work:** Good for building lasting structures and trust. Reversed, old habits in an organization may get in the way.
-- **Money:** Suits long-range planning and household finances. Reversed, talk early to prevent misunderstandings about money.
+- **Love:** It's easy to connect with the long-term picture of marriage and family. If it is the other way around, there is a need to first reconcile the differences in expectations and values ​​of both families.
+- **Work:** It is advantageous for building long-lasting structures and trust. In the reverse direction, old practices within an organization can become a stumbling block.
+- **Money:** This flow is suitable for long-term planning and organizing family finances. If it's the other way around, talk about it in advance to avoid any misunderstandings surrounding money issues.

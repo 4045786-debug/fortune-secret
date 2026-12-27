@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Ace of Cups Tarot Card Meaning
+# Ace of Cups card meaning
 
-Think of this card as a spring breaking through dry ground. It tends to appear when love, compassion, or a fresh wave of feeling is ready to pour into your life.
+This is a card depicting the moment when the spring in your heart first bursts forth. It often comes out when new emotions that are difficult to put into words, such as love, comfort, and emotion, begin to build up.
 
-## The Imagery
+## Card Picture
 
-A hand reaches out of a cloud holding a cup that overflows in five streams into a pond below. A white dove descends with a small wafer in its beak, a traditional sign of grace arriving from above.
+A hand emerges from the clouds and holds an overflowing cup, from which five streams of water pour into the pond below. A dove comes down towards the cup carrying a small disk in its mouth, which is interpreted to represent a gift from above and a pure heart. The lotus flower blooming in the pond shows emotions blooming cleanly. The fact that a hand comes out of a cloud can be interpreted as meaning that this feeling is given as a gift rather than something that must be earned through hard work.
 
 ## Upright Meaning
-
-Upright, the Ace points to a new relationship, a renewed friendship, or a heart that feels alive again after a dry stretch. Kindness from others may land more deeply than usual, and self-care often comes more naturally. Intuition can feel unusually clear.
+It refers to the flow of new affection, friendship, or the revival of a long-dry heart. It is a time when it is easy to feel deeply touched by the kindness we received from someone or to develop feelings of caring for ourselves. Relationships tend to open more gently when you express your emotions rather than hide them, and your artistic inspiration and intuition may become clearer than usual. You may also get an opportunity to open your mind with someone you have an awkward relationship with.
 
 ## Reversed Meaning
-
-Reversed, the cup seems blocked rather than spilled. Feelings may stay bottled up, or you might be giving so much that you feel empty. This is less a warning than an invitation to refill your own cup before pouring for others.
+If the glass is overturned, it means that emotions cannot flow out and are pooled inside. You may not be able to say what you like, or you may feel empty because you are tired of giving. Rather than a bad sign, it's closer to an invitation to fill your heart first. If you look back at your habits of suppressing your emotions, it's easy to get the flow going again.
 
 ## Love, Work and Money
-
-- **Love:** Upright hints at a new romance or a warm restart. Reversed suggests unspoken feelings; one honest sentence can help.
-- **Work:** Satisfaction tends to come from work you care about. Reversed, fatigue may outweigh motivation.
-- **Money:** Expect heartfelt gifts or help rather than windfalls. Reversed, watch mood-driven spending.
+- **Love:** The forward direction suggests a new relationship or a warm restart in a relationship. If it's the other way around, you may be unable to express yourself and the other person may not know how you feel, so an honest word can be helpful.
+- **Work:** It is easy to get satisfaction from doing something you enjoy and taking care of people. The reverse is when fatigue precedes motivation, so you need time to rest.
+- **Money:** This is the flow of thoughtful gifts or help rather than large sums of money. When the situation is reversed, it is better to be careful about spending according to your mood.

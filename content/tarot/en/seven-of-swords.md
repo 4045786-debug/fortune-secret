@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-magician, label: "The Magician"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Seven of Swords Tarot Card Meaning
 
-Rather than charging straight ahead, this card looks for the side door. That cleverness can be smart strategy or plain deception, so intent is what decides the reading.
+# Seven of Swords card meaning
 
-## The Imagery
+This is a card that stands out for its ability to turn its head to find a detour instead of a head-on battle. It could be a clever strategy or a trick to deceive others, so the intention behind the move is the key to interpretation.
 
-A man tiptoes away from a camp of tents, arms full of five swords, glancing back. Two swords remain stuck in the ground behind him. His sneaky posture and the blades left behind hint that the plan is not airtight.
+## Card Picture
+
+A man leaves the camp tent behind and carefully walks out on tiptoe, holding five swords in his arms. The two sacks remain planted on the ground, and the man looks back over his shoulder. The gesture of sneaking away and the black plan that is not fully taken care of suggest that the plan may not be perfect.
 
 ## Upright Meaning
-
-Upright, the card shows strategic thinking, quick wits, and a wish to handle things alone. Keeping some cards close can be wise. Shortcuts that bend the rules or mislead others, though, tend to cost more later. It may also hint that someone is hiding something, so read the fine print.
+Demonstrates strategic thinking, insight, and a willingness to do things on your own. There are situations where it is advantageous to prepare quietly without showing all your cards. However, if you try to take a shortcut and break the rules or deceive someone, it is easy to pay a greater price later. It can also be read as a warning to check if anyone around you is hiding something from you. It is helpful to have the habit of carefully checking the details of contracts or promises.
 
 ## Reversed Meaning
-
-Reversed, something hidden comes to light, or a guilty conscience prompts a change of course. If the plan was flawed, this is the moment to revise it openly, and transparency usually rebuilds trust.
+This is a trend where something that was hidden is revealed, or a person feels guilty and changes direction. You may be able to let go of the burden you used to carry alone and ask for help. If you were having trouble with your plan, now is your chance to make honest corrections. The more transparent we are, the easier it is to regain trust.
 
 ## Love, Work and Money
-
-- **Love:** Unspoken feelings or secrets shape the relationship. Reversed, honesty brings you closer.
-- **Work:** Good for competitive strategy, as long as you play fair. Reversed, fix an overambitious plan.
-- **Money:** Be wary of deals that seem too good. Reversed, you catch a missed cost or error.
+- **Love:** Unspoken feelings or secrets become variables in relationships. If the reverse is true, the courage to confide in oneself actually strengthens the relationship.
+- **Work:** It's good to have a strategy in a competitive situation, but it's important to do it the right way. When it's reversed, it's time to correct your unreasonable plans.
+- **Money:** Be wary of offers that are too good or come from unclear sources. If it's reversed, you'll be correcting missed costs or mistakes.

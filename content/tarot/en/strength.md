@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Strength Tarot Card Meaning
+# Strength card meaning
 
-Real power does not always roar. The strength in this card comes from the heart, a courage that handles fear with kindness.
+Even without making a loud noise, you have the power to move others. The strength that the Strength card speaks of comes from the heart, not from the muscles, and represents the courage to deal gently with fears and impulses.
 
-## The Imagery
+## Card Picture
 
-A woman in white gently holds the jaws of a lion with her bare hands, and the beast accepts her touch without a fight. An infinity loop hovers above her head, and garlands of flowers wrap her waist and hair, picturing wild instinct tamed by love.
+A woman dressed in white gently cups the mouth of a ferocious lion with her bare hand. The lion accepts her touch without resistance. Above the woman's head is an eight-shaped ring symbolizing infinity, and her waist and head are decorated with woven flowers, showing her taming her wild instincts with love. If the previous card, the Chariot, is a force that extends outward, this card is a force that governs within.
 
 ## Upright Meaning
-
-Upright, you tend to stay calm and keep going even when things are hard. Patience and understanding often solve problems faster than force. Accepting your own weak spots is where true confidence grows.
+This is a time when it is easy to gain the strength to persevere without losing your composure even in difficult situations. Rather than getting angry or pushing, an understanding and waiting attitude tends to resolve problems more quickly. Real confidence grows when you acknowledge and embrace your weak areas. It is easy to open your heart to even difficult people or situations if you approach them with patience.
 
 ## Reversed Meaning
-
-Reversed, self-doubt may make you shrink back, or feelings you have held in could burst out all at once. It can also mean you are simply worn out from holding on. Rather than pretending to be tough, rest and recover. Speak to yourself the way you would to a good friend.
+It's easy to feel discouraged because you don't believe in yourself, or to have all the emotions you've been holding in bursting out all at once. It may be a sign that you are tired from holding on for so long. Now, it is better to rest and regain strength rather than forcefully pretending to be strong. Instead of talking down to yourself, treat yourself kindly, like you would a friend.
 
 ## Love, Work and Money
-
-- **Love:** Upright, care and understanding make the bond sturdier. Reversed, check honestly for jealousy or quiet hurt.
-- **Work:** Your skill at calming conflict and seeing things through shines. Reversed, cut back on overwork.
-- **Money:** Patient, long-term management brings stability. Reversed, watch for stress spending.
+- **Love:** If the direction is positive, it is easy for the relationship to become stronger through understanding and consideration. If it's the other way around, it's time to look back honestly to see if jealousy or disappointment has built up.
+- **Work:** The ability to smoothly mediate conflicts and persevere in carrying out work shines. In the reverse direction, reduce exertion and pace yourself.
+- **Money:** It is a stable flow if you suppress your impatience and manage it over the long term. When the reverse is true, beware of the habit of relieving stress through consumption.

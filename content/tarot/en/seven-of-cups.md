@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Seven of Cups Tarot Card Meaning
+# Seven of Cups card meaning
 
-More options aren't always a blessing. Seven cups floating in the clouds show a rich imagination and a confusing crossroads at the same time.
+More choices aren't always better. The seven glasses floating on the clouds show both a colorful imagination and a confusing crossroads. It comes up especially often when the line between dreams and reality is blurred.
 
-## The Imagery
+## Card Picture
 
-A dark silhouette faces a row of cups hovering in mist. Each holds something different: a castle, jewels, a laurel wreath, a snake, a dragon, a veiled figure, and a glowing face. Because everything sits on clouds, none of it is real yet.
+A black silhouetted figure looks at the glasses floating in the clouds. Each cup contains something different: a castle, a jewel, a laurel wreath, a snake, a dragon, or a veiled figure, creating a mixture of desire, fear, and fantasy. The fact that everything is above the clouds means that it is a possibility and not yet a reality.
 
 ## Upright Meaning
-
-Upright, you may waver between paths and put off deciding. Imagination is a strength here, but glamour can lure you toward a hollow choice. Writing out the options and comparing them against practical conditions tends to bring the picture into focus.
+It is a time when it is easy to feel confused between various paths and to postpone decisions. There are advantages to having big dreams and a rich imagination, but there is also a risk of being drawn by appearances and making unsubstantial choices. If you write down the possibilities and compare realistic conditions one by one, the blurry picture tends to become clearer. It's important to base your goals on what you actually want, not on other people's expectations or trends.
 
 ## Reversed Meaning
-
-Reversed, the fog often lifts and priorities sort themselves out. You may realize what you truly want and find the nerve to choose one path. Sometimes, though, fear of choosing has deepened into escapism, so ask why you keep delaying.
+The reverse direction is often read as a flow in which illusions are dispelled and priorities are sorted out. It's easy to realize what you really want and have the courage to choose one. On the other hand, it can also mean a state of heightened escapism due to fear of making choices, so ask yourself why you are procrastinating. It's easier to make a good enough choice rather than waiting for the perfect one.
 
 ## Love, Work and Money
-
-- **Love:** You might be drawn to several people or idealize a partner. Reversed, you see someone as they really are.
-- **Work:** Many plans can scatter your effort, so focus on one. Reversed, direction becomes clear and ideas take shape.
-- **Money:** Be wary of offers that sound too good. Reversed, drop unrealistic schemes and set a workable budget.
+- **Love:** It is easy to become attracted to multiple people or idealize them. If it's the other way around, you let go of your expectations and see the other person as they really are.
+- **Work:** You have a lot of plans, but the execution can easily get scattered, so focus on one thing. In the reverse direction, direction is set and things become concrete.
+- **Money:** Be wary of plausible offers or high expectations. The reverse is when you give up your fanciful plans and set a realistic budget.

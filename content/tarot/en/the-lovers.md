@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Lovers Tarot Card Meaning
+# Meaning of The Lovers card
 
-Despite its name, the Lovers is less about romance alone and more about choosing what your heart truly values, in relationships or in life direction.
+Because of its name, it is known only as the Love Card, but the real theme of the Lover Card is choosing what your heart desires. Whether it's a relationship or a career path, it illuminates the moment when you choose the side that matches your values.
 
-## The Imagery
+## Card Picture
 
-Two figures stand beneath a winged angel who reaches down in blessing. Behind one grows a tree of flames; behind the other, a fruit tree with a serpent coiled around it, passion and temptation side by side. A mountain rises between them, a challenge they must face together.
+Two people stand facing each other under the sunlight, and an angel with wings spread above them holds out his hand as if blessing. Behind one person stands a tree with flame fruits, and behind another person stands a fruit tree with snakes coiled around it, showing the two branches of passion and temptation. The mountain rising between the two suggests a task they must overcome together.
 
 ## Upright Meaning
-
-Upright, this card often signals a deep bond built on mutual respect. It can also mark a crossroads where you make a decision from the heart. The card is strongest when what your head calculates and what your heart wants line up.
+It can easily mean a deep bond with like-minded people and a harmonious relationship with mutual respect. At the same time, you may find yourself at an important crossroads and making the decision to follow your heart. The power of this card is best revealed when the answer you calculate in your head matches the answer you are drawn to in your heart. After making a choice, you need to be willing to take responsibility for the results.
 
 ## Reversed Meaning
-
-Reversed, one person may be doing all the work, or clashing values may be creating distance. It can also show endless weighing of options while time slips away. Rather than avoiding conflict, get clear on what you really want, and the knot often starts to loosen.
+In a relationship, it can easily indicate that only one side is making an effort, or that each other's values are misaligned, creating distance. You have to make a decision, but you may find yourself wasting time counting things down. If you first sort out what you really want rather than just avoiding conflict, the tangles will begin to unravel.
 
 ## Love, Work and Money
-
-- **Love:** Upright, attraction becomes clear and the relationship deepens. Reversed, talk things through before temptation or misunderstanding shakes you.
-- **Work:** Collaborating with like-minded people goes well. Reversed, notice if you are drifting somewhere you never chose.
-- **Money:** Agree on shared finances first. Reversed, avoid emotional spending.
+- **Love:** If the direction is positive, mutual attraction becomes clear and it is easy for the relationship to deepen. If the opposite is true, it is a time when conversation is needed to avoid being swayed by temptation or misunderstanding.
+- **Work:** Collaboration with like-minded colleagues tends to produce good results. In reverse, check to see if it is being pulled in an unwanted direction.
+- **Money:** When it comes to money issues such as joint funds or partnerships, the first priority is to agree on each other's thoughts. When reversed, beware of emotionally driven spending.

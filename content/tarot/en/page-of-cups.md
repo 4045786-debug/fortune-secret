@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Page of Cups Tarot Card Meaning
+# Page of Cups card meaning
 
-A small piece of news can tug at your heart when you least expect it. The Page of Cups carries that curious, sensitive, youthful energy.
+A little news that knocks on your heart at an unexpected moment, the Cup attendant conveys a curious and sensitive youthful energy. When it appears as a character card, it may indicate a person who is pure and imaginative.
 
-## The Imagery
+## Card Picture
 
-A young person in a flower-patterned tunic stands by the sea, holding a cup and peering into it. A fish pokes its head out of the cup, often read as an idea or intuition rising from the unconscious. Gentle waves behind the Page suggest feelings that are still soft and innocent.
+A young man wearing a floral dress stands on the beach, holds a glass in one hand and looks into it. A fish is sticking its head out of the glass, which I believe symbolizes imagination and intuition that arise from the unconscious. The gentle waves in the background show that the emotions are still soft and pure. The whimsy of the fish in the glass reflects the playful nature of this card.
 
 ## Upright Meaning
-
-Upright, something heartwarming may begin: a pleasant message, a shy confession, or a new hobby. An odd idea could turn into real inspiration, and dreams or hunches may offer hints. Staying open like a child tends to invite more delightful experiences.
+It's a time when it's easy to start doing something that excites you, like a good call, a confession, or a new hobby. A seemingly outlandish idea can lead to unexpected inspiration, and dreams or intuition can even provide hints. If you accept things with an open mind like a child, you will have more enjoyable experiences. If you write down the thoughts that come to your mind, they can easily become useful seeds later.
 
 ## Reversed Meaning
-
-Reversed, emotions may come out in immature ways. You might feel hurt by small remarks or let moods steer your actions. Rather than ignoring your feelings, try sorting them out calmly, perhaps in a journal.
+The reverse is seen as a state in which emotions are revealed immaturely. It's easy to get hurt by trivial comments or to change your behavior depending on your mood. You may only be imagining things and not being able to put them into action. Rather than ignoring your emotions, it's easier to find balance again if you calmly organize them like in a diary. This delicacy can be a huge advantage depending on the trimming.
 
 ## Love, Work and Money
-
-- **Love:** A sweet crush or bashful confession may be exchanged. Reversed, share feelings slowly so mood swings don't cause misunderstanding.
-- **Work:** Creative work or new learning feels fun. Reversed, shape your ideas to fit reality.
-- **Money:** Small gifts or simple pleasures appear. Reversed, watch for impulsive little purchases adding up.
+- **Love:** There may be a fresh crush or a shy confession. If the opposite is true, convey your feelings slowly to avoid misunderstandings due to emotional ups and downs.
+- **Work:** It's easy to find fun in creating or learning new things. In the reverse direction, a process of refining the idea to fit reality is necessary.
+- **Money:** This is the flow of small gifts or small joys. Conversely, be careful not to accumulate impulsive small spending.

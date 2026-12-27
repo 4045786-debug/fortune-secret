@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/ace-of-pentacles, label: "Ace of Pentacles"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Page of Pentacles Tarot Card Meaning
 
-Like a student studying a new object with wide eyes, this card carries a mood of fresh curiosity. It marks the start of learning and setting practical goals.
+# Page of Pentacles card meaning
 
-## The Imagery
+This card resembles the eyes of a student looking curiously at something he or she held in his or her hand for the first time. It symbolizes the beginning of learning and setting realistic goals.
 
-A young person stands in a flowering meadow, holding a pentacle up in both hands and examining it closely. Behind them lie freshly plowed furrows, trees, and distant hills, ground that is ready but not yet sown.
+## Card Picture
+
+A young man stands in a field of flowers, holds a pentacle in his hands and looks at it earnestly. In the background, you can see freshly plowed fields, trees, and distant mountains. It shows a state that is open to possibility, like land before seeds are sown.
 
 ## Upright Meaning
-
-Upright, the card suggests new studies, picking up a skill, or the first step of a modest plan. Curiosity paired with diligence tends to build real ability over time. Writing down a realistic goal and working on it a little each day fits this card well.
+It means the first step in new studies, acquiring skills, and making small plans. If you learn step by step with curiosity and sincerity, it is easy to improve your skills. Writing down realistic goals and implementing them as much as you can every day fits well with the flow of this card. Now is a time when the process of observation and learning itself is more meaningful than the results. The attitude of accepting mistakes as part of learning greatly determines growth during this period.
 
 ## Reversed Meaning
-
-Reversed, a start may stall before the finish, or plans may keep getting postponed. It can also mean hiding in research and preparation to avoid actually trying.
+It indicates a state of starting but not being able to follow through, or making plans and putting them off. Sometimes your goals are so vague that you don't know what to do first. Check to see if you are avoiding the step of actually doing it by focusing only on studying and preparing. Breaking down your goals into small chunks and taking just the first steps will make it easier to get moving again. Rather than waiting for the moment when you are perfectly prepared, you need the courage to start even if you are not good at it.
 
 ## Love, Work and Money
-
-- **Love:** Suits a sincere connection that grows slowly. Reversed, shyness may let a chance slip by, so start with a simple message.
-- **Work:** A willingness to learn makes a good impression. Reversed, clear the basic tasks you have been putting off.
-- **Money:** A good time to learn budgeting basics or track expenses. Reversed, notice whether plans ever turn into action.
+- **Love:** Suitable for a sincere meeting where you slowly get to know each other. If it's the other way around, you're interested, but you're not good at expressing it, so it's easy for the opportunity to pass by, so start with small contact.
+- **Work:** This is the time when your attitude toward learning makes a good impression. In the reverse direction, it is better to organize basic tasks that have been postponed first.
+- **Money:** It is good for learning the basics of handling money, such as writing a household account book or studying economics. If it's the other way around, check your habits of only making plans and not carrying them out.

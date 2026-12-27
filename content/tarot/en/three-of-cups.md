@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Three of Cups Tarot Card Meaning
+# Three of Cups card meaning
 
-Friends laughing with their cups raised high capture the spirit of this card: shared joy, community, and belonging.
+Like the image of friends laughing together while holding their glasses high, this card speaks of shared joy and the warmth of community. This is a card that emphasizes the joy of sharing together rather than the achievements achieved alone.
 
-## The Imagery
+## Card Picture
 
-Three women stand in a circle, lifting their cups toward the sky as they dance. Produce piled at their feet gives the scene a harvest-festival feel. Because no one leads and no one lags, the circle is often read as mutual support.
+Three women stand in a circle, raise their glasses to the sky and dance. There are pumpkins, grapes, and fruits at your feet, creating a festive atmosphere after the harvest. The circular structure, in which no one is ahead or behind, is interpreted as representing a relationship of helping each other. Flower crowns and bright clothing also show the leisure that has come after difficult times.
 
 ## Upright Meaning
-
-Upright, there may be something to celebrate or a long-overdue reunion with people you love. Weddings, birthdays, and gatherings tend to carry good news. A problem you've been carrying alone can feel lighter once friends rally around you, and even small wins grow bigger when shared.
+It's a flow where there's something to celebrate or you hang out with people you haven't seen in a long time. It is easy for good news to be shared at gatherings such as weddings, birthdays, and gatherings. Problems that you endure alone can become easier thanks to the support of friends or colleagues. It is a time when joy grows when we rejoice together in even small achievements. It's also a good way to express your feelings to someone you've been grateful for.
 
 ## Reversed Meaning
-
-Reversed, the fun can tip into excess or the group dynamic can sour. Too many nights out may tire your body and wallet, and gossip or cliques can leave you uneasy. Trimming your social circle to the people who truly feel easy often restores balance.
+The reverse is seen as a state of excessive enjoyment or disharmony. It's easy to get tired of your body and wallet due to frequent gatherings and drinking parties, and you can feel uncomfortable due to rumors or divisions within the group. Sometimes it also means loneliness, as if you are alone during a celebration. When you reduce the number of people and focus on the relationships you are truly comfortable with, balance returns.
 
 ## Love, Work and Money
-
-- **Love:** Romance may start through friends or a group event. Reversed, beware of a third party or meddling from others.
-- **Work:** Strong teamwork leads to shared success. Reversed, there may be lots of socializing with little substance.
-- **Money:** Gifts or celebration money may arrive. Reversed, keep entertainment and event spending in check.
+- **Love:** It's easy to make a connection through friend introductions or gatherings. If it's reversed, beware of a three-way relationship or interference from people around you.
+- **Work:** There is good teamwork, achieving common goals and sharing achievements. The reverse direction can refer to a situation where there are many gathering places but little practicality.
+- **Money:** There is money that comes through people, such as congratulatory money or gifts. When the reverse is true, watch out for an increase in spending on entertainment and family events.

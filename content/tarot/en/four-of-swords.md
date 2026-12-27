@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-hermit, label: "The Hermit"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Four of Swords Tarot Card Meaning
 
-A sentence without commas is hard to read, and a mind without breaks is hard to run. The Four of Swords asks you to set your thoughts down for a while and recharge.
+# Four of Swords card meaning
 
-## The Imagery
+Just as a sentence without commas is difficult to read, a restless mind is also difficult to function properly. The 4 of Swords is a card that encourages us to let go of busy thoughts and take time to recover. It allows us to view pausing not as laziness, but as preparation for the next phase.
 
-A knight lies on a stone tomb inside a church, hands folded as if in prayer. Three swords hang on the wall above him and a fourth lies beneath his body. A stained-glass window adds a sense of sanctuary,, the hush after a battle.
+## Card Picture
+
+A knight lies on a sarcophagus in a church with his hands clasped. There are three swords hanging on the wall, and one is placed horizontally under the body. The stained glass above evokes a quiet space and spiritual care, and expresses the silence after battle. The calm posture of the reclining knight may seem like permission to relax.
 
 ## Upright Meaning
-
-This card stands for physical and mental rest, recovery, and time alone to reflect. After a hard stretch, stepping back is what makes the next move possible. Problems often look clearer from a distance. Sleep and a walk can do more than you expect.
+It means resting, recharging, and alone reflection of the body and mind. After overcoming a big hurdle, taking a moment to take a breather prepares you for the next step. It is easy to see clues when you look at the problem from a distance rather than trying to solve it right away. This is a time when simple things like meditation, walking, and enough sleep can be surprisingly helpful.
 
 ## Reversed Meaning
-
-Reversed, you may have skipped the rest you needed and now feel drained. Or you have recovered but hesitate to start moving again. Protect a short break first, then ease back in with small tasks.
+You may be tired because you missed the time when you should rest, or on the contrary, you may be hesitant to move again even though you have rested enough. My brain tells me to stop, but my schedule doesn't allow it, so my impatience grows. The priority is to secure a rest, even if it is short, and once recovery is complete, it is better to start again step by step, starting with small tasks.
 
 ## Love, Work and Money
-
-- **Love:** Both of you may need some quiet space. Reversed, send a light check-in so distance doesn't harden.
-- **Work:** A good time for a vacation or a lighter workload. Reversed, take signs of overwork seriously.
-- **Money:** Review rather than make new moves. Reversed, start the cleanup you have postponed.
+- **Love:** This is a situation where each other needs quiet time. If it's the other way around, try saying hello lightly so that the distance doesn't get longer.
+- **Work:** This is a great time to get your energy back with a vacation or work arrangement. When in reverse, it is important not to ignore signs of overexertion.
+- **Money:** It is more stable to check the current situation and take a break than to make a new decision. If it's the other way around, you can now start organizing things you've been putting off.

@@ -16,13 +16,15 @@ const targetPaths = [
 const scriptPattern = /<script\b[^>]*>[\s\S]*?<\/script>/gi;
 
 const sourceHtml = await readFile(sourcePath, 'utf8');
-const sourceScripts = [...sourceHtml.matchAll(scriptPattern)];
+const inlineScripts = html => [...html.matchAll(scriptPattern)]
+  .filter(match => !/\bsrc\s*=/.test(match[0].slice(0, match[0].indexOf('>'))));
+const sourceScripts = inlineScripts(sourceHtml);
 const appScript = sourceScripts.at(-1)?.[0];
 if (!appScript) throw new Error(`No inline app script found in ${sourcePath}`);
 
 for (const targetPath of targetPaths) {
   const html = await readFile(targetPath, 'utf8');
-  const targetScripts = [...html.matchAll(scriptPattern)];
+  const targetScripts = inlineScripts(html);
   const targetScript = targetScripts.at(-1);
   if (!targetScript) throw new Error(`No inline app script found in ${targetPath}`);
   const updated = html.slice(0, targetScript.index) + appScript + html.slice(targetScript.index + targetScript[0].length);

@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Justice Card Meaning
+# Justice card meaning
 
-Every choice leaves a weight on the scale, and Justice is the card that asks you to read that weight honestly. As card XI, it links cause to effect and decisions to their consequences.
+If you don't want the scale to be tilted, you have to weigh what you put on both sides honestly. The Justice Card is card number 11, which reminds us that cause and effect, choice and responsibility go hand in hand.
 
-## The Imagery
-A figure in red sits upright on a throne between two pillars. One hand raises a double-edged sword pointing to the sky; the other holds a pair of balanced scales. The sword stands for clear, decisive judgment, while the scales stand for weighing every side before acting.
+## Card Picture
+A figure dressed in red sits upright on a throne between two pillars. In his right hand he holds a double-edged sword pointing upwards, and in his left hand he holds balanced scales. The sword symbolizes the determination to push through judgment to the end, and the scale symbolizes an attitude of unbiased consideration. The two pillars on either side remind us of a framework that must be maintained together, like law and order.
 
 ## Upright Meaning
-Upright, Justice points to fairness, clarity and outcomes that match the effort behind them. Contracts, paperwork and negotiations tend to go well when you stick to the facts.
+The positive direction means fair judgment and reasonable conclusions. In matters where rules and grounds are important, such as contracts, documents, and negotiations, it is easy to obtain acceptable results if you deal with the facts. This is a time when the actions you have accumulated so far will come back to you, so try to set standards before emotions. This can be read as advice to calmly organize the facts in moments when it is easy to be swayed by emotions. Being honest with yourself is also what this card recommends.
 
 ## Reversed Meaning
-Reversed, the balance is temporarily off. You may be hearing only one side of a story or feel tempted to shift responsibility elsewhere. Decisions can stall, but checking missing details usually helps set things right.
+The reverse is closer to a momentary loss of balance. It's easy to feel like you only hear one side of the story and then judge, or want to shift responsibility to someone else. Decisions may be delayed or results may turn out differently than expected, but there is room for correction by double-checking missing information. It's better not to rush and take another look at the evidence.
 
 ## Love, Work and Money
-- **Love:** Look at whether both people are giving in equal measure. Upright favors honest agreements; reversed suggests one person may be carrying too much.
-- **Work:** Following the rules builds trust, especially around reviews or contracts. When reversed, reread the fine print.
-- **Money:** This is a good time to balance income and spending. Reversed, settle overdue accounts or vague promises.
+- **Love:** Makes you reflect on whether the weight of your heart is similar to what you exchange with each other. If the direction is forward, it is time to check for a fair agreement through dialogue, and if the direction is reverse, it is time to check the relationship in which only one side is making efforts.
+- **Work:** We gain trust by following principles in matters related to evaluation, contracts, and regulations. When going backwards, re-read the terms and documents carefully.
+- **Money:** This is a good flow to balance incoming and outgoing money. If it's the other way around, it's safer to settle any pending settlements or vague promises.

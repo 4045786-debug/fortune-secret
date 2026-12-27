@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-hermit, label: "The Hermit"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Eight of Pentacles Tarot Card Meaning
 
-Repeating the same motion until your hands know it by heart is the spirit of this card. It stands for diligent practice and growing mastery.
+# Eight of Pentacles card meaning
 
-## The Imagery
+This card contains the time spent by a craftsman refining the senses of his fingertips by repeating the same movements countless times. It symbolizes sincere practice and mastery.
 
-A craftsperson sits at a workbench, chiseling a design into a pentacle. Finished pieces hang in a neat row on a post beside them, and though a town is visible in the distance, their attention stays on the task at hand.
+## Card Picture
+
+A person is sitting at a workbench carving a pentacle with a hammer and chisel. The completed pentacles are hung side by side on a pillar, and although the village can be seen in the distance, he is only focused on the task at hand. The finished products hanging on the pillars show that repeated efforts accumulate one by one into visible results.
 
 ## Upright Meaning
-
-Upright, the card highlights learning a skill, careful work, and pride in doing a job well. Quality improves through repetition more than through flashy breakthroughs. It also supports study, training, or preparing for a certification.
+It refers to the process of learning skills and building skills, meticulousness, and responsibility for one's work. It is easy to achieve good results when you focus on improving quality through repetition rather than flashy results. This is a card that gives strength to new studies or qualification preparation. Rather than comparing yourself to others, it is easier to keep going if you use the standard of whether you are a little better than you were yesterday.
 
 ## Reversed Meaning
-
-Reversed, perfectionism may stall progress over tiny details, or monotony may drain motivation. Effort can also spin its wheels when it points in the wrong direction. Pausing to remember why the work matters helps restore balance.
+It indicates that you are stuck on small details and do not make progress due to perfectionism, or that you are tired of repetition and have lost motivation. You work hard, but your efforts may go in vain because the direction is not right. Taking a moment to pause and remind yourself why you are doing what you do can help you find balance. Lowering the standards a little and practicing presenting completed work first can actually serve as an opportunity to improve your skills.
 
 ## Love, Work and Money
-
-- **Love:** Steady attention and small efforts build more than grand gestures. Reversed, absorption in tasks may leave a partner neglected, so schedule time together.
-- **Work:** Skill and reliability are likely to be noticed. Reversed, review methods and goals rather than adding hours.
-- **Money:** Income tends to grow through consistent effort, not windfalls. Reversed, find balance through spending habits instead of overwork.
+- **Love:** Steady interest and small efforts strengthen relationships rather than flashy events. If it's the other way around, it's easy to neglect your partner because you're so focused on what you're doing, so set aside time to spend together.
+- **Work:** This is a good trend where skill and sincerity are recognized. In the reverse direction, it is time to examine methods and goals rather than the amount of work.
+- **Financial:** This is the flow of accumulating income gradually through steady effort rather than a large amount of money all at once. If it's the other way around, try to balance it by managing your expenses rather than overextending yourself.

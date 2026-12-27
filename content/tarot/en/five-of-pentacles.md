@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/five-of-cups, label: "Five of Cups"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Five of Pentacles Tarot Card Meaning
 
-Even on a cold, dark road, a lit window may be closer than it seems. This card deals with scarcity, feeling left out, and the hard step of accepting help.
+# Five of Pentacles card meaning
 
-## The Imagery
+This card reminds you that even on a cold and dark road, there is a lighted window right next to you. It deals with feelings of deprivation, isolation, and accepting help.
 
-Two ragged figures trudge through falling snow, one leaning on crutches. Behind them glows a stained-glass window holding five pentacles, warm and bright, yet they pass by without noticing it.
+## Card Picture
+
+Two people in tattered clothes are walking through a snowstorm, one of them on crutches. Behind them, a stained glass window depicting five pentacles glows warmly, but the two pass by without seeing the light. The snow and darkness contrast with the difficulties outside, and the light in the window contrasts with the help nearby.
 
 ## Upright Meaning
-
-Upright, the card reflects a difficult stretch: money worries, physical fatigue, or the loneliness of feeling shut out. Often the reluctance to ask for support weighs more than the hardship itself. Look for doors already open, such as friends, family, or community resources.
+It represents difficult times such as money worries, physical fatigue, and the loneliness of feeling left alone. The inability to ask for help can easily make the situation more difficult than the difficulty itself. The advice of this card is to look for doors that are already open, such as those close to you or public support. Remember that current difficulties are often more of a passing season than a permanent state.
 
 ## Reversed Meaning
-
-Reversed, a long winter is starting to thaw. Accepting a helping hand or spotting the first sign of recovery tends to bring relief. If you are not fully clear yet, focus on rebuilding basics rather than big plans.
+It reads like the long winter is slowly coming to an end. It's easy to feel relaxed as you accept help or find clues to recovery. If you're not out of the woods yet, focus on getting back to the basics rather than over-planning. Remembering the help you received as you get back on your feet gives you opportunities to give back to others later.
 
 ## Love, Work and Money
-
-- **Love:** Shared struggles can deepen a bond, or loneliness can create distance. Reversed, old hurts may ease and closeness return.
-- **Work:** Instability or a sense of being overlooked is likely. Reversed, a new contact or source of support may ease the pressure.
-- **Money:** Things may feel tight, so sort out essential expenses first. Reversed, conditions tend to improve gradually.
+- **Love:** Your bond may deepen as you endure hardships together, or you may feel distant due to loneliness. If it's the other way around, it's easy to ease your disappointment and become closer again.
+- **Work:** This is a time when work is unstable or it is easy to feel isolated. In the reverse direction, you may find breathing room through new connections or support.
+- **Money:** Since tight finances may continue, it is best to organize essential expenses first. If it is in the opposite direction, it can be seen as a sign that the situation is gradually improving.

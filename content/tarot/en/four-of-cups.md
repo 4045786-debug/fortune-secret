@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Four of Cups Tarot Card Meaning
+# Meaning of the Four of Cups card
 
-Sometimes nothing on the table seems appealing, no matter how much is offered. This card portrays that mood of boredom, apathy, and quiet brooding.
+No matter what is in front of you, your mind is indifferent. What this card depicts is that kind of boredom and time lost in thought. It looks peaceful on the outside, but inside there is a feeling of emptiness, as if something is missing.
 
-## The Imagery
+## Card Picture
 
-A young man sits under a tree with his arms crossed, staring at three cups in front of him. A hand emerges from a cloud to offer a fourth cup, yet he appears not to notice. His closed posture suggests a heart that has shut its door for now.
+A young man sits with his arms crossed under a tree and looks at three glasses in front of him. A hand holds out a fourth glass from the cloud next to him, but the character is expressionless, as if he didn't notice. I believe that a closed posture shows that the door to your heart is locked.
 
 ## Upright Meaning
-
-Upright, you may feel unsatisfied with what you have and uninterested in new offers. A flat, "so what" feeling can linger. Still, this can be a useful pause for reflection. An opportunity may be closer than it seems, so it helps to look up and around.
+It's a time when it's easy to feel dissatisfied with what you have and uninterested in new offers. Boredom, lethargy, and just that feeling can persist no matter what you do. However, there is a positive side to it as it is a time to step back and reflect on yourself. It can also be an opportunity to realize what is making me tired. It's a good idea to raise your head and look around, because there may be opportunities you're missing out on.
 
 ## Reversed Meaning
-
-Reversed, the card often signals that a stalled heart is starting to move again. You may finally accept an offer you'd ignored. It can also mean withdrawal is deepening, so be honest with yourself.
+The reverse direction is often read as a signal that the mind that has stopped is starting to move again. It's easy to find the strength to accept an offer you've been putting off or to get up from a position you've been in for a long time. On the other hand, isolation may deepen and appear as a desire to avoid people, so take an honest look at your own condition to see which one. It's easy to change the flow just by starting over with something small.
 
 ## Love, Work and Money
-
-- **Love:** Familiarity may have dulled the spark. Reversed, fresh interest appears or you recommit to a cooling relationship.
-- **Work:** Routine tasks can feel dull. Reversed, motivation returns for new projects.
-- **Money:** Little changes, but don't let a good chance slip by. Reversed, it's a good time to tackle postponed financial chores.
+- **Love:** This is the time when you become used to the relationship and the excitement decreases. If the reverse is true, you may develop a new interest or re-engage in a relationship that has cooled off.
+- **Work:** It is easy to lose interest in repetitive tasks. When reversed, you become more motivated to take on new projects or proposals.
+- **Money:** There is no big change, but be careful not to let the opportunity come to you. Reverse is a good time to start organizing things you've been putting off.

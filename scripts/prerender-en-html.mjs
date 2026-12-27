@@ -5,7 +5,9 @@ import translations from '../src/i18n/en.js';
 const root = path.resolve('outputs/en');
 const sourceHtml = await readFile(path.resolve('outputs/index.html'), 'utf8');
 const scriptPattern = /<script\b[^>]*>[\s\S]*?<\/script>/gi;
-const appScript = [...sourceHtml.matchAll(scriptPattern)].at(-1)?.[0];
+const inlineScripts = html => [...html.matchAll(scriptPattern)]
+  .filter(match => !/\bsrc\s*=/.test(match[0].slice(0, match[0].indexOf('>'))));
+const appScript = inlineScripts(sourceHtml).at(-1)?.[0];
 if (!appScript) throw new Error('No inline app script found in outputs/index.html');
 const htmlFiles = [];
 async function collect(dir) {
@@ -43,15 +45,22 @@ for (const file of htmlFiles) {
   html = html.replace('aria-label="안내 페이지"', 'aria-label="Site information"');
   html = html.replace('<h2 id="modalTitle">내 정보</h2><p id="modalDesc">정보를 입력하고 나만의 운세를 시작하세요.</p>', '<h2 id="modalTitle">My Profile</h2><p id="modalDesc">Add your details to get started.</p>');
   if (html.includes('function showModal(')) {
-    const appScripts=[...html.matchAll(scriptPattern)],target=appScripts.at(-1);
+    const appScripts=inlineScripts(html),target=appScripts.at(-1);
     if (!target) throw new Error(`No inline app script found in ${file}`);
     html=html.slice(0,target.index)+appScript+html.slice(target.index+target[0].length);
   }
 
   const description = html.match(/<meta\s+name="description"\s+content="([^"]*)"\s*\/?\s*>/i)?.[1];
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
+  let effectiveTitle = title;
+  if (path.relative(root, file) === 'index.html') {
+    effectiveTitle = escapeAttribute(translations.seo.title);
+    html = html.replace(/<title>[\s\S]*?<\/title>/i, '<title>'+effectiveTitle+'</title>');
+    html = html.replace(/(<meta\s+property="og:title"\s+content=")[^"]*("\s*\/?\s*>)/i, '$1'+effectiveTitle+'$2');
+  }
+  html = html.replace(/<link\s+rel="manifest"\s+href="(?:\.\/)?manifest\.json"\s*\/?\s*>/i, '<link rel="manifest" href="/en/manifest.json" />');
   if (description) html = html.replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*("\s*\/?>)/i, `$1${description}$2`);
-  if (title) html = html.replace(/(<meta\s+name="twitter:title"\s+content=")[^"]*("\s*\/?>)/i, `$1${title}$2`);
+  if (effectiveTitle) html = html.replace(/(<meta\s+name="twitter:title"\s+content=")[^"]*("\s*\/?>)/i, `$1${effectiveTitle}$2`);
 
   await writeFile(file, html);
 }

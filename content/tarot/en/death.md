@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Death Card Meaning
+# Death card meaning
 
-Despite its name, Death rarely has anything to do with physical death. Card XIII describes the close of one chapter and the clearing of space for the next.
+Although the name may be surprising, Death Card 13 does not foretell actual death. Just as the seasons change, it symbolizes the change of ending one stage and moving on to the next, and the end means a new beginning.
 
-## The Imagery
-A skeleton in black armor rides slowly forward on a white horse, carrying a banner marked with a white rose. People from every walk of life meet it in different ways. On the horizon, the sun rises between two towers, hinting that light returns after an ending.
+## Card Picture
+A skeleton knight in black armor slowly advances on a white horse. The flag in his hand has a white rose on it, and in front of the horse, people of different social status greet him in their own way. The white word is interpreted to mean that this change has a clear and purifying nature. The scene where the sun rises between the two towers in the distance shows the trend of brightening again after the finish.
 
 ## Upright Meaning
-Upright, Death signals natural endings and transitions. A habit, role or pattern that has run its course is ready to be released. Letting go may feel bittersweet, yet it often opens the door to something better suited to who you are now.
+Forward means natural closure and transition. It tells you that it is time to let go of habits, relationships, or roles that have expired. Even if there are regrets, if you organize what needs to be organized, it is easy to create space for new opportunities. It is easier to accept the flow rather than trying to block change.
 
 ## Reversed Meaning
-Reversed, you may be holding on to what has already ended. Avoiding change out of comfort can keep old problems circling back. It can also mean that change is happening, just slowly.
+Reverse is closer to holding on to something that needs to be finished. If you postpone change because of familiarity, it is easy to repeat the same concerns. It can also be read to mean that change is taking place slowly, little by little. It's natural to take time to accept the end, so you don't have to push yourself. Start by deciding small things about what to put away.
 
 ## Love, Work and Money
-- **Love:** The relationship is shifting into a new form. Reversed, check whether past feelings still hold you back.
-- **Work:** One phase wraps up and a new task begins. Reversed, adapt your methods to a changed setting.
-- **Money:** It is a good moment to drop outdated spending habits. Reversed, cut costs that keep draining you.
+- **Love:** It is a time when the style of relationships takes a different level. If it's forward, end old conflicts, and if it's backwards, check to see if you're stuck with past emotions.
+- **Work:** It's easy to finish one chapter of your work and move on to the next task. In the reverse case, it is a good idea to adjust the method to suit the changed environment.
+- **Money:** This is a good time to get rid of old spending habits. If it's the other way around, it's better to cut off spending that will result in losses rather than delaying it.

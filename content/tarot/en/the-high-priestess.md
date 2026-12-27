@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The High Priestess Tarot Card Meaning
+# The High Priestess card meaning
 
-Some truths are found in silence rather than in speech. The High Priestess represents what lies beneath the surface and the quiet sense that picks it up.
+There are times when silence speaks more than words. The Priestess symbolizes the hidden truth and the quiet sense of noticing it.
 
-## The Imagery
+## Card Picture
 
-A woman in blue robes sits between a black pillar and a white one. A partly hidden scroll rests in her lap, a crescent moon lies at her feet, and a veil decorated with pomegranates hangs behind her, guarding knowledge that has not yet been revealed.
+A woman in blue sits between black and white pillars. The two pillars represent different forces, like light and darkness, and she maintains the balance. A half-covered scroll rests on one's knees, a crescent moon lies at one's feet, and a pomegranate pattern is drawn on the curtain behind one's back, suggesting knowledge that has not yet been revealed.
 
 ## Upright Meaning
-
-Upright, this card suggests trusting a feeling even if you cannot fully explain it. Watching and gathering information tends to serve you better than rushing to a conclusion. Study, journaling and time alone can sharpen your judgment.
+I tend to read it as a signal that it is okay to trust feelings that cannot be explained by logic. The more you observe the situation and gather information rather than rushing to a conclusion, the more accurate your judgment will be. Inward-directed activities such as alone time, studying, and meditation can help. This card's message is that it's okay not to reveal everything right away. Sometimes you get hints from dreams or accidental scenes.
 
 ## Reversed Meaning
-
-Reversed, you may be tuning out your inner voice and leaning too heavily on other people's opinions. Unspoken feelings or hidden facts could be casting a shadow over a situation. If secrets are piling up, find someone safe to confide in.
+It's easy to ignore the voice in your heart and rely only on the opinions of others. Hidden circumstances or unspoken feelings may cast a shadow on your relationship. If you are storing up too many secrets, it is better to find someone to confide in. Conversely, it is better to keep your distance from unconfirmed rumors.
 
 ## Love, Work and Money
-
-- **Love:** Upright, a deep, wordless understanding can grow. Reversed, honest talk prevents misunderstandings.
-- **Work:** Reading the room and gathering facts is your strength. Reversed, key information may be missing.
-- **Money:** Waiting beats rushing. Reversed, read the fine print carefully.
+- **Love:** If the relationship is positive, it is easy to develop a deep connection that can be communicated without words. If it's the other way around, you need to have an honest conversation so that hidden feelings don't lead to misunderstandings.
+- **Work:** Strengths are revealed in the role of gathering information and reading the flow rather than taking the lead in meetings. In the reverse direction, important information may not be shared.
+- **Financial:** This is a time when it is better to take a wait-and-see approach rather than making hasty decisions. When it's the other way around, read the fine print of the contract carefully.

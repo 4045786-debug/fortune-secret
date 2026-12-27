@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/justice, label: "Justice"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# King of Swords Tarot Card Meaning
 
-Clear rules, applied evenly, can be a comfort. The King of Swords is the suit's power of thought and speech at full maturity, a leader who puts facts and principles ahead of feelings.
+# King of Swords card meaning
 
-## The Imagery
+I feel relieved when I have someone around me who sets rules and makes decisions based on those rules. This is a card where the power of thoughts and words handled by the Sword Suit has reached its most mature form, showing leadership that puts facts and principles ahead of emotions.
 
-The king sits facing forward on his throne, sword held upright and tilted slightly, a hint that good judgment needs some flexibility. Butterflies and crescent moons decorate the throne, while a clear sky and tall trees behind him suggest a sharp mind and a wide view.
+## Card Picture
+
+The king sits on the throne facing straight ahead and holds his sword straight. The sword is slightly tilted, suggesting the need for flexibility in judgment. The butterfly and crescent moon patterns behind the throne, the clear sky, and tall trees symbolize a clear mind and broad outlook.
 
 ## Upright Meaning
-
-Upright, the card stands for fair judgment, logical thinking, and authority earned through expertise. Complex problems get organized, and decisions are made without emotional bias. Contracts, rules, and promises are favored, and keeping your word builds trust.
+It refers to authority that comes from fair judgment, logical thinking, and expertise. It is a flow that makes it easy to systematically organize complex problems and make decisions without being biased by emotions. It can also be read to mean that you will receive help from a trustworthy advisor or expert. It is especially powerful in matters that require clear standards, such as contracts, rules, and promises, and the attitude of keeping what you say builds trust.
 
 ## Reversed Meaning
-
-Reversed, principle can harden into stubbornness, or knowledge and status get used to overpower others. Leading with logic alone may ignore people's circumstances. Listening to other views and remembering the purpose behind a rule restores balance.
+Principles may harden into stubbornness, or it may appear as an attempt to suppress the opponent by showing off knowledge and status. If you only focus on logic, you may get a backlash because you fail to understand people's circumstances. Conversely, it can also manifest itself in the form of postponing judgment when a decision should be made. It's easy to regain balance by listening to different perspectives and reminding yourself of the purpose behind the rules.
 
 ## Love, Work and Money
-
-- **Love:** Conversation and reason guide the relationship. Reversed, don't let being right crowd out warmth.
-- **Work:** Strong for strategy and expert decisions. Reversed, solo calls may wear out the team.
-- **Money:** Planned, principled management keeps things steady. Reversed, read contract terms carefully.
+- **Love:** It is a flow that leads a relationship through conversation and reason rather than emotion. If it's the other way around, be careful not to miss out on warmth while trying to decide between right and wrong.
+- **Work:** Demonstrates strengths in strategic planning, decision-making, and work that requires specialized knowledge. When reversed, arbitrary decisions can tire a team.
+- **Money:** It is good to maintain stability through planned and principled management. If it's the other way around, check the contract terms and legal details carefully.

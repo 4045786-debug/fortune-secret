@@ -24,6 +24,15 @@ const BIRTH_YEAR_ADVICE=[
   '익숙한 강점을 꾸준히 활용하고, 무리한 변화는 작은 단계로 나눠 보세요.',
   '약속과 우선순위를 분명히 하면 관계와 일의 균형을 잡기 좋습니다.',
 ];
+const BIRTH_YEAR_ADVICE_BY_YEAR={
+  1956:'경험에서 얻은 기준을 살려 익숙한 일부터 차분히 정리해 보세요.',
+  1964:'주변의 조언을 참고하되 중요한 선택은 자신의 속도로 살펴보세요.',
+  1976:'새로운 제안은 조건과 일정을 확인한 뒤 실천 가능한 범위부터 시작해 보세요.',
+  1988:'쌓아 온 역량을 드러낼 기회가 있습니다. 우선순위를 정해 하나씩 진행해 보세요.',
+  2000:'관심 분야를 넓히기 좋은 때입니다. 작은 시도로 경험을 쌓아 보세요.',
+  2012:'배움과 새로운 경험에 열린 태도가 도움이 됩니다. 무리하지 말고 한 걸음씩 가세요.',
+  2024:'주변의 따뜻한 도움을 받으며 편안한 일과를 이어가 보세요.',
+};
 function validBirthDate(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const date=new Date(`${value}T00:00:00Z`);return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value}
 function hash(text){let h=2166136261;for(const ch of text){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function todayLocal(now){return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`}
@@ -46,16 +55,18 @@ export function buildZodiacFortune(zodiacId='rat',profile=null,now=new Date()){
   const date=todayLocal(now),hasBirth=validBirthDate(profile?.birthISO);
   const birthYear=hasBirth?Number(profile.birthISO.slice(0,4)):null;
   const day=Math.floor(Date.UTC(...date.split('-').map(Number).map((v,i)=>i===1?v-1:v))/DAY_MS);
-  const score=scoreFor(`${date}|${sign.id}|${birthYear||'guest'}`);
-  const summary=score>=84?'차분히 움직이면 작은 성과를 만들기 좋은 하루예요.':score>=73?'주변과 호흡을 맞추며 실속을 살피기 좋은 날이에요.':'속도를 낮추고 중요한 일부터 정리하면 한결 편안해요.';
+  const rawScore=scoreFor(`${date}|${sign.id}|${birthYear||'guest'}`);
   const zodiacIndex=ZODIACS.findIndex(item=>item.id===sign.id);
   const baseYear=1956+((zodiacIndex-8+12)%12);
   const latestYear=baseYear+12*Math.floor((2004-baseYear)/12);
   const bornYears=Array.from({length:5},(_,i)=>latestYear-12*i);
   const adviceOffset=hash(`${date}|${sign.id}|year-advice`)%BIRTH_YEAR_ADVICE.length;
-  const birthYears=bornYears.map((year,index)=>({year,score:scoreFor(`${date}|${sign.id}|${year}`),advice:BIRTH_YEAR_ADVICE[(index+adviceOffset)%BIRTH_YEAR_ADVICE.length]}));
+  const birthYears=bornYears.map((year,index)=>({year,score:scoreFor(`${date}|${sign.id}|${year}`),advice:BIRTH_YEAR_ADVICE_BY_YEAR[year]||BIRTH_YEAR_ADVICE[(index+adviceOffset)%BIRTH_YEAR_ADVICE.length]}));
   const hour=TWELVE_HOURS[hash(`${date}|${sign.id}|hour`)%TWELVE_HOURS.length];
-  const fields=makeAdvice(sign,score,day);
+  const fields=makeAdvice(sign,rawScore,day);
+  const fieldAverage=Math.round(fields.reduce((total,field)=>total+field.score,0)/fields.length);
+  const score=Math.max(Math.min(...fields.map(field=>field.score)),Math.min(Math.max(...fields.map(field=>field.score)),fieldAverage+Math.max(-5,Math.min(5,rawScore-fieldAverage))));
+  const summary=score>=84?'차분히 움직이면 작은 성과를 만들기 좋은 하루예요.':score>=73?'주변과 호흡을 맞추며 실속을 살피기 좋은 날이에요.':'속도를 낮추고 중요한 일부터 정리하면 한결 편안해요.';
   const ownSign=getUserZodiac(profile);
   return {date,dateText:new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(now),sign,score,summary,keywords:sign.keywords,fields,birthYears,hour:`${hour.name} (${hour.range})`,color:sign.color,direction:sign.direction,activity:sign.activity,ownZodiac:ownSign?.id||null,birthYear,hasBirth};
 }

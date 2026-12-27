@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Knight of Cups Tarot Card Meaning
+# Knight of Cups card meaning
 
-Riding slowly and holding out a cup with care, this knight represents someone arriving with a message from the heart, or a romantic offer.
+This knight, who leads his horse slowly and politely holds out his cup, symbolizes a person who comes to express his feelings and a romantic proposal. Although it is slower than other knight cards, it comes with a lot of sincerity.
 
-## The Imagery
+## Card Picture
 
-A knight in shining armor sits on a white horse, extending a cup before him. Wings decorate his helmet and heels, symbols of imagination and ideals, and the horse walks calmly rather than charging. A stream ahead marks the approach to the realm of feeling.
+A knight in shining armor rides a white horse and holds a cup in front of him. The helmet and heels have wing decorations to represent imagination and ideals, and the horse walks calmly and without haste. I think the stream flowing in front represents the road to the world of emotions.
 
 ## Upright Meaning
-
-Upright, invitations, date requests, or appealing proposals tend to arrive. Artistic flair and a gracious manner draw people in, and you may want to follow where your heart leads. Idealism is strong now, so checking practical details alongside your dreams usually leads to better outcomes.
+This is a time when it's easy to receive emotional news like invitations, date requests, or attractive proposals. Your artistic sense and kind attitude attract people, and they make you want to move in the direction your heart leads you. As the power to pursue ideals increases, checking realistic conditions also tends to lead to better results. Expressing your feelings sincerely, such as a heartfelt letter or gift, works well.
 
 ## Reversed Meaning
-
-Reversed, romance and reality may fall out of step. Sweet words might not be matched by action, or promises can shift with someone's mood. Pausing to verify before getting swept away helps limit disappointment.
+The reverse is read as a state where romance is out of sync with reality. Sweet words are sweet, but they are not followed by action, or promises can easily change depending on one's mood. You may be pursuing your ideals too much and ignoring reality. To reduce disappointment, it helps to get into the habit of checking things out before you get carried away by your emotions. Conversely, there are cases where people become overly sensitive and get easily hurt by small things.
 
 ## Love, Work and Money
-
-- **Love:** An affectionate admirer, a confession may appear. Reversed, watch whether words and actions line up.
-- **Work:** A creative proposal or a chance to do what you love arrives. Reversed, make sure plans aren't too vague.
-- **Money:** Emotional purchases and attractive offers increase. Reversed, don't fall for terms that only look glamorous.
+- **Love:** There may be an approach, confession, or proposal from a friendly person. If it's the other way around, watch to see if the other person's words and actions match.
+- **Work:** Opportunities to come up with creative suggestions or do things you enjoy. In the reverse case, you need to check whether your plan is vague.
+- **Money:** Emotional consumption and pleasant offers are on the rise. In the reverse direction, be careful not to fall for flashy conditions.

@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Tower Card Meaning
+# The Tower card meaning
 
-A structure with a weak foundation cannot withstand a single strike of lightning, and The Tower shows exactly that moment. Card XVI describes sudden change that clears away what was never solid, making room to build again.
+A building with a weak foundation is liable to shake even from a single lightning strike. Top card number 16 depicts a moment when an unexpected change shatters an old framework, but that shock can also lead to an opportunity to rebuild something truly strong.
 
-## The Imagery
-Lightning hits the top of a tall tower on a rocky peak, knocking off its crown-shaped roof. Two figures tumble out while sparks scatter through the dark sky. The falling crown suggests illusions and pretenses being stripped away so the truth can show.
+## Card Picture
+Lightning strikes the top of a tower standing on a high rock, and the crown-shaped roof falls off. Two people fall out of the tower, and spark-like droplets of light scatter around them. The sight of the crown flying symbolizes the moment when illusions or pretense are removed and the truth is revealed. The dark sky represents confusion, and the pouring light represents enlightenment flashing within it.
 
 ## Upright Meaning
-Upright, the card signals abrupt change and sudden insight. A plan or belief may turn out to be different from what you assumed. It can feel unsettling, yet it often reveals a weak point early, before it causes bigger trouble.
+The forward direction means sudden change and enlightenment. It's easy to find out that the plans or ideas you believed in are different from what you expected. It may be disconcerting, but it also means that we recognized early on a structure that would have been difficult to sustain for a long time anyway. Rather than blaming something for its breakdown, try to figure out what was missing. Once you've sorted out the shaky spots, you can make a more realistic plan.
 
 ## Reversed Meaning
-Reversed, you may be resisting or delaying change you can already see coming. It can also mean the shake-up passes more gently than feared, or that your outlook is shifting quietly inside.
+Reverse is closer to avoiding or delaying change. If you ignore it even though you know it's already cracked, it's easy for the burden to pile up. It can also be read as a process where the shock passes by less than expected, or as a process of quietly changing one's thoughts from within. Fixing small cracks early is the way to get through big changes smoothly.
 
 ## Love, Work and Money
-- **Love:** Hidden feelings come to light and invite a fresh look. Reversed, bring buried tensions into a calm conversation.
-- **Work:** Plans may change quickly, so keep a backup ready. Reversed, inspect shaky areas before they slip.
-- **Money:** Keep a cushion for unexpected costs. Reversed, take a second look at risky deals.
+- **Love:** Hidden feelings or problems are revealed and you look at your relationship again. If it's the other way around, it's time to calmly bring up the hidden conflict and talk about it.
+- **Work:** Plans may change suddenly, so having an alternative plan in place gives you peace of mind. If it's reversed, check in advance for areas of concern.
+- **Money:** It's a good idea to keep some extra money aside for unexpected expenses. If the reverse is true, reexamine your risky transactions or unreasonable plans.

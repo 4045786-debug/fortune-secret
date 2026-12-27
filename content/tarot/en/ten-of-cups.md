@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Ten of Cups Tarot Card Meaning
+# 10 of Cups card meaning
 
-The Cups suit reaches its emotional peak with a family gathered beneath a rainbow. This card is about fulfillment that is felt together rather than alone.
+The cup suit's journey ends with the happiness of a family gathered under a rainbow. It is a state of completion filled with the most emotions.
 
-## The Imagery
+## Card Picture
 
-A couple stands with arms around each other while two children dance hand in hand beside them. Ten cups arc across a rainbow overhead, and a cozy house sits near a river in the distance. It suggests peace found after a storm.
+A couple puts their arms around each other and spreads their hands toward the sky, while two children run around holding hands next to them. Ten glasses hang in a circle over a rainbow in the sky, and a cozy house can be seen by the river in the distance. It is interpreted that, like a rainbow after rain, it symbolizes the peace that has come after conflict. The characters stand with their backs turned, giving the viewer the feeling of being together in the landscape.
 
 ## Upright Meaning
-
-Upright, the card points to harmony at home, lasting bonds, and a place where your heart can rest. Ties with loved ones tend to deepen, and time together becomes a real joy. Shared contentment matters more here than individual success.
+It means harmony in the family, long-lasting relationships, and a place where the mind can rest in peace. It's easy for your bonds with family and close people to deepen, and the time you spend together becomes a source of great happiness. Good things can happen related to your home, such as a wedding, a move, or a family event. This card emphasizes shared joy rather than individual success. You can read it with a sense of relief that there are people by your side who you can lean on, even if they are not necessarily blood relatives.
 
 ## Reversed Meaning
-
-Reversed, life may look peaceful from the outside while tension simmers underneath. Different expectations, too little communication, or pressure to appear like a perfect family can weigh on you. Talking honestly with the people around you usually helps more than chasing an ideal picture.
+The reverse is read as a state of disharmony on the inside, even though it appears calm on the outside. Differences in family expectations, lack of communication, and pressure to be ideal can easily become a burden. Rather than picturing a perfect family, sharing your feelings honestly with the people you are with now is a clue to recovery. It's easy to get some breathing room just by talking about the roles you want each other to play.
 
 ## Love, Work and Money
-
-- **Love:** A good sign for marriage or long-term commitment. Reversed, work through differing visions of the future.
-- **Work:** A friendly team and healthy work-life balance bring satisfaction. Reversed, notice if work is crowding out family time.
-- **Money:** Household finances stabilize and shared spending brings joy. Reversed, handle family money matters openly.
+- **Love:** This is a good trend to develop into marriage or a long-term relationship. If it's the other way around, try to resolve differences in your thoughts about the future through conversation.
+- **Work:** A good team atmosphere and work-life balance provide satisfaction. When it's the other way around, check to see if family time has been reduced due to work.
+- **Money:** The family economy is stable and we get joy from the money we spend together. The reverse is a signal to transparently sort out money issues between family members.

@@ -24,22 +24,19 @@ related:
 
 # Page of Wands Card Meaning
 
-Gazing up at the sprouting tip of a tall staff with open curiosity, the Page of Wands embodies the excitement of wanting to learn and try everything.
+The Acolyte of Wands, a young man peering into the bud at the end of a stick with curious eyes, is a card that represents the excitement of wanting to learn anything. The core message of this card is the courage to try even if you are not good at it.
 
-## The Imagery
+## Card Picture
 
-A young figure stands in a wide, dry landscape holding a staff taller than themselves. Salamanders on their tunic point to the element of fire, and pyramid-like hills in the distance suggest a big world waiting to be explored.
+A person standing on open, dry land holds a stick taller than his height and looks up. The salamander pattern on the clothes evokes the energy of fire, and the pyramid-like hill behind it reminds me of the wide world to be explored in the future. The gaze that looks at the stick with care shows a pure attitude that treats still small possibilities seriously.
 
 ## Upright Meaning
-
-New interests, learning, and good news are the key meanings. Skill may still be lacking, but enthusiasm is strong and tends to lift the people around you. Instead of waiting until you feel fully prepared, try a short class or a quick experiment to see if it fits.
+It means new interests, learning, and good news. Even though I am still not good at it, I have a strong desire to try it, and that passion energizes those around me. Rather than waiting for complete preparation, if you start lightly with a short lecture or experience, you will quickly find out if it is right for you. It's easy to get pleasant stimulation from meeting new people or visiting places you've never seen before.
 
 ## Reversed Meaning
-
-Reversed, interest may spark and fade quickly, leaving projects started but unfinished. Expected news could also be delayed. Choosing one thing and seeing a small goal through tends to build confidence faster than juggling many.
+It indicates a state in which you have a lot of interest but quickly become bored, or start something and not finish it. Expected news may be delayed. Rather than trying to do several things at the same time, it is easy to gain confidence by choosing one small goal and accomplishing it until the end. It is better to learn at your own pace rather than comparing yourself to others and being impatient.
 
 ## Love, Work and Money
-
-- **Love:** Upright suggests a fresh crush or playful messages. Reversed, a casual remark may be taken more seriously than you meant.
-- **Work:** A good time to learn a new field or take on a first assignment. Reversed, plan how you will finish before you start.
-- **Money:** Ideas for small side income may appear. Reversed, guard against impulse buys.
+- **Love:** The positive direction is a flow of fresh feelings or playful contact. In the opposite direction, be careful because your casual words may be taken seriously by the other person.
+- **Work:** This is a great time to learn a new field or take on your first job. If it's the other way around, make a plan to finish it first.
+- **Money:** This could be a small side income idea. When it's the other way around, it's better to be wary of impulse purchases.

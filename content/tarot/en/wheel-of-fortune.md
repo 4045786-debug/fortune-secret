@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Wheel of Fortune Tarot Card Meaning
+# Wheel of Fortune card meaning
 
-Things that were stuck suddenly start to roll. The Wheel of Fortune reminds you that life moves in cycles.
+The moment something that has stopped suddenly starts rolling, the wheel of fate comes to mind. This card shows that life is always spinning, and the opportunities that come along the way.
 
-## The Imagery
+## Card Picture
 
-A great wheel floats in the sky, its rim marked with letters and symbols. A sphinx holding a sword sits on top, a serpent slides down one side, and a jackal-headed figure rises on the other. In the four corners, winged beings read books on clouds, suggesting a steady order beneath all the change.
+There is a large wheel floating in the middle of the sky, with unknown letters and symbols engraved around it. A sphinx holding a sword sits on the wheel, a snake descends on one side, and an animal-like being rises on the other. Above the four corner clouds, four winged beings are reading a book, suggesting an unchanging order despite change.
 
 ## Upright Meaning
-
-Upright, unexpected luck or perfect timing tends to show up. Blocked matters may loosen and a new phase may open. The key is the courage to hop on while the wheel is turning. Humility helps good luck last.
+It is easy for unexpected luck or good timing to come your way. You can reach a turning point where things that have been blocked can be released and you can move on to a new phase. What matters is the courage to ride when the wheel turns. If you move without hesitation when an opportunity presents itself, it is easy to turn the tide on your side. Staying humble even in good times is the secret to longevity.
 
 ## Reversed Meaning
-
-Reversed, plans may keep slipping or the same problem may seem to repeat. Still, the wheel always turns again. Instead of forcing change, separate what you can control from what you cannot. When a pattern returns, look for its lesson.
+It's easy to feel like things aren't going as planned or the same problems are recurring. But the wheel eventually turns again. Now is the time to divide up what you can control and what you cannot, rather than trying to change it through force. If there is a repeating pattern, finding something to learn from it is the first step to changing the flow.
 
 ## Love, Work and Money
-
-- **Love:** Upright, a meeting that feels fated or a relationship turning point is likely. Reversed, look at the fights you keep repeating.
-- **Work:** Surprise opportunities, transfers or changes tend to arise. Reversed, keep preparing through delays.
-- **Money:** Unexpected income may come, but keep a cushion. Reversed, avoid bets that rely on luck.
+- **Love:** If the direction is positive, it is easy to encounter a meeting that feels like fate or a turning point in a relationship. If it's the other way around, it's time to look back at your patterns of fighting for the same reasons.
+- **Work:** Unexpected opportunities, moves, and changes tend to occur. In the reverse direction, don't be impatient and continue preparing even if the schedule is delayed.
+- **Money:** You may receive unexpected income, but the tide changes, so leave some money to spare. When the situation is reversed, it is better to avoid investments that rely on luck.

@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Three of Wands Card Meaning
+# Three of Wands card meaning
 
-Picture someone who has already sent their ships out and now watches the horizon for their return; that is the mood of the Three of Wands. Waiting here is active and full of expectation.
+Like a person waiting for a boat to return after sowing seeds, the 3 of Wands embodies the outward flow of what has been prepared. This is a card that keeps anticipation alive even in the midst of waiting. It also includes the leisure to observe the results without rushing.
 
-## The Imagery
+## Card Picture
 
-A figure stands on a hilltop beside three planted staffs, looking down at boats crossing the water. With their back turned to us, they seem to have finished their part and are watching results sail in.
+A figure on a hill stands next to three poles and looks down on ships plying the sea. The posture of turning your back and gazing into the distance reminds you of the stage where you have already completed an action and are waiting for the results to arrive. The appearance of the ships having a favorable wind can be read as a sign that the flow is commensurate with the efforts made.
 
 ## Upright Meaning
-
-Expansion, progress, and opportunities from far away are the main themes. Decisions you made earlier begin to bear fruit, and widening your view tends to reveal new paths. Partnerships and connections beyond your usual circle can help, so it is worth reaching out.
+It means expansion, progress, and opportunities from far away. Little by little, previous decisions begin to bear fruit, and as you broaden your horizons, it becomes easier to see new possibilities. This is a time when connections with collaborators and other regions can be helpful, so expand your network. Nowadays, it is better to look ahead a few months and continue preparing for the next step rather than looking at the small results in front of you.
 
 ## Reversed Meaning
-
-Reversed, news may arrive late or plans may move slower than hoped. This usually signals delay rather than failure. Impatience comes easily, so review your progress and check whether the original goal still fits.
+It indicates that expected news is delayed or plans are progressing more slowly than expected. Rather than a failure, it's closer to being behind schedule. It's easy to get impatient, so it's a good idea to check your progress and see if your initial goals are still valid. Also check to see if your plan has become too broad and difficult to manage.
 
 ## Love, Work and Money
-
-- **Love:** Upright, a relationship may grow into a new stage, and long-distance or travel-related connections are favored. Reversed, slow replies can feel frustrating.
-- **Work:** Outward-facing work such as trade, outreach, or outside collaboration tends to go well. Reversed, leave room in your schedule.
-- **Money:** Effort you invested starts to come back gradually. Reversed, do not expect returns too quickly.
+- **Love:** The forward direction is a flow in which the relationship expands to the next level, and is also connected to long-distance relationships or meeting while traveling. In the reverse direction, it is easy to feel frustrated due to slow communication and progress.
+- **Work:** Outward-facing work, such as exchanges, exports, and external collaboration, tends to go smoothly. If it's the other way around, it's safer to leave some room in your schedule.
+- **Money:** This is a gradual return of the invested effort. When in reverse, don't set the recovery point too short.

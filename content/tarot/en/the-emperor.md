@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Emperor Tarot Card Meaning
+# The Emperor card meaning
 
-When life feels shaky, the Emperor shows how to set firm ground. He stands for rules, order and the willingness to own your decisions.
+If you want to set standards in a shaky situation, the Emperor card shows you how. This card symbolizes the strength of rules, structure, and a willingness to take responsibility for decisions.
 
-## The Imagery
+## Card Picture
 
-A ruler in red robes, armor showing underneath, sits on a heavy stone throne carved with ram heads, symbols of drive and willpower. He holds an ankh-shaped scepter and an orb. Barren mountains rise behind him.
+The king, wearing armor beneath a red robe, sits on a solid stone throne. The armrests and backrest are engraved with ram heads, expressing drive and will. He holds an ankh-shaped scepter in one hand and a bead in the other, and behind his back is a rocky mountain without a single tree, showing both severity and steadfastness. It looks cold, but its toughness comes from its will to protect what needs to be protected.
 
 ## Upright Meaning
-
-Upright, plans and steady systems tend to bring good results. You may be asked to steady a chaotic situation or decide to rebuild your own daily routine. Principles serve you better than moods right now, and support from a reliable mentor or protector is possible.
+This is a time when it is easy to achieve good results when you make a plan and push through it systematically. You may take on the role of providing balance in a chaotic situation, or you may be able to reorganize the rules of your life. Judgments that put principles ahead of emotions tend to be helpful, and there is a possibility of receiving support from trusted superiors or guardians.
 
 ## Reversed Meaning
-
-Reversed, order can harden into inflexibility or a need to control others. It may also show the opposite: avoiding decisions and dodging responsibility. If you are clashing with an authority figure, calmly checking the rules works better than a head-on fight. Ask, too, whether your own standards have grown too rigid.
+It can easily be revealed as excessive order, loss of flexibility, or a strong desire to control others. Conversely, it can also mean a state of postponing decisions and trying to avoid responsibility. If you are clashing with an authoritarian person, it is better to calmly confirm your principles rather than confronting them head on. Check whether your standards are too rigid.
 
 ## Love, Work and Money
-
-- **Love:** Upright, a dependable, committed bond tends to form. Reversed, watch for one partner holding all the control.
-- **Work:** Leading a team or laying foundations goes well. Reversed, listen before you give orders.
-- **Money:** Budgets you actually follow protect your savings. Reversed, do not let pride deepen a loss.
+- **Love:** If the direction is positive, it is easy to develop into a dependable and responsible relationship. If it's the other way around, it's time to see if one side is taking the initiative and not letting go, making it suffocating.
+- **Work:** I feel empowered by leading or laying the foundation for an organization. In the reverse direction, an attitude of listening to opinions is needed rather than just giving instructions.
+- **Money:** The habit of making and sticking to a budget protects your wealth. When in reverse, be careful not to increase your losses due to stubbornness.

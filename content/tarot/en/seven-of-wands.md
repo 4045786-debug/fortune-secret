@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Seven of Wands Card Meaning
+# Seven of Wands card meaning
 
-Holding the high ground against six rising staffs, the lone defender of the Seven of Wands shows the courage it takes to keep a position you have earned.
+One person perched high blocks the six poles coming from below. The 7 of Wands speaks of the courage to hold on to a position you have already gained.
 
-## The Imagery
+## Card Picture
 
-A figure on a hilltop braces with a single staff while several others push up from below. The defender is often drawn wearing mismatched shoes, as if the challenge arrived without warning.
+The figure on the hill takes a defensive stance holding a stick, with several sticks rising from the bottom. Both shoes are often depicted in different ways, reminding us of situations where we had to react before we had time to prepare. The fact that a character is standing higher than their opponent means that even though it may seem like they are at a disadvantage, they are actually in an advantageous position.
 
 ## Upright Meaning
-
-This card stands for holding your ground, staying competitive, and sticking to your convictions. If your reasons are sound, you do not have to back down when criticism comes. Use your advantage, but choose which battles matter instead of answering every challenge.
+It means the power to defend one's position, superiority in competition, and conviction. Even if criticism or challenge comes, it is okay to not back down as long as the basis is clear. Take advantage of your advantageous position, but you can save strength by picking and protecting only the important ones rather than fighting every attack individually. When making an argument, you will be much more persuasive if you put evidence and data ahead of emotions.
 
 ## Reversed Meaning
-
-Reversed, constant pressure may leave you wanting to retreat, or you might be so defensive that small comments feel like attacks. You do not need to win every fight. Separating what deserves protection from what you can let go makes the load lighter.
+It can be seen as a state where you become tired of constant pressure and want to retreat, or you become overly defensive and become angry at even the slightest opinion. You don't have to win every fight. When you distinguish between what is worth keeping and what can be let go, the burden becomes lighter. It is also a good idea to calmly consider whether your current position is really worth keeping.
 
 ## Love, Work and Money
-
-- **Love:** Upright shows determination to protect a relationship from outside interference. Reversed, watch that a defensive tone does not cause misunderstandings.
-- **Work:** Even with many rivals, skill can keep your position secure. Reversed, ask for help instead of carrying it alone.
-- **Money:** A good time to focus on protecting what you have. Reversed, check for anxious, unnecessary spending.
+- **Love:** The positive direction is the will to protect the relationship or the flow of overcoming interference from those around you. In the reverse direction, be careful not to use a defensive tone that may lead to misunderstandings.
+- **Work:** This is a time when you can maintain your position with your skills even if there are many competitors. If it's the other way around, don't handle it alone; ask for help.
+- **Money:** It's good to focus on protecting your assets. When the reverse is true, check to see if any spending is motivated by anxiety.

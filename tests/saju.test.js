@@ -120,9 +120,9 @@ test('English superpower cards pair the top Ten-God label with an explanation',(
   setLanguage('en');
   const label=t('modal.saju.report.secondWeapon');
   assert.equal(label,'Core Trait');
-  assert.equal(t('modal.saju.report.gods.겁재'),'Bold initiative');
+  assert.equal(t('modal.saju.report.gods.겁재'),'Rob Wealth');
   assert.match(t('modal.saju.report.godNotes.겁재'),/act quickly/);
-  assert.equal(t('modal.saju.report.gods.정재'),'Steady wealth');
+  assert.equal(t('modal.saju.report.gods.정재'),'Direct Wealth');
   assert.match(t('modal.saju.report.godNotes.정재'),/stable results/);
   setLanguage('ko');
 });

@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Hanged Man Card Meaning
+# The Hanged Man card meaning
 
-Hanging upside down yet looking perfectly calm, this figure suggests that some answers only appear once you stop pushing. Card XII is about a pause you choose, and the fresh view it brings.
+The figure with a serene face hanging upside down says that you have to be unhurried to see what you can see. The Hanged Person card number 12 symbolizes that taking the time to pause and change your gaze prepares you for the next step. Even though it may seem like a pause on the outside, it is a time when thoughts deepen on the inside.
 
-## The Imagery
-A person hangs by one ankle from a living wooden beam, the free leg bent behind the other to form a rough number four. A soft halo glows around the head. The calm face suggests surrender by choice and quiet insight.
+## Card Picture
+A person is hanging upside down with one ankle tied to a living tree trunk. The other leg bends at the knee to form the shape of a number 4, and there is a soft glow around the head. Since it is not a distressed expression, it can be interpreted that it represents a self-accepted pause and realization.
 
 ## Upright Meaning
-Upright, the card favors patience and a change of perspective. A problem that resisted force may loosen once you step back. Try seeing the situation through another person's eyes before deciding.
+Forward means intentional waiting and shifting perspective. When you take a step back and look at something that didn't move even when you pushed it, it's easy to see clues. Concessions that seem like losses right now can lead to greater understanding in the long run. Rather than rushing to find an answer, one way is to change the question itself. Put yourself in someone else's shoes before jumping to conclusions.
 
 ## Reversed Meaning
-Reversed, the pause may have gone on too long. Check whether you are stalling out of habit or giving more than makes sense. It can also mean the waiting is over and it is time to move again.
+The reverse refers to a situation where the pause is longer than necessary. It is time to reflect on whether we have become entrenched in the habit of postponing decisions or continuing to make meaningless sacrifices. Conversely, it can also be read as a signal that you have waited long enough and can now move. It’s good to ask yourself what you’re holding out for.
 
 ## Love, Work and Money
-- **Love:** A quiet stretch can deepen understanding. Reversed, voice what you have been silently putting up with.
-- **Work:** Progress is slow, which makes it a good time to refine plans. Reversed, clear the decisions you have postponed.
-- **Money:** Hold off on big purchases and watch the trend. Reversed, rethink where idle money could be put to use.
+- **Love:** Even if your relationship feels stagnant, it can be an opportunity to gain a new understanding of each other. If it's the other way around, honestly bring up the parts you've been keeping to yourself.
+- **Work:** Although progress is slow, it is a good time to refine your plans. In the reverse direction, it is better to organize postponed decisions one by one.
+- **Money:** It is better to hold off on large expenditures or investments for a while and watch the flow. If it's the other way around, it's time to re-plan the use of tied up money.

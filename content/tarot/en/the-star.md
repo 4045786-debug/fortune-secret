@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Star Card Meaning
+# The Star card meaning
 
-After a storm clears, stars reappear one by one, and this card captures that quiet return of hope. Card XVII is less about big wins than about healing and trusting the road ahead again.
+Just as stars appear one by one in the night sky after a storm, star card number 17 symbolizes the hope that comes back to a weary heart. This card is closer to a sense of quiet recovery and belief in the future rather than grandiose success.
 
-## The Imagery
-A kneeling woman pours water from two jugs, one into a pool and the other onto the land. Above her shine one large star and seven smaller ones, while a bird rests in a nearby tree. Her lack of clothing is often read as openness, honesty and a mind that has been cleared.
+## Card Picture
+A woman is kneeling and pouring water from two jars, one into a pond and one onto the ground. One large star and seven small stars are shining overhead, and a bird is sitting on a tree behind. Water poured on the ground can be seen as reality, and water poured into a pond can be seen as a touch that fills emotions. It is interpreted that the appearance of not wearing anything represents an honest and empty state of mind without any decoration.
 
 ## Upright Meaning
-Upright, The Star brings hope, renewal and inspiration. After a hard stretch, your mind tends to settle and your direction comes back into view. It is a good time to turn a long-held wish into a concrete plan.
+The forward direction means hope, recovery, and inspiration. After going through a difficult time, it's easy to feel calm and find direction again. It is a good time to turn long-held wishes into concrete plans. Small habits that take care of your body and mind will accelerate your recovery. Trust your own speed rather than comparing yourself to others.
 
 ## Reversed Meaning
-Reversed, hope is temporarily dimmed. High expectations may lead to disappointment, or self-doubt may keep you from starting. The light has not gone out, and rest and small wins can rebuild confidence.
+The reverse is closer to a state where hope is temporarily dimmed. You may have high expectations and feel very disappointed, or you may hesitate to start because you do not believe in yourself. However, this does not mean that the light has disappeared, and it can also be read as a signal to rest and recharge. Be willing to accept encouragement from someone and regain your confidence by achieving one small goal.
 
 ## Love, Work and Money
-- **Love:** A warm, soothing connection tends to grow. Reversed, keep your expectations realistic.
-- **Work:** Creative ideas flow and long-term goals take shape. Reversed, focus on the first step rather than perfection.
-- **Money:** Stability returns gradually and steady saving pays off. Reversed, review plans built on wishful thinking.
+- **Love:** It is easy to form a warm relationship that makes each other comfortable. If it's the other way around, try realistically adjusting your expectations of the other person.
+- **Work:** Great for coming up with creative ideas and setting long-term goals. When in reverse, it's better to focus on taking the first step rather than perfection.
+- **Money:** In a flow that gradually regains stability, steady savings demonstrate the power. If it's the other way around, check your plan instead of relying on vague expectations.

@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/knight-of-wands, label: "Knight of Wands"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Knight of Pentacles Tarot Card Meaning
 
-Unlike riders charging into battle, this knight crosses the field one deliberate step at a time. The card shows consistency, responsibility, and the strength to finish what you start.
+# Knight of Pentacles card meaning
 
-## The Imagery
+This card features a knight who crosses the field step by step without haste. Demonstrates consistency, responsibility, and the strength to carry out assigned tasks to the end.
 
-An armored knight sits on a heavy black horse that stands still rather than galloping. The rider looks down at the pentacle in hand, while carefully plowed fields stretch below. Among the four knights, this one chooses caution over speed.
+## Card Picture
+
+An armored knight sits atop a heavy black horse and looks down at the pentacle in his hand. The horse stands still instead of running, and a carefully plowed field spreads out beneath our feet. Unlike other knights who rush forward, this knight seems to have chosen to be cautious.
 
 ## Upright Meaning
-
-Upright, the card stands for working to plan, dependability, and the power of daily routine. Progress may look slow, but mistakes are few and results tend to hold. It is a reminder that steady repetition eventually makes a real difference.
+It means sincerity in carrying out work as planned, a trustworthy attitude, and the power of daily routine. Although the speed may seem slow, there are few mistakes and the results are stable. It reminds us that seemingly boring repetition ultimately makes a big difference. In this card, the important thing is not to get there quickly, but to get there right. Even when you feel frustrated because there is no noticeable change, if you stick to the set order, it will be easy to reach your goal in the end.
 
 ## Reversed Meaning
-
-Reversed, caution may harden into stagnation, or resistance to change keeps you circling the same spot. Boredom with an unchanging routine can sap motivation. Loosening stubborn habits and trying one small change often gets things moving again.
+It represents a state of stagnation due to excessive caution, or a state of refusing change and staying in the same place. You may have become bored with the same routine every day and have lost motivation. If you let go of your stubbornness and try small changes, it's easy to find the strength to move again. You also need to reflect on whether you have lost your direction by silently doing the work that others have entrusted to you.
 
 ## Love, Work and Money
-
-- **Love:** Points to a reliable partner or a bond built on kept promises. Reversed, things may feel flat, so try something new together.
-- **Work:** Thorough, responsible effort earns trust. Reversed, check whether your methods have become rigid.
-- **Money:** Sticking to a set budget pays off. Reversed, make sure caution is not delaying necessary expenses.
+- **Love:** It refers to a trustworthy partner or relationship that keeps its promises even if it is not flashy. If the relationship is reversed, it is easy for the relationship to become dull, so try new activities together.
+- **Work:** A meticulous and responsible attitude is the way to gain trust. In the reverse direction, it is time to check whether your work methods have become rigid.
+- **Money:** The habit of consistently sticking to a set budget is powerful. If the opposite is true, check to see if you are putting off necessary expenses due to excessive conservatism.

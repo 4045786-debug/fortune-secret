@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-hanged-man, label: "The Hanged Man"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Eight of Swords Tarot Card Meaning
 
-Picture believing a door is locked, then turning the handle and finding it open. The Eight of Swords suggests your view of the situation may be binding you more than the situation itself.
+# Eight of Swords card meaning
 
-## The Imagery
+This card resembles a story about a door that you thought was locked, but when you turned the handle, it turned out to be open. It points out the possibility that my thoughts about the situation rather than the situation itself are tying me up.
 
-A blindfolded woman stands loosely tied, ringed by eight swords planted in muddy ground. The swords do not fully enclose her, and her feet are free. A castle on the hill behind her shows there is somewhere to go.
+## Card Picture
+
+A blindfolded, loosely bound woman stands surrounded by eight swords. However, the sword does not form a complete circle, so there is a gap to escape, and the feet are not tied. The castle on the hill in the distance and the puddle of water at your feet quietly remind you that there is definitely a place to return and room to move.
 
 ## Upright Meaning
-
-Upright, the card reflects feeling stuck, believing you have no options, or being frozen by fear. Real limits exist, but a thought like "I can't" is often the higher wall. Taking one small step tends to reveal more room than expected. Pick one thing you can change today.
+It refers to the feeling of being unable to move, feeling like you have no options, and not being able to move due to fear. There are real limitations, but beliefs like “I can’t do it” often become bigger barriers. If you take even one small step, it's easy to realize that the space is bigger than you thought. It's also a good idea to look at the situation again from someone else's perspective. Rather than trying to solve all the problems at once, it is more realistic to choose one thing that can be changed now.
 
 ## Reversed Meaning
-
-Reversed, the blindfold comes off and you begin to step out of a self-made box. New solutions appear, and confidence slowly returns. Some fear may remain, so move steadily rather than all at once.
+This is a trend where you take off your blinders and begin to break out of the mold you have created for yourself. As blocked thoughts are released, new solutions appear, and your faith in yourself returns little by little. However, the fear may not completely disappear, so it is better to take one step at a time without rushing.
 
 ## Love, Work and Money
-
-- **Love:** Worry or insecurity can tie you up. Reversed, sharing those fears openly brings you closer.
-- **Work:** You may feel your circumstances leave no room to act. Reversed, a new method or helper appears.
-- **Money:** It is tempting to avoid the numbers. Reversed, writing them down reveals a way out.
+- **Love:** It is easy for worries about relationships or feelings of entitlement to tie up one's mind. If it's the other way around, you can narrow the distance by honestly sharing your anxieties.
+- **Work:** This is a time when it is easy to feel like there is nothing you can do due to the environment. When it's reversed, you start to see new ways or helping hands.
+- **Money:** It's easy to put off organizing things because you feel overwhelmed. In the reverse direction, you may be able to see the exit simply by writing down the current situation in numbers.

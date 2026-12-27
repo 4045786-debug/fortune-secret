@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# King of Cups Tarot Card Meaning
+# King of Cups card meaning
 
-Like a throne that stays steady in rough seas, this card symbolizes emotional maturity and a generous, level-headed style of leadership.
+Like an unwavering throne in the midst of rough seas, this card symbolizes emotional maturity and generous leadership. The key is not to have no emotions, but to feel them fully but know how to control them.
 
-## The Imagery
+## Card Picture
 
-The King sits on a stone throne floating amid waves, holding a cup in one hand and a scepter in the other. The sea churns and a ship sails past, yet his expression stays calm. A fish-shaped pendant at his neck suggests deep familiarity with the world of feeling.
+The king sits on a stone throne floating above the waves, holding a cup in one hand and a scepter in the other. The surrounding sea is turbulent, fish are jumping on one side, and boats are passing by, but the king's expression is calm. I think the fish-shaped decoration worn around the neck shows that one has a good understanding of the world of emotions.
 
 ## Upright Meaning
-
-Upright, you can make balanced judgments without being swept away by emotion. Listening to others and offering practical advice tends to earn their trust. A blend of warmth and composure helps defuse conflict. It may also describe a supportive person like this.
+This is a time when it is easy to make balanced judgments without being swayed by emotions. I tend to gain the trust of those around me by listening to other people's concerns and giving realistic advice. An attitude that combines warmth and coolness resolves conflicts smoothly. Even in a crisis, a calm word has the power to calm the mood. It can also be read as meaning that a helper with this tendency appears by one's side.
 
 ## Reversed Meaning
-
-Reversed, suppressed emotions may burst out all at once, or calm on the surface may hide inner anxiety. Watch for letting mood dictate how you treat people. Finding a safe outlet and releasing pent-up emotions in healthy ways helps you regain your center.
+The reverse direction can easily mean suppressing emotions and then bursting out all at once, or being calm on the outside but anxious on the inside. You must be wary of treating people based on your mood or trying to manipulate others with your emotions. The attitude of trying to handle everything on your own can easily increase the burden. If you have a place to vent and release pent-up emotions in a healthy way, you can regain your center.
 
 ## Love, Work and Money
-
-- **Love:** A mature, considerate relationship or a dependable partner. Reversed, clumsy emotional expression may create distance.
-- **Work:** Inclusive leadership and composed responses stand out. Reversed, keep emotions out of key decisions.
-- **Money:** Steady management with generosity where it counts. Reversed, postpone big decisions made on a whim.
+- **Love:** It refers to a mature and considerate relationship and a reliable partner. If it's the other way around, don't let your lack of emotional expression create a sense of distance.
+- **Work:** Leadership and calm response that encompass people shine. When it's the other way around, don't let emotional judgment affect your decision.
+- **Money:** This is a flow of stable management and generous spending where necessary. In the reverse direction, it is better to postpone big decisions depending on your mood.

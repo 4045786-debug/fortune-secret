@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Queen of Cups Tarot Card Meaning
+# Queen of Cups card meaning
 
-Some people sense what you feel before you say a word. The Queen of Cups embodies that deep empathy and warm intuition.
+There are people who understand the feelings of others even without saying anything. The Queen of Cups is a person with such deep empathy and warm intuition. The charm of this card is the calmness of feeling emotions deeply but not being swayed by them.
 
-## The Imagery
+## Card Picture
 
-Seated on a throne at the water's edge, the Queen holds an ornate, lidded cup and gazes at it intently. Unlike the other Cups, hers is closed, often read as feelings and insights kept deep within. Waves lap at her feet, showing how at home she is with emotion.
+The queen sits on a throne by the sea, holding an ornate goblet with a lid in both hands and looking intently at it. Unlike other cup cards, the cup is closed, which is interpreted as symbolizing deeply held emotions and unconsciousness. The waves that wash up to his feet and the mermaid decoration on the throne show his personality that is one with his emotions.
 
 ## Upright Meaning
-
-Upright, your ability to listen and comfort others tends to grow. Intuition is reliable, and you can calm your own emotions in a way that puts people at ease. Heart-to-heart conversations, caregiving, and creative work let this gift shine. Looking after your own heart as well keeps the energy sustainable.
+It is a time when the power to listen to the pain of others and gently embrace them increases. You have good intuition, can control your emotions calmly, and find it easy to make those around you comfortable. Their true value tends to be revealed in areas where they put their mind to it, such as having a conversation where they listen to their concerns, caring for someone, or creating something. If you take care of yourself as much as you take care of others, this strength will last for a long time.
 
 ## Reversed Meaning
-
-Reversed, empathy may tip into absorbing everyone else's feelings. Blurred boundaries can leave you drained or so sensitive that small things unsettle you. Quiet time to recharge and clearer emotional boundaries usually restore stability.
+The reverse is seen as a state where empathy is excessive and one is swept up in the emotions of others. Your boundaries may become blurred and you may become tired, or you may become sensitive and easily shaken by small things. On the contrary, it can also appear as a person who keeps his emotions tightly closed. When you take alone time to recover and get clear about your emotions, stability will return. It's good to remember that you don't have to be responsible for everyone's feelings.
 
 ## Love, Work and Money
-
-- **Love:** Emotional understanding deepens between you. Reversed, check for over-dependence or hidden feelings.
-- **Work:** Your insight into people earns trust. Reversed, avoid taking on others' burdens until you burn out.
-- **Money:** Intuition helps, but avoid purely emotional decisions. Reversed, be careful about lending or spending out of sympathy.
+- **Love:** Emotional connection with a deeper understanding of each other increases. If the opposite is true, check to see if you are overly dependent on your partner or hiding your feelings.
+- **Work:** The ability to understand people is the key to gaining trust. When it's the other way around, don't get tired by taking on other people's work.
+- **Money:** Intuition can be helpful, but it is best to avoid emotional decisions. In the opposite direction, be careful not to lend or spend money because you are weak-minded.

@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Empress Tarot Card Meaning
+# The Empress card meaning
 
-Like a seed that ripens into fruit, the Empress shows care and patience paying off. Hers is a card of comfort, growth and generous living.
+Just as a seed grows in the soil and bears fruit, the Empress card shows the flow of hard work returning to fruition. This is a card full of energy that abundantly fills your body and mind.
 
-## The Imagery
+## Card Picture
 
-A woman reclines on soft cushions, wearing a crown of twelve stars. Ripe wheat sways at her feet, and a stream winds through the forest behind her. A shield beside her bears the symbol of Venus, linking her to love and beauty.
+A woman reclining on a soft cushion wears a crown made of twelve stars. Ripe wheat is waving at your feet, and a stream flows through the forest behind you, showing the never-ending vitality. The shield next to it is engraved with the Venus symbol, which represents love and beauty. The fact that it sits in the middle of nature instead of a fancy palace also shows that this card deals with life and growth.
 
 ## Upright Meaning
-
-Upright, efforts you have tended tend to bear fruit naturally. Creative and sensory pleasures such as art, cooking or decorating feel especially rewarding, and the urge to care for others grows stronger. Looking after yourself matters just as much.
+It is a time when efforts naturally mature and lead to results. It's easy to find joy in activities that use your senses, such as art, cooking, or decorating, and you tend to develop a sense of caring for those around you. Taking care of yourself is also an important topic. Just resting enough and eating well can help smooth the flow of your luck.
 
 ## Reversed Meaning
-
-Reversed, affection can turn into overprotection, or you may give so much that nothing is left for yourself. Creativity might feel dry for a while, a sign you need to refill. Also check whether comfort has become a reason to put things off.
+It is easy for an overflowing affection to become an interference or to appear as a person neglecting themselves while taking care of others. It may feel like your creative drive has dried up for a while, but that's more a sign that you need time to replenish it. Check to see if you are staying in your comfort zone and putting off doing what you need to do.
 
 ## Love, Work and Money
-
-- **Love:** Upright, warm and steady affection deepens, and talk of family may come up. Reversed, notice if one person leans too hard on the other.
-- **Work:** Long-tended projects show visible results. Reversed, perfectionism may slow things down.
-- **Money:** Income tends to feel stable. Reversed, watch comfort spending.
+- **Love:** If the direction is positive, warm and stable affection is likely to deepen, and talk of family or marriage may come up. If it's the other way around, it's time to look into whether one side of the relationship is leaning too much.
+- **Work:** I tend to produce visible results when I consistently cultivate my work. In the reverse direction, be careful not to delay progress by insisting on perfection.
+- **Money:** This is a flow that stabilizes your income and makes it easy to afford. When the reverse is true, adjustments are needed to prevent recreational consumption from increasing.

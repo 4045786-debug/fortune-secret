@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Knight of Wands Card Meaning
+# Knight of Wands card meaning
 
-Charging forward on a rearing horse, the Knight of Wands acts first and thinks later, bringing bold, restless drive to any situation.
+The Knight of Wands, a knight who tries to run straight ahead with his horse raising its front paws, shows bold propulsion by moving his body before he thinks. There is a strong tendency to always look for the next destination rather than staying in one place.
 
-## The Imagery
+## Card Picture
 
-A knight in armor, wearing a tunic patterned with salamanders, holds a staff atop a horse that leaps into motion. The plume on the helmet streams like flame, and the dry hills behind offer open ground to race across.
+A knight wearing a salamander pattern over his armor sits atop a galloping horse holding a stick. The helmet decoration flutters like a flame, and the dry hills in the background symbolize a wide stage that can be traversed without hesitation. The composition, which captures the moment the horse is about to jump, reveals the knight's unstoppable temperament.
 
 ## Upright Meaning
-
-Adventure, passion, and quick action are the core meanings. This is a time of strong energy for taking risks and diving into new surroundings. That momentum is useful for breaking a stalemate, especially if you pause briefly to check your direction first.
+It stands for adventure, passion and quick action. It is a powerful time to take on challenges and jump into new environments without hesitation. This energy is useful for breaking stagnant situations at once. However, the propulsion power can be used much more effectively if you only briefly check the direction. This card is also associated with moving to a new area or sudden travel plans.
 
 ## Reversed Meaning
-
-Reversed, the card points to haste, impulsiveness, and energy that scatters after a big start. You might overbook yourself or let a flash of temper escalate a conflict. Delaying departure by a day and reviewing the plan lets the same passion burn more steadily.
+It represents impatience, impulsiveness, and energy that starts but then dissipates. You may over-schedule your schedule ahead of time, or you may not be able to control your anger, which may lead to conflict. If you delay your start by just a day and look at your plan again, you can use the same passion with less effort. Alternatively, it may mean a situation where the start of a job is postponed due to unexpected circumstances.
 
 ## Love, Work and Money
-
-- **Love:** Upright suggests bold pursuit or a passionate encounter. Reversed, feelings that ignite fast may cool just as fast, so set a gentler pace.
-- **Work:** Suited to roles with travel or fast execution. Reversed, double-check the details.
-- **Money:** A daring move could open a door. Reversed, avoid spontaneous big purchases.
+- **Love:** The positive direction is the flow of active courtship or passionate meeting. In the reverse direction, as your emotions heat up quickly, they also cool down just as easily, so try to control your speed.
+- **Work:** Well suited to work that requires frequent movement or quick execution. If it's backwards, make sure you don't miss any details.
+- **Money:** Bold attempts can open opportunities. When it's the other way around, it's safer to avoid big, impromptu spending.

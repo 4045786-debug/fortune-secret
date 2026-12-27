@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Eight of Cups Tarot Card Meaning
+# Eight of Cups card meaning
 
-Walking away from something you built with care takes real resolve. This card shows that departure, made in search of deeper meaning.
+It takes extraordinary determination to leave behind what you have worked hard to build and set out on the road. This card depicts a journey in search of deeper meaning.
 
-## The Imagery
+## Card Picture
 
-A figure in a red cloak climbs a dark mountain path. Behind them, eight cups are stacked neatly, yet a gap in the arrangement makes it feel incomplete. Above, the moon shows both a full and a waning face, marking the end of one cycle and a turn inward.
+A figure dressed in red climbs a dark mountain path with a cane. There are eight glasses stacked neatly behind my back, but it feels empty somehow, as if one compartment is empty. The moon in the sky is a combination of a full moon and an old moon, and is thought to represent the end of one cycle and the beginning of inner time. You can tell that the character has already made up his mind because he doesn't look back.
 
 ## Upright Meaning
-
-Upright, life may look fine on the surface while something inside stays unfulfilled. You may step back from a familiar relationship, setting, or habit to ask what truly matters. Leaving isn't failure; it can be a sign of growth, and time alone often provides answers.
+It is a time when you feel like you are not satisfied and want to find a new direction, even if it seems like you have everything on the outside. You take a step back from familiar relationships, environments, and habits and ask yourself what is really important. Leaving can be a process of maturity, not a failure, and time alone can easily provide the answer. I tend to clear my thoughts just by getting some distance, such as a short trip or a quiet walk.
 
 ## Reversed Meaning
-
-Reversed, you may circle in place, unsure whether to go or stay. Dissatisfaction is real, but fear of change can keep you stuck. Pinning down exactly what feels empty makes it easier to decide whether to leave or refill.
+The reverse is read as a state of hovering in place, hesitating whether to leave or stay. It's easy to put off making a decision because you're dissatisfied but afraid of change. Or, it may be an impulse to throw everything away. If you first clarify what's empty, it'll be easier to decide whether to leave or refill. Rather than jumping to a conclusion right away, it is also a good idea to wait a few days to see where your mind tilts.
 
 ## Love, Work and Money
-
-- **Love:** Emotional distance grows and you may want space. Reversed, lingering attachment delays a decision.
-- **Work:** You may want to leave a stable but unrewarding role. Reversed, prepare before making an exit.
-- **Money:** Meaning may start to matter more than possessions. Reversed, watch for untracked leaks.
+- **Love:** This is a trend where you become disengaged from a relationship and want to distance yourself. If it's the other way around, it's easy to put off a decision between lingering feelings and hesitation.
+- **Work:** Increased desire to get away from stable but unrewarding work. When in reverse, prepare first rather than make a hasty exit.
+- **Money:** This is a time when meaning is prioritized over material things, so spending standards may change. In the reverse direction, be careful of unorganized spending leaking out.

@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/five-of-wands, label: "Five of Wands"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Five of Swords Tarot Card Meaning
 
-If you have ever won an argument and still felt uneasy afterward, you already know the mood of this card. It asks what the fight cost, not just who came out ahead.
+# Five of Swords card meaning
 
-## The Imagery
+If you've ever won an argument but didn't feel refreshed, you already know the mood of this card. 5 of Swords makes us reflect on what we lost in the process rather than on wins and losses.
 
-A figure with a faint smirk gathers three swords while two more lie on the ground. In the distance, two others walk away toward the water, heads lowered. Torn clouds hang overhead, and nobody in the scene looks at peace.
+## Card Picture
+
+A figure is carrying three swords with a faint smile, and two more are lying on the floor. In the distance, two people are walking towards the water with their heads bowed. The torn clouds in the sky show the chaotic energy left behind by the fight, and the key to this painting is that neither the winner nor the loser look at ease.
 
 ## Upright Meaning
-
-Upright, the card speaks of conflict, rivalry, and battles of ego. You may get your way, but trust can crack in the process. Ask whether winning is really the goal; stepping back sometimes protects more. If you are the one being treated unfairly, a calm, firm boundary works better than retaliation.
+It means conflict, competition, and battle of pride. Even if you can make your point, it's easy to lose trust and relationships in return. You first need to consider whether beating your opponent is really the desired outcome. Sometimes choosing to take a step back saves more in the long run. Conversely, if you are being treated unfairly, it is wiser to draw a clear line rather than react emotionally.
 
 ## Reversed Meaning
-
-Reversed, tension eases and reconciliation becomes possible. Both sides may simply tire of fighting, or you let go of your stubbornness first. Watch for resentment that stays hidden under a surface truce.
+This is a trend where quarrels subside and there is room for attempts at reconciliation. Sometimes we get tired of each other and stop fighting, or sometimes we give up our stubbornness first. However, since it may only be resolved on the surface and lingering resentment may remain on the inside, it is best to calmly conclude any necessary conversations. If you acknowledge your share of responsibility for the past conflict, it will be easier to restore your relationship.
 
 ## Love, Work and Money
-
-- **Love:** Arguments about who is right flare easily. Reversed, an apology can change the mood.
-- **Work:** Competition or credit disputes may heat up. Reversed, shifting toward cooperation cuts losses.
-- **Money:** Aggressive haggling can backfire. Reversed, settle what needs settling and move on.
+- **Love:** It's a time when it's easy to fight over who is right. If it's the other way around, there's an opportunity to change the mood with an apology and conversation.
+- **Work:** Competition can become heated or there may be a battle of nerves over the ball. In the reverse case, if you turn towards cooperation, losses will be reduced.
+- **Money:** Unreasonable bargaining or fighting over interests can easily lead to losses. If it's the other way around, organize what needs to be organized and prepare for the next one.

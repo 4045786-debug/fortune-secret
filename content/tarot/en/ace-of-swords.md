@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/ace-of-cups, label: "Ace of Cups"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Ace of Swords Tarot Card Meaning
 
-Think of the moment a foggy problem suddenly snaps into focus. The Ace of Swords opens the suit of air, the element of thought, speech, and truth, and it arrives as a single clean idea.
+# Ace of Swords card meaning
 
-## The Imagery
+When I think of the experience of having blurry thoughts become clear in an instant, this card is close to me. As the first chapter of the Sword Suit, the intelligence and truth symbolized by the air element are presented in their purest form. This card makes you question what is true rather than what to do.
 
-A hand emerges from a cloud gripping an upright double-edged sword. A crown rests on its tip with sprigs of leaves hanging beside it, while jagged mountains rise below. Clear thinking, it implies, still has hard ground to cross.
+## Card Picture
+
+A hand emerges from the clouds and holds an upright sword. A crown hangs on the tip of the sword, and small leaves hang down next to it. The rugged mountain range below hints at the real-world difficulties that clear thinking must overcome in the future. I think the crown symbolizes the achievement and authority that a clear mind brings.
 
 ## Upright Meaning
-
-Upright, this card points to breakthrough insight, honest communication, and a decision you can finally stand behind. Facts that were hidden tend to surface, and vague plans gain a sharp outline. It favors saying what you mean.
+It means insight, new ideas, and clear decisions that penetrate to the core of the problem. It is easy to see the answer to a long-postponed choice or to reveal a hidden truth, putting the situation in order. It is a good time to reveal one's intentions through words and writing, and the more truth is used as a standard, the more powerful it becomes. It reads well even in situations that require judgment, such as tests or interviews.
 
 ## Reversed Meaning
-
-Reversed, the blade dulls. Thinking may feel scattered, or a conclusion gets drawn before the facts are in. Words can also cut deeper than intended. Pause, gather facts, and soften your delivery.
+It represents a state where thoughts are tangled or judgment is clouded, like a dull sword. It is easy to jump to conclusions when there is not enough information, or to leave sharp words that hurt deeper than intended. It is better to read it as a signal to postpone your decision for a while and recheck the facts. It's easy to untangle your thoughts just by writing them down and organizing them.
 
 ## Love, Work and Money
-
-- **Love:** A frank conversation often clarifies where things stand. Reversed, watch your tone so a small comment doesn't grow into a misunderstanding.
-- **Work:** Strong for planning, analysis, and negotiation. Reversed, check whether your plan has lost its specifics.
-- **Money:** Looking at the numbers coldly reveals where cash is leaking. Reversed, avoid acting on unverified tips.
+- **Love:** It is easy for the direction of a relationship to become clear through honest conversation. If it's the other way around, just the way you speak can lead to misunderstandings, so try to refine your expressions.
+- **Work:** It is advantageous for tasks that use your brain such as planning, analysis, and negotiation. When in reverse, it is necessary to check whether the plan has lost its specificity.
+- **Money:** If you look at the numbers objectively, you will see money leaking out. In the reverse direction, it is safer to avoid making decisions based on unconfirmed information.

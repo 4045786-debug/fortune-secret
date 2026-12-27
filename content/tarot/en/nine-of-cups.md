@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Nine of Cups Tarot Card Meaning
+# Nine of Cups card meaning
 
-Nicknamed the "wish card," this is one of the most contented cards in the deck. Picture the satisfied smile of someone who just got what they hoped for.
+This card has such a satisfying energy that it is nicknamed the wish card. All you have to do is think of the moment you got what you wanted and smiled happily. It refers to a flow in which emotional satisfaction and material leisure come together.
 
-## The Imagery
+## Card Picture
 
-A well-fed figure sits on a wooden bench, arms folded, smiling broadly. Behind them, nine cups are displayed in an arc on a long table draped with blue cloth. The relaxed posture and generous expression suggest comfort in both material and emotional terms.
+A chubby figure sits on a wooden chair with his arms crossed and smiles. In the back, nine glasses are displayed in a semicircle on a long table covered with blue cloth. I believe that generous facial expressions and posture show a state of satisfaction in both material and emotional aspects. The way they display their glasses proudly shows their pride in what they have achieved.
 
 ## Upright Meaning
-
-Upright, efforts tend to pay off or welcome news arrives. Body and mind feel at ease, and simple pleasures like good food and unhurried rest become more enjoyable. Satisfaction with yourself can lift your confidence. Sharing that happiness usually helps it last longer.
+It is a time when your hard work is likely to bear fruit or you will hear the news you were hoping for. Your body and mind will feel comfortable, and the joys of everyday life, such as delicious food or leisurely rest, will increase. This is a time when feeling satisfied with yourself increases your confidence. It's a good flow to achieve a small wish you've had for a long time, and if you share that joy with those around you, it tends to last longer.
 
 ## Reversed Meaning
-
-Reversed, contentment can slide into smugness, overeating, or overspending. It may also describe getting what you wanted and feeling oddly hollow. A wish might be delayed, but it hasn't vanished. Ask whether you're chasing appearances or real fulfillment.
+The reverse direction is seen as a state of excessive satisfaction that can easily lead to pride, overeating, and overspending. It can also mean feeling empty and not as happy as you thought even though you got what you wanted. Sometimes the wind slows down, but it does not disappear. The moment you compare yourself to others, your satisfaction is likely to decrease, so it is better to stick to your own standards. Reexamine whether what you really want is outer appearance or inner satisfaction.
 
 ## Love, Work and Money
-
-- **Love:** The relationship feels stable and mutually satisfying. Reversed, check whether your demands have quietly grown.
-- **Work:** Goals are met and recognition may follow. Reversed, don't rest on past results; sketch your next step.
-- **Money:** Breathing room appears and a long-wanted purchase may happen. Reversed, keep treat-yourself spending in check.
+- **Love:** The relationship is stable and the flow is mutually satisfying. If it's the other way around, check to see if you've increased what you want from the other person.
+- **Work:** It is easy to achieve goals or receive recognition. When things go backwards, make a plan for your next move so you don't become complacent.
+- **Money:** You can have more money and have the things you want. The reverse direction means to be careful not to overindulge in recreational consumption.

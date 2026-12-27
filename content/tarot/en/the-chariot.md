@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Chariot Tarot Card Meaning
+# The Chariot card meaning
 
-Once the goal is set, it is time to move. The Chariot shows the drive to pull opposing forces together and charge ahead.
+Once you've decided on your goal, it's time to run. The Chariot card shows a strong will to move forward by uniting forces pulling in different directions. Rather than waiting for luck to roll in by itself, it's closer to taking the reins yourself.
 
-## The Imagery
+## Card Picture
 
-A young warrior in armor stands in a chariot beneath a star-covered canopy. Instead of horses, a black sphinx and a white sphinx pull the vehicle, each facing a different way. The rider holds no reins, steering by will alone, while a walled city fades into the background.
+A young warrior in armor stands on a chariot under a star-patterned canopy. The chariot is not pulled by horses, but by a black sphinx and a white sphinx, both facing in different directions. The warrior rules these two with no reins and only will, and behind his back is the walled city he left behind.
 
 ## Upright Meaning
-
-Upright, steady focus helps you clear obstacles and win results. The card supports anything that needs push, like exams, competition or a move. Progress speeds up when you balance competing impulses like emotion and logic or ambition and duty.
+It is an easy flow to overcome obstacles and achieve results with unwavering concentration. I tend to give strength to things that require momentum, such as exams, competitions, moving, or long distance travel. The better you are at coordinating conflicting feelings such as emotion and reason, greed and responsibility, the faster you will go. Remember that controlling yourself is just as important as winning.
 
 ## Reversed Meaning
-
-Reversed, there is plenty of drive but no clear direction, so energy scatters. You might push too hard, burn out or bump heads with others. Pausing is not losing; it is how you take the reins again. Check that the goal still fits you.
+There is a lot of motivation, but there is no set direction, so it can easily appear as if the energy is scattered in all directions. You may overdo it by rushing too much, or you may clash with those around you and make things worse. Pausing for a moment is not a defeat, but a process of taking back control. It's also a good idea to check again whether your goals are still true for you.
 
 ## Love, Work and Money
-
-- **Love:** Upright, taking the initiative works well. Reversed, do not rush a partner who moves at a different pace.
-- **Work:** You are likely to pull ahead or hit a target. Reversed, set priorities before taking on more.
-- **Money:** A clear savings goal shows progress. Reversed, avoid spending driven by competitiveness.
+- **Love:** If the direction is positive, it is a good time to actively approach and lead the relationship. If it's reversed, you need to be careful not to ignore the opponent's speed and push them.
+- **Work:** This is when it's easy to get ahead of the competition or achieve your goals. In the opposite direction, prioritize rather than trying to do multiple things at the same time.
+- **Money:** If you set a target amount and save it consistently, you will see results. When the reverse is true, be wary of spending driven by a desire to win.

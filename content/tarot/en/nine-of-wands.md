@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Nine of Wands Card Meaning
+# Nine of Wands card meaning
 
-Bandaged and leaning on a staff while scanning the horizon, the figure in the Nine of Wands is tired but unbeaten. This card is about the stubborn stamina that remains near the end of a long struggle.
+The character wearing bandages, leaning on a stick and looking around is the protagonist of the 9 of Wands. It symbolizes the last persistence of being exhausted but not yet giving up. It can be seen as a stage of squeezing out the last bit of strength with a goal in front of you.
 
-## The Imagery
+## Card Picture
 
-A person with a bandaged head grips one staff, while eight more stand behind like a fence. The watchful look reflects caution learned from past trials, and the fence shows defenses built over time.
+A man with a bandage on his head stands holding a stick, and behind him are eight sticks lined up like a fence. The watchful eyes show the caution gained from past trials, and the fence shows the defense line built up for oneself. The character's posture looks exhausted, but you can still see the remaining will in the hand that has not let go of the bar.
 
 ## Upright Meaning
-
-Persistence, resilience, and the will to keep going define this card. You may be close to the goal with one last hurdle ahead. Pace yourself and save energy for the final stretch.
+It means patience, resilience, and the strength to endure until the end. It can be read as a situation where the goal has been almost reached, but the final hurdle remains. Since your experience so far will be a strong asset, it is a good idea to calmly calculate the remaining distance and conserve your stamina. Thanks to your past experience, you will be able to deal with the same problem more skillfully if you encounter it again.
 
 ## Reversed Meaning
-
-Reversed, vigilance may have turned into distrust, or you could feel too drained to continue. Resting can be a strategy, not a defeat. Pausing and accepting help often makes it easier to finish the race.
+It is a state where you feel that you are too wary and cannot trust anyone, or that you have run out of strength and find it difficult to hold on any longer. Rather than trying to carry it all on your own, think of resting as a strategy. Choosing to stop for a moment and get help can actually help you finish the race. If you focus on what's in front of you now rather than worrying about the past and thinking about it, your mind will feel lighter.
 
 ## Love, Work and Money
-
-- **Love:** Upright shows a relationship that has weathered hardship and is holding firm. Reversed, ask whether old hurts are keeping your heart closed.
-- **Work:** Grit will carry you through a final push before a deadline. Reversed, adjust your workload before burnout sets in.
-- **Money:** After a tough period, stability is within reach if you hold on a bit longer. Reversed, an emergency fund brings peace of mind.
+- **Love:** The positive direction is the flow in which a relationship that has gone through trials endures. In the reverse direction, look back to see if you have closed your heart because of past hurts.
+- **Work:** This is a time when you need perseverance to overcome the hurdles just before the deadline. If it's the other way around, adjust your workload to avoid burnout.
+- **Money:** It is a trend that shows stability if you hold on a little longer after difficult times. When things go the other way, setting aside an emergency fund will put your mind at ease.

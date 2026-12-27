@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Hermit Tarot Card Meaning
+# The Hermit card meaning
 
-Some answers only become audible after you step away from the noise. The Hermit represents a journey inward.
+There are answers you can hear only when you take a step away from the noisy world. The Hermit card symbolizes a journey of finding out what is truly important to you through alone time.
 
-## The Imagery
+## Card Picture
 
-An old man in a gray cloak stands alone on a snowy peak. In his right hand a lantern holds a six-pointed star that lights the path. He has already reached the summit, yet he raises the light as if to guide those still climbing.
+An old man wearing a gray cloak stands alone on the top of a snow-covered mountain. A six-pointed star shines in the lantern held in his right hand, illuminating the path in the darkness, and he holds a long staff in his left hand. Although he has already climbed to a high place, he seems to hold up a lamp to light the way for those who follow. Since you cannot see far away with just one lantern, it can also be read as meaning to take one step at a time.
 
 ## Upright Meaning
-
-Upright, this is a good time to pull back, sort your thoughts and reset your direction. Solo study or travel can lead to unexpected insight. Slow, deep work suits you better than quick results. You may meet a wise guide, or become one for someone else.
+It tends to be a good time to get away from the noise outside, organize your thoughts, and reorient yourself. When you study or travel alone and immerse yourself deeply, it is easy to come across unexpected insights. An attitude that slowly digs into the essence rather than rushing to get results suits you. You may find a trusted advisor or, conversely, take on the role of imparting wisdom to someone else.
 
 ## Reversed Meaning
-
-Reversed, solitude may have slipped from rest into isolation, and loneliness is growing. You might be avoiding people to avoid a problem. Or you may be too busy to reflect at all. A short, honest chat with someone close is a good place to start.
+It's easy to reflect on increased loneliness, as time spent alone turns into isolation rather than rest. It may be that you avoid people and don't want to face problems. On the other hand, it can also be read as meaning that you are so busy that you don't have time to reflect on yourself. A good place to start is by having a short conversation with someone close to you.
 
 ## Love, Work and Money
-
-- **Love:** Upright, think about the kind of love you want before rushing. Reversed, see whether your heart is shut too tight.
-- **Work:** Focused research and deep expertise pay off. Reversed, reach out more.
-- **Money:** Restraint and review beat big purchases. Reversed, do not carry money worries alone.
+- **Love:** If the direction is positive, it is a time to calmly think about the love you want rather than rushing into a relationship. If the reverse is true, check whether you are closing your heart too tightly.
+- **Work:** It is easy to achieve results from research or building expertise that you focus on alone. In the reverse direction, it is better to increase communication to avoid isolation.
+- **Money:** It is more advantageous to be moderate and check than to spend a lot. When the situation is reversed, try discussing money issues instead of keeping them to yourself.

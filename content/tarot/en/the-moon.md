@@ -22,20 +22,20 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Moon Card Meaning
+# The Moon card meaning
 
-Even a familiar path can look strange by moonlight. Card XVIII reflects those hazy stretches when worry, imagination and intuition all grow louder at once.
+Under the moonlight, even familiar roads seem unfamiliar. Moon card 18 illuminates the flow of the mind, where anxiety, imagination and intuition grow together at a time when everything is not clear. The more invisible parts there are, the more the mind tries to fill in the blanks with imagination.
 
-## The Imagery
-A winding path runs between two towers under a moon drawn with a face. A dog and a wolf howl at the sky, and a crayfish crawls out of a pool in the foreground. Together they suggest the tame mind, raw instinct and the deep unconscious mingling in one scene.
+## Card Picture
+A winding road runs between the two towers, and a moon with a face drawn on it floats in the sky. On the side of the road, a dog and a wolf howl at the moon, and a crayfish crawls out of a puddle in front. I interpret it as a mixture of a tamed mind, instinct, and deep unconsciousness in one scene. A road that leads far shows that there is a way to keep going even in the face of anxiety.
 
 ## Upright Meaning
-Upright, The Moon points to uncertainty and intuition. Missing information can lead to misunderstandings or vague anxiety. Rather than rushing to conclusions, check the facts one at a time. Dreams and hunches may offer clues.
+The upright signifies a period of uncertainty and intuition. Due to lack of information, it is easy for misunderstandings to arise or vague concerns to grow. In these cases, it is better to check the facts one by one rather than rushing to conclusions. When you have concerns, it can be helpful to write them down and share facts and speculations. Dreams and premonitions can serve as clues to organizing your mind, so write them down lightly.
 
 ## Reversed Meaning
-Reversed, what was blurry starts to come into focus. Misunderstandings may clear up, or you may finally see what has been feeding your unease. Ignoring those worries, though, can drag the confusion out.
+The reverse direction is read as a flow that gradually reveals what was previously obscure. It is easy to clear up misunderstandings or identify the cause of vague anxiety. However, if you ignore and cover up the worries in your mind, the confusion may prolong. It's a good idea to talk to someone you trust and organize your thoughts. Just like the fog clears, the situation will gradually become clearer, so there is no need to be too hasty.
 
 ## Love, Work and Money
-- **Love:** Guessing at the other person's feelings can fuel anxiety. Reversed, a chance to clear up a misunderstanding arrives.
-- **Work:** Terms or details may be unclear, so double-check them. Reversed, hidden issues surface and direction becomes easier to find.
-- **Money:** Avoid decisions based on uncertain tips. Reversed, it is a good time to sort out murky expenses.
+- **Love:** It is easy to become anxious if you just guess about the other person's feelings. If the situation is reversed, there will be an opportunity for dialogue to resolve misunderstandings.
+- **Day:** Conditions or information may be unclear, so it is recommended to go through a confirmation process. In the reverse direction, hidden problems are revealed and it becomes easier to find direction.
+- **Money:** It is better to avoid decisions based on uncertain information. If you're in reverse, it's a good time to organize any murky spending details.

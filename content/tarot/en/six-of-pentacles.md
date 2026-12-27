@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/justice, label: "Justice"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Six of Pentacles Tarot Card Meaning
 
-A giving hand and a receiving hand share the same scene here. The card invites reflection on generosity and the balance of power hidden inside it.
+# Six of Pentacles card meaning
 
-## The Imagery
+This is a card where the giving hand and receiving hand are placed side by side in one scene. It makes us think about the joy of sharing and the balance of power hidden within it.
 
-A well-dressed figure holds a set of scales in one hand and drops coins to one of two kneeling people with the other. Six pentacles float overhead. The scales suggest that even kindness needs a fair measure.
+## Card Picture
+
+A wealthy-looking man holds a scale in one hand and passes a coin with his other hand to one of two kneeling men. Six pentacles hover above your head. The scale symbolizes the need for fair standards in giving.
 
 ## Upright Meaning
-
-Upright, resources are circulating: help offered or received, sponsorship, or fair payment for effort. If you have extra, sharing tends to strengthen bonds; if you are receiving, gratitude and good use of the chance go a long way. Exchanges built on respect usually benefit both sides.
+It refers to the circulatory flow of resources, such as giving or receiving help, sponsorship, or fair compensation. If you are the one who can afford it, sharing can easily strengthen the relationship, and if you are the one on the receiving end, it is good to express your gratitude and make the most of the opportunity. A transaction based on mutual respect is beneficial to both parties. In this card, maintaining a comfortable balance is a more important criterion than the amount of exchange.
 
 ## Reversed Meaning
-
-Reversed, favors may come with strings attached, or a relationship may tilt too far one way. Debts can weigh heavily, and generosity can be used as a form of control. Also check whether you keep giving while neglecting yourself.
+It indicates favor with conditions attached or a one-sided relationship. You may be burdened by debt or debt, or you may appear to be trying to control others by pretending to be generous. Check to see if you are not taking care of yourself and continuing to give it to others. If the positions of the giver and receiver are fixed, it is easy for an invisible hierarchy to arise in the relationship. Also remember that refusing help or setting boundaries doesn't mean you're damaging your relationship.
 
 ## Love, Work and Money
-
-- **Love:** Care flows evenly in both directions. Reversed, one person may be doing all the work, so share expectations honestly.
-- **Work:** Fair recognition or support is possible. Reversed, review whether pay or workload is balanced.
-- **Money:** Loans, gifts, or grants may change hands. Reversed, think carefully before lending or co-signing without a clear repayment plan.
+- **Love:** It is a time when we exchange consideration and have a good balance. If it's the other way around, it's easy to end up with only one person putting in the effort, so share your expectations honestly.
+- **Work:** There is a possibility of receiving fair evaluation or support. In the reverse direction, there is a need to ensure that compensation conditions and division of work are fair.
+- **Money:** It is easy for money to come and go, such as money lent or received, gifts, or grants. If it's the other way around, be cautious about loans or guarantees that you don't have a clear plan to repay.

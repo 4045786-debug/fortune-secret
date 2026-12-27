@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-hierophant, label: "The Hierophant"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Three of Pentacles Tarot Card Meaning
 
-Some things can only be built together, and that is the heart of this card. Skill gets noticed, and cooperation turns into something solid.
+# Three of Pentacles card meaning
 
-## The Imagery
+This card often appears when we are building together a task that cannot be completed alone. This is a scene where skills are recognized and cooperation leads to fruition.
 
-Inside a cathedral, a stonemason stands on a bench shaping an arch while a monk and a figure holding plans look on and discuss the work. Three pentacles are carved into the stone, showing how separate talents combine into one structure.
+## Card Picture
+
+Inside the cathedral, a craftsman is on a workbench polishing an arch, while a monk and a person holding a drawing are watching the progress below. The arch is carved with three pentacles. It symbolizes that each individual's skills and perspectives come together to form one building.
 
 ## Upright Meaning
-
-Upright, the card highlights teamwork, expertise, and the give-and-take of feedback that raises quality. Your role tends to be clear, and others are likely to value it. Sharing even a rough draft can sharpen the direction.
+It refers to the process of improving the quality of results through teamwork, expertise, and giving and receiving feedback. This is when your role is clear and it is easy for others to see its value. Even at the draft stage, soliciting input can provide clearer direction. The more I reflect the advice I receive during the work process, the more complete the result becomes noticeably higher. The results tend to be stronger if each person shares what they are good at rather than trying to do everything alone.
 
 ## Reversed Meaning
-
-Reversed, people may be working out of sync or toward different pictures of the goal. Vague roles can leave one person carrying too much. It is also worth asking whether a rush to finish has cost quality.
+This refers to a condition in which the hands and feet do not match or each person draws a different picture. The division of roles is ambiguous, so the burden may fall on someone else. It is also worth checking whether the quality has deteriorated due to the rush to finish the results. If you briefly organize and share who is in charge of what and for when, it is easy to reduce misalignment.
 
 ## Love, Work and Money
-
-- **Love:** Suits couples who plan and build a shared life. Reversed, mismatched expectations about roles can cause friction, so get specific.
-- **Work:** Collaboration and craft are likely to earn recognition. Reversed, a meeting to reset goals and responsibilities helps.
-- **Money:** Careful planning and reliable information support steady management. Reversed, clarify how shared costs are split.
+- **Love:** Suitable for a relationship where you set goals and build a life together. If it's the other way around, conflict is likely to arise due to different role expectations, so talk about it in detail.
+- **Work:** Collaboration and professionalism can lead to good evaluations. In the reverse direction, it is better to reorganize goals and responsibilities through meetings.
+- **Money:** This is the flow of making a plan and managing it step by step by referring to reliable information. If it's the other way around, make clear the standards for sharing the costs you pay together.

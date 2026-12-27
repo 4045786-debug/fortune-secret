@@ -23,24 +23,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# King of Wands Card Meaning
+# King of Wands card meaning
 
-Gazing into the distance with staff in hand, the King of Wands is a seasoned leader who knows how to turn vision into reality.
+The King of Wands, who sits looking far ahead and holding a stick, has the aura of a seasoned leader who translates vision into reality. The maturity and ability to control one's passions is what sets him apart from other characters in the suit of wands.
 
-## The Imagery
+## Card Picture
 
-The king sits on a throne decorated with lions and salamanders, gripping a sprouting staff and looking to the side. Salamanders biting their own tails suggest drive that keeps renewing itself, and a small salamander at his feet shows the fire is still alive.
+The king, sitting on a throne decorated with lion and salamander patterns, gazes to the side while holding a sprouted stick. The shape of a salamander biting its tail symbolizes endless driving force, and the small salamander at its feet symbolizes that the energy of fire is still alive. The king's slight leaning forward shows that he is ready to rise and act at any time.
 
 ## Upright Meaning
-
-Vision, decisiveness, and leadership that moves people are the core themes. Having moved past pure enthusiasm, you now decide from experience, which makes this a strong time for long-term goals and responsible roles.
+It means vision, determination, and leadership that moves people. It is a time when you have the power to suggest a big direction and make those around you follow. This is a good time to set long-term goals and take on a responsible position because you have moved past the stage of pushing only with passion and now make decisions based on experience. The ability to recognize the talents of others and assign them to appropriate positions is also a strength of this card.
 
 ## Reversed Meaning
-
-Reversed, confidence can tip into overconfidence, impatient orders, or acting alone. High expectations may make you harsh with others, or you might wear yourself out by holding every plan. Making a habit of hearing one more opinion protects the trust people place in you.
+It indicates a state that is prone to excessive self-confidence, hasty instructions, and dogmatism. You may have high expectations and become strict with those around you, or you may tire yourself out by keeping your plans to yourself. The habit of listening to other people's opinions one more time protects your trust as a leader. Rather than rushing to achieve results, if you look at the speed of the people you work with, your results will be stronger.
 
 ## Love, Work and Money
-
-- **Love:** Upright suggests taking the lead in a relationship with steady, protective energy. Reversed, ask whether you respect your partner's pace.
-- **Work:** A good time for starting a business, running a team, or making big decisions. Reversed, avoid going it alone and consult others.
-- **Money:** A long view helps wealth grow. Reversed, beware of overconfident, risky investments.
+- **Love:** The positive direction is the flow of leading a relationship with a dependable and proactive attitude. In the reverse direction, check to see if you are respecting the opponent's speed.
+- **Work:** It's the right time to start a business, run a team, or make big decisions. If it's the other way around, avoid arbitrary decisions and go through a consultative process.
+- **Money:** It is good for growing wealth with a long-term perspective. When the situation is reversed, beware of excessive investments resulting from overconfidence.

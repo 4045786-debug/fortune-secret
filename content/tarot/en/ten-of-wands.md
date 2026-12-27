@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Ten of Wands Card Meaning
+# Ten of Wands card meaning
 
-Hunched under an armful of ten staffs and trudging toward town, the figure of the Ten of Wands shows what happens when responsibilities pile up past a comfortable load.
+Walking unsteadily while holding ten sticks in one arm, the 10 of Wands depicts a state in which responsibilities have become too much to handle. It is a card like the shadow of sincerity in that its weight increases as you work harder.
 
-## The Imagery
+## Card Picture
 
-The bundle is so large that it hides the carrier's face, yet the town ahead is not far away. That nearby destination hints that, heavy as the burden is, the end may be close.
+The figure walks toward a village in the distance, bending down so much that his face is obscured by a bundle of sticks. The fact that the destination is not far away also suggests that the end may be near, even if the burden is great. The fact that they hugged the sticks together instead of carrying them separately shows that there was some disappointment in the way they handled their luggage.
 
 ## Upright Meaning
-
-Overload, duty, and the hard work of the final stage are the main meanings. Often the extra weight came from success, so it helps to ask which tasks truly need to be yours. Sharing what you can and setting priorities makes the load much lighter.
+It means heavy responsibility, burden, and hard work at the finishing stage. There are many cases where work increases as a result of success, so it is important to consider whether what you have right now is something you really need to do. If you divide and prioritize what can be shared, your burden will become lighter. As the end approaches, give yourself a little more strength, but make sure to include time to rest in your schedule.
 
 ## Reversed Meaning
-
-Reversed, this card can show you finally setting some of the weight down, or being close to your breaking point. Either way, it signals that the current approach needs to change. Saying no and delegating are good first steps toward recovery.
+It can be read in two ways: either you are starting to let go of your burden, or, on the contrary, you are over your limit and on the verge of collapse. Either way, it's more of a sign that it's time to change your ways. Practicing saying no and delegating can easily be the first step to recovery. In order to avoid having to pick up the burden again, it is a good idea to clearly define the scope of your responsibility from the beginning.
 
 ## Love, Work and Money
-
-- **Love:** Upright suggests one partner carrying most of the relationship's responsibilities. Reversed, a talk about sharing roles can lighten things.
-- **Work:** Watch for burnout from too many tasks. Reversed, seriously consider delegating or rescheduling.
-- **Money:** Fixed costs or debt may feel heavy. Reversed, trim the expenses you can, one at a time.
+- **Love:** The positive direction is one in which one party takes on most of the responsibility for the relationship. In the reverse direction, role-reversing conversations lighten the relationship.
+- **Work:** It is time to be careful of work overload. If it's the other way around, actively consider delegation and scheduling.
+- **Money:** Fixed expenses or debt may feel like a burden. If it's the other way around, try reducing expenses one by one, starting with what you can organize.

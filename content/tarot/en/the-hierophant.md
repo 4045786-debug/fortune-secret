@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# The Hierophant Tarot Card Meaning
+# The Hierophant card meaning
 
-There is comfort in a path that others have tested for generations. The Hierophant points you toward teachers, traditions and shared wisdom.
+The stability that comes from following a time-tested path is what the Pope card points to. It contains advice to learn from those who have gone before rather than finding the answer alone.
 
-## The Imagery
+## Card Picture
 
-A religious leader in a triple crown sits between two pillars, raising one hand in blessing. Two followers kneel before him to listen, and a pair of crossed keys lies at his feet, symbols of knowledge that opens hidden doors.
+A priest wearing a triple crown sits high between two pillars and makes a blessing gesture with his right hand. In front of him, two people are listening to the teaching with their heads bowed, and two crossed keys are placed at their feet. The key refers to the knowledge that opens the door to the visible and invisible world.
 
 ## Upright Meaning
-
-Upright, things tend to go smoothly when you follow established steps. Formal study, certifications or advice from a trusted mentor can be especially helpful. The card is also linked with ceremonies like weddings and graduations. Sticking to the basics pays off now.
+It is a time when things tend to work out smoothly within established procedures and community rules. Systematic learning, such as studying for a certification, formal education, or advice from a trustworthy mentor, is often very helpful. It is also closely related to events that involve rituals, such as weddings or school admissions. Even if familiar methods seem boring, it is better to stick to the basics for now.
 
 ## Reversed Meaning
-
-Reversed, inherited rules may start to feel tight, and you want to find your own way. That is not necessarily bad. Just ask whether you are pushing back against an empty formality or simply avoiding effort. Instead of accepting advice because of someone's title, test it for yourself.
+It's easy to read it as a state of feeling frustrated by the framework set by others and growing a desire to find your own way. This isn't necessarily a bad sign. However, it is necessary to distinguish whether they are rebelling against formal rules or simply trying to avoid inconvenience. Rather than just taking the word of an authoritative advisor, check it out for yourself.
 
 ## Love, Work and Money
-
-- **Love:** Upright, a serious, traditional relationship that others approve of is likely. Reversed, differing values or an unconventional bond take center stage.
-- **Work:** Learning the system earns respect. Reversed, you may spot outdated habits worth fixing.
-- **Money:** Proven options and expert advice are safe bets. Reversed, set your own standards before chasing trends.
+- **Love:** If the direction is positive, it is likely to lead to a serious, traditional relationship and a meeting that is recognized by those around you. In the reverse direction, the topic becomes a relationship that deviates from the existing dating formula or differences in values.
+- **Work:** Learning the organization's rules and learning from seniors increases evaluation. In the reverse direction, ideas may arise to improve old practices.
+- **Money:** Proven financial products or expert advice are good choices. In the reverse direction, setting your own standards comes first rather than investing only in following trends.

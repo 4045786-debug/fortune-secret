@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-moon, label: "The Moon"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Nine of Swords Tarot Card Meaning
 
-At 3 a.m., small worries can look enormous. This card shows anxiety that has grown inside the mind, often larger than the events behind it.
+# Nine of Swords card meaning
 
-## The Imagery
+In the middle of the night, even small worries can seem as big as a mountain. The 9 of Swords is a card that shows a state in which worries that have grown in your head rather than actual events are weighing you down, and it is a card that asks you how to relieve that weight.
 
-In a dark room, a figure sits up in bed with face buried in both hands. Nine swords hang in a row on the black wall, yet none touches the sleeper. The quilt is embroidered with roses and zodiac signs, a reminder that beauty and order remain close by.
+## Card Picture
+
+In a dark room, a person who has just gotten up from bed is covering his face with both hands. Nine swords are hung horizontally on the black wall, but they do not stab the figures directly. The blanket is embroidered with rose and constellation patterns, subtly revealing that beauty and order are still present even in the midst of suffering.
 
 ## Upright Meaning
-
-Upright, the card reflects worry, guilt, and restless nights spent replaying things that have not happened. It is less a forecast than a signal that you are carrying a lot right now. Writing worries down and circling the ones you can act on turns vague dread into tasks.
+It means worry, anxiety, self-blame, and sleepless nights. It's easy to tire yourself out by imagining things that haven't happened yet. Rather than foreshadowing misfortune, this card is more of a signal to recognize that you are having a hard time right now. If you write down your worries on paper and choose something you can actually do, vague fears tend to turn into concrete tasks. It is also very helpful to confide in someone you trust rather than going through it alone.
 
 ## Reversed Meaning
-
-Reversed, the long night begins to lift. You may realize a fear was smaller than imagined, or someone's support gives you room to breathe. If anxiety persists, talking with a counselor is a reasonable step.
+I read it as a feeling of anxiety subsiding little by little after a long night. You may realize that something you were worried about was not as big as you thought, or you may be able to breathe easier with someone's help. On the other hand, if you are continuing to hide the baggage in your heart, it may mean that it is time to express it. If anxiety persists for a long time, consulting a professional is a natural option.
 
 ## Love, Work and Money
-
-- **Love:** Guessing at a partner's feelings can feed anxiety. Reversed, a talk clears things up.
-- **Work:** Fear of mistakes may break your focus. Reversed, sorting priorities lightens the load.
-- **Money:** Money worries feel bigger than they are. Reversed, checking the facts restores calm.
+- **Love:** It is easy to over-guess the other person's feelings and become anxious alone. If it's the other way around, misunderstandings will be resolved through conversation and your mind will feel at ease.
+- **Work:** Worrying about mistakes or evaluations can interfere with your concentration. When you do it the other way around, the burden is reduced as you organize your priorities.
+- **Money:** This is a time when money worries feel bigger than they really are. In reverse, it's easy to check in, make plans, and regain peace of mind.

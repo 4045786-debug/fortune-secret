@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Four of Wands Card Meaning
+# Four of Wands card meaning
 
-Garlands strung between staffs and people gathering beneath them make the Four of Wands one of the most festive cards in the deck. It marks the relief and celebration that follow a hard stretch.
+The Four of Wands, a scene where people gather under a door decorated with flowers and fruits, is a card of celebration and relief after overcoming a difficult situation. The characteristic of this card is that it is a joy that can be enjoyed not alone but with others.
 
-## The Imagery
+## Card Picture
 
-Four staffs support a wreath of flowers and fruit, forming something like a gateway. Behind it, figures raise bouquets in greeting, and a castle in the background suggests a secure home base.
+Wreaths are hung on four poles, making it look like an entrance or awning, and people holding bouquets wave behind them. The castle in the background symbolizes a safe home, and the wreath symbolizes harvest and celebration. The sight of people coming out of the castle and welcoming us is a scene where joy spreads beyond individuals to the community.
 
 ## Upright Meaning
-
-Stability, celebration, and a sense of belonging are central here. A chapter has come to a good pause, making it a fine time to share joy with family or friends. Acknowledging what you achieved gives you energy for the next step.
+It means stability, celebration, and belonging. It is a time to take a breather after all the hard work has been done, and it is a good time to share the joy with family and colleagues. Moving, anniversaries, and small accomplishments also work well with this card. Acknowledging the results and taking a break becomes the next driving force. You may reconnect with someone you haven't heard from for a long time, or you may receive a welcome invitation.
 
 ## Reversed Meaning
-
-Reversed, there may be something to celebrate while your heart feels unsettled, or harmony at home may wobble for a while. Tending to the people involved, rather than the appearance of things, usually restores the mood quickly.
+There is something to celebrate, but you feel uneasy, or your harmony with your surroundings is momentarily shaken. Events may be rescheduled or anticipated recognition may be delayed. It is easy to quickly restore the mood if you take care of your relationships with the people you are with rather than the external appearance. It can also mean a transitional period of leaving a familiar space and moving to a new home.
 
 ## Love, Work and Money
-
-- **Love:** Upright hints at a relationship becoming more settled or official, such as meeting the family. Reversed, clear up small disagreements early.
-- **Work:** A positive sign for wrapping up projects and building team spirit. Reversed, revisit who is responsible for what.
-- **Money:** Your foundation is getting steadier. Reversed, set a budget so event costs do not creep up.
+- **Love:** The forward direction is one in which the relationship is stabilized or a formal step is expected, such as introduction to family. If it's the other way around, it's better to quickly resolve minor differences of opinion.
+- **Work:** Finishing a project is a good sign for improving the team atmosphere. In the reverse direction, check the division of roles again.
+- **Money:** This is a flow that stabilizes the foundation of life. In the reverse case, it is a good idea to set a budget so that the cost of a meeting or event does not increase.

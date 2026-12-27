@@ -21,24 +21,22 @@ related:
   - {path: /en/tarot/cards/the-chariot, label: "The Chariot"}
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
-# Six of Swords Tarot Card Meaning
 
-Quiet passage away from a hard season is the story of this card. It shows gradual improvement, and leaving becomes part of the healing.
+# Six of Swords card meaning
 
-## The Imagery
+The plot of this card is a journey to leave difficult times behind and quietly move on to the next place. It portrays a slow change for the better rather than a dramatic reversal, and reminds us that leaving itself is a process of recovery.
 
-A ferryman poles a small boat carrying a cloaked adult and a child, with six swords standing upright in the bow. The water is choppy on one side and smooth on the other. Bringing the swords along suggests past experience travels with you.
+## Card Picture
+
+A boatman pushes a small boat with a pole, and a person wearing a cloak and a child are crouched inside the boat. There are six swords stuck in the bow. The water on the right side of the boat is rough, but the left side is calm, showing the process of moving from a difficult environment to a place of calm. Carrying a sword with you can also be interpreted as meaning that you are carrying your past experiences with you without completely abandoning them.
 
 ## Upright Meaning
-
-Upright, this card points to change, travel, and a shift into recovery. It may mean a literal move or an inner one. Accepting help makes the crossing easier. Some sadness may linger, but the direction is better.
+It means change, movement, and transition to recovery. It may be an actual change of location, such as moving or traveling, or it may be an internal change that helps you escape a dark time in your heart. There are many cases where people cross with the help of someone rather than alone, so it is important to have an attitude of accepting help from those around you. This card emphasizes that even if there is still sadness, the direction itself is toward improvement.
 
 ## Reversed Meaning
-
-Reversed, you may know it is time to go yet stay out of attachment, or your departure keeps slipping. Moving without resolving old issues tends to carry the same problems into the new place.
+Even though you know you have to leave, you stay because you regret it, or your departure is later than planned. If you move without sorting out previous problems, it is easy for the same concerns to repeat themselves in the new location. If you make a list of what to put down and what to pack, you can move more lightly.
 
 ## Love, Work and Money
-
-- **Love:** A rocky relationship settles, or you heal after letting go. Reversed, check whether old feelings are holding you back.
-- **Work:** A transfer, new role, or new workflow is likely. Reversed, don't rush before you are ready.
-- **Money:** Things stabilize slowly after a tight period. Reversed, clear remaining debts first.
+- **Love:** This is the flow of a conflict-filled relationship moving into a calmer phase, or resolving past relationships and restoring one's heart. If it's the other way around, see if you're stuck in old emotions.
+- **Work:** It is easy for the environment to change, such as changing departments, changing jobs, or changing work methods. In the reverse direction, it is better not to rush and be unprepared.
+- **Money:** This is a trend that gradually finds stability after difficult times. If it's the other way around, you'll need to deal with any remaining debt or expenses that need to be sorted out first.

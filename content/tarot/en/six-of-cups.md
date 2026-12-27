@@ -22,24 +22,21 @@ related:
   - {path: /en/tarot/cards, label: "All 78 tarot cards"}
 ---
 
-# Six of Cups Tarot Card Meaning
+# Six of Cups card meaning
 
-A childhood street or an old friend's face can surface without warning. This card brings back such warm memories, along with simple, no-strings kindness.
+There are times when the alleys of my childhood and the faces of old friends suddenly come to mind. This card brings back warm memories of the past and pure goodwill.
 
-## The Imagery
+## Card Picture
 
-In a village courtyard, a child offers a cup filled with white flowers to a smaller child. Behind them, a guard-like figure walks away past an old house. The gift exchanged inside a safe enclosure is often read as innocence and generosity.
+In a village courtyard, a child hands a glass filled with flowers to a younger child. The surrounding glass is also full of white flowers, and behind it you can see a figure walking like a guard and an old house. I believe that gifts exchanged within a safe environment symbolize free kindness and memories. Children's small size conveys a sense of carelessness and a sense of protection.
 
 ## Upright Meaning
-
-Upright, you might reconnect with an old friend or find comfort in matters of home and family. Kindness offered without calculation tends to soften relationships, and a favorite pastime from your youth may soothe you. Approaching others with an open heart usually invites openness in return.
+It's a time when it's easy to reconnect with old friends or fill your mind with things related to your hometown or family. Acts of kindness without calculation can soften relationships, and you can also find comfort in childhood favorites. If you approach with a pure heart, the other person tends to respond with an open attitude. It's also a good time to first say hello to someone you haven't seen in a while.
 
 ## Reversed Meaning
-
-Reversed, the card can show being so attached to the past that the present gets overlooked. It can also describe stepping away from old habits or ties to stand on your own. Keep the memories, but stay rooted in today.
+If placed upside down, it can be read as a state of being too tied up in the past and missing the present. It's easy to look down on current relationships or opportunities because you think things were good back then. There are times when you stay in the same place, ruminating over past hurts. Conversely, it can also mean a movement to break away from old habits or relationships and become independent. The advice of this card is to cherish the memories but keep your feet on today.
 
 ## Love, Work and Money
-
-- **Love:** A first love or former partner may come to mind, and relationships feel gentle. Reversed, avoid comparing now with then.
-- **Work:** Old contacts or past experience prove useful again. Reversed, try something besides the familiar method.
-- **Money:** Family support or long-held savings help. Reversed, watch nostalgic spending.
+- **Love:** It is easy to think of your first love or an old lover, and a friendly and comfortable relationship continues. If it's the other way around, try not to compare your past relationships with your current one.
+- **Work:** Old connections and experiences can be reused. When you're in reverse, don't just stick to the familiar ways - try new ways.
+- **Money:** Help from family, old items, and previous savings can be helpful. The reverse direction means to be careful of consumption under the excuse of memories.
