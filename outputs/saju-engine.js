@@ -2462,7 +2462,7 @@ var ManseryeokApp = (() => {
       dominant,
       low,
       distributionSummary,
-      corePersonality: `${dayStem} \uC77C\uAC04\uC740 ${stem.nature} ${stem.strength} ${stem.care} \uC77C\uC8FC ${pillars.day}\uC5D0\uC11C ${dayBranch}\uC758 ${branchText}`,
+      corePersonality: `${dayStem} \uC77C\uAC04\uC740 ${stem.nature} ${stem.strength} ${stem.care} \uC77C\uC8FC ${pillars.day}\uC5D0\uC11C ${branchText}`,
       cards,
       currentYear,
       currentYearPillar,
@@ -2531,7 +2531,7 @@ var ManseryeokApp = (() => {
     const people = `\uC624\uB298\uC740 ${relation2 === "fromSupports" ? "\uBA3C\uC800 \uAC74\uB128 \uCE5C\uC808\uC774 \uC88B\uC740 \uB300\uD654\uB85C \uC774\uC5B4\uC9C8 \uC218 \uC788\uC2B5\uB2C8\uB2E4." : relation2 === "fromControls" ? "\uC0C1\uB300\uC758 \uB9D0\uC5D0 \uBC14\uB85C \uBC18\uC751\uD558\uAE30\uBCF4\uB2E4 \uC758\uB3C4\uB97C \uD655\uC778\uD558\uBA74 \uC624\uD574\uB97C \uC904\uC77C \uC218 \uC788\uC2B5\uB2C8\uB2E4." : "\uAC00\uBCBC\uC6B4 \uC548\uBD80\uC640 \uACBD\uCCAD\uC774 \uAD00\uACC4\uB97C \uD3B8\uC548\uD558\uAC8C \uB9CC\uB4ED\uB2C8\uB2E4."} \uAC00\uAE4C\uC6B4 \uC0AC\uB78C\uACFC\uB294 \uC6D0\uD558\uB294 \uBC14\uB97C \uC194\uC9C1\uD558\uACE0 \uBD80\uB4DC\uB7FD\uAC8C \uB098\uB220 \uBCF4\uC138\uC694.`;
     const work = `${wood === 0 ? "\uC0C8 \uC77C\uC744 \uB298\uB9AC\uAE30\uBCF4\uB2E4 \uC9C4\uD589 \uC911\uC778 \uACFC\uC81C\uB97C \uB9C8\uBB34\uB9AC\uD558\uB294 \uB370 \uC9D1\uC911\uD574 \uBCF4\uC138\uC694." : wood >= 2 ? "\uC544\uC774\uB514\uC5B4\uB97C \uC81C\uC548\uD558\uAC70\uB098 \uC0C8\uB85C\uC6B4 \uBC29\uBC95\uC744 \uC2DC\uB3C4\uD558\uAE30 \uC88B\uC2B5\uB2C8\uB2E4." : "\uC6B0\uC120\uC21C\uC704\uB97C \uD55C\uB450 \uAC00\uC9C0\uB85C \uC881\uD788\uBA74 \uC9D1\uC911\uB825\uC774 \uC0B4\uC544\uB0A9\uB2C8\uB2E4."} \uC81C\uCD9C\xB7\uACF5\uC720 \uC804\uC5D0\uB294 \uC138\uBD80 \uB0B4\uC6A9\uC744 \uD55C \uBC88 \uB354 \uC810\uAC80\uD558\uBA74 \uC88B\uC2B5\uB2C8\uB2E4.`;
     const health = `\uCEE8\uB514\uC158\uC740 ${water === 0 ? "\uC218\uBD84\uACFC \uD734\uC2DD \uC2DC\uAC04\uC744 \uC758\uC2DD\uC801\uC73C\uB85C \uCC59\uAE38\uC218\uB85D \uC548\uC815\uB418\uAE30 \uC27D\uC2B5\uB2C8\uB2E4." : userChart.pillars.hour ? "\uD65C\uB3D9\uACFC \uD734\uC2DD\uC758 \uAC04\uACA9\uC744 \uC801\uC808\uD788 \uB450\uBA74 \uBB34\uB9AC \uC5C6\uC774 \uB9AC\uB4EC\uC744 \uC774\uC5B4\uAC08 \uC218 \uC788\uC2B5\uB2C8\uB2E4." : "\uC2DC\uAC04 \uC815\uBCF4 \uC5C6\uC774 \uBCF8 \uD750\uB984\uC774\uB2C8 \uBAB8\uC758 \uC2E0\uD638\uB97C \uC0B4\uD53C\uBA70 \uC77C\uC815\uC744 \uC5EC\uC720 \uC788\uAC8C \uC7A1\uC544 \uBCF4\uC138\uC694."} \uAC00\uBCBC\uC6B4 \uC2A4\uD2B8\uB808\uCE6D\uC774\uB098 \uC0B0\uCC45\uC73C\uB85C \uAE34\uC7A5\uC744 \uD480\uC5B4 \uBCF4\uC138\uC694.`;
-    const advice2 = `\uC624\uB298\uC758 \uC77C\uC9C4 ${dayPillar}\uACFC \uC77C\uAC04 ${userChart.dayMaster.hanja}\uC758 \uAD00\uACC4\uB97C \uCC38\uACE0\uD574, \uD55C \uBC88\uC5D0 \uC5EC\uB7EC \uC77C\uC744 \uBC8C\uC774\uAE30\uBCF4\uB2E4 \uAC00\uC7A5 \uC911\uC694\uD55C \uD55C \uAC00\uC9C0\uB97C \uBA3C\uC800 \uB05D\uB0B4 \uBCF4\uC138\uC694. ${activity}`;
+    const advice2 = `\uC624\uB298\uC758 \uC77C\uC9C4 ${dayPillar}${koreanParticle(dayPillar, "\uACFC", "\uC640")} \uC77C\uAC04 ${userChart.dayMaster.hanja}\uC758 \uAD00\uACC4\uB97C \uCC38\uACE0\uD574, \uD55C \uBC88\uC5D0 \uC5EC\uB7EC \uC77C\uC744 \uBC8C\uC774\uAE30\uBCF4\uB2E4 \uAC00\uC7A5 \uC911\uC694\uD55C \uD55C \uAC00\uC9C0\uB97C \uBA3C\uC800 \uB05D\uB0B4 \uBCF4\uC138\uC694. ${activity}`;
     return { date, dayPillar, dayStemElement, dayBranchElement, userElement, relation: relation2, score: base, summary, overview, categories: [{ key: "money", title: "\uC7AC\uBB3C\xB7\uAE08\uC804\uC6B4", score: scores.money, text: finance }, { key: "people", title: "\uB300\uC778\xB7\uC5F0\uC560\uC6B4", score: scores.people, text: people }, { key: "work", title: "\uC9C1\uC7A5\xB7\uD559\uC5C5\uC6B4", score: scores.work, text: work }, { key: "health", title: "\uAC74\uAC15\xB7\uCEE8\uB514\uC158", score: scores.health, text: health }], lucky: [{ label: "\uD589\uC6B4\uC758 \uC0C9", value: COLORS[colorElement] }, { label: "\uD589\uC6B4\uC758 \uC18C\uD488", value: LUCKY_OBJECTS[colorElement] }, { label: "\uD589\uC6B4\uC758 \uC22B\uC790", value: String(number2) }, { label: "\uCD94\uCC9C \uC2DC\uAC04\uB300", value: timeWindow }], activity, advice: advice2, badge };
   }
 
@@ -3029,9 +3029,15 @@ var ManseryeokApp = (() => {
     const fields2 = makeAdvice(sign, rawScore, day);
     const fieldAverage = Math.round(fields2.reduce((total, field) => total + field.score, 0) / fields2.length);
     const score = Math.max(Math.min(...fields2.map((field) => field.score)), Math.min(Math.max(...fields2.map((field) => field.score)), fieldAverage + Math.max(-5, Math.min(5, rawScore - fieldAverage))));
+    const fieldMinimum = Math.min(...fields2.map((field) => field.score));
+    const fieldMaximum = Math.max(...fields2.map((field) => field.score));
+    const scoredBirthYears = birthYears.map((item) => ({
+      ...item,
+      score: item.year === birthYear ? score : Math.max(fieldMinimum, Math.min(fieldMaximum, fieldAverage + (hash4(`${date}|${sign.id}|year-score|${item.year}`) % 11 - 5)))
+    }));
     const summary = score >= 84 ? "\uCC28\uBD84\uD788 \uC6C0\uC9C1\uC774\uBA74 \uC791\uC740 \uC131\uACFC\uB97C \uB9CC\uB4E4\uAE30 \uC88B\uC740 \uD558\uB8E8\uC608\uC694." : score >= 73 ? "\uC8FC\uBCC0\uACFC \uD638\uD761\uC744 \uB9DE\uCD94\uBA70 \uC2E4\uC18D\uC744 \uC0B4\uD53C\uAE30 \uC88B\uC740 \uB0A0\uC774\uC5D0\uC694." : "\uC18D\uB3C4\uB97C \uB0AE\uCD94\uACE0 \uC911\uC694\uD55C \uC77C\uBD80\uD130 \uC815\uB9AC\uD558\uBA74 \uD55C\uACB0 \uD3B8\uC548\uD574\uC694.";
     const ownSign = getUserZodiac(profile);
-    return { date, dateText: new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now), sign, score, summary, keywords: sign.keywords, fields: fields2, birthYears, hour: `${hour.name} (${hour.range})`, color: sign.color, direction: sign.direction, activity: sign.activity, ownZodiac: ownSign?.id || null, birthYear, hasBirth };
+    return { date, dateText: new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "long", day: "numeric", weekday: "long" }).format(now), sign, score, summary, keywords: sign.keywords, fields: fields2, birthYears: scoredBirthYears, hour: `${hour.name} (${hour.range})`, color: sign.color, direction: sign.direction, activity: sign.activity, ownZodiac: ownSign?.id || null, birthYear, hasBirth };
   }
 
   // src/daily-reading.js

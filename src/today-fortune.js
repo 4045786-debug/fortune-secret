@@ -1,4 +1,4 @@
-import { calculateSaju } from './saju.js';
+import { calculateSaju, koreanParticle } from './saju.js';
 
 const STEM_ELEMENT={甲:'목',乙:'목',丙:'화',丁:'화',戊:'토',己:'토',庚:'금',辛:'금',壬:'수',癸:'수'};
 const BRANCH_ELEMENT={子:'수',丑:'토',寅:'목',卯:'목',辰:'토',巳:'화',午:'화',未:'토',申:'금',酉:'금',戌:'토',亥:'수'};
@@ -51,7 +51,7 @@ export function buildTodayFortune(userChart, now=new Date()){
   const people=`오늘은 ${relation==='fromSupports'?'먼저 건넨 친절이 좋은 대화로 이어질 수 있습니다.':relation==='fromControls'?'상대의 말에 바로 반응하기보다 의도를 확인하면 오해를 줄일 수 있습니다.':'가벼운 안부와 경청이 관계를 편안하게 만듭니다.'} 가까운 사람과는 원하는 바를 솔직하고 부드럽게 나눠 보세요.`;
   const work=`${wood===0?'새 일을 늘리기보다 진행 중인 과제를 마무리하는 데 집중해 보세요.':wood>=2?'아이디어를 제안하거나 새로운 방법을 시도하기 좋습니다.':'우선순위를 한두 가지로 좁히면 집중력이 살아납니다.'} 제출·공유 전에는 세부 내용을 한 번 더 점검하면 좋습니다.`;
   const health=`컨디션은 ${water===0?'수분과 휴식 시간을 의식적으로 챙길수록 안정되기 쉽습니다.':userChart.pillars.hour?'활동과 휴식의 간격을 적절히 두면 무리 없이 리듬을 이어갈 수 있습니다.':'시간 정보 없이 본 흐름이니 몸의 신호를 살피며 일정을 여유 있게 잡아 보세요.'} 가벼운 스트레칭이나 산책으로 긴장을 풀어 보세요.`;
-  const advice=`오늘의 일진 ${dayPillar}과 일간 ${userChart.dayMaster.hanja}의 관계를 참고해, 한 번에 여러 일을 벌이기보다 가장 중요한 한 가지를 먼저 끝내 보세요. ${activity}`;
+  const advice=`오늘의 일진 ${dayPillar}${koreanParticle(dayPillar,'과','와')} 일간 ${userChart.dayMaster.hanja}의 관계를 참고해, 한 번에 여러 일을 벌이기보다 가장 중요한 한 가지를 먼저 끝내 보세요. ${activity}`;
   return {date,dayPillar,dayStemElement,dayBranchElement,userElement,relation,score:base,summary,overview,categories:[{key:'money',title:'재물·금전운',score:scores.money,text:finance},{key:'people',title:'대인·연애운',score:scores.people,text:people},{key:'work',title:'직장·학업운',score:scores.work,text:work},{key:'health',title:'건강·컨디션',score:scores.health,text:health}],lucky:[{label:'행운의 색',value:COLORS[colorElement]},{label:'행운의 소품',value:LUCKY_OBJECTS[colorElement]},{label:'행운의 숫자',value:String(number)},{label:'추천 시간대',value:timeWindow}],activity,advice,badge};
 }
 
