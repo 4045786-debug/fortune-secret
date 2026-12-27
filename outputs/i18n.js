@@ -505,7 +505,7 @@ var UnseI18n = (() => {
       quickMindsetDesc: "사주 × 성격·방어기제로 보는 내 마음",
       quickTarot: "오늘의 타로",
       quickTarotDesc: "마음이 끌리는 카드 한 장",
-      quickCompatibility: "사주 궁합",
+      quickCompatibility: "전통 궁합",
       quickCompatibilityDesc: "친구 · 연인 · 부부",
       quickSaju: "인생총운",
       quickSajuDesc: "나의 타고난 기운과 성향",
